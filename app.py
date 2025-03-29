@@ -954,7 +954,7 @@ else:
 embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
 
 # Read the text file
-with open("/teamspace/studios/this_studio/disease_docs.txt", "r") as file:
+with open("/docs/disease_docs.txt", "r") as file:
     text = file.read()
 
 # Split the text into paragraphs (assuming paragraphs are separated by double newlines)
@@ -971,7 +971,7 @@ for idx, chunk in enumerate(sentences):  # or sentences
         "id": idx + 1,  # Unique ID for each chunk
         "text": chunk.strip(),  # Remove leading/trailing whitespace
         "metadata": {
-            "source": "/teamspace/studios/this_studio/disease_docs.txt",  # Add any relevant metadata
+            "source": "docs/disease_docs.txt",  # Add any relevant metadata
             "chunk_number": idx + 1
         }
     })
@@ -1022,7 +1022,7 @@ def get_reference_answer(disease_name):
     """
     Retrieve the reference answer (cause, symptoms, and treatment) for a specific disease from the SQLite database.
     """
-    conn = sqlite3.connect('/teamspace/studios/this_studio/disease_knowledge_base.db')  # Replace with your database path
+    conn = sqlite3.connect('/db/disease_knowledge_base.db')  # Replace with your database path
     c = conn.cursor()
     
     # Query the database for cause, symptoms, and treatment
@@ -1270,7 +1270,7 @@ if 'conversation_history' not in st.session_state:
     st.session_state.conversation_history = {}
 
 # Load YOLOv8 model
-yolo_model = YOLO("/teamspace/studios/this_studio/models/plantdoc_model_yolov8.pt")
+yolo_model = YOLO("model/plantdoc_model_yolov8.pt")
 
 def preprocess_image(image, target_size=(224, 224)):
     """
@@ -1459,7 +1459,7 @@ with st.sidebar:
     
     # TTS Settings
     # Path to your Kokoro repository
-    KOKORO_DIR = "/teamspace/studios/this_studio/Kokoro-82M"
+    KOKORO_DIR = "/Kokoro-82M"
     VOICES_DIR = os.path.join(KOKORO_DIR, "voices")
 
     # Automatically list available voices
