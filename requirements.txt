@@ -8,3 +8,4 @@ kokoro
 googletrans
 sentence-transformers
 groq
+soundfile
