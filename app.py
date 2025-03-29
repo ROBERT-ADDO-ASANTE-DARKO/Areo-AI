@@ -928,7 +928,10 @@ from qdrant_client import QdrantClient
 from qdrant_client.http.models import Distance, VectorParams
 
 # Initialize Qdrant client (local instance)
-client = QdrantClient("localhost", port=6333)
+client = QdrantClient(
+    url="https://361c34c7-aec4-4d97-86ed-f162c663150e.us-east4-0.gcp.cloud.qdrant.io:6333", 
+    api_key=os.environ['QDRANT_API_KEY']
+)
 
 # Collection name
 collection_name = "crop_disease_embeddings"
