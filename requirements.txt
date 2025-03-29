@@ -1,6 +1,7 @@
 streamlit
 opencv-python
 Pillow
+ipython
 ultralytics
 torch
 bcrypt
@@ -9,4 +10,3 @@ googletrans
 sentence-transformers
 groq
 soundfile
-ipython
