@@ -9,3 +9,4 @@ googletrans
 sentence-transformers
 groq
 soundfile
+ipython
