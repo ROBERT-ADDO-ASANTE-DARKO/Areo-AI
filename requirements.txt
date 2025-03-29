@@ -1,0 +1,10 @@
+streamlit
+opencv-python
+Pillow
+ultralytics
+torch
+bcrypt
+kokoro
+googletrans
+sentence-transformers
+groq
