@@ -10,4 +10,5 @@ kokoro
 googletrans
 sentence-transformers
 groq
+qdrant_client
 soundfile
