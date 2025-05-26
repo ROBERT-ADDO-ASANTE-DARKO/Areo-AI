@@ -929,7 +929,7 @@ from qdrant_client.http.models import Distance, VectorParams
 
 # Initialize Qdrant client (local instance)
 client = QdrantClient(
-    url="https://361c34c7-aec4-4d97-86ed-f162c663150e.us-east4-0.gcp.cloud.qdrant.io:6333", 
+    url="https://77612cce-dfc1-44ba-83a7-33d7b4edf69e.us-east4-0.gcp.cloud.qdrant.io:6333", 
     api_key=os.environ['QDRANT_API_KEY']
 )
 
