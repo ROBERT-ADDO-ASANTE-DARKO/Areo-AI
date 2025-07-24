@@ -1228,8 +1228,8 @@ def format_evaluation_results(metrics: Dict[str, float]) -> str:
 
 # Model configuration
 SUPPORTED_MODELS = {
-    "mixtral-8x7b-32768": {
-        "name": "mixtral-8x7b-32768",
+    "deepseek-r1-distill-llama-70b": {
+        "name": "deepseek-r1-distill-llama-70b",
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     },
@@ -1238,28 +1238,28 @@ SUPPORTED_MODELS = {
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     },
+    "qwen/qwen3-32b": {
+        "name": "qwen/qwen3-32b",
+        "system_prompt": "You are a helpful plant pathology expert assistant.",
+        "supports_vision": False
+    },
+    "gemma2-9b-it": {
+        "name": "gemma2-9b-it",
+        "system_prompt": "You are a helpful plant pathology expert assistant.",
+        "supports_vision": False
+    },
+    "llama-3.1-8b-instant": {
+        "name": "llama-3.1-8b-instant",
+        "system_prompt": "You are a helpful plant pathology expert assistant.",
+        "supports_vision": False
+    },
     "llama-3.3-70b-versatile": {
         "name": "llama-3.3-70b-versatile",
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     },
-    "llama-3.3-70b-specdec": {
-        "name": "llama-3.3-70b-specdec",
-        "system_prompt": "You are a helpful plant pathology expert assistant.",
-        "supports_vision": False
-    },
-    "llama-3.2-1b-preview": {
-        "name": "llama-3.2-1b-preview",
-        "system_prompt": "You are a helpful plant pathology expert assistant.",
-        "supports_vision": False
-    },
-    "llama-3.2-3b-preview": {
-        "name": "llama-3.2-1b-preview",
-        "system_prompt": "You are a helpful plant pathology expert assistant.",
-        "supports_vision": False
-    },
-    "llama-3.2-90b-vision-preview": {
-        "name": "llama-3.2-1b-preview",
+    "llama3-70b-8192": {
+        "name": "llama3-70b-8192",
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     }
