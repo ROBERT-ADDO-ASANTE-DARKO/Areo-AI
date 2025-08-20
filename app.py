@@ -2361,7 +2361,7 @@ with tab2:
                 mime="text/markdown",
                 key="download_general"
             )
-            
+
 # Add a footer with clear instructions
 st.markdown("""
 ---
