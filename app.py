@@ -1737,7 +1737,7 @@ if 'conversation_history' not in st.session_state:
     st.session_state.conversation_history = {}
 
 # Load YOLOv8 model
-yolo_model = YOLO("/workspaces/codespaces-blank/Areo-AI/model/plantdoc_model_yolov8.pt")
+yolo_model = YOLO("/teamspace/studios/this_studio/Areo-AI/model/plantdoc_model_yolov8.pt")
 
 def preprocess_image(image, target_size=(224, 224)):
     """
@@ -2248,17 +2248,25 @@ with tab2:
     st.subheader("🏷️ Question Categories")
     col1, col2, col3 = st.columns(3)
     
+    # Define callback functions
+    def set_treatment_question():
+        st.session_state.general_question_input = "What are the most effective treatment options for fungal plant diseases?"
+
+    def set_identification_question():
+        st.session_state.general_question_input = "How can I identify different types of plant diseases based on symptoms?"
+
+    def set_prevention_question():
+        st.session_state.general_question_input = "What preventive measures can I take to protect my crops from diseases?"
+
+    # Then modify your button calls:
     with col1:
-        if st.button("🦠 Disease Identification", key="cat_identification"):
-            st.session_state["general_question_input"] = "How can I identify different types of plant diseases based on symptoms?"
-    
+        st.button("🦠 Disease Identification", key="cat_identification", on_click=set_identification_question)
+
     with col2:
-        if st.button("💊 Treatment Options", key="cat_treatment"):
-            st.session_state["general_question_input"] = "What are the most effective treatment options for fungal plant diseases?"
-    
+        st.button("💊 Treatment Options", key="cat_treatment", on_click=set_treatment_question)
+
     with col3:
-        if st.button("🛡️ Prevention Methods", key="cat_prevention"):
-            st.session_state["general_question_input"] = "What preventive measures can I take to protect my crops from diseases?"
+        st.button("🛡️ Prevention Methods", key="cat_prevention", on_click=set_prevention_question)
     
     if st.button("Get Expert Answer", key="general_analyze", type="primary"):
         if general_question.strip():
