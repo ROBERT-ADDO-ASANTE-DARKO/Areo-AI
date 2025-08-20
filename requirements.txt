@@ -1,5 +1,6 @@
 streamlit
 opencv-python
+plotly
 Pillow
 ipython
 ultralytics
@@ -12,5 +13,4 @@ sentence-transformers
 groq
 qdrant_client
 soundfile
-plotly
 streamlit_chat
