@@ -12,3 +12,5 @@ sentence-transformers
 groq
 qdrant_client
 soundfile
+plotly
+streamlit_chat
