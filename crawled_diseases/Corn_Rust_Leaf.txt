@@ -1,0 +1,385 @@
+# Corn Rust Leaf
+
+Crawled: 2025-12-05 15:14:10
+Sources: 3
+
+================================================================================
+
+## Source 1: https://ipm.ucanr.edu/agriculture/corn/common-rust/
+Match Score: 0.75
+
+[ ![Logo for Statewide Integrated Pest Management Program, University of California Agriculture and Natural Resources Logo](https://ipm.ucanr.edu/assets_v6/images/logo/header-logo-ipm.svg) ](https://ipm.ucanr.edu/)
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+Web
+Image
+|  Sort by: Relevance Relevance Date  
+---|---  
+  * [Home, Garden, Turf and Landscape](https://ipm.ucanr.edu/agriculture/corn/common-rust/#HGTF)
+  * [Home and Garden](https://ipm.ucanr.edu/home-and-landscape/)
+  * [Plant Pest Diagnostic Tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/)
+  * [Retail Nurseries & Garden Centers ](https://ipm.ucanr.edu/home-and-landscape/resources-for-retail-nurseries-and-garden-centers/)
+  * [Landscape Professionals](https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/)
+  * [UC Master Gardeners](https://ipm.ucanr.edu/home-and-landscape/master-gardeners/)
+  * [Agriculture](https://ipm.ucanr.edu/agriculture/corn/common-rust/#Ag)
+  * [Pest Management Guidelines](https://ipm.ucanr.edu/agriculture/)
+  * [Decision Support Tool](https://ipm.ucanr.edu/agriculture/decision-support-tool/)
+  * [Weather, Models & Degree-Days](https://ipm.ucanr.edu/WEATHER/index.html)
+  * [Invasive and Exotic Pests](https://ipm.ucanr.edu/invasive-and-exotic-pests/)
+  * [Natural Environments](https://ipm.ucanr.edu/NATURAL/index.html)
+  * [About UC IPM](https://ipm.ucanr.edu/agriculture/corn/common-rust/#UCIPM)
+  * [What We Do](https://ipm.ucanr.edu/IPMPROJECT/about.html)
+  * [Strategic Plan 2015–2025](https://ipm.ucanr.edu/strategic-plan/)
+  * [Annual Report](https://ipm.ucanr.edu/highlights/)
+  * [UC IPM Programs](https://ipm.ucanr.edu/IPMPROJECT/programs.html)
+  * [Program Review](https://ipm.ucanr.edu/IPMPROJECT/programreview.html)
+  * [Galleries](https://ipm.ucanr.edu/agriculture/corn/common-rust/#Galleries)
+  * [Video Gallery](https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html)
+  * [Weed Gallery](https://ipm.ucanr.edu/PMG/weeds_intro.html)
+  * [Natural Enemies Gallery](https://ipm.ucanr.edu/natural-enemies/)
+  * [Glossary](https://ipm.ucanr.edu/PMG/glossary.html)
+  * [Links](https://ipm.ucanr.edu/GENERAL/links.html)
+  * [Publications and Newsletters](https://ipm.ucanr.edu/IPMPROJECT/pubsmenu.html)
+  * [Pesticide Information](https://ipm.ucanr.edu/GENERAL/pesticides.html)
+  * [Tools](https://ipm.ucanr.edu/agriculture/corn/common-rust/#Tools)
+  * [Bee precaution pesticide ratings](https://ipm.ucanr.edu/bee-precaution-pesticide-ratings/)
+  * [Decision Support Tool](https://ipm.ucanr.edu/agriculture/decision-support-tool/)
+  * [Plant Problem Diagnostic Tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/)
+  * [Seasonal Landscape IPM Checklist](https://ipm.ucanr.edu/home-and-landscape/seasonal-landscape-ipm-checklist/)
+  * [Weather, models, & degree-days](https://ipm.ucanr.edu/WEATHER/index.html)
+  * [Trainings and Events](https://ipm.ucanr.edu/IPMPROJECT/workshops.html)
+  * [What is IPM](https://ipm.ucanr.edu/what-is-ipm/)
+  * [Recursos en español](https://ipm.ucanr.edu/IPMPROJECT/recursos-espanol.html)
+
+
+×Close
+![modal image place holder](https://ipm.ucanr.edu/agriculture/corn/common-rust/)
+[Image information and credit](https://ipm.ucanr.edu/agriculture/corn/common-rust/)
+### Feedback
+×
+![Small cinnamon-brown pustules covering surface of corn leaf, caused by common corn rust, Puccinia sorghi.](https://ipm.ucanr.edu/PMG/IMAGES/P/D-CN-PSOR-FO.002banner.png)
+  1. [UC IPM](https://ipm.ucanr.edu/)
+  2. [Agriculture](https://ipm.ucanr.edu/agriculture/)
+  3. [Corn](https://ipm.ucanr.edu/agriculture/corn/)
+  4. Common Rust
+
+
+Agriculture: Corn Pest Management Guidelines
+# Common Rust
+* _Puccinia sorghi_
+On This Page
+  * [ Symptoms and Signs ](https://ipm.ucanr.edu/agriculture/corn/common-rust/#SYMPTOMS)
+  * [ Comments on the Disease ](https://ipm.ucanr.edu/agriculture/corn/common-rust/#COMMENTS)
+  * [ Management ](https://ipm.ucanr.edu/agriculture/corn/common-rust/#MANAGEMENT)
+
+
+## Symptoms and Signs
+Common rust causes pustules that may appear on any aboveground part of the corn plant but they are most abundant on leaves. The pustules, which may erupt and become powdery, occur nearly simultaneously on both leaf surfaces. They are golden brown to cinnamon brown, becoming black as the spores mature.
+## Comments on the Disease
+Mild temperatures (60° to 73°F) and high relative humidity (near 100%) favor rust development. Initial inoculum is probably windblown spores from subtropical and tropical areas where the pathogen persists on living corn plants. The alternate host of the fungus, _Oxalis_ species, probably does not play an important role in the disease cycle in California. 
+## Management
+### Cultural Control
+Use resistant hybrids to prevent common rust. Generally, fungicides are not required under California conditions. 
+![UC Peer Reviewed logo](https://ipm.ucanr.edu/assets_v6/images/uc-peer-reviewed.png)
+**UC IPM Pest Management Guidelines: Corn  
+UC ANR Publication 3443**
+[R.M. Davis](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=494) (emeritus), Plant Pathology, UC Davis
+Text Updated: 01/06  
+
+[Home, Garden, Turf, and Landscape](https://ipm.ucanr.edu/home-and-landscape/)
+  * [Plant Pest Diagnostic Tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/)
+  * [Retail Nurseries & Garden Centers](https://ipm.ucanr.edu/home-and-landscape/resources-for-retail-nurseries-and-garden-centers/)
+  * [Landscape Professionals](https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/)
+  * [UC Master Gardeners](https://ipm.ucanr.edu/home-and-landscape/master-gardeners/)
+
+
+[Agriculture Pest Management Guidelines](https://ipm.ucanr.edu/agriculture/)
+  * [Decision Support Tool](https://ipm.ucanr.edu/agriculture/decision-support-tool/)
+  * [Weather Models & Degree-Days](https://ipm.ucanr.edu/WEATHER/index.html)
+
+
+[Invasive and Exotic Pests](https://ipm.ucanr.edu/invasive-and-exotic-pests/)
+[Natural Environment](https://ipm.ucanr.edu/NATURAL/index.html)
+About UC IPM
+  * [What We Do](https://ipm.ucanr.edu/IPMPROJECT/about.html)
+  * [Strategic Plan 2015–2025](https://ipm.ucanr.edu/strategic-plan/)
+  * [Annual Report](https://ipm.ucanr.edu/highlights/)
+  * [UC IPM Programs](https://ipm.ucanr.edu/IPMPROJECT/programs.html)
+  * [Program Review](https://ipm.ucanr.edu/IPMPROJECT/programreview.html)
+
+
+Galleries
+  * [Videos](https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html)
+  * [Weeds](https://ipm.ucanr.edu/PMG/weeds_intro.html)
+  * [Natural Enemies](https://ipm.ucanr.edu/natural-enemies/)
+
+
+  * [Glossary](https://ipm.ucanr.edu/PMG/glossary.html)
+  * [Links](https://ipm.ucanr.edu/GENERAL/links.html)
+  * [Publications & Newsletters](https://ipm.ucanr.edu/IPMPROJECT/pubsmenu.html)
+  * [Pesticide Information](https://ipm.ucanr.edu/GENERAL/pesticides.html)
+  * [Training & Events](https://ipm.ucanr.edu/IPMPROJECT/workshops.html)
+  * [What is IPM?](https://ipm.ucanr.edu/what-is-ipm/)
+  * [Recursos en español](https://ipm.ucanr.edu/IPMPROJECT/recursos-espanol.html)
+
+
+![Ipm logo](https://ipm.ucanr.edu/assets_v6/images/logo/footer-logo-ipm-white.svg)
+Statewide Integrated Pest Management Program
+University of California Agriculture and Natural Resources
+Follow Us 
+  * [](https://twitter.com/ucipm?lang=en)
+  * [](https://www.facebook.com/UCIPM/)
+  * [](https://www.instagram.com/ucipm/)
+  * [](https://www.youtube.com/user/UCIPM)
+  * [](https://www.linkedin.com/showcase/uc-integrated-pest-management/)
+  * [](https://ipm.ucanr.edu/GENERAL/rssfeeds.html)
+
+
+  * Home and Landscape: [Twitter](https://twitter.com/ucipmurban/)
+  * [Facebook](https://www.facebook.com/ucipmurban/)
+  * [Instagram](https://www.instagram.com/ucipmurban/)
+
+
+[©1996—2025 Statewide IPM Program, Agriculture and Natural Resources, University of California Regents of the University of California unless otherwise noted.](https://ucanr.edu/?copyright)
+[ Find Your Local Cooperative Extension Office ](https://ipm.ucanr.edu/GENERAL/ceofficefinder.html)
+  * [Use Permissions & Citation](https://ipm.ucanr.edu/GENERAL/copyright.html)
+  * [Nondiscrimination Statement](https://ipm.ucanr.edu/nondiscrimination-statements/)
+  * [Acknowledgements](https://ipm.ucanr.edu/GENERAL/acknowledgments.html)
+  * [Accessibility](https://ipm.ucanr.edu/accessibility/)
+  * [Privacy](https://ucanr.edu/?privacyStatement)
+  * [Staff-Only Pages](https://ipm.ucanr.edu/ADMIN/)
+  * Contact UC IPM
+  * Contact Webmaster
+
+
+|   
+---|---
+
+
+================================================================================
+
+## Source 2: https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust
+Match Score: 0.72
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust?x=11312)
+[](https://content.ces.ncsu.edu/series/52/rss/ "Subscribe to Corn Disease Information")
+[](https://content.ces.ncsu.edu/catalog/series/52/ "Browse Corn Disease Information publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Corn Rusts: Common and Southern Rust [Corn Disease Information](https://content.ces.ncsu.edu/catalog/series/52/ "Browse Corn Disease Information publications")
+## Introduction
+[Skip to Introduction](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12698)
+Rusts are fungal diseases that can be found throughout corn growing regions of the United States and southern Canada. Two kinds of rust can affect corn in North America: common rust and southern rust. Common rust, as the name implies, is more commonly observed, though it is significantly less destructive than southern rust. Southern corn rust, primarily found in the southern U.S., may be found in northern states experiencing particularly hot and humid years. Southern rust of corn is much more destructive than common rust, as it is able to develop and spread quickly.. Severe levels of rusts lead to reduced photosynthesis, weakened kernels, and yield losses.
+## Pathogen
+[Skip to Pathogen](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12699)
+Common rust is caused by the fungus, _Puccinia sorghi_. Southern rust is caused by the fungus, _Puccinia polysora_.
+## Symptoms
+[Skip to Symptoms](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12700)
+Common rust begins with lesions on leaves resembling flecks that develop into small, tan spots. These lesions will be found on both the upper and lower surfaces of the leaves or leaf sheaths and are scattered across the leaf surface. The lesions are circular to elongate and may occur in clusters. As lesions mature and grow in length, the fungus erupts through the epidermis of the leaf surface and a characteristic yellow halo is commonly present. Within the lesions, asexual spores (urediniospores) grow and create jagged, elongate, brick-red to cinnamon-brown pustules that can readily rub off onto fingers. As the disease progresses, the urediniospores produce dark, orange-brown teliospores, creating darker pustules.
+Southern corn rust begins with small circular-to-oval shaped lesions often accompanied by a light green to yellow halo. Similarly to common rust, as lesions mature, they erupt through the epidermis of the leaf surface, but are almost exclusively located on the upper leaf surface. Within the lesions are light orange to cinnamon-red urediniospores that make up pustules early in the season. Southern rust pustules tend to be smaller, have a more circular shape, and are more densely packed than common rust pustules. Unlike common rust, the lesions not only develop on leaf tissues, but can also develop on the stalk, husk, and leaf sheath.
+[ ![Damage to corn stalk from southern corn rust](https://content.ces.ncsu.edu/media/images/Southern_Rust_Corn_stalk.jpg) ](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#img_dialog_10287)
+Southern rust on corn stalk.
+×
+##### Southern rust on corn stalk.
+![Damage to corn stalk from southern corn rust](https://content.ces.ncsu.edu/media/images/Southern_Rust_Corn_stalk.jpg) [Print Image](https://content.ces.ncsu.edu/print_image/10287)
+[ ![Damage to corn leaves and sheath from southern corn rust](https://content.ces.ncsu.edu/media/images/Southern_Rust_in_Corn.jpg) ](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#img_dialog_10288)
+Southern rust on leaves and sheath.
+×
+##### Southern rust on leaves and sheath.
+![Damage to corn leaves and sheath from southern corn rust](https://content.ces.ncsu.edu/media/images/Southern_Rust_in_Corn.jpg) [Print Image](https://content.ces.ncsu.edu/print_image/10288)
+## Disease Cycle
+[Skip to Disease Cycle](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12701)
+Urediniospores are the primary infective propagule in the U.S. and are spread via the wind. Spores will infect corn and cause symptoms within 3-4 days of infection. Within 7 to 14 days, more urediniospores are produced and new infections continue to occur while conditions are favorable, which can rapidly lead to an epidemic. As the growing season progresses, dark brown to black teliospores develop within the lesions. At times during the season both urediniospores and the teliospores can be present within lesions, eventually leading to only the darker teliospores.
+For common rust, teliospores infect alternate hosts to complete its life cycle. The alternate hosts for common rust are several _Oxalis_ spp. including creeping woodsorrel (_Oxalis corniculata_), common yellow woodsorrel (_O. stricta_), Bowie’s woodsorrel (_O. bowiei_), and _O. conorrhiza_. For Southern rust, the teliospores are not important for disease spread and development, and the alternate hosts are unknown. Disease development of Southern rust relies on urediniospores carried north from tropical regions.
+## Environmental Conditions for Disease
+[Skip to Environmental Conditions for Disease](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12702)
+Common rust development is favored by cool, moist conditions. Optimal conditions for development are temperatures of 61-77°F (16-25°C) and at least 6 hours of concurrent dew. Southern rust prefers warmer temperatures of 77-88°F (25-31°C) and at least 4 hours of concurrent dew. While common rust can develop relatively early in the growing season, southern rust is more commonly seen later when temperatures are higher. If hot, dry conditions occur, development of rusts will be slowed or stop completely, and can be easily confused with diseases like gray leaf spot.
+## Management
+[Skip to Management](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12703)
+### **Resistant Varieties**
+  * The most cost-effective method for controlling common rust is using disease resistant hybrids, where available.
+  * Information for resistance to southern rust is limited.
+
+
+### **Scouting**
+  * Early and frequent scouting of fields are beneficial if corn rust is found nearby to prepare for potential fungicide applications.
+  * Keep track of disease progression, crop growth stage, and weather to inform management decisions on the necessity of a fungicide application.
+
+
+### **Chemical Control**
+  * For common rust, spray when 80% of leaves observed have one or more pustules. For Southern rust, spray when 50% of leaves observed have one or more pustules.
+  * If more than 1-2% of the leaf area is affected, spraying may increase yields.
+  * Fungicides are generally less effective in controlling Southern Rust and they must be applied at higher rates.
+  * Corn within two weeks of black layer is unlikely to benefit.
+  * Spraying corn with a yield potential of less than 100 bushels/ acre is unlikely to provide a profitable return.
+  * Cost of fungicide and application is likely to be $15.00 to $20.00/acre, thus a 10-bushel increase is needed to pay for treatment costs.
+  * For fungicide efficacy, see the [fungicide efficacy table](https://corn.ces.ncsu.edu/corn-fungicide-efficacy-table/) for corn created by the Corn Disease Working Group.
+
+
+## Useful Resources
+[Skip to Useful Resources](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust#section_heading_12704)
+  * The [NC State University Plant Disease and Insect Clinic](https://pdic.ces.ncsu.edu/) provides diagnostics and control recommendations
+  * The [NC State Extension Plant Pathology portal](http://plantpathology.ces.ncsu.edu/) provides information on crop disease management
+  * The _[North Carolina Agricultural Chemicals Manual](https://content.ces.ncsu.edu/north-carolina-agricultural-chemicals-manual)_
+  * [North Carolina Cooperative Extension](https://corn.ces.ncsu.edu/corn-production-information/southern-rust-on-corn-in-north-carolina/) also provides details on corn production in relation to southern rust
+
+
+# Author 
+
+Daisy Ahumada 
+     Assistant Professor and Extension Field Crop Pathology Specialist   
+Entomology & Plant Pathology 
+  * Keywords:
+  * [Corn Rust](https://content.ces.ncsu.edu/catalog?keywords=corn-rust)
+  * [Southern Corn Rust](https://content.ces.ncsu.edu/catalog?keywords=southern-corn-rust)
+  * [Puccinia Polysora](https://content.ces.ncsu.edu/catalog?keywords=puccinia-polysora)
+  * [Common Rust](https://content.ces.ncsu.edu/catalog?keywords=common-rust)
+  * [Puccinia Sorghi](https://content.ces.ncsu.edu/catalog?keywords=puccinia-sorghi)
+
+
+Find more information at the following NC State Extension websites:
+[Corn](https://corn.ces.ncsu.edu) [Integrated Pest Management](https://ipm.ces.ncsu.edu)
+Publication date: Aug. 14, 2018   
+Reviewed/Revised: Sept. 27, 2023   
+
+[](https://content.ces.ncsu.edu/series/52/rss/ "Subscribe to Corn Disease Information")
+[](https://content.ces.ncsu.edu/catalog/series/52/ "Browse Corn Disease Information publications")
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+NC Cooperative Extension prohíbe la discriminación por raza, color, nacionalidad, edad, sexo (incluyendo el embarazo), discapacidad, religión, orientación sexual, identidad de género, información genética, afiliación política, y estatus de veteran.
+Recommendations for the use of agricultural chemicals are included in this publication as a convenience to the reader. The use of brand names and any mention or listing of commercial products or services in this publication does not imply endorsement by NC State University or N.C. A&T State University nor discrimination against similar products or services not mentioned. Individuals who use agricultural chemicals are responsible for ensuring that the intended use complies with current regulations and conforms to the product label. Be sure to obtain current information about usage regulations and examine a current product label before applying any chemical. For assistance, contact your local N.C. Cooperative Extension county center.
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust)
+![](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 3: https://extension.umn.edu/corn-pest-management/common-rust-corn
+Match Score: 0.7096774193548387
+
+[ Skip to navigation ](https://extension.umn.edu/corn-pest-management/common-rust-corn#top-menu) [ Skip to main content ](https://extension.umn.edu/corn-pest-management/common-rust-corn#main-content) [ Skip to footer ](https://extension.umn.edu/corn-pest-management/common-rust-corn#page-footer)
+Select Language English Spanish
+[ ![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/ext-logo.svg)](https://extension.umn.edu/)
+![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/EXT-maroon-logo.svg)
+**University of Minnesota Extension**  
+extension.umn.edu
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+Toggle navigation Menu
+  * [ Learn About ](https://extension.umn.edu/node/21)
+    * [Animals and livestock](https://extension.umn.edu/animals-and-livestock)
+    * [Community development](https://extension.umn.edu/community-development)
+    * [Crop production](https://extension.umn.edu/crop-production)
+    * [Food, health and nutrition](https://extension.umn.edu/food-health-and-nutrition)
+    * [Fruit and vegetable farming](https://extension.umn.edu/fruit-and-vegetable-farming)
+    * [Home and financial management](https://extension.umn.edu/home-and-financial-management)
+    * [Insects](https://extension.umn.edu/insects)
+    * [Managing a farm](https://extension.umn.edu/managing-farm)
+    * [Natural resources](https://extension.umn.edu/natural-resources)
+    * [Parenting and caregiving](https://extension.umn.edu/parenting-and-caregiving)
+    * [Water](https://extension.umn.edu/water)
+    * [Working with youth](https://extension.umn.edu/working-youth)
+    * [Yard and garden](https://extension.umn.edu/yard-and-garden)
+  * [Courses and events](https://extension.umn.edu/courses-and-events)
+  * [ Connect ](https://extension.umn.edu/node/36)
+    * [Community consultation](https://extension.umn.edu/community-consultation)
+    * [Customized education](https://extension.umn.edu/customized-education)
+    * [Give](https://extension.umn.edu/connect/give)
+    * [Regional Partnerships](https://extension.umn.edu/regional-partnerships)
+    * [Rural stress initiative](https://extension.umn.edu/stress-and-change/rural-stress)
+    * [Volunteer](https://extension.umn.edu/volunteer)
+  * [4-H](https://extension.umn.edu/minnesota-4-h)
+  * [ About ](https://extension.umn.edu/node/17996)
+    * [About Extension](https://extension.umn.edu/about-extension)
+    * [Global initiatives](https://extension.umn.edu/about-extension/global-initiatives)
+    * [Local offices](https://extension.umn.edu/local)
+    * [News and highlights](https://extension.umn.edu/news)
+    * [Careers](https://extension.umn.edu/about-extension/careers)
+    * [Contact us](https://extension.umn.edu/about-extension/contact-us)
+
+
+#  Common rust on corn
+  1. [Home](https://extension.umn.edu/)
+  2. [Crop production](https://extension.umn.edu/crop-production)
+  3. [Corn](https://extension.umn.edu/crop-production#corn)
+  4. [Corn pest management](https://extension.umn.edu/corn/corn-pest-management)
+  5. Common rust on corn 
+
+
+[![corn leaf with tan areas and many brown spots.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_medium/public/commonrust_600px.jpg?itok=dDFwZkLV) ](https://extension.umn.edu/sites/extension.umn.edu/files/commonrust_600px.jpg "common rust in corn 1")
+Common rust frequently occurs in the northern U.S. in mid to later summer. It rarely reaches levels that cause yield loss in commercial hybrids. It is most problematic during prolonged periods of cool, wet weather. Rust diseases are generally easy to identify by the appearance of brown pustules.
+## Symptoms
+Common rust produces rust-colored to dark brown, elongated pustules on both leaf surfaces. The pustules contain rust spores (urediniospores) that are cinnamon brown in color. Pustules darken as they age. Leaves, as well as sheaths, can be infected. Under severe conditions leaf chlorosis and death may occur. Common rust can be differentiated from Southern rust by the brown pustules occurring on both top and bottom leaf surfaces with common rust.
+## Conditions and timing that favor disease
+[![close up of corn leaf with raised brown spots.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_medium/public/commonrust2_600px.jpg?itok=cUxrJCtY) ](https://extension.umn.edu/sites/extension.umn.edu/files/commonrust2_600px.jpg "common rust in corn 2")
+The common rust fungus overwinters in the southern U.S. and Mexico. Urediniospores are blown north to the Midwestern Corn Belt in the summer and infection occurs in June or July. Young leaves are most susceptible to infection and pustules are more likely to form after corn silking. The disease favors cool temperatures (60 - 76 degrees F), heavy dews, about six hours of leaf wetness, and relative humidity greater than 95 percent. Temperatures above 80 degrees F suppress disease development and spread.
+## Causal pathogen
+The pathogen is a rust fungus called Puccinia sorghi.
+## Disease management
+The best management practice is to use resistant corn hybrids. Fungicides can also be beneficial, especially if applied early when few pustules have appeared on the leaves.
+Dean Malvick, Extension pathologist 
+Reviewed in 2018 
+[Crop production](https://extension.umn.edu/crop-production)
+##  [Corn](https://extension.umn.edu/crop-production#corn)
+  * [Corn hybrid selection](https://extension.umn.edu/corn/corn-hybrid-selection)
+  * [Corn cropping systems](https://extension.umn.edu/corn/corn-cropping-systems)
+  * [Corn planting](https://extension.umn.edu/corn/corn-planting)
+  * [Growing corn](https://extension.umn.edu/corn/growing-corn)
+  * [Corn pest management](https://extension.umn.edu/corn/corn-pest-management)
+  * [Corn harvest](https://extension.umn.edu/corn/corn-harvest)
+
+
+[Print](https://extension.umn.edu/#print)[Facebook](https://extension.umn.edu/#facebook)[Twitter](https://extension.umn.edu/#twitter)[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fextension.umn.edu%2Fcorn-pest-management%2Fcommon-rust-corn&title=Common%20rust%20on%20corn)
+Page survey
+## 
+Connect with Extension
+[Contact](https://extension.umn.edu/about-extension/contact-us) | 612-624-1222 | mnext@umn.edu
+[ Link is external](https://www.facebook.com/UofMNExt) [ Link is external](https://twitter.com/UMNExt) [ Link is external](https://www.youtube.com/UofMNExt) [ Link is external](https://www.instagram.com/umnextension) [ Link is external](https://www.linkedin.com/company/uofmextension)
+## Accessibility
+At Extension, we strive to make our website accessible to all. The [ W3C Web Content Accessibility Guidelines2.1 Link is external](http://www.w3.org/TR/WCAG), level AA, serve as the Web accessibility standards for the University of Minnesota. 
+This website is available in English and Spanish. 
+Select Language English Spanish
+© 2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer. This work is supported by the U.S. Department of Agriculture’s National Institute of Food and Agriculture. 
+[Report Web Accessibility Issues Link is external](https://z.umn.edu/report-accessibility-issue?ref_url=https://extension.umn.edu/corn-pest-management/common-rust-corn) | [Privacy Statement Link is external](http://privacy.umn.edu) | [Staff intranet Link is external](https://myextension.umn.edu)
+  
+
+©2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer.
+  
+![A QR code linking to the current webpage.](https://api.qrserver.com/v1/create-qr-code/?size=100x100&data==https://extension.umn.edu/corn-pest-management/common-rust-corn)  
+
+Please scan the above QR code to visit the live webpage for links.
+https://extension.umn.edu/corn-pest-management/common-rust-corn
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://extension.umn.edu/corn-pest-management/common-rust-corn#addtoany "Show all")
+Back to top |   
+---|---
+
+
+================================================================================
+

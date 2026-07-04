@@ -1,0 +1,1205 @@
+# Apple Rust Leaf
+
+Crawled: 2025-12-05 15:12:44
+Sources: 4
+
+================================================================================
+
+## Source 1: https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/
+Match Score: 1.0
+
+[Skip to main content](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/#main-content) [Skip to main navigation](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/#et-navigation) [Skip to search](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/#main-searchbar-nav)
+  * [](http://www.clemson.edu "Clemson.edu Home")
+  * [College of Agriculture, Forestry and Life Sciences](http://www.clemson.edu/cafls/ "CAFLS Home")
+
+
+  * [A-Z Index](http://www.clemson.edu/site-index/ "A-Z Index")
+  * [Calendar](http://calendar.clemson.edu/ "Calendar")
+  * [Campus Maps](http://www.clemson.edu/campus-map/ "Campus Maps")
+  * [Phonebook](https://my.clemson.edu/#/directory "Phonebook")
+  * [Apply Now](http://www.clemson.edu/admissions/apply-now.html "Clemson Admissions Apply Now")
+  * [](https://iamatiger.clemson.edu/home "Make a Gift")
+
+
+[![Clemson Cooperative Extension Home & Garden Information Center](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/04/horizontal-full-color-1300.png)](https://hgic.clemson.edu/)
+  * [Landscape show submenu](https://hgic.clemson.edu/category/landscape/)
+    * [Flowers](https://hgic.clemson.edu/category/flowers/)
+    * [Groundcovers](https://hgic.clemson.edu/category/groundcovers/)
+    * [Landscaping](https://hgic.clemson.edu/category/landscaping/)
+    * [Lawns](https://hgic.clemson.edu/category/lawns/)
+    * [Shrubs](https://hgic.clemson.edu/category/shrubs/)
+    * [Trees](https://hgic.clemson.edu/category/trees/)
+    * [Vines](https://hgic.clemson.edu/category/vines/)
+    * [Water](https://hgic.clemson.edu/category/water/)
+    * [Wildlife](https://hgic.clemson.edu/category/wildlife/)
+    * [Landscape Problems](https://hgic.clemson.edu/category/problems+landscape)
+  * [Fruits & Vegetables show submenu](https://hgic.clemson.edu/category/fruits-vegetables/)
+    * [Nuts](https://hgic.clemson.edu/category/nuts/)
+    * [Small Fruits](https://hgic.clemson.edu/category/small-fruits/)
+    * [Tree Fruits](https://hgic.clemson.edu/category/tree-fruits/)
+    * [Vegetables](https://hgic.clemson.edu/category/vegetables/)
+    * [Fruit & Vegetable Problems](https://hgic.clemson.edu/category/problems+fruits-vegetables)
+  * [Indoor Plants show submenu](https://hgic.clemson.edu/category/indoor-plants/)
+    * [Flowering](https://hgic.clemson.edu/category/flowering/)
+    * [Foliage](https://hgic.clemson.edu/category/foliage/)
+    * [Holiday](https://hgic.clemson.edu/category/holiday/)
+    * [Indoor Plant Problems](https://hgic.clemson.edu/category/problems+indoor-plants)
+  * [Food show submenu](https://hgic.clemson.edu/category/food/)
+    * [Emergency](https://hgic.clemson.edu/category/emergency/)
+    * [Health](https://hgic.clemson.edu/category/health/)
+    * [Preservation](https://hgic.clemson.edu/category/preservation/)
+    * [Safe Handling](https://hgic.clemson.edu/category/safe-handling/)
+    * [Starting Business](https://hgic.clemson.edu/category/starting-business/)
+    * [Testing](https://hgic.clemson.edu/category/testing/)
+    * [Food Problems](https://hgic.clemson.edu/category/problems+food)
+  * [Entomology show submenu](https://hgic.clemson.edu/category/entomology/)
+    * [Indoors](https://hgic.clemson.edu/category/indoors/)
+    * [Medical](https://hgic.clemson.edu/category/medical/)
+    * [Structural](https://hgic.clemson.edu/category/structural/)
+    * [Veterinary](https://hgic.clemson.edu/category/veterinary/)
+    * [Entomology Problems](https://hgic.clemson.edu/category/problems+entomology)
+  * [About show submenu](https://hgic.clemson.edu/about-us/)
+    * [All Authors](https://hgic.clemson.edu/all-authors/)
+    * [All Factsheets](https://hgic.clemson.edu/all-factsheets/)
+    * [All Blog Posts](https://hgic.clemson.edu/tag/blogs/)
+    * [Hot Topics](https://hgic.clemson.edu/category/hot-topics/)
+    * [County Offices](https://www.clemson.edu/extension/co/index.html)
+    * [Helpful Links](https://hgic.clemson.edu/helpful-links/)
+  * [Give](https://iamatiger.clemson.edu/giving/giving-to-clemson?id=1db0cc8f-ff3d-4a5b-8b8f-98c1fde1dcc3)
+
+
+Select Page
+  * [](http://www.clemson.edu "Clemson.edu Home")
+  * [College of Agriculture, Forestry and Life Sciences](http://www.clemson.edu/cafls/ "CAFLS Home")
+
+
+  * [A-Z Index](http://www.clemson.edu/site-index/ "A-Z Index")
+  * [Calendar](http://calendar.clemson.edu/ "Calendar")
+  * [Campus Maps](http://www.clemson.edu/campus-map/ "Campus Maps")
+  * [Phonebook](https://my.clemson.edu/#/directory "Phonebook")
+  * [Apply Now](http://www.clemson.edu/admissions/apply-now.html "Clemson Admissions Apply Now")
+  * [](https://iamatiger.clemson.edu/home "Make a Gift")
+
+
+  * [Landscape show submenu](https://hgic.clemson.edu/category/landscape/)
+    * [Flowers](https://hgic.clemson.edu/category/flowers/)
+    * [Groundcovers](https://hgic.clemson.edu/category/groundcovers/)
+    * [Landscaping](https://hgic.clemson.edu/category/landscaping/)
+    * [Lawns](https://hgic.clemson.edu/category/lawns/)
+    * [Shrubs](https://hgic.clemson.edu/category/shrubs/)
+    * [Trees](https://hgic.clemson.edu/category/trees/)
+    * [Vines](https://hgic.clemson.edu/category/vines/)
+    * [Water](https://hgic.clemson.edu/category/water/)
+    * [Wildlife](https://hgic.clemson.edu/category/wildlife/)
+    * [Landscape Problems](https://hgic.clemson.edu/category/problems+landscape)
+  * [Fruits & Vegetables show submenu](https://hgic.clemson.edu/category/fruits-vegetables/)
+    * [Nuts](https://hgic.clemson.edu/category/nuts/)
+    * [Small Fruits](https://hgic.clemson.edu/category/small-fruits/)
+    * [Tree Fruits](https://hgic.clemson.edu/category/tree-fruits/)
+    * [Vegetables](https://hgic.clemson.edu/category/vegetables/)
+    * [Fruit & Vegetable Problems](https://hgic.clemson.edu/category/problems+fruits-vegetables)
+  * [Indoor Plants show submenu](https://hgic.clemson.edu/category/indoor-plants/)
+    * [Flowering](https://hgic.clemson.edu/category/flowering/)
+    * [Foliage](https://hgic.clemson.edu/category/foliage/)
+    * [Holiday](https://hgic.clemson.edu/category/holiday/)
+    * [Indoor Plant Problems](https://hgic.clemson.edu/category/problems+indoor-plants)
+  * [Food show submenu](https://hgic.clemson.edu/category/food/)
+    * [Emergency](https://hgic.clemson.edu/category/emergency/)
+    * [Health](https://hgic.clemson.edu/category/health/)
+    * [Preservation](https://hgic.clemson.edu/category/preservation/)
+    * [Safe Handling](https://hgic.clemson.edu/category/safe-handling/)
+    * [Starting Business](https://hgic.clemson.edu/category/starting-business/)
+    * [Testing](https://hgic.clemson.edu/category/testing/)
+    * [Food Problems](https://hgic.clemson.edu/category/problems+food)
+  * [Entomology show submenu](https://hgic.clemson.edu/category/entomology/)
+    * [Indoors](https://hgic.clemson.edu/category/indoors/)
+    * [Medical](https://hgic.clemson.edu/category/medical/)
+    * [Structural](https://hgic.clemson.edu/category/structural/)
+    * [Veterinary](https://hgic.clemson.edu/category/veterinary/)
+    * [Entomology Problems](https://hgic.clemson.edu/category/problems+entomology)
+  * [About show submenu](https://hgic.clemson.edu/about-us/)
+    * [All Authors](https://hgic.clemson.edu/all-authors/)
+    * [All Factsheets](https://hgic.clemson.edu/all-factsheets/)
+    * [All Blog Posts](https://hgic.clemson.edu/tag/blogs/)
+    * [Hot Topics](https://hgic.clemson.edu/category/hot-topics/)
+    * [County Offices](https://www.clemson.edu/extension/co/index.html)
+    * [Helpful Links](https://hgic.clemson.edu/helpful-links/)
+  * [Give](https://iamatiger.clemson.edu/giving/giving-to-clemson?id=1db0cc8f-ff3d-4a5b-8b8f-98c1fde1dcc3)
+
+
+![Clemson Cooperative Extension Home & Garden Information Center](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/04/horizontal-full-color-1300.png)
+<https://hgic.clemson.edu/>
+# Apple & Crabapple Diseases
+Factsheet | HGIC 2000 | **Updated:** Jul 21, 2025 | [ Print](javascript:window.print\(\))
+Growing apples and crabapples in South Carolina can be both fun and rewarding. The success of your apple-growing enterprise will depend largely on the care and attention the trees are given throughout their lifetimes. However, do not expect to produce ‘store quality ‘ apples unless you are willing to go on a spray-intense pesticide program. The sprays are usually a combination of fungicide and insecticide applied at the same time. More information is available in [HGIC 1007, _Crabapple_](http://hgic.clemson.edu/factsheet/crabapple/), and [HGIC 1350, _Apple_](http://hgic.clemson.edu/factsheet/apple/).
+Many diseases commonly occur on apple (_Malus domestica_) and flowering crabapple trees (_Malus_ species), which can reduce flowering and the quality of the fruit in South Carolina. Planting resistant varieties is one of the best ways to reduce many of these disease problems.
+In the home garden, planting disease resistant apple varieties, such as ‘Liberty’ and ‘Freedom’, is strongly recommended. You still will need to combat summer diseases. They are particularly devastating in South Carolina and can result in 100-percent crop loss. The quality of both cultivars is better in the mountainous region.
+  * ‘Liberty’ – Fruit is red striped to mostly red over yellow ground color. Flesh crisp, juicy, yellowish and sub-acid. Quality and fruit color poor in eastern part of the state. Ripens about September 10. High resistance to cedar apple rust and scab, moderate resistance to powdery mildew and fire blight.
+  * ‘Freedom’ – Fruit is predominately red, with bright red stripes on a yellow background. Flesh is cream colored, firm, juicy. Ripens around September 5. High resistance to scab, resistant to cedar apple rust, and somewhat resistant to powdery mildew and fire blight.
+
+
+In South Carolina, the recommended crabapple varieties that are resistant to many common diseases include ‘Adams, ‘ ‘Mary Potter,’ ‘Professor Sprenger,’ ‘Red Baron’ and ‘Indian Magic.’
+[![Apple scab on young fruit and leaf.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/apple-scab-on-young-fruit-and-leaf--331x221.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/apple-scab-on-young-fruit-and-leaf-.jpeg)
+Apple scab on young fruit and leaf.  
+Clemson University – USDA Cooperative Extension Slide Series, www.ipmimages.org
+## Apple Scab
+One of the most common diseases, apple scab, is caused by the fungus _Venturia inaequalis_. The disease begins in spring as dark, olive-green leaf spots that are less than ½-inch in diameter. Severe infections can affect the entire leaf, causing it to turn brown and drop from the tree. Slightly raised, black spots deform the fruits.
+### **Prevention & Treatment**
+Plant resistant varieties for best control. Rake and remove leaves to reduce early spring infection sources. If disease is severe enough to warrant chemical control, choose one of the following fungicides for use on apple trees: captan or sulfur. See Table 1 for examples of brands and specific fungicide products. Apply all chemicals according to directions on the label. Apple varieties resistant to apple scab are ‘Goldrush’, ‘Enterprise’, ‘Pristine’, ‘Gala Supreme’, ‘Liberty’, ‘Freedom’, and ‘Jonafree’.
+For crabapple trees, captan is the fungicide of choice. See Table 1 for examples of brands and specific fungicide products. Apply all pesticides according to directions on the label.
+[![Cedar apple rust leaf spots on apple.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/cedar-apple-rust-leaf-spots-on-apple--331x331.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/cedar-apple-rust-leaf-spots-on-apple-.jpeg)
+Cedar apple rust leaf spots on apple.  
+Clemson University – USDA Cooperative Extension Slide Series, www.ipmimages.org
+## Cedar-Apple Rust
+This fungus disease of apple and crabapple is caused by _Gymnosporangium_ species and requires another host plant, Eastern red cedar (_Juniperus virginiana_) or other ornamental junipers to complete its life cycle. The disease spreads from the cedar to the apple and then back to the cedar. It can be a severe problem wherever these two are grown together, and most ornamental crabapples and apples are susceptible.
+This disease has raised spots on leaves that are bright orange-yellow. Leaves and fruit can drop from the tree. Severe defoliation can lead to reduced bloom the next season. Spots develop primarily on the leaves in mid- to late spring.
+Infected fruit is often small and distorted. On the Eastern red cedar, hard brown galls up to 2-inches in diameter form near the ends of branches in the summer.
+[![Cedar apple rust gall on cedar.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/cedar-apple-rust-gall-on-cedar-.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/cedar-apple-rust-gall-on-cedar-.jpeg)
+Cedar apple rust gall on cedar.  
+Karen Russ, ©2007 HGIC, Clemson Extension
+[![Cedar apple rust gall on cedar in spring, after rain.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/cedar-apple-rust-gall-on-cedar-in-spring-after-ra-828x621.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/cedar-apple-rust-gall-on-cedar-in-spring-after-ra.jpeg)
+Cedar apple rust gall on cedar in spring, after rain.  
+Joseph O’Brien, USDA Forest Service, www.ipmimages.org
+In the spring following a rain, the galls produce large, orange, gelatin-like tendrils, full of spores, which can blow up to a ½ mile to infect nearby apple or crabapple trees.
+### **Prevention & Treatment**
+Plant resistant varieties. If possible, remove Eastern red cedars from the area or prune out galls on nearby cedars. If disease is severe enough to warrant chemical control, select from the chemicals below. For apples select one of the following: myclobutanil or sulfur. The fungicide for use on crabapple trees is myclobutanil. See Table 1 for examples of brands and specific fungicide products. Apply all chemicals according to directions on the label.
+## Fire Blight
+Fire blight is a devastating disease caused by the bacterium _Erwinia amylovora_ and is very difficult to control. The disease develops rapidly in early spring during rainy weather when temperatures are above 60 °F and the tree is in bloom. Blossoms and young leafy twigs show the first symptoms, appearing wilted or shriveled and turning brown to black. The tips of infected young twigs wilt and die, forming a shepherd’s crook as the disease moves down the branch. Dead leaves often remain attached to the branch. During wet weather, a milky-like, sticky liquid that contains bacteria can be seen on the stems and branches.
+[![Early symptoms of fire blight on apple.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/early-symptoms-of-fire-blight-on-apple--331x331.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/early-symptoms-of-fire-blight-on-apple-.jpeg)
+Early symptoms of fire blight on apple.  
+University – USDA Cooperative Extension Slide Series, ww.ipmimages.org
+### **Prevention & Treatment**
+Remove all infection sources, such as blighted twigs and cankers, before growth starts in the spring. Pruning cuts should be made 12 to 18 inches below any sign of infected tissue. Disinfect all pruning tools between each cut, using a solution of 1 part household bleach to 9 parts water. Succulent new growth is easily infected, if injured by insects, hail or wind. Avoid high nitrogen fertilization, which increases succulent growth.
+Chemical control is difficult. If disease is severe enough to warrant chemical control on apple trees, use streptomycin during bloom when temperatures are above 60 °F and rain is possible (wait 50 days to harvest). Make 3 applications with the first at the beginning of bloom. Make 2 more applications at 3 day intervals during bloom.
+Additionally, if fire blight is expected to be severe on apples in the upcoming season, a copper fungicide spray (copper sulfate or copper ammonium complex) can be made during dormancy – just before buds open.
+For crabapple trees, use either streptomycin or a copper fungicide (copper sulfate or copper ammonium complex) during bloom. See Table 1 for examples of brands and specific products for fire blight disease control. Apply all chemicals according to directions on the label. More information about fire blight is available in [HGIC 2208, _Fire Blight of Fruit Trees_](http://hgic.clemson.edu/factsheet/fire-blight-of-fruit-trees/).
+[![Powdery mildew on young growth of apple.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/powdery-mildew-on-young-growth-of-apple--331x331.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/powdery-mildew-on-young-growth-of-apple-.jpeg)
+Powdery mildew on young growth of apple.  
+University – USDA Cooperative Extension Slide Series, www.ipmimages.org
+## Powdery Mildew
+This disease is caused by the fungi _Sphaerotheca_ species or _Podosphaera_ species and is most prevalent during dry, hot periods. The fungus causes gray-white powdery patches on leaves and new shoots. New growth is often stunted, curled and distorted. Fruit may turn russet-colored and develop poorly.
+### **Prevention & Treatment**
+Prune out branches or infected twigs early in the season. If disease is severe enough to warrant chemical control, choose one of the following fungicides for use on apple trees and crabapple trees: myclobutanil, a copper fungicide, or sulfur. Some of these chemicals can injure the tree if applied at the wrong time. See Table 1 for examples of brands and specific fungicide products. Apply all chemicals according to directions on the label.
+## Black Rot (Frogeye Leaf Spot)
+The fungus, _Physalospora_ _obtusa_ (_Botryosphaeia obtusa_), causes black rot. Highly susceptible crabapple varieties may lose most of their leaves, which weakens the tree and reduces flowering the next year. The disease begins on the leaf as a purple speck that enlarges to have a brown or tan center, which looks like a frog’s eye. Heavily infected leaves drop from the tree. Limbs may have slightly sunken, reddish brown areas called cankers.
+[![Black rot damage to apple fruit.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/black-rot-damage-to-apple-fruit--331x221.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/black-rot-damage-to-apple-fruit-.jpeg)
+Black rot damage to apple fruit.  
+Clemson University – USDA Cooperative Extension Slide Series, www.ipmimages.org
+Infected fruits begin with tiny red or purple spots occurring opposite the stem end. After a few weeks the spots enlarge and have alternating zones of black and brown. The rot eventually affects the entire fruit, which wrinkles, mummifies and often remains attached to the tree.
+### **Prevention & Treatment**
+Remove and discard dead branches and diseased fruit, called mummies, where the fungus overwinters. The fungicide captan is effective if applied early and at regular intervals throughout the season. See Table 1 for examples of brands and specific fungicide products.
+## Flyspeck & Sooty Blotch
+These two diseases caused by the fungi _Schizothyrium pomi_ and _Gloeodes pomigena_ , respectively, infect the surface of the fruit and are mainly cosmetic problems. They often occur together, even though they are each a distinctive disease. Although unsightly, the fruit is still edible. The sooty blotch will wipe off of the fruit and fly speck will not.
+[![Flyspeck \(small dots\) and sooty blotch on apple fruit.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/flyspeck-small-dots-and-sooty-blotch-on-apple-fr-331x221.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/flyspeck-small-dots-and-sooty-blotch-on-apple-fr.jpeg)
+Flyspeck (small dots) and sooty blotch on apple fruit.  
+Clemson University – USDA Cooperative Extension Slide Series, www.ipmimages.org
+Flyspeck’s name describes it well, since this disease looks like groups of very small superficial black dots on the surface of the fruit. The dots are slightly elevated and occur in groups of six to 50. Sooty blotch looks like a brown or black blotch (¼-inch in diameter) on the fruit. Spots may coalesce to cover the entire fruit. During the summer these diseases develop during cool rainy weather, particularly in dense, unpruned trees with poor air circulation.
+### **Prevention & Treatment**
+Maintain good air circulation by pruning, to keep trees from becoming too dense. Thinning of fruit is also important. Apple varieties resistant to sooty blotch and fly speck are ‘Pristine’ and ‘Enterprise’.
+If disease is severe enough to warrant chemical control, choose one of the following fungicides for use on apples: a copper fungicide, captan, or sulfur. Apply all chemicals according to directions on the label.
+**Note:** Control of diseases and insects on large trees is usually not feasible, since adequate coverage of the foliage with a pesticide cannot be achieved. Consider apple trees on dwarfing rootstocks to reduce the height of the mature tree.
+[![Clemson Fruit Bag developed for the home orchard and hobbyist fruit gardener will work on apples and peaches.](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/clemson-fruit-bag-developed-for-the-home-orchard-a-248x331.jpeg)](http://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/03/clemson-fruit-bag-developed-for-the-home-orchard-a.jpeg)
+Clemson Fruit Bag developed for the home orchard and hobbyist fruit gardener will work on apples and peaches.  
+Guido Schnabel, ©2015, Clemson University.
+## Fruit Bagging
+Though products are available at gardening stores for homeowners, many gardeners are not inclined to use pesticide applications for home fruit production. Instead, hobbyist gardeners may use bags to protect fruit from pests and diseases. Clemson University has tested and is promoting the use of specialty bags that, if used properly, allow for production of high quality fruit with very little pesticide input. The bags are recommended for use in a three step fashion: (i) properly take care of your trees to minimize tree stress; (ii) protect your fruit from pests and insects between bloom and the day of bagging; and (iii) enclose ½ to ¾ inch, green fruit (typically 3 weeks after bloom) with a specialty bag to be removed at harvest. If the apple fruit are bagged, the bags should be removed approximately 3 weeks prior to harvest to allow the fruits to color properly. For purchase information and use instructions please see: [_Clemson Fruit Bags_](https://www.clemson.edu/extension//peach/commercial/diseases/clemson-fruit-bags.html) or simply google this page using the key words “Clemson Fruit Bags”.
+**Table 1. Fungicides Labeled for Apple & Crabapple Disease Control**
+**Active Ingredient** | **Diseases Managed** | **Product Names**  
+---|---|---  
+Captan1  
+(0 day PHI) | fruit rots, leaf spots | Captan 50 Wettable Powder  
+Southern Ag Captan Fungicide  
+Copper  
+(Do not apply after green tip reaches 1/2 inch) | fire blight, fruit rots | Bonide Captain Jack’s Copper Fungicide  
+Bonide Copper Fungicide Spray or Dust  
+Natural Guard Copper Soap Fungicide  
+Nature’s IQ Copper Fungicide  
+Myclobutanil  
+(14 day PHI) | fruit rots, powdery mildew, rust | Ferti-lome F Stop Lawn and Garden Fungicide  
+Ike’s Total Disease Control  
+Monterey Fungi-Max  
+Spectracide Immunox Multi-Purpose Fungicide  
+Streptomycin  
+(Do not apply when fruit is visible) | fire blight | Ferti-lome Fire Blight Spray  
+Sulfur2  
+(0 day PHI) | fruit rots, leaf spots | Bonide Sulfur Plant Fungicide  
+Garden Tech Sevin Sulfur Dust  
+Hi-Yield Dusting Wettable Sulfur  
+Safer Brand Garden Fungicide  
+1. Where horticultural oil was used for early pest control, do not apply captan for 2 weeks.  
+2. Never apply a horticultural oil spray within 2 weeks of a sulfur spray, and do not apply sulfur when the temperature is above 90 °F or to drought-stressed plants.  
+**Table 2. General Spray Guide for Apple & Crabapple Disease Control**
+**Time of Application** | **Fungicides to Use**  
+---|---  
+**Dormant:** Prior to bud swell | A copper fungicide– if fire blight is expected to be severe  
+**Delayed Dormant:** When leaves are ½ to ¾-inch long | Captan  
+**Pre-pink:** First pink color in the flower buds | Captan  
+**Pink:** When flowers have separated just before bloom | Captan  
+**Bloom:** When 70-80% of flowers are open | Streptomycin – 3 applications at 3 day intervals  
+**Petal Fall:** When 60-70% of petals have fallen | Captan  
+**First through Fifth Cover Sprays:** First at 10 days after petal fall, and the second through the fifth at 14-day intervals | Rotate the use of fungicides:Captan; then sulfur & myclobutanil  
+**Sixth & Seventh Cover Sprays:** At 14-day intervals | Captan  
+**Pesticides are updated annually. Last updated 7/25 by Justin Ballew.**
+_Originally published 9/99_
+If this document didn’t answer your questions, please contact HGIC at hgic@clemson.edu or 1-888-656-9988.
+### Original Author(s)
+[Nancy Doubrava](https://hgic.clemson.edu/author/nancy-doubrava/ "Posts by Nancy Doubrava"), Former HGIC Horticulture Information Specialist, Clemson University  
+[R.W. Miller, Jr.](https://hgic.clemson.edu/author/rmille2/ "Posts by R.W. Miller, Jr."), PhD, Emeritus Faculty, Plant Pathology, Clemson University  
+[James H. Blake](https://hgic.clemson.edu/author/jblake/ "Posts by James H. Blake"), James H. Blake, Ed.D., Senior Extension Associate/Assistant Professor Emeritus  
+
+### Revisions by:
+[Guido Schnabel](https://hgic.clemson.edu/author/schnabe/ "Posts by Guido Schnabel"), PhD, Professor of Plant Pathology, Dept. of Agricultural and Environmental Sciences, Clemson University  
+[Joey Williamson](https://hgic.clemson.edu/author/jwwill/ "Posts by Joey Williamson"), PhD, HGIC Horticulture Extension Agent, Clemson University  
+
+_This information is supplied with the understanding that no discrimination is intended and no endorsement of brand names or registered trademarks by the Clemson University Cooperative Extension Service is implied, nor is any discrimination intended by the exclusion of products or manufacturers not named. All recommendations are for South Carolina conditions and may not apply to other areas. Use pesticides only according to the directions on the label. All recommendations for pesticide use are for South Carolina only and were legal at the time of publication, but the status of registration and use patterns are subject to change by action of state and federal regulatory agencies. Follow all directions, precautions and restrictions that are listed._
+Was this helpful? 
+Yes No
+What can we improve?Close comments window
+Submit
+What did you like most?Close comments window
+Submit
+[Previous Fire Blight of Fruit Trees](https://hgic.clemson.edu/factsheet/fire-blight-of-fruit-trees/)
+[Next Submitting an Algae Sample for Identification](https://hgic.clemson.edu/factsheet/submitting-an-algae-sample-for-identification/)
+### Related Posts
+[ ![Integrated Pest Management \(I.P.M.\) for Aphids](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2019/07/parasitized_aphid_-know_-as_a_-mummy-440x264.jpg)](https://hgic.clemson.edu/factsheet/integrated-pest-management-i-p-m-for-aphids/ "Integrated Pest Management \(I.P.M.\) for Aphids")
+#### [Integrated Pest Management (I.P.M.) for Aphids](https://hgic.clemson.edu/factsheet/integrated-pest-management-i-p-m-for-aphids/)
+July 8, 2019
+[ ![Asian Tiger Mosquito](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2014/05/1366025-PPT-440x264.jpg)](https://hgic.clemson.edu/factsheet/asian-tiger-mosquito/ "Asian Tiger Mosquito")
+#### [Asian Tiger Mosquito](https://hgic.clemson.edu/factsheet/asian-tiger-mosquito/)
+November 25, 2002
+[ ![Baldfaced Hornets](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2003/09/baldfaced-hornet-Dolichovespula-maculata-on-flower-440x264.jpg)](https://hgic.clemson.edu/factsheet/baldfaced-hornets/ "Baldfaced Hornets")
+#### [Baldfaced Hornets](https://hgic.clemson.edu/factsheet/baldfaced-hornets/)
+December 1, 2003
+[ ![Chiggers](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/04/chigger-mite-440x264.jpg)](https://hgic.clemson.edu/factsheet/chiggers/ "Chiggers")
+#### [Chiggers](https://hgic.clemson.edu/factsheet/chiggers/)
+November 1, 1998
+Search for:
+  * [All Factsheets](https://hgic.clemson.edu/all-factsheets/)
+  * [All Authors](https://hgic.clemson.edu/all-authors/)
+  * [RSS Feed](https://hgic.clemson.edu/feed/)
+  * [County Offices](https://www.clemson.edu/extension/co/index.html)
+
+
+#### Factsheet Number
+Search for factsheet by number
+#### Trending Posts
+  * [Tomato Diseases & Disorders](https://hgic.clemson.edu/factsheet/tomato-diseases-disorders/)
+  * [Bermudagrass Yearly Maintenance Program](https://hgic.clemson.edu/factsheet/bermudagrass-maintenance-calendar/)
+  * [Zoysiagrass Yearly Maintenance Program](https://hgic.clemson.edu/factsheet/zoysiagrass-maintenance-calendar/)
+  * [Centipedegrass Yearly Maintenance Program](https://hgic.clemson.edu/factsheet/centipedegrass-maintenance-calendar/)
+  * [Changing the pH of Your Soil](https://hgic.clemson.edu/factsheet/changing-the-ph-of-your-soil/)
+
+
+#### Newsletter
+**Join our mailing list to receive the latest updates from HGIC.**
+SUBSCRIBE!
+## You have Successfully Subscribed!
+#### Categories
+Categories Select Category Agritourism Annuals Canning Basics Canning Food Preservation Canning Tips Emergency Entomology Featured Flowering Flowers Foliage Food Food Safety Basics Freezing Basics Fruits & Vegetables Groundcovers Health Holiday Hot Topics In the Garden Indoor Plants Indoors Landscape Landscaping Lawns Medical Nuts Perennials Photo Blog Photo Worthy Insects and Animals Photo Worthy Plants Ponds Preservation Problems Recipes Safe Handling Science Behind the Food Shrubs Small Fruits Starting Business Structural Tasty Bites Testing Tree Fruits Trees Uncategorized Vegetables Veterinary Video Vines Water Weed Wildlife
+#### Tags
+[Annuals](https://hgic.clemson.edu/tag/annuals/) [April](https://hgic.clemson.edu/tag/april/) [Autumn Food](https://hgic.clemson.edu/tag/autumn-food/) [Autumn Vegetables](https://hgic.clemson.edu/tag/autumn-vegetables/) [Blog](https://hgic.clemson.edu/tag/blog/) [Blogs](https://hgic.clemson.edu/tag/blogs/) [Control](https://hgic.clemson.edu/tag/control/) [Deciduous](https://hgic.clemson.edu/tag/deciduous/) [Diseases](https://hgic.clemson.edu/tag/diseases/) [Evergreen](https://hgic.clemson.edu/tag/evergreen/) [Fall](https://hgic.clemson.edu/tag/fall/) [Fall Food](https://hgic.clemson.edu/tag/fall-food/) [food](https://hgic.clemson.edu/tag/food/) [fruit](https://hgic.clemson.edu/tag/fruit/) [HABs](https://hgic.clemson.edu/tag/habs/) [Harmful Algal Blooms](https://hgic.clemson.edu/tag/harmful-algal-blooms/) [health](https://hgic.clemson.edu/tag/health/) [Holiday Decor](https://hgic.clemson.edu/tag/holiday-decor/) [Holiday Food](https://hgic.clemson.edu/tag/holiday-food/) [Houseplants](https://hgic.clemson.edu/tag/house-plants/) [Insects](https://hgic.clemson.edu/tag/insects/) [IPM](https://hgic.clemson.edu/tag/ipm/) [Irrigation](https://hgic.clemson.edu/tag/irrigation/) [June](https://hgic.clemson.edu/tag/june/) [Mixed screens](https://hgic.clemson.edu/tag/mixed-screens/) [Native](https://hgic.clemson.edu/tag/native/) [November](https://hgic.clemson.edu/tag/november/) [Perennials](https://hgic.clemson.edu/tag/perennials/) [Planting](https://hgic.clemson.edu/tag/planting/) [Pollinator garden](https://hgic.clemson.edu/tag/pollinator-garden/) [ponds](https://hgic.clemson.edu/tag/ponds/) [Pruning](https://hgic.clemson.edu/tag/pruning/) [Rain garden](https://hgic.clemson.edu/tag/rain-garden/) [Recipe](https://hgic.clemson.edu/tag/recipe/) [Shrub maintenance](https://hgic.clemson.edu/tag/shrub-maintenance/) [Spanish](https://hgic.clemson.edu/tag/spanish/) [spotlight](https://hgic.clemson.edu/tag/spot/) [Summer Landscape](https://hgic.clemson.edu/tag/summer-landscape/) [Tree maintenance](https://hgic.clemson.edu/tag/tree-maintenance/) [water](https://hgic.clemson.edu/tag/water/) [Weeds](https://hgic.clemson.edu/tag/weeds/) [wildlife](https://hgic.clemson.edu/tag/wildlife/) [winter food](https://hgic.clemson.edu/tag/winter-food/) [winter indoor plants](https://hgic.clemson.edu/tag/winter-indoor-plants/) [winter landscape](https://hgic.clemson.edu/tag/winter-landscape/)
+[![Clemson Cooperative Extension Home & Garden Information Center](https://clemsonhgic.wpenginepowered.com/wp-content/uploads/2018/04/horizontal-full-color-1300.png)](https://hgic.clemson.edu/)
+* * *
+Clemson University Cooperative Extension Service offers its programs to people of all ages, regardless of race, color, religion, national origin, disability, political beliefs, sex, orientation, marital or family status and is an equal opportunity employer.
+Copyright © 2025 Clemson University  
+Clemson Cooperative Extension | 103 Barre Hall Clemson, SC 29634  
+[864-986-4310](tel:864-986-4310) | [1-888-656-9988](tel:18886569988) (SC residents only) | [Contact Us](https://www.clemson.edu/extension/about/connect/index.html "Contact Clemson Extension")HGIC@clemson.edu
+### Pin It on Pinterest
+  * [ ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Fhgic.clemson.edu%2Ffactsheet%2Fapple-crabapple-diseases%2F&t=Apple%20%26%20Crabapple%20Diseases)
+  * [ ](http://twitter.com/share?text=Apple%20%26%20Crabapple%20Diseases&url=https%3A%2F%2Fhgic.clemson.edu%2Ffactsheet%2Fapple-crabapple-diseases%2F)
+  * [ ](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/)
+  * [ ](https://mail.google.com/mail/u/0/?view=cm&fs=1&su=Apple%20%26%20Crabapple%20Diseases&body=https%3A%2F%2Fhgic.clemson.edu%2Ffactsheet%2Fapple-crabapple-diseases%2F&ui=2&tf=1)
+  * [ 4 ](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/)
+
+
+Share This
+  * [ Facebook ](http://www.facebook.com/sharer.php?u=https%3A%2F%2Fhgic.clemson.edu%2Ffactsheet%2Fapple-crabapple-diseases%2F&t=Apple%20%26%20Crabapple%20Diseases)
+  * [ Twitter ](http://twitter.com/share?text=Apple%20%26%20Crabapple%20Diseases&url=https%3A%2F%2Fhgic.clemson.edu%2Ffactsheet%2Fapple-crabapple-diseases%2F)
+  * [ Pinterest ](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/)
+  * [ Gmail ](https://mail.google.com/mail/u/0/?view=cm&fs=1&su=Apple%20%26%20Crabapple%20Diseases&body=https%3A%2F%2Fhgic.clemson.edu%2Ffactsheet%2Fapple-crabapple-diseases%2F&ui=2&tf=1)
+  * [ Like ](https://hgic.clemson.edu/factsheet/apple-crabapple-diseases/)
+
+
+
+
+================================================================================
+
+## Source 2: https://content.ces.ncsu.edu/cedar-apple-rusts
+Match Score: 0.8
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/cedar-apple-rusts)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/cedar-apple-rusts?x=37698)
+[](https://content.ces.ncsu.edu/series/230/rss/ "Subscribe to Apple Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/230/ "Browse Apple Pathology Factsheets publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Cedar Apple Rust [Apple Pathology Factsheets](https://content.ces.ncsu.edu/catalog/series/230/ "Browse Apple Pathology Factsheets publications")
+## Introduction
+[Skip to Introduction](https://content.ces.ncsu.edu/cedar-apple-rusts#section_heading_12462)
+Cedar apple rust is a disease caused by the fungal pathogen _Gymnosporangium juniperi-virginianae,_ which requires two hosts: apple and red cedars / ornamental junipers to complete its lifecycle. On apple, the pathogen can infect leaves and fruit of susceptible cultivars and may cause premature defoliation if infection is severe. If apple trees are located within 2-5 miles of the alternate host, cedar apple rust should be managed annually from tight cluster until approximately 14 days after petal fall.
+## Pathogen
+[Skip to Pathogen](https://content.ces.ncsu.edu/cedar-apple-rusts#section_heading_12463)
+Cedar apple rust is caused by the fungal pathogen _Gymnosporangium juniperi-virginianae_. On apple, quince rust (_G. clavipes_) and hawthorn rust (_G. globosum_) are similar in appearance and often mistaken for cedar apple rust.
+## Symptoms and Signs
+[Skip to Symptoms and Signs](https://content.ces.ncsu.edu/cedar-apple-rusts#section_heading_12464)
+**Leaves:** Infected leaves will have yellow to bright orange round lesions or spots on the upper surface. As infection progresses, fungal tufts or stalks, called aecia, appear on the bottom surface of the leaf directly underneath the lesion.
+**Fruit:** Symptoms of cedar apple rust on fruit initilaly appear as orange colored, slightly raised lesions. As infected fruit mature, lesions on fruit may crack and appear more brown in color. In some cases, fruit stems can become infected and early abscission of fruit may occur. Sporulation on fruit is uncommon for cedar apple rust.
+**Alternate host:** On cedar and juniper, brown dimpled galls (resembling a golf ball) approximately 2 inches in diameter are present during the dormant season. During spring rains, galls will swell as they absorb moisture and produce gelatinous orange colored horns that protrude from dimpled areas on the galls.
+[ ![CAR on leaf](https://content.ces.ncsu.edu/media/images/Rust_Romes_.jpeg) ](https://content.ces.ncsu.edu/cedar-apple-rusts#img_dialog_9915)
+Cedar apple rust lesions on 'Rome Beauty.'.
+Sara Villani, NC State University 
+×
+##### Cedar apple rust lesions on 'Rome Beauty.'.
+![CAR on leaf](https://content.ces.ncsu.edu/media/images/Rust_Romes_.jpeg)
+Sara Villani, NC State University 
+[Print Image](https://content.ces.ncsu.edu/print_image/9915)
+[ ![CAR2 on leaf](https://content.ces.ncsu.edu/media/images/RUST.png) ](https://content.ces.ncsu.edu/cedar-apple-rusts#img_dialog_9916)
+Foliar cedar apple rust lesions.
+George Sundin, MSU 
+×
+##### Foliar cedar apple rust lesions.
+![CAR2 on leaf](https://content.ces.ncsu.edu/media/images/RUST.png)
+George Sundin, MSU 
+[Print Image](https://content.ces.ncsu.edu/print_image/9916)
+[ ![CAR Fruit](https://content.ces.ncsu.edu/media/images/car_fruit_2.png) ](https://content.ces.ncsu.edu/cedar-apple-rusts#img_dialog_9919)
+Cedar apple rust on developing 'Rome Beauty' fruit.
+Sara Villani, NC State University 
+×
+##### Cedar apple rust on developing 'Rome Beauty' fruit.
+![CAR Fruit](https://content.ces.ncsu.edu/media/images/car_fruit_2.png)
+Sara Villani, NC State University 
+[Print Image](https://content.ces.ncsu.edu/print_image/9919)
+[ ![CAR aecia](https://content.ces.ncsu.edu/media/images/Aecia_Rust.jpg) ](https://content.ces.ncsu.edu/cedar-apple-rusts#img_dialog_9920)
+Aecia of cedar apple rust protruding from the back side of an apple leaf.
+MyIPM Disease App 
+×
+##### Aecia of cedar apple rust protruding from the back side of an apple leaf.
+![CAR aecia](https://content.ces.ncsu.edu/media/images/Aecia_Rust.jpg)
+MyIPM Disease App 
+[Print Image](https://content.ces.ncsu.edu/print_image/9920)
+[ ![Telial Horns CAR](https://content.ces.ncsu.edu/media/images/Rust_Teliahorns.jpg) ](https://content.ces.ncsu.edu/cedar-apple-rusts#img_dialog_9921)
+Telial horns of a gall in Eastern red cedar following a spring rain.
+MyIPM Disease App 
+×
+##### Telial horns of a gall in Eastern red cedar following a spring rain.
+![Telial Horns CAR](https://content.ces.ncsu.edu/media/images/Rust_Teliahorns.jpg)
+MyIPM Disease App 
+[Print Image](https://content.ces.ncsu.edu/print_image/9921)
+## Disease Cycle
+[Skip to Disease Cycle](https://content.ces.ncsu.edu/cedar-apple-rusts#section_heading_12465)
+_Gymnosporangium juniperi-virginianae_ is a heteroecious rust pathogen, meaning that two hosts are required to complete its two-year life cycle. _G. juniperi-virginianae_ overwinters in galls that are induced by the pathogen on susceptible cedars or junipers. During spring rains, the absorption of moisture by galls causes them to swell and produce gelatinous telial horns. Teliospores are produced by the telial horns and subsequently give rise to basidiospores that are immediately discharged and are carried by wind to susceptible apple cultivars. Formation of basidiospores occurs between 46°F and 77°F, however infections to apple leaves and fruit can occur at temperatures as low as 34°F. Infection of leaves by the cedar apple rust pathogen is most favorable when leaves are four to eight days of age, whereas fruit tend to be most susceptible between tight cluster through petal fall. While environmental conditions will influence incubation period, in general symptoms begin to appear 10-14 days following infection.
+In mid to late summer, tubular structures called aecia will form on the underside of the leaf, directly oppostite of rust lesions located on the top of the leaf. Aecia produce a new type of rust spore, an aeciospore, that will eventually be released during a period of dry weather and infect nearby cedars or junipers. Aeciospores do not reinfect apple and there is no secondary cycle on the apple host. In the late summer/early fall, aeciospores infect alternate hosts and new galls begin to form during the spring. The galls develop over the next year and fully mature in the second spring following cedar / juniper infection.
+## Management
+[Skip to Management](https://content.ces.ncsu.edu/cedar-apple-rusts#section_heading_12466)
+Managment of cedar apple rust should focus on infection prevention using a combination of cultural methods and well-timed chemical intervention.
+### **_Fungicides_**
+In North Carolina, fungicide applications targeting cedar apple rust should begin around tight cluster and continue on 7 to 14 day intervals through first cover (approximately 10 to 14 days after petal fall). Sterol inhibitor fungicides (S.I.'s FRAC 3) are most efficacious for cedar apple rust management. Since apple scab and cedar apple rust infection periods are similar, applications of S.I.s for apple scab have historically controlled cedar apple rust. However, due to resistance to some S.I. fungicides in apple scab populations and the registration of newer fungicide chemistries for apple scab management, S.I.'s are being applied less frequently for apple scab. These changes in fungicide selection have likely led to increased reports of cedar apple rust throughout Western North Carolina in the past few years. QoI fungicides (FRAC 11) and SDHI fungicides (FRAC 7) have demonstrated limited efficacy against this disease.
+* * *
+**Table 1. Example commerical fungicides for cedar apple rust.** Active Ingredient | Example Formulated Product | Pre-harvest Interval (days) | FRAC Code  
+---|---|---|---  
+myclobutanil | Rally 40WSP | 14 | 3  
+triflumizole | Procure 480SC | 14 | 3  
+difenoconazole + cyprodinil | Inspire Super | 14 | 3 + 9  
+fenbuconazole | Indar 2F | 14 | 3  
+flutriafol | Rhyme | 14 | 3  
+mefentrifluconazole | Cevya | 0 | 3  
+mancozeb | Koverall | 77 (3 lb/A rate) | M3  
+* * *
+### _**Cultural Control**_
+Removal of all alternate hosts within a four to five mile radius of susceptible apple trees should prevent infection by _G. juniperi-virginianae._ Given the prevalence of alternate hosts in the landscape and natural environment, however, this approach is not likely sustainable for cedar apple rust management. Removal of alternate hosts within a two mile radius of susceptible apples will disrupt the pathogen life cycle, thus making fungicides more effective.
+### **_Host Resistance_**
+Cultivars such as Red Delicious, Gala Supreme, McIntosh, and Liberty are considered resistant to cedar apple rust, whereas Golden Delicious, Rome Beauty, and York Imperial are highly susceptible.
+# Author 
+
+Sara Villani 
+     Extension Specialist (Apple and Ornamental Plant Pathology)   
+Entomology and Plant Pathology 
+  * Keywords:
+  * [Apple](https://content.ces.ncsu.edu/catalog?keywords=apple)
+  * [Cedar Apple Rust](https://content.ces.ncsu.edu/catalog?keywords=cedar-apple-rust)
+  * [Apple Production](https://content.ces.ncsu.edu/catalog?keywords=apple-production)
+  * [Commercial Apple Production](https://content.ces.ncsu.edu/catalog?keywords=commercial-apple-production)
+  * [Apple Disease](https://content.ces.ncsu.edu/catalog?keywords=apple-disease)
+  * [Fruit Disease](https://content.ces.ncsu.edu/catalog?keywords=fruit-disease)
+  * [Fruit Tree](https://content.ces.ncsu.edu/catalog?keywords=fruit-tree)
+
+
+Find more information at the following NC State Extension websites:
+[Southern Appalachian Apples](https://apples.ces.ncsu.edu)
+Publication date: June 6, 2018   
+
+[](https://content.ces.ncsu.edu/series/230/rss/ "Subscribe to Apple Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/230/ "Browse Apple Pathology Factsheets publications")
+Recommendations for the use of agricultural chemicals are included in this publication as a convenience to the reader. The use of brand names and any mention or listing of commercial products or services in this publication does not imply endorsement by NC State University or N.C. A&T State University nor discrimination against similar products or services not mentioned. Individuals who use agricultural chemicals are responsible for ensuring that the intended use complies with current regulations and conforms to the product label. Be sure to obtain current information about usage regulations and examine a current product label before applying any chemical. For assistance, contact your local N.C. Cooperative Extension county center.
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/cedar-apple-rusts)
+![](https://content.ces.ncsu.edu/cedar-apple-rusts)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 3: https://extension.umn.edu/plant-diseases/cedar-apple-rust
+Match Score: 1.0
+
+[ Skip to navigation ](https://extension.umn.edu/plant-diseases/cedar-apple-rust#top-menu) [ Skip to main content ](https://extension.umn.edu/plant-diseases/cedar-apple-rust#main-content) [ Skip to footer ](https://extension.umn.edu/plant-diseases/cedar-apple-rust#page-footer)
+Select Language English Spanish
+[ ![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/ext-logo.svg)](https://extension.umn.edu/)
+![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/EXT-maroon-logo.svg)
+**University of Minnesota Extension**  
+extension.umn.edu
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+Toggle navigation Menu
+  * [ Learn About ](https://extension.umn.edu/node/21)
+    * [Animals and livestock](https://extension.umn.edu/animals-and-livestock)
+    * [Community development](https://extension.umn.edu/community-development)
+    * [Crop production](https://extension.umn.edu/crop-production)
+    * [Food, health and nutrition](https://extension.umn.edu/food-health-and-nutrition)
+    * [Fruit and vegetable farming](https://extension.umn.edu/fruit-and-vegetable-farming)
+    * [Home and financial management](https://extension.umn.edu/home-and-financial-management)
+    * [Insects](https://extension.umn.edu/insects)
+    * [Managing a farm](https://extension.umn.edu/managing-farm)
+    * [Natural resources](https://extension.umn.edu/natural-resources)
+    * [Parenting and caregiving](https://extension.umn.edu/parenting-and-caregiving)
+    * [Water](https://extension.umn.edu/water)
+    * [Working with youth](https://extension.umn.edu/working-youth)
+    * [Yard and garden](https://extension.umn.edu/yard-and-garden)
+  * [Courses and events](https://extension.umn.edu/courses-and-events)
+  * [ Connect ](https://extension.umn.edu/node/36)
+    * [Community consultation](https://extension.umn.edu/community-consultation)
+    * [Customized education](https://extension.umn.edu/customized-education)
+    * [Give](https://extension.umn.edu/connect/give)
+    * [Regional Partnerships](https://extension.umn.edu/regional-partnerships)
+    * [Rural stress initiative](https://extension.umn.edu/stress-and-change/rural-stress)
+    * [Volunteer](https://extension.umn.edu/volunteer)
+  * [4-H](https://extension.umn.edu/minnesota-4-h)
+  * [ About ](https://extension.umn.edu/node/17996)
+    * [About Extension](https://extension.umn.edu/about-extension)
+    * [Global initiatives](https://extension.umn.edu/about-extension/global-initiatives)
+    * [Local offices](https://extension.umn.edu/local)
+    * [News and highlights](https://extension.umn.edu/news)
+    * [Careers](https://extension.umn.edu/about-extension/careers)
+    * [Contact us](https://extension.umn.edu/about-extension/contact-us)
+
+
+#  Cedar-apple rust and related rust diseases
+  1. [Home](https://extension.umn.edu/)
+  2. [Yard and garden](https://extension.umn.edu/yard-and-garden)
+  3. [Solve a problem](https://extension.umn.edu/yard-and-garden#solve)
+  4. [Plant diseases](https://extension.umn.edu/solve-problem/plant-diseases)
+  5. Cedar-apple rust 
+
+
+## Quick facts
+  * Cedar-apple rust and related rust fungi need plants from two plant families to complete their life cycle.
+  * These fungi rarely cause serious damage to their hosts and do not require management in most cases.
+  * This disease can cause damage to leaves and fruit of very susceptible apple varieties but is only a minor problem on resistant or partially resistant trees.
+  * Do not plant eastern red cedar and juniper within a few hundred yards of apples, hawthorns, and other plants from the Rosaceae family.
+  * Disease-resistant varieties are available for some plants.  
+
+
+
+## How do cedar apple rust and related rust fungi survive and spread?
+[![4 pictures of different symptoms of rust.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/crop_featured_image_crop/public/All-rusts.jpg?itok=aCRJc59P) ](https://extension.umn.edu/sites/extension.umn.edu/files/All-rusts.jpg "Four different rust symptoms.")
+Rust fungi symptoms depend on the plant infected.
+Although cedar-apple rust is the most well-known rust fungi, four different rust fungi cause similar diseases on the same types of trees in Minnesota.
+All four require plants from two different families to complete their life cycles: one plant from the Cupressaceae family (red cedar, juniper) and the other from the Rosaceae family (crabapple, hawthorn, serviceberry, etc.).
+These four related rust diseases have very similar life cycles and biology.
+  * Cedar-apple rust and related rust fungi over-winter in infected branches and galls on juniper and red cedar trees.
+  * In wet, spring weather, the galls produce orange, gummy, fungal growths that release spores.
+  * During dry spring weather, the orange, gummy structures shrivel and dry.
+  * Galls can rehydrate and dry out several times in one season in response to weather conditions.
+  * Once the weather becomes consistently warm and dry, spores are no longer produced on infected junipers or red cedar trees.
+  * After one season of spore release, galls of cedar-apple rust and hawthorn rust die and fall off the tree.
+  * Cankers of quince rust and witches' broom of juniper broom rust go dormant but may survive for multiple years, releasing new spores each spring.
+  * Spores produced on infected junipers and red cedar trees are carried by wind to susceptible apple, hawthorn or other plants in the Rosaceae family.
+  * These spores can infect trees over a mile away.
+  * If leaves and fruit are wet, spores can start new infections.
+  * Leaf spot and fruit infections grow slowly over the summer.
+  * Powdery yellow, orange or chestnut-brown spores are released from infected leaves and fruit mid to late summer.
+  * These spores cannot infect trees in the Rosaceae family. They must be carried by wind to start new infections on young needles and shoots of juniper or red cedar trees.
+  * It takes up to two years for galls to form on the juniper or red cedar tree.
+
+
+## How to identify rust
+These diseases require plants from two different families to complete their life cycles. Symptoms are very different on each type of plant.
+Open all |  Close all
+Plus sign (+) if content is closed, 'X' if content is open. Symptoms on apple, crabapple, hawthorn and other plants in the Rosaceae family 
+[ ![Orange, round leaf spots from Cedar apple rust infection.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/Cedar-apple-rust-leaf-spot-1-crop.jpg?itok=CZAIWTRk) ](https://extension.umn.edu/sites/extension.umn.edu/files/1-leaf-spot-lg.jpg)
+Cedar apple rust leaf spots.
+#### Cedar-apple rust
+  * Disease is most common on apple and crabapple. It occurs occasionally on hawthorn.
+  * Leaf spots are first yellow then turn bright orange-red, often with a bright red border.
+  * Small, raised, black dots form in the center of leaf spots on the upper leaf surface when the leaf spots mature.
+  * Very short (less than 1/10th inch), finger-like fungal tubes stick out from the lower surface of the leaf, directly below leaf spots.
+
+
+[ ![Small finger-like fungal tubes from cedar apple rust sticking out from the lower surface of the leaf.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/Cedar-apple-rust-projections-crop.jpg?itok=PBWaR4XY) ](https://extension.umn.edu/sites/extension.umn.edu/files/2-pyridia-lg.jpg)
+Cedar apple rust projections.
+  * The fungal tubes appear fringed when they open at the tip to release yellow to orange, powdery spores.
+  * Rarely, green to brown irregular spots with black dots form on the fruit surface. Fruit spots do not extend deep into the fruit.
+
+
+* * *
+[ ![Orange, round leaf spots from Hawthorn rust infection.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/Hawthorn-rust-leaves-crop.jpg?itok=-oOW-FXf) ](https://extension.umn.edu/sites/extension.umn.edu/files/3-hawthorn-leaves-lg.jpg)
+Hawthorn rust spots on leaves.
+#### Hawthorn rust
+  * Disease is most common on hawthorn, apple and crabapple. It occurs occasionally on serviceberry, quince and pear.
+  * Leaf spots are yellow to orange. Raised, black dots form in the center of the spots on the upper leaf surface as they mature.
+  * White, finger-like, fungal tubes (up to 1/8th inch long) stick out from the underside of leaf spots.
+
+
+[ ![Orange spots on fruit.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/Hawthorn-rust-fruit-crop.jpg?itok=pghPzdqg) ](https://extension.umn.edu/sites/extension.umn.edu/files/4-fruit-lg.jpg)
+Hawthorn rust fruit infection.
+  * When infection is severe on hawthorn, leaves turn completely yellow and fall prematurely.
+  * Infection of green stems occurs occasionally and can result in thick, deformed growth of stems. This can cause shoot death when severe.
+  * Rarely found are orange to rust-colored, spore-filled blisters on the fruit surface.
+
+
+* * *
+[ ![White finger-like fungal tubes from quince rust developing all over fruit and sticking out up to 1/8 inch.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/5-quince-lg.jpg?itok=_NMPXAfu) ](https://extension.umn.edu/sites/extension.umn.edu/files/5-quince-lg.jpg)
+Quince rust fungal tubes
+#### Quince rust
+  * Disease occurs in over 480 species of Rosaceae family including serviceberry, chokeberry, hawthorn, apple, crabapple, cotoneaster, pear and mountain ash.
+  * White, finger-like fungal tubes develop all over fruit and stick out up to 1/8 inch. 
+  * Tubes rip open at the tip to release powdery, bright orange spores.
+  * Leaves are often unaffected. A few yellow spots may be found on leaves.
+  * Infected areas of stems bulge to become elongated and distorted.
+
+
+* * *
+[ ![Leaf tissues around the leaf spots that has died from Juniper broom rust](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/6-juniper-broom-lg.jpg?itok=cg5s1mLS) ](https://extension.umn.edu/sites/extension.umn.edu/files/6-juniper-broom-lg.jpg)
+Juniper broom rust leaf spots
+#### Juniper broom rust
+  * Disease affects serviceberry, apple and crabapple, hawthorn and mountain ash.
+  * Leaf spots are small, yellow, slightly raised and may have a red border.
+  * Raised, gummy, yellow droplets form in the center of leaf spots and eventually turn into raised, black dots.
+  * In highly susceptible hosts, leaf tissue around the leaf spot dies. The spot then turns brown (with a red border) and expands from the infection point to the leaf edges in a wedge shape.
+  * Infected leaf veins cause the leaf to curl and become distorted.
+  * Small, yellow spots with red borders are found on green stems, leaf petioles (leafstalks) and leaf veins.
+  * Finger-like tubes develop on leaf petioles (leafstalks) and stems and occasionally develop on upper and lower sides of leaf veins.
+
+
+Plus sign (+) if content is closed, 'X' if content is open. Symptoms on eastern red cedar and other junipers 
+[ ![Cedar rust gall on branches](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/7-gall-lg.jpg?itok=SnfAF_7i) ](https://extension.umn.edu/sites/extension.umn.edu/files/7-gall-lg.jpg)
+Cedar rust gall
+#### Cedar-apple rust
+  * Disease is most common on Eastern red cedar (_Juniperus virginiana_) and Rocky Mountain juniper _(J. scopulorum_).   
+Disease occurs occasionally on Chinese juniper (_J. chinensis_), creeping juniper and low juniper (_J. communis var. depressa_).
+  * In fall, round, woody galls can be found on twigs and small branches. These galls are greenish-brown and up to 2 inches in diameter.
+
+
+[ ![Orange tentacle-like cedar apple rust projections that are 1/2 to 3/4 inch long on branches](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/8-gall-lg.jpg?itok=j6KxsMsr) ](https://extension.umn.edu/sites/extension.umn.edu/files/8-gall-lg.jpg)
+Cedar apple rust projections
+  * In wet spring weather, these galls produce orange, gummy, tentacle-like projections that are 1/2 to 3/4 inch long.
+  * When dry, the gummy orange structures shrivel to a dry, reddish-brown. Galls can dry and rehydrate several times in one spring.
+
+
+* * *
+[ ![Hawthorn rust that has formed bright orange, gelatinous horns with straight, blunt fingers.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/9-gall-lg.jpg?itok=KkjDiENN) ](https://extension.umn.edu/sites/extension.umn.edu/files/9-gall-lg.jpg)
+Hawthorn rust projections
+#### Hawthorn rust
+  * Disease is most common on Eastern red cedar (_J. virginiana_) and Rocky Mountain juniper (_J. scopulorum_). 
+  * Disease occurs occasionally on Chinese Juniper (_J. chinensis_), creeping juniper (_J. horizontalis_), low juniper (_J. communis var. depressa_) and Savin juniper (_J. sabina_).
+  * Small, reddish-brown, woody galls form along needles and stems. These galls can be round or irregularly shaped, from 1/10th inch to just over 1/2 inch in size (smaller than cedar-apple rust galls).
+  * In spring, bright orange, gummy horns form. These horns have straight, blunt fingers that are shorter and fatter than cedar-apple rust galls.
+
+
+* * *
+[ ![Orange, gummy infection on stem from Quince rust.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/Quince-rust-stem1-crop.jpg?itok=VassqXc8) ](https://extension.umn.edu/sites/extension.umn.edu/files/10-quince-rust-lg.jpg)
+Quince rust infection on stem.
+#### Quince rust
+  * Disease occurs on Eastern red cedar (_J. virginiana_), common juniper (_J. communis_), creeping juniper (_J. horizontalis_), Rocky Mountain juniper (_J. scopulorum_), and Savin juniper (_J. sabina_).
+  * Branches and twigs swell from infection. 
+  * Later, these infected areas become elongated and their bark begins to peel.
+
+
+[ ![Orange, swollen area on stem from Quince rust.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/Quince-rust-stem2-crop.jpg?itok=22S9jfpG) ](https://extension.umn.edu/sites/extension.umn.edu/files/11-quince-rust-lg.jpg)
+Quince rust stem infection.
+  * In spring, small, orange, gummy blobs come out of swollen areas and cracks along infected branches.
+
+
+* * *
+[ ![Orange jelly from juniper broom rust forms on needles and along cracks in infected bark.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/12-spores-lg.jpg?itok=kdTXzCMn) ](https://extension.umn.edu/sites/extension.umn.edu/files/12-spores-lg.jpg)
+Juniper broom rust
+#### Juniper broom rust
+  * Disease occurs on creeping juniper (_J. horizontalis_), Eastern red cedar (_J. virginiana_), and Rocky Mountain juniper (_J. scopulorum_).
+  * Round clumps of foliage can be seen anywhere in the tree canopy. 
+  * These clumps are clusters of many small branches called witches’ brooms.   
+Swollen, elongated areas with rough, cracked bark can be seen on infected branches without witches' brooms.
+  * Orange jelly forms on needles and from cracks in infected bark during wet spring weather.
+  * Brooms usually die when small but a few survive and may reach 20 to 24 inches in diameter.
+
+
+Plus sign (+) if content is closed, 'X' if content is open. Japanese apple rust 
+[ ![Orange gelatinous projections produced by Japanese apple rust](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/13-jap-rust-lg.jpg?itok=whqVdESn) ](https://extension.umn.edu/sites/extension.umn.edu/files/13-jap-rust-lg.jpg)
+Japanese apple rust projections
+Japanese apple rust is caused by _Gymnosporangium yamadae_ , a fungus native to Asia. While this disease has been found in the Eastern U.S., it has not been identified in Minnesota.
+Like other _Gymnosporangium_ rusts, this exotic disease spends part of its life on apples or crabapples and the other part on Chinese (_J. chinensis_) and flaky juniper (_J. squamata_).
+  * Produces round, woody galls on the branches of Juniper (similar to cedar-apple rust).
+  * In spring, these galls produce orange, gummy projections.
+  * These projections stick out like rubbery shelves but do not dangle like the horns on Cedar-apple rust galls.
+  * On apple trees, leaf spots are bright red with a pale cream to white center.
+  * Infection on apple fruit is rare.
+
+
+[ ![Japanese apple rust on leaves](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/14-jap-rust-lg.jpg?itok=ZkijNthT) ](https://extension.umn.edu/sites/extension.umn.edu/files/14-jap-rust-lg.jpg)
+Japanese apple rust on leaves
+  * Long, finger-like, fungal-spore-producing structures come out of the underside of leaf spots in mid to late summer.
+  * These structures produce and release chestnut-brown, powdery spores.
+
+
+Suspected cases of Japanese apple rust should be reported to the Minnesota Department of Agriculture's "Report a Pest" at 1-888-545-6684 or reportapest@state.mn.us.
+## How to manage cedar apple rust and related rust diseases
+Open all |  Close all
+Plus sign (+) if content is closed, 'X' if content is open. Managing rust on apples, hawthorns, and other plants in the Rosaceae family 
+#### Cultural control practices
+  * Tolerate leaf spots and fruit infection on apples, hawthorns, serviceberry and other plants in the Rosaceae family. They do not significantly affect the health of the tree if leaf loss does not occur.
+  * Do not plant eastern red cedar and juniper plants within a few hundred yards of susceptible Rosaceae plants. This will reduce disease problems but not completely eliminate them.
+  * Inspect nearby juniper and red cedar trees in late winter or early spring. Prune and remove brown, woody galls found before orange, gelatinous structures form in the spring. This will help reduce the level of infection on nearby Rosaceae plants.
+  * Prune and remove infected twigs or branches on Rosaceae plants if they occur.
+
+
+#### Resistant varieties
+Rust-resistant cultivars of hawthorn are difficult to find. Often, a cultivated variety will have resistance to one of the rusts (such as cedar-apple rust), but be highly susceptible to, and very likely to be infected by a different rust (such as hawthorn rust).
+Plant disease-resistant varieties of crabapple and apple when possible. Do not plant Beacon and Wealthy apple varieties in areas where cedar apple rust has been a problem. Among apple varieties commonly grown in Minnesota, these are the only two that are likely to be significantly damaged by rust.
+#### Cedar-apple rust-resistant apple and crabapple varieties that are hardy in Minnesota
+##### Apple
+  * Fireside
+  * Freedom
+  * Liberty
+  * Nova
+  * Easygro
+  * Novamac
+  * Redfree
+
+
+##### Crabapple
+  * Adams
+  * Adirondack
+  * Beverly
+  * Candied Apple
+  * Dolgo
+  * Donald Wyman
+  * Eleyi
+  * Ellwangerina
+  * Henry Kohankie
+  * Indian Summer
+  * Liset
+  * Lollipop
+  * Mt. Arbor
+  * Narragansett
+  * Ormiston Roy
+  * Persicifolia
+  * Purple Prince
+  * Red Baron
+  * Red Jewel
+  * Robinson
+  * Robusta
+  * Royalty
+  * Sargent cv. Tina
+  * Snowdrift
+  * Special Radiant
+  * Zumi
+
+
+Reference: Adapted from Diseases of Tree and Shrubs, Sinclair and Lyon, 2005.
+#### Fungicides
+  * Fungicides are not recommended to protect trees from infection with cedar apple rust and related rust fungi. Trees and shrubs often tolerate infection.
+  * There are no fungicides available to home gardeners that can be used on trees that produce fruit that will be eaten by people. 
+  * Fungicides are available to protect trees and shrubs that are for ornamental purposes only. 
+    * Fungicides with the active ingredient Myclobutanil are most effective in preventing rust. Copper and sulfur products can be used as well.
+    * Fungicides are only effective if applied before leaf spots or fruit infection appear
+    * Spray trees and shrubs when flower buds first emerge until spring weather becomes consistently warm and dry. 
+    * Monitor nearby junipers. Fungicides must be applied to crabapple, hawthorn, and other ornamental Rosaceae plants when gelatinous, orange, spore-producing structures appear on galls and branches.
+
+
+> Trees and shrubs in the Rosaceae family are highly attractive to bees, birds, and other wildlife. Avoid using fungicides if possible.
+> **CAUTION:** Mention of a pesticide or use of a pesticide label is for educational purposes only. Always follow the pesticide label directions attached to the pesticide container you are using. Be sure that the area you wish to treat is listed on the label of the pesticide you intend to use. Remember, the label is the law.
+Plus sign (+) if content is closed, 'X' if content is open. Managing rust on juniper and eastern red cedar 
+  * Galls and witches' brooms on eastern red cedar or junipers do little harm to the tree or shrub and do not need to be managed.
+  * Galls and witches' brooms can be pruned off to improve the look of the tree or shrub.
+  * Quince rust cankers should be pruned out of the tree or shrub. The pruning cut should be made several inches below visible signs of the canker to make sure the fungus is completely removed from the tree or shrub.
+  * Fungicides are not recommended to protect eastern red cedar or junipers from infection.
+
+
+#### Resistant varieties
+Some resistant varieties of juniper and eastern red cedar are available and should be used in areas where _Gymnosporangium_ rusts are a known problem.
+##### Chinese juniper (_Juniperus chinensis_)
+  * Ames
+  * Blue point*
+  * Foemina*
+  * Fortunei*
+  * Hetzii*
+  * Hetzii Columnaris
+  * Iowa
+  * Japonica*
+  * Keteleer
+  * Leeana*
+  * Maney
+  * Mas*
+  * Mountbatten
+  * Perfecta
+  * Plumosa*
+  * Aurea*
+  * Pyramidalis*
+  * Robusta Green
+  * Spartan
+
+
+##### Common juniper _(J. communis_)
+  * Aurea*
+  * Aureospica*
+  * Cracovia*
+  * Depressa*
+  * Hibernica*
+  * Oblonga Pendula*
+  * Saxatilist*
+  * Suecica*
+  * Suecica Nana*
+
+
+##### Creeping juniper (_J. horizontalis_)
+  * Admirabilis*
+  * Adpressa*
+  * Argenteus*
+  * Douglasii*
+  * Eximius*
+  * Filicina*
+  * Glomerata*
+  * Livida*
+  * Petraea*
+  * Plumosa*
+
+
+##### Eastern red cedar (_J. virginiana_)
+  * Aurea*
+  * Berg's Rust Resistant*
+  * Blue Mountain
+  * Burkii*
+  * Globosa*
+  * Grey Owl
+  * Hillspire
+  * Kosteri*
+  * Pseudocupressus*
+  * Pyramidalis*
+  * Skyrocket*
+  * Tripartita*
+  * Venusta*
+
+
+##### Flaky or Himalayan juniper (_J. squamata_)
+  * Alob-variegata*
+  * Meyeri*
+  * Wilsonii*
+  * Farges' weeping juniper*
+
+
+##### Pfitzer juniper 'Sea green' (_J. xpfitzerian_)
+  * Pfitzer juniper 'Sea green'*
+  * Compacta*
+  * Glauca*
+
+
+##### Rocky Mountain juniper (_J. scopulorum_)
+  * Medora
+  * Moonglow
+
+
+##### Sargent juniper (_J. chinensis var. sargentii_)
+  * Variegata*
+  * Wateri* 
+  * Wintergreen
+
+
+##### Savin juniper (_J. sabina_)
+  * Savin juniper*
+  * Broadmoort*
+  * Fastigiata*
+  * Knap Hill*
+  * Tamarix juniper*
+
+
+*Plants also resistant to hawthorn rust
+Authors: Rebecca Koetter and Michelle Grabowski
+Reviewed in 2024 
+[Yard and garden](https://extension.umn.edu/yard-and-garden)
+##  [Solve a problem](https://extension.umn.edu/yard-and-garden#solve)
+  * [Plant diseases](https://extension.umn.edu/solve-problem/plant-diseases)
+  * [What's wrong with myplant? Link is external](http://apps.extension.umn.edu/garden/diagnose/plant/)
+  * [Insects](https://extension.umn.edu/insects)
+
+
+## 
+You may be interested in
+  * [Pruning trees and shrubs](https://extension.umn.edu/planting-and-growing-guides/pruning-trees-and-shrubs)
+  * [Growing apples in the home garden](https://extension.umn.edu/fruit/growing-apples)
+  * [Protecting trees and shrubs in winter](https://extension.umn.edu/planting-and-growing-guides/protecting-trees-and-shrubs-winter)
+
+
+[Print](https://extension.umn.edu/#print)[Facebook](https://extension.umn.edu/#facebook)[Twitter](https://extension.umn.edu/#twitter)[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fextension.umn.edu%2Fplant-diseases%2Fcedar-apple-rust&title=Cedar-apple%20rust%20and%20related%20rust%20diseases)
+Page survey
+## 
+Connect with Extension
+[Contact](https://extension.umn.edu/about-extension/contact-us) | 612-624-1222 | mnext@umn.edu
+[ Link is external](https://www.facebook.com/UofMNExt) [ Link is external](https://twitter.com/UMNExt) [ Link is external](https://www.youtube.com/UofMNExt) [ Link is external](https://www.instagram.com/umnextension) [ Link is external](https://www.linkedin.com/company/uofmextension)
+## Accessibility
+At Extension, we strive to make our website accessible to all. The [ W3C Web Content Accessibility Guidelines2.1 Link is external](http://www.w3.org/TR/WCAG), level AA, serve as the Web accessibility standards for the University of Minnesota. 
+This website is available in English and Spanish. 
+Select Language English Spanish
+© 2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer. This work is supported by the U.S. Department of Agriculture’s National Institute of Food and Agriculture. 
+[Report Web Accessibility Issues Link is external](https://z.umn.edu/report-accessibility-issue?ref_url=https://extension.umn.edu/plant-diseases/cedar-apple-rust) | [Privacy Statement Link is external](http://privacy.umn.edu) | [Staff intranet Link is external](https://myextension.umn.edu)
+  
+
+©2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer.
+  
+![A QR code linking to the current webpage.](https://api.qrserver.com/v1/create-qr-code/?size=100x100&data==https://extension.umn.edu/plant-diseases/cedar-apple-rust)  
+
+Please scan the above QR code to visit the live webpage for links.
+https://extension.umn.edu/plant-diseases/cedar-apple-rust
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://extension.umn.edu/plant-diseases/cedar-apple-rust#addtoany "Show all")
+Back to top |   
+---|---
+
+
+================================================================================
+
+## Source 4: https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/
+Match Score: 0.8108108108108109
+
+[![](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg)](https://www.ces.ncsu.edu/)
+[![](https://plants.ces.ncsu.edu/static/plants/img/plant_toolbox_main_img_trans_correction.a37e195853b5.png)](https://plants.ces.ncsu.edu/)
+Search
+  * [ Home](https://plants.ces.ncsu.edu/)
+  * [](https://plants.ces.ncsu.edu/find_a_plant/)
+  * [](https://plants.ces.ncsu.edu/gallery/)
+  * [](https://plants.ces.ncsu.edu/help/)
+  * [](https://www.givecampus.com/campaigns/47387/donations/new?a=8830926&designation=012040)
+  * [](https://plants.ces.ncsu.edu/contact_us/)
+
+
+Search
+## Show Menu 
+
+Plants that fill a similar niche:
+     [ _Acer leucoderme_ ![ Acer leucoderme](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Acer_leucoderme_Scot_9IS3QvD1fLwY.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=j4jOLAfBTW%2Fhj9JneSbd4wPHcHw%3D&Expires=1764951161) ](https://plants.ces.ncsu.edu/plants/acer-leucoderme/)      [ _Aronia melanocarpa_ ![Form](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Aronia_melacarpa_for_R6pa0VvL9s68.jpe?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=k%2BxyKYsB9KGX1CY%2FdwB0UnesDZM%3D&Expires=1764951161) ](https://plants.ces.ncsu.edu/plants/aronia-melanocarpa/)      [ _Itea virginica 'Henry's Garnet'_ ![flowers and leaves in summer in Moore County](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Itea_virginica_henry_F7dLrXNjUY7x.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=s%2BcqMlOW7NEh%2Bt9nfImZiP7Ih8c%3D&Expires=1764951161) ](https://plants.ces.ncsu.edu/plants/itea-virginica-henrys-garnet/) 
+
+_Amelanchier alnifolia_ has some common insect problems:
+     [Aphids Found on Flowers and Foliage](http://content.ces.ncsu.edu/insect-and-related-pests-of-flowers-and-foliage-plants/aphids-found-on-flowers-and-foliage)      [Thrips Found on Flowers and Foliage](http://content.ces.ncsu.edu/insect-and-related-pests-of-flowers-and-foliage-plants/thrips-found-on-flowers-and-foliage)      [Mites Found on Flowers and Foliage](http://content.ces.ncsu.edu/insect-and-related-pests-of-flowers-and-foliage-plants/mites-found-on-flowers-and-foliage) 
+
+_Amelanchier alnifolia_ has some common disease problems:
+     [Cedar Apple Rust](http://content.ces.ncsu.edu/cedar-apple-rusts)
+[Tweet **this Page**](https://twitter.com/intent/tweet?text=Amelanchier%20alnifolia%20-%20North%20Carolina%20Extension%20Gardener%20Plant%20Toolbox&url=https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/) [ **Share on** Facebook](https://www.facebook.com/sharer/sharer.php?u=https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/%2F&src=sdkpreparse)
+#  _Amelanchier alnifolia_
+## Common Name(s):
+  * [Juneberry](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/common-name/juneberry/)
+  * [Pidgeon berry](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/common-name/pidgeon-berry/)
+  * [Saskatoon Serviceberry](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/common-name/saskatoon-serviceberry/)
+  * [Western serviceberry](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/common-name/western-serviceberry/)
+  * [Western Shadbush](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/common-name/western-shadbush/)
+
+
+### Previously known as:
+  * __Amelanchier florida__
+
+
+
+Phonetic Spelling
+    am-eh-LAN-kee-er al-nih-FOH-lee-ah 
+
+Description
+    
+The Saskatoon serviceberry is a deciduous shrub in the rose family (Rosaceae). In western and central North America where it is native, it grows along moist stream banks, dry hillsides, swamps, tickets, and open woods. The genus name refers to Amelanchier ovalis which is a European plant in this genus. The specific epithet refers to the similarity of the leaves to the common alder.
+The shrub is erect and grows 3-18 feet tall and 6-8 feet. With rich, moist soils, it can reach 30 feet in height. Easily tolerates a variety of moisture, soil, and light conditions. For the best berries and long-lasting flowers, grow in rich, well-drained loamy soils and full sun. It is drought and salt tolerant. Propagation by seeds, separation of suckers, spring hardwood cuttings, and summer softwood cuttings.
+Mammals and birds eat the berries. The plant was developed commercially for fruit consumption by humans. The Canadians promote it as a superfruit. The leaves contain cyanide and can be fatal to animals if consumed in large quantities. The plant is attractive all year with fragrant flowers in the spring, sweet berries in the summer, colorful fall foliage, and interesting bark and branch structure in the winter.
+Grow in a border, woodland, or naturalized area as a specimen or for wildlife. Use on slopes and banks for erosion control. When mass planting close together, it creates a hedge and a windbreaker.
+**Insects, Diseases and Other Plant Problems:** Cedar-apple rust, leaf spot, fireblight, brown rot, canker, powdery mildew, and black leaf can damage this plant. Insects include apids, thrips, mites, bud moths, and sawflies.
+VIDEO Created by Elisabeth Meyer for "Trees, Shrubs and Conifers," a plant identification course developed in partnership with Longwood Gardens.
+[More information on __Amelanchier__](https://plants.ces.ncsu.edu/plants/amelanchier/). 
+
+Profile Video:
+
+
+See this plant in the following landscape:
+
+
+Cultivars / Varieties:
+    
+  * 'Altaglow'  
+Narrow hatbit to 23' tall. Seldom suckers. Self-sterile. Berries creamy-white, sparse. Fall color magnificent golden,red,pruple.
+  * 'Northline'  
+Medium shrub, 6-10'
+  * 'Regent'  
+Compact shrub
+  * 'Smoky'  
+15' tall, suckers freely, large fruit
+  * 'Thiessen'  
+To 16' tall; columnar, becoming roundish. Fruit abundant, juicy and large.
+
+     'Altaglow', 'Northline', 'Regent', 'Smoky', 'Thiessen'  
+
+Tags:
+     [#deciduous](https://plants.ces.ncsu.edu/find_a_plant/?tag=deciduous)[#full sun tolerant](https://plants.ces.ncsu.edu/find_a_plant/?tag=full-sun)[#white flowers](https://plants.ces.ncsu.edu/find_a_plant/?tag=white-flowers)[#shrub](https://plants.ces.ncsu.edu/find_a_plant/?tag=shrub)[#red leaves](https://plants.ces.ncsu.edu/find_a_plant/?tag=red-leaves)[#yellow leaves](https://plants.ces.ncsu.edu/find_a_plant/?tag=yellow-leaves)[#spring flowers](https://plants.ces.ncsu.edu/find_a_plant/?tag=spring-flowers)[#fall interest](https://plants.ces.ncsu.edu/find_a_plant/?tag=fall-interest)[#spring interest](https://plants.ces.ncsu.edu/find_a_plant/?tag=spring-interest)[#edible garden](https://plants.ces.ncsu.edu/find_a_plant/?tag=edible-garden)[#fruits summer](https://plants.ces.ncsu.edu/find_a_plant/?tag=summer-fruits)[#partial shade tolerant](https://plants.ces.ncsu.edu/find_a_plant/?tag=part-shade)
+![Amelancheir alnifolia, flower](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia-flower-Matt-Lavin--CC-BY-ND.jpg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=68qKRg8aJbP2OA8IjghMFe7yIOc%3D&Expires=1764951161) Amelancheir alnifolia, flower Matt Lavin [CC BY-ND 2.0](http://creativecommons.org/licenses/by-nd/2.0/) [Download Image](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia-flower-Matt-Lavin--CC-BY-ND.jpg?response-content-disposition=attachment%3Bfilename%3DAmelancheir%2520alnifolia%2520flower%2520Amelancheir%2520alnifolia%2520flower%2520Matt%2520Lavin%2520CC%2520BY-ND%25202.0.jpg&AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=0tK8mAG%2FzA9r9xiJr8bjlrpkh1M%3D&Expires=1764951161) ![Amelancheir alnifolia, flower](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia--Matt-Lavin--CC-BY-ND.jpg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=a1sYi9BMgLz5DUuhI6WOaifnn3s%3D&Expires=1764951161) Amelancheir alnifolia, flower Matt Lavin [CC BY-ND 2.0](http://creativecommons.org/licenses/by-nd/2.0/) [Download Image](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia--Matt-Lavin--CC-BY-ND.jpg?response-content-disposition=attachment%3Bfilename%3DAmelancheir%2520alnifolia%2520flower%2520Amelancheir%2520alnifolia%2520flower%2520Matt%2520Lavin%2520CC%2520BY-ND%25202.0.jpg&AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=6j%2F%2FuHswSXyjQKU%2FilnWo8v2%2Foc%3D&Expires=1764951161) ![Amelancheir alnifolia](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia--Danny-Barron--CC-BY-NC-ND.jpg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=JFUhP54mwq6oD2If4JL2b1cW9aY%3D&Expires=1764951161) Amelancheir alnifolia Danny Barron [CC BY-NC-ND 2.0](http://creativecommons.org/licenses/by-nc-nd/2.0/legalcode) [Download Image](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia--Danny-Barron--CC-BY-NC-ND.jpg?response-content-disposition=attachment%3Bfilename%3DAmelancheir%2520alnifolia%2520Amelancheir%2520alnifolia%2520Danny%2520Barron%2520CC%2520BY-NC-ND%25202.0.jpg&AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=VGup%2Fg8GnRGUBKH9isALHvXn2QA%3D&Expires=1764951161) ![Amelancheir alnifolia](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia--Andrey-Zhakikh--CC-BY.jpg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=dwbskhp7oct%2FdtG4GzUbI6KUDYw%3D&Expires=1764951161) Amelancheir alnifolia Andrey Zhakikh [CC BY 2.0](http://creativecommons.org/licenses/by/2.0/legalcode) [Download Image](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia--Andrey-Zhakikh--CC-BY.jpg?response-content-disposition=attachment%3Bfilename%3DAmelancheir%2520alnifolia%2520Amelancheir%2520alnifolia%2520Andrey%2520Zhakikh%2520CC%2520BY%25202.0.jpg&AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=XUAEpkJRs7m3bYQGFRmx4eJEi34%3D&Expires=1764951161) ![Amelancheir alnifolia](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia-shrub--Andrey-Zhakikh--CC-BY.jpg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=LwGMYxGGRVDVYAaE0V3vYDpk5M4%3D&Expires=1764951161) Amelancheir alnifolia Andrey Zhakikh [CC BY 2.0](http://creativecommons.org/licenses/by/2.0/legalcode) [Download Image](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia-shrub--Andrey-Zhakikh--CC-BY.jpg?response-content-disposition=attachment%3Bfilename%3DAmelancheir%2520alnifolia%2520Amelancheir%2520alnifolia%2520Andrey%2520Zhakikh%2520CC%2520BY%25202.0.jpg&AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=EyszxlYgM1eDPdq9WuchcsulSAg%3D&Expires=1764951161) ![Amelancheir alnifolia](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia-dormant-Matt-Lavin--CC-BY-ND.jpg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=R4kCc4oB4eXrEWzh1QlbCuDl7Sc%3D&Expires=1764951161) Amelancheir alnifolia Matt Lavin [CC BY-ND 2.0](http://creativecommons.org/licenses/by-nd/2.0/) [Download Image](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/Amelancheir-alnifolia-dormant-Matt-Lavin--CC-BY-ND.jpg?response-content-disposition=attachment%3Bfilename%3DAmelancheir%2520alnifolia%2520Amelancheir%2520alnifolia%2520Matt%2520Lavin%2520CC%2520BY-ND%25202.0.jpg&AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=lXXt34T9FR2UTGGXU1VykUAyhQ8%3D&Expires=1764951161)
+![](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Amelancheir-alnifoli_G1HfoMb2YwGK.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=nI8sxl%2Bg9rCGVV3cUy2Z%2BWQIj9Q%3D&Expires=1764951161) ![](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Amelancheir-alnifoli_MApaCy4o3oTR.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=zo3oshIyDDr5iXZaFV7B2ghQszo%3D&Expires=1764951161) ![](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Amelancheir-alnifoli_Aqj42MEIf5SK.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=71dNBD04DSlq9WuWjirbASYDbAU%3D&Expires=1764951161) ![](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Amelancheir-alnifoli_zCCAb8oZflLd.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=ad20Kjys4AgFuNX%2FYNLu8M%2FViL8%3D&Expires=1764951161) ![](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Amelancheir-alnifoli_f7X5xUExeir2.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=kj8uIIi%2Fj4MMClbJA%2BXEPI%2BcMeA%3D&Expires=1764951161) ![](https://eit-planttoolbox-prod.s3.amazonaws.com/media/images/thumb_sm/Amelancheir-alnifoli_AJrbEsjCV8ZB.jpeg?AWSAccessKeyId=AKIAILRBSC3CQKL5NNSQ&Signature=H761nQRQbKKM6RIhBo4Rk9t%2BN8w%3D&Expires=1764951161) 
+
+Cultivars / Varieties:
+    
+  * 'Altaglow'  
+Narrow hatbit to 23' tall. Seldom suckers. Self-sterile. Berries creamy-white, sparse. Fall color magnificent golden,red,pruple.
+  * 'Northline'  
+Medium shrub, 6-10'
+  * 'Regent'  
+Compact shrub
+  * 'Smoky'  
+15' tall, suckers freely, large fruit
+  * 'Thiessen'  
+To 16' tall; columnar, becoming roundish. Fruit abundant, juicy and large.
+
+     'Altaglow', 'Northline', 'Regent', 'Smoky', 'Thiessen'  
+
+Tags:
+     [#deciduous](https://plants.ces.ncsu.edu/find_a_plant/?tag=deciduous)[#full sun tolerant](https://plants.ces.ncsu.edu/find_a_plant/?tag=full-sun)[#white flowers](https://plants.ces.ncsu.edu/find_a_plant/?tag=white-flowers)[#shrub](https://plants.ces.ncsu.edu/find_a_plant/?tag=shrub)[#red leaves](https://plants.ces.ncsu.edu/find_a_plant/?tag=red-leaves)[#yellow leaves](https://plants.ces.ncsu.edu/find_a_plant/?tag=yellow-leaves)[#spring flowers](https://plants.ces.ncsu.edu/find_a_plant/?tag=spring-flowers)[#fall interest](https://plants.ces.ncsu.edu/find_a_plant/?tag=fall-interest)[#spring interest](https://plants.ces.ncsu.edu/find_a_plant/?tag=spring-interest)[#edible garden](https://plants.ces.ncsu.edu/find_a_plant/?tag=edible-garden)[#fruits summer](https://plants.ces.ncsu.edu/find_a_plant/?tag=summer-fruits)[#partial shade tolerant](https://plants.ces.ncsu.edu/find_a_plant/?tag=part-shade)
+  * Attributes: 
+
+Genus:
+    Amelanchier 
+
+Species:
+    alnifolia 
+
+Family:
+    Rosaceae 
+
+Life Cycle:
+    Perennial     Woody 
+
+Recommended Propagation Strategy:
+    Seed     Stem Cutting 
+
+Country Or Region Of Origin:
+    Western and Central North America 
+
+Fire Risk Rating:
+    low flammability 
+
+Wildlife Value:
+    Birds, bees, butterflies and small mammals 
+
+Play Value:
+    Wildlife Cover/Habitat     Wildlife Food Source 
+
+Edibility:
+    The fruit is edible 
+
+Dimensions:
+    Height: 3 ft. 0 in. - 18 ft. 0 in.     Width: 6 ft. 0 in. - 10 ft. 0 in.
+
+
+  * Whole Plant Traits: 
+
+Plant Type:
+    Perennial     Shrub     Tree 
+
+Woody Plant Leaf Characteristics:
+    Deciduous 
+
+Habit/Form:
+    Dense     Erect     Rounded     Spreading 
+
+Growth Rate:
+    Medium 
+
+Maintenance:
+    Low 
+
+Texture:
+    Medium
+
+
+  * Cultural Conditions: 
+
+Light:
+    Deep shade (Less than 2 hours to no direct sunlight)     Full sun (6 or more hours of direct sunlight a day)     Partial Shade (Direct sunlight only part of the day, 2-6 hours) 
+
+Soil Texture:
+    Loam (Silt)     Sand 
+
+Soil pH:
+    Neutral (6.0-8.0) 
+
+Soil Drainage:
+    Good Drainage     Occasionally Dry     Occasionally Wet 
+
+Available Space To Plant:
+    6-feet-12 feet 
+
+NC Region:
+    Coastal     Mountains     Piedmont 
+
+USDA Plant Hardiness Zone:
+    4a, 4b, 5a, 5b, 6a, 6b, 7a, 7b, 8a, 8b, 9a, 9b
+
+
+  * Fruit: 
+
+Fruit Color:
+    Blue     Purple/Lavender 
+
+Fruit Value To Gardener:
+    Edible 
+
+Display/Harvest Time:
+    Summer 
+
+Fruit Type:
+    Berry 
+
+Fruit Length:
+    < 1 inch 
+
+Fruit Width:
+    < 1 inch 
+
+Fruit Description:
+    Juicy, sweet, edible fruit ripens in early summer, are 0.3 to 0.5 inches, and are bluish-purple in color.
+
+
+  * Flowers: 
+
+Flower Color:
+    White 
+
+Flower Inflorescence:
+    Raceme 
+
+Flower Value To Gardener:
+    Fragrant     Long Bloom Season 
+
+Flower Bloom Time:
+    Spring     Summer 
+
+Flower Shape:
+    Star 
+
+Flower Petals:
+    4-5 petals/rays 
+
+Flower Size:
+    1-3 inches 
+
+Flower Description:
+    The compact clusters of white flowers appear in spring and are 0.75 inches. The flowers emerge before the shrubs leaves appear.
+
+
+  * Leaves: 
+
+Woody Plant Leaf Characteristics:
+    Deciduous 
+
+Leaf Color:
+    Green 
+
+Deciduous Leaf Fall Color:
+    Gold/Yellow     Red/Burgundy 
+
+Leaf Type:
+    Simple 
+
+Leaf Arrangement:
+    Alternate 
+
+Leaf Shape:
+    Cordate     Elliptical     Oblong 
+
+Leaf Margin:
+    Entire     Serrate 
+
+Hairs Present:
+    No 
+
+Leaf Length:
+    1-3 inches 
+
+Leaf Width:
+    1-3 inches 
+
+Leaf Description:
+    The light green leaves have a variable fall color of red/ yellow, which remains for an extended period of time. Wedge-shaped to sub-cordate at the base, rounded at the tip. Gray-pubescent on the lower surface.
+
+
+  * Stem: 
+
+Stem Is Aromatic:
+    No 
+
+Stem Description:
+    A single-trunked shrub, reaching up to 30' tall.
+
+
+  * Landscape: 
+
+Landscape Location:
+    Coastal     Lawn     Naturalized Area     Patio     Pond     Slope/Bank     Woodland 
+
+Landscape Theme:
+    Butterfly Garden     Edible Garden     Pollinator Garden     Rock Garden     Water Garden 
+
+Design Feature:
+    Accent     Barrier     Border     Flowering Tree     Hedge     Mass Planting     Small groups     Specimen 
+
+Attracts:
+    Bees     Butterflies     Pollinators     Small Mammals     Specialized Bees 
+
+Problems:
+    Short-lived
+
+
+##### _Amelanchier alnifolia_
+×
+![](https://plants.ces.ncsu.edu/static/plants/img/plant_img_not_found.eb4188df8620.png) [](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/) [Download Image](https://plants.ces.ncsu.edu/plants/amelanchier-alnifolia/)
+[ ![N.C. Cooperative Extension Logo](https://brand.ces.ncsu.edu/images/logos/2017/logo-nc-cooperative-extension-2017.svg) ](https://www.ces.ncsu.edu/)
+[NC State University](https://www.ncsu.edu) and [N.C. A&T State University](http://www.ncat.edu) work in tandem, along with federal, state and local governments, to form a strategic partnership called N.C. Cooperative Extension, which staffs local offices in all 100 counties and with the Eastern Band of Cherokee Indians. 
+Read our [Commitment to Nondiscrimination](https://www.ces.ncsu.edu/nondiscrimination) | Read our [Privacy Statement](https://www.ncsu.edu/privacy)
+N.C. Cooperative Extension prohibits discrimination and harassment on the basis of race, color, national origin, age, sex (including pregnancy), disability, religion, sexual orientation, gender identity, and veteran status.
+## Where Next?
+  * [About Extension](https://www.ces.ncsu.edu/how-extension-works/)
+  * [Jobs](https://www.ces.ncsu.edu/xvacancy/)
+  * [Departments & Partners](https://www.ces.ncsu.edu/departments-partners/)
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [Extension at N.C. A&T](https://www.ncat.edu/caes/cooperative-extension/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+
+
+![](https://plants.ces.ncsu.edu/static/plants/img/loading.be5a561a53b5.png)
+
+
+================================================================================
+

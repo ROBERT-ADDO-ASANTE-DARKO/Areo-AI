@@ -1,0 +1,143 @@
+{
+  "total_diseases": 27,
+  "successful": 26,
+  "failed": 1,
+  "total_pages": 110,
+  "crawled_diseases": [
+    {
+      "name": "Apple Scab Leaf",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Apple Rust Leaf",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Bell Pepper Leaf Spot",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Corn Gray Leaf Spot",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Corn Leaf Blight",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Corn Rust Leaf",
+      "pages": 3,
+      "success": true
+    },
+    {
+      "name": "Potato Leaf Early Blight",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Potato Leaf Late Blight",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Squash Powdery Mildew Leaf",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Tomato Early Blight Leaf",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Tomato Septoria Leaf Spot",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Tomato Leaf Bacterial Spot",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Tomato Leaf Late Blight",
+      "pages": 3,
+      "success": true
+    },
+    {
+      "name": "Tomato Leaf Mosaic Virus",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Tomato Leaf Yellow Virus",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Tomato Mold Leaf",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Tomato Two-Spotted Spider Mites Leaf",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Grape Leaf Black Rot",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Apple",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Treatment",
+      "pages": 1,
+      "success": true
+    },
+    {
+      "name": "Bell Pepper",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Corn",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Potato",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Squash",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Tomato",
+      "pages": 4,
+      "success": true
+    },
+    {
+      "name": "Grape",
+      "pages": 5,
+      "success": true
+    },
+    {
+      "name": "Plant Pathologist's Guide to Infected Crops",
+      "pages": 0,
+      "success": false
+    }
+  ]
+}

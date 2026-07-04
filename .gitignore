@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+
+# Fine-tuned model weights (too large for GitHub)
+models/
+my_models/
+checkpoints/
+agri-embed-model/
+
+# Sensitive user data
+users.db
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# TensorBoard
+runs/
+tensorboard_logs/
+
+# Root-level generated training files (duplicates of datasets/)
+finetune_dataset.json
+ir_eval_dataset_train.json
+ir_eval_dataset_test.json

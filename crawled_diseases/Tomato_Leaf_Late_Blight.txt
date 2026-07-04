@@ -1,0 +1,1398 @@
+# Tomato Leaf Late Blight
+
+Crawled: 2025-12-05 15:17:12
+Sources: 3
+
+================================================================================
+
+## Source 1: https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight
+Match Score: 0.7804878048780488
+
+Utah State University sites use cookies. By continuing to use this site you accept our [privacy and cookie policy](https://www.usu.edu/privacy/). I agree 
+[Skip to content](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight#content)
+  * [Apply](https://www.usu.edu/apply/)
+  * [Visit](https://www.usu.edu/visit/)
+  * [Give](https://www.usu.edu/advancement/)
+  * [Calendar](https://www.usu.edu/calendar/)
+  * [A-Z Index](https://www.usu.edu/azindex/)
+  * [Directory](https://directory.usu.edu/)
+  * [Libraries](https://library.usu.edu/)
+
+
+  * [QUICK LINKS ](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+  * [MyUSU](https://my.usu.edu)
+  * [SEARCH ](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+
+
+[![Utah State University logo](https://www.usu.edu/assets/bs4/images/logos/utah-state-logo.svg)](https://www.usu.edu/)
+[ Utah Vegetable Production Guide ](https://extension.usu.edu/vegetableguide/index.php) [ Extension ](https://extension.usu.edu/index.php)
+Close search
+## Search Utah State University:
+I want to search
+All USU sites
+People
+Search terms
+Submit search
+[![UState logo](https://www.usu.edu/assets/bs4/images/logos/u-state-logo.svg)](https://www.usu.edu)
+[Utah Vegetable Guide](https://extension.usu.edu/vegetableguide/index.php)Open main menu
+Close Open search
+  * [About](https://extension.usu.edu/vegetableguide/about.php)
+  * [PDF Guide](https://digitalcommons.usu.edu/extension_curall/2460/ "button title")
+
+
+  * [Quick Links ](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+Close
+Quick Links
+    * [Apply](https://www.usu.edu/apply/)
+    * [Visit](https://www.usu.edu/visit/)
+    * [Give](https://www.usu.edu/giving/)
+    * [Calendar](https://www.usu.edu/calendar/)
+    * [A-Z Index](https://www.usu.edu/azindex/)
+    * [Directory](https://directory.usu.edu/)
+    * [Libraries](https://library.usu.edu/)
+  * [MyUSU](https://my.usu.edu)
+
+
+Tomato, Pepper, & Eggplant
+Toggle page menu
+  * [Overview](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/index.php)
+  * [Variety Selection](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/varietal-selection.php)
+  * [Soil & Fertility](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/soil-fertility.php)
+  * [Planting, Spacing & Thinning](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/planting-spacing.php)
+  * [Transplant Production](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/transplant-production.php)
+  * [Irrigation](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/irrigation.php)
+  * [Harvest & Handling](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/harvest-handling.php)
+  * [Weed Management](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/weed-management.php)
+  * [Herbicides](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/herbicides-commercial.php)
+  * [Production Practices](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/ground-mulch-row-covers-staking.php)
+  * [Insect Pests](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight#item-1)
+    * [Aphids](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/aphids.php)
+    * [Armyworms & Cutworms](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/armyworms-cutworms.php)
+    * [Stink Bugs](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/stink-bugs.php)
+    * [Hornworms](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/hornworms.php)
+    * [Thrips](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/thrips.php)
+    * [Tomato Fruitworm](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/tomato-fruitworm.php)
+    * [Tomato Russet Mite](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/tomato-russet-mite.php)
+  * [Disease](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight#item-2)
+    * [Alfalfa Mosaic Virus](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/alfalfa-mosaic-virus.php)
+    * [Bacterial Canker](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/bacterial-canker.php)
+    * [Bacterial Speck](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/bacterial-speck.php)
+    * [Blossom End Rot](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/blossom-end-rot.php)
+    * [Black Mold](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/black-mold.php)
+    * [Beet Curly Top Virus](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/beet-curly-top-virus.php)
+    * [Early Blight](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/early-blight.php)
+    * [Fusarium Foot Rot](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/fusarium-root-rot.php)
+    * [Late Blight](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight.php)
+    * [Leaf Mold](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/leaf-mold.php)
+    * [Liberibacter](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/liberibacter.php)
+    * [Powdery Mildew](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/powdery-mildew.php)
+    * [Root-Knot Nematodes](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/root-knot-nematodes.php)
+    * [Tobacco Etch Virus (TEV)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/tobacco-etch-virus.php)
+    * [Tobacco Mosaic Virus (TMV) & Tomato Mosaic Virus (ToMV)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TMV-ToMV.php)
+    * [Tomato Spotted Wilt Virus (TSWV)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/TSWV.php)
+    * [Wilt Diseases](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/wilts.php)
+  * [Pesticides](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight#item-3)
+    * [Insecticides (Commercial)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/insecticides-commercial.php)
+    * [Insecticides (Small-Scale)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/insecticides-small-scale.php)
+    * [Fungicides (Commercial)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/fungicides-commercial.php)
+    * [Fungicides (Small-Scale)](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/fungicides-small-scale.php)
+
+
+# **Late Blight**
+![Late Blight Symptoms on Tomato Leaf](https://extension.usu.edu/vegetableguide/images/solanaceae-images/late-blight-tomato1.jpg)Late Blight Symptoms on Tomato Leaf ![Late Blight Symptoms on Tomato Fruit](https://extension.usu.edu/vegetableguide/images/solanaceae-images/late-blight-tomato2.jpg)Late Blight Symptoms on Tomato Fruit
+## Causal Agent
+Late blight is a disease that can infect many solanaceous plants such as tomato, potato, and solanaceous weeds, however, there have been no reports of late blight in pepper or eggplant. The disease is caused by  _Phytophthora infestans_ and is infamous for causing the potato famine in Ireland in the 1840s.
+## Symptoms
+All above-ground parts of tomato and potato plants can become infected. Foliar infections start out as small, water-soaked lesions that enlarge rapidly and become pale green. Eventually the leaves dry up and die. Severely infected plants can die. On the underside of leaves, growth of a white mold becomes visible on the lesions. Infected green fruit has brown or olive-colored lesions and often develop a soft rot. Infected vines also rot and have a foul odor to them.
+## Disease Cycle
+Infections occur during periods of cool, moist weather, when temperatures are between 66 and 72⁰F. Above 86°F, infections will stop, but the pathogen can still survive and cause new infections when temperatures again become favorable. Symptoms can occur within three days of infection and plants can collapse so rapidly that they may appear to have been damaged by frost (Stevenson and Bolkan 2014). Phytophthora infestans survives on volunteer tomato and potato plants, solanaceous weeds (for example, hairy nightshade and bittersweet nightshade), petunia plants, and in tomato and potato cull piles.
+## Management
+  * **Use resistant varieties** _._
+  * **Use fungicides** _._
+
+
+[USU EXTENSION](https://extension.usu.edu/index.php)
+## CONNECT WITH US
+  * [ USU Extension Facebook ](https://www.facebook.com/usuextension/)
+  * [ USU Extension Instagram ](https://instagram.com/usuextension/)
+  * [ USU Extension LinkedIn ](https://www.linkedin.com/company/usuextension)
+  * [ USU Extension Twitter ](https://twitter.com/usuextension)
+  * [ USU Extension YouTube ](https://www.youtube.com/usuextension)
+
+
+## [ABOUT ](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+  * [About Us](https://extension.usu.edu/about-us.php)
+  * [Impacts](https://extension.usu.edu/impacts/index.php)
+  * [Locations](https://extension.usu.edu/locations.php)
+  * [Online Courses](https://extensioncourses.usu.edu/)
+  * [Online Store](https://usuextensionstore.com/)
+  * [Extensión en Español](https://extension.usu.edu/spanish/)
+
+
+## [Employee Resources ](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+  * [Employee Website](https://extension.usu.edu/employee/index.php)
+  * [Marketing](https://extension.usu.edu/employee/marketing/index.php)
+  * [Employment Opportunities](https://careers-usu.icims.com/jobs/search?ss=1&searchCategory=8723)
+  * [Organizational Chart](https://usu.box.com/s/uwmadlcexcu8xm9buoaucvogc4lvuqx8)
+
+
+## [MEDIA & PUBLICATIONS ](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+  * [In The News](https://extension.usu.edu/in-the-news.php)
+  * [Publications](http://digitalcommons.usu.edu/extension/)
+  * [Podcasts](https://extension.usu.edu/podcasts.php)
+  * [Apps](https://extension.usu.edu/apps.php)
+  * [News](https://extension.usu.edu/news_sections/)
+
+
+  * [ DONATE ](https://extension.usu.edu/donate.php)
+  * [ CONTACT Us](https://extension.usu.edu/contact-us.php)
+  * [ Tips SIGN UP](https://extension.usu.edu/signup.php)
+  * [ Attend  An Event](https://extension.usu.edu/calendar.php)
+
+
+[![Utah State University](https://www.usu.edu/assets/bs4/images/logos/utah-state-logo-350.png)](https://www.usu.edu)
+  * [Maps & Directions](https://www.usu.edu/map/)
+  * [Search USU](https://www.usu.edu/search/)
+  * [Campus Safety](https://www.usu.edu/campus-life/safety/)
+  * [Jobs](https://jobs.usu.edu/)
+  * [Contact](https://www.usu.edu/contact/)
+
+
+  * [Terms of Use](https://www.usu.edu/copyright/)
+  * [Copyright](https://www.usu.edu/copyright/index.cfm#copyright)
+  * [Privacy](https://www.usu.edu/privacy/)
+  * [Accessibility](https://www.usu.edu/accessibility/contact)
+  * [Non-Discrimination](https://www.usu.edu/equity/non-discrimination/)
+  * [Admin](https://a.cms.omniupdate.com/11/?skin=usu&account=usu&site=Extension&action=de&path=/vegetableguide/tomato-pepper-eggplant/late-blight.pcf)
+
+
+[Back to top of the page](https://extension.usu.edu/vegetableguide/tomato-pepper-eggplant/late-blight)
+
+
+================================================================================
+
+## Source 2: https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/
+Match Score: 0.7567567567567568
+
+[ ⨉ ](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#x)
+[Skip to main navigation](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#menu-primary-navigation) [Skip to site navigation](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#internal-header-menu) [Skip to content](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#content)
+  * [Calendar](https://calendar.umaine.edu/events/tag/cooperative-extension/)
+  * [Give](https://extension.umaine.edu/about/donate/)
+  * [News](https://umaine.edu/news/blog/category/cooperative-extension/)
+  * [Find us](https://extension.umaine.edu/map-points-category/all/)
+  * [Contact](https://extension.umaine.edu/county-offices/all/)
+
+
+[](https://umaine.edu/) Cooperative Extension at Highmoor Farm
+  * [Cooperative Extension at Highmoor Farm](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/)
+    * [Home](https://extension.umaine.edu/highmoor/)
+    * [Upcoming Events](https://extension.umaine.edu/highmoor/upcoming-events/)
+    * [News](https://extension.umaine.edu/highmoor/category/news/)
+    * [Crop Resources](https://extension.umaine.edu/highmoor/resources-by-crop/)
+    * [Directions](https://extension.umaine.edu/highmoor/directions/)
+    * [Donate](https://extension.umaine.edu/highmoor/donate/)
+    * [Contact](https://extension.umaine.edu/highmoor/contact-us/)
+
+
+  * [Cooperative Extension](https://extension.umaine.edu/)
+  * [4-H](https://extension.umaine.edu/4h/)
+    * [4-H](https://extension.umaine.edu/4h/)
+      * [Maine 4-H](https://extension.umaine.edu/4h/)
+      * [4-H Camps and Learning Centers](https://extension.umaine.edu/4h/youth/camps/)
+        * [4-H Camp & Learning Center at Bryant Pond](https://extension.umaine.edu/bryantpond/)
+        * [4-H Camp & Learning Center at Greenland Point](https://extension.umaine.edu/greenland-point/)
+        * [4-H Camp & Learning Centers at Tanglewood & Blueberry Cove](https://extension.umaine.edu/tanglewood/)
+        * [Lafayette and Rawcliffe 4-H Science and Engineering Learning Center](https://extension.umaine.edu/4h/science-center/)
+      * [4-H Foundation](https://extension.umaine.edu/4hfoundation/)
+  * [Maine Food System](https://extension.umaine.edu/maine-food-system/)
+    * [Maine Food System](https://extension.umaine.edu/maine-food-system/)
+      * [Agriculture](https://extension.umaine.edu/agriculture/)
+      * [Business & Community](https://extension.umaine.edu/business-community/)
+      * [Food & Health](https://extension.umaine.edu/food-health/)
+      * [Garden & Yard](https://extension.umaine.edu/gardening/)
+      * [Growing Maine](https://extension.umaine.edu/growing-maine/)
+      * [Home, Family & Youth](https://extension.umaine.edu/home-family-youth/)
+      * [Natural Resources](https://extension.umaine.edu/natural-resources/)
+      * [Insect Pests, Plant Diseases & Pesticide Safety](https://extension.umaine.edu/ipm/)
+      * [Safety & Preparedness](https://extension.umaine.edu/preparedness/)
+      * [All Extension Programs](https://extension.umaine.edu/programs/)
+  * [Resources](https://extension.umaine.edu/resources/)
+    * [Resources](https://extension.umaine.edu/resources/)
+      * [Programs](https://extension.umaine.edu/programs/)
+      * [Workshops, Classes & Events](https://extension.umaine.edu/register/shop/)
+      * [Publications](http://extension.umaine.edu/publications/)
+      * [Social Media](https://extension.umaine.edu/resources/social-network-directory/)
+      * [News Blogs](https://extension.umaine.edu/resources/blogs/)
+      * [Newsletters](https://extension.umaine.edu/resources/newsletters/)
+      * [Videos](https://www.youtube.com/playlist?list=PL8D1C914E1E1FEA69)
+      * [Podcasts](https://extension.umaine.edu/podcasts/)
+  * [About](https://extension.umaine.edu/about/)
+    * [About UMaine Extension](https://extension.umaine.edu/about/)
+      * [Office of the Dean](https://extension.umaine.edu/about/dean/)
+      * [Annual Report](https://extension.umaine.edu/about/annual-report/)
+      * [Career Opportunities](https://extension.umaine.edu/about/jobs/)
+      * [Internship Opportunities](https://extension.umaine.edu/about/internships/)
+      * [Volunteer Opportunities](https://extension.umaine.edu/volunteer/)
+      * [Giving Opportunities](https://extension.umaine.edu/about/donate/)
+      * [Cooperative Extension System](https://extension.umaine.edu/about/system/)
+      * [Affiliated Programs, Partners & Resources](https://extension.umaine.edu/about/resources/)
+      * [Non-Discrimination, Diversity, Equity, Inclusion, and Access](https://extension.umaine.edu/about/non-discrimination/)
+      * [eXtension](https://extension.org/)
+      * [Commercial Disclaimer](https://extension.umaine.edu/about/disclaimer/)
+      * [Use of Copyrighted Materials](https://extension.umaine.edu/about/copyright/)
+      * [University of Maine](https://umaine.edu)
+    * [County Offices](https://extension.umaine.edu/county-offices/)
+      * [Androscoggin & Sagadahoc](https://extension.umaine.edu/androscoggin-sagadahoc/)
+      * [Aroostook](https://extension.umaine.edu/aroostook/)
+      * [Cumberland](https://extension.umaine.edu/cumberland/)
+      * [Franklin](https://extension.umaine.edu/franklin/)
+      * [Hancock](https://extension.umaine.edu/hancock/)
+      * [Kennebec](https://extension.umaine.edu/kennebec/)
+      * [Knox & Lincoln](https://extension.umaine.edu/knox-lincoln/)
+      * [Oxford](https://extension.umaine.edu/oxford/)
+      * [Penobscot](https://extension.umaine.edu/penobscot/)
+      * [Piscataquis](https://extension.umaine.edu/piscataquis/)
+      * [Somerset](https://extension.umaine.edu/somerset/)
+      * [Waldo](https://extension.umaine.edu/waldo/)
+      * [Washington](https://extension.umaine.edu/washington/)
+      * [York](https://extension.umaine.edu/york/)
+    * [Contact Us](https://extension.umaine.edu/contact-us/)
+      * [Contact Us](https://extension.umaine.edu/contact-us/)
+      * [Extension Leadership Team](https://extension.umaine.edu/about/dean/#leadership)
+      * [Staff Directory](https://extension.umaine.edu/people/)
+      * [County Office Directory](https://extension.umaine.edu/county-offices/all/)
+      * [Locations Map](https://extension.umaine.edu/map-points-category/all/)
+
+
+Search...
+  * [Calendar of Events](https://calendar.umaine.edu/events/tag/cooperative-extension/)
+  * [Register for Workshops, Classes, & Events](https://umaine-extension.formtitan.com/ftproject/events/landing-page)
+  * [News](https://umaine.edu/news/blog/category/cooperative-extension/)
+  * [Contact Us](https://extension.umaine.edu/contact-us/)
+  * [Donate](https://extension.umaine.edu/about/donate/)
+  * [Volunteer](https://extension.umaine.edu/volunteer/)
+
+
+Quicklinks Search...
+# Cooperative Extension at Highmoor Farm
+MENU
+  * [Home](https://extension.umaine.edu/highmoor/)
+  * [Upcoming Events](https://extension.umaine.edu/highmoor/upcoming-events/)
+  * [News](https://extension.umaine.edu/highmoor/category/news/)
+  * [Crop Resources](https://extension.umaine.edu/highmoor/resources-by-crop/)
+  * [Directions](https://extension.umaine.edu/highmoor/directions/)
+  * [Donate](https://extension.umaine.edu/highmoor/donate/)
+  * [Contact](https://extension.umaine.edu/highmoor/contact-us/)
+
+
+## Late Blight Alert
+August 12, 2024 [News](https://extension.umaine.edu/highmoor/category/news/)
+Late blight has been found in a potato field in Presque Isle, ME this week. This follows reports of this disease being found recently in Michigan and New Brunswick. We have had no reports of late blight on potatoes or tomatoes anywhere else in Maine at this time, but be aware that current weather conditions are very conducive to its development. Protective sprays on susceptible crops, especially potatoes and tomatoes are recommended at this time. University of Maine Extension Potato Specialist, Dr. Kutay Ozturk recommends using protectant fungicides on a regular schedule (e.g. 5-day, depending on material) to prevent infections at this time.
+Check [current recommendations for disease control in the latest New England Vegetable Management Guide](https://nevegetable.org/crops/disease-control-17). 
+
+[![Late Blight on Potato Leaf](https://extension.umaine.edu/highmoor/wp-content/uploads/sites/48/2011/07/Late-Blight-on-Potato-1JDill-300x224.jpg)](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#gallery-modal) 
+     Late Blight on Potato Leaf, photo by James Dill  
+
+[![Late Blight on Tomato](https://extension.umaine.edu/highmoor/wp-content/uploads/sites/48/2011/07/Late-Blight-on-Tomato-2JDill-300x223.jpg)](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#gallery-modal) 
+     Late Blight on Tomato, photo by James Dill  
+
+[![Late Blight on Tomato Leaf](https://extension.umaine.edu/highmoor/wp-content/uploads/sites/48/2011/07/Late-Blight-on-Tomato-4JDill-300x225.jpg)](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/#gallery-modal) 
+     Late Blight on Tomato Leaf, photo by James Dill    
+
+Mark Hutton, Ph.D.  
+Vegetable Specialist
+David T. Handley, Ph.D.  
+Vegetable & Small Fruit Specialist
+University of Maine Cooperative Extension  
+Highmoor Farm, P.O. Box 179  
+Monmouth, ME 04259-0179  
+207-933-2100
+_In complying with the letter and spirit of applicable laws and pursuing its own goals of diversity, the University of Maine System does not discriminate on the grounds of race, color, religion, sex, sexual orientation, transgender status, gender, gender identity or expression, ethnicity, national origin, citizenship status, familial status, ancestry, age, disability physical or mental, genetic information, or veterans or military status in employment, education, and all other programs and activities. The University provides reasonable accommodations to qualified individuals with disabilities upon request. The following person has been designated to handle inquiries regarding non-discrimination policies: Director of Equal Opportunity, 101 Boudreau Hall, University of Maine, Orono, ME 04469-5754, 207.581.1226, TTY 711 (Maine Relay System)._
+## News and Events
+  * #  [Tree Fruit Maturity Report — October 9, 2025](https://extension.umaine.edu/highmoor/2025/10/10/tree-fruit-maturity-report-october-9-2025/)
+Published: October 10, 2025
+  * #  [AN ANNOUNCEMENT FROM THE MAINE Farm Service Agency (FSA) — October 3, 2025](https://extension.umaine.edu/highmoor/2025/10/03/an-announcement-from-the-maine-farm-service-agency-fsa/)
+Published: October 03, 2025
+  * #  [Tree Fruit Maturity Report — October 3, 2025](https://extension.umaine.edu/highmoor/2025/10/03/tree-fruit-maturity-report-october-3-2025/)
+Published: October 03, 2025
+  * #  [Spotted Wing Drosophila Alert — October 3, 2025](https://extension.umaine.edu/highmoor/2025/10/03/spotted-wing-drosophila-alert-october-3-2025/)
+Published: October 03, 2025
+  * #  [Tree Fruit Maturity Report — September 26, 2025](https://extension.umaine.edu/highmoor/2025/09/29/tree-fruit-maturity-report-september-26-2025/)
+Published: September 29, 2025
+
+
+Cooperative Extension at Highmoor Farm
+52 U.S. Route 202 Monmouth, Maine 04259-0179
+Tel: 207.933.2100 Fax:  extension.highmoor@maine.edu
+  * [Home](https://extension.umaine.edu/highmoor/)
+  * [Upcoming Events](https://extension.umaine.edu/highmoor/upcoming-events/)
+  * [News](https://extension.umaine.edu/highmoor/category/news/)
+  * [Crop Resources](https://extension.umaine.edu/highmoor/resources-by-crop/)
+  * [Directions](https://extension.umaine.edu/highmoor/directions/)
+  * [Donate](https://extension.umaine.edu/highmoor/donate/)
+  * [Contact](https://extension.umaine.edu/highmoor/contact-us/)
+
+
+  * [Facebook](https://www.facebook.com/pages/University-of-Maine-Cooperative-Extension/326151410416?ref=nf)
+  * [Twitter](https://twitter.com/UMaineExtension)
+  * [YouTube](https://www.youtube.com/playlist?list=PL8D1C914E1E1FEA69)
+  * [Linked In](https://www.linkedin.com/company/university-of-maine)
+
+[ ](https://extension.umaine.edu/)
+  * [News](https://umaine.edu/news/blog/category/cooperative-extension/)
+  * [Events](https://calendar.umaine.edu/events/tag/cooperative-extension/)
+  * [Register](https://extension.umaine.edu/register/shop/)
+  * [Donate](https://extension.umaine.edu/about/donate/)
+  * [Volunteer](https://extension.umaine.edu/about/volunteer/)
+  * [Contact Us](https://extension.umaine.edu/contact-us/)
+  * [Nondiscrimination Notice](https://umaine.edu/eo/)
+  * [UMaine Extension Land Acknowledgment](https://extension.umaine.edu/about/university-of-maine-cooperative-extension-land-acknowledgment/)
+  * [University of Maine](https://umaine.edu)
+  * [Plugged In (for staff)](https://extension.umaine.edu/plugged-in/)
+
+
+Cooperative Extension |  Orono, ME 04469 | 207.581.3188 or 800.287.0274 (in Maine)
+[ Top ](https://extension.umaine.edu/highmoor/2024/08/12/late-blight-alert/)
+
+
+================================================================================
+
+## Source 3: https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation
+Match Score: 0.7083333333333334
+
+The Wayback Machine - https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation
+Toggle navigation [![Pv logo](https://web.archive.org/web/20141213093411im_/https://www.plantvillage.com/assets/PV_logo-e37e10444c0ec592c8a8adf7e4600286.svg) **Plant** Village](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/?locale=en)
+  * [Sign up](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/signup?locale=en)
+  * [Log in](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/login?locale=en)
+
+[Ask a Question](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/posts/new?locale=en&topic=tomato)
+  * [Resources](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation)
+    * [Plant Library](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics)
+
+
+# Tomato
+[Description](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#info439 "Description")
+[Uses](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#info440 "Uses")
+[Propagation](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#info441 "Propagation")
+[Useful resources](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#info442 "Useful resources")
+[Diseases](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#diseases "Diseases")
+[Tomato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato)
+#### Description
+Tomato, _Lycopersicum esculentum_ (syn. _Solanum lycopersicum_ and _Lycopersicon lycopersicum_) is an herbaceous annual in the family Solanaceae grown for its edible fruit. The plant can be erect with short stems or vine-like with long, spreading stems. The stems are covered in coarse hairs and the leaves are arranged spirally. The tomato plant produces yellow flowers, which can develop into a cyme of 3–12, and usually a round fruit (berry) which is fleshy, smoothed skinned and can be red, pink, purple, brown, orange or yellow in color. The tomato plant can grow 0.7–2 m (2.3–6.6 ft) in height and as an annual, is harvested after only one growing season. Tomato may also be referred to as love apple and originates from South America.   
+  
+
+[ ![2700323949_591c921968_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/200/medium/2700323949_591c921968_z.jpg?1416424138) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/200/large/2700323949_591c921968_z.jpg?1416424138 "Ripe tomato fruit")   
+_Ripe tomato fruit_
+[ ![608px-Solanum_lycopersicum_-_Tomato_flower_\(aka\).jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/232/medium/608px-Solanum_lycopersicum_-_Tomato_flower_\(aka\).jpg?1416424387) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/232/large/608px-Solanum_lycopersicum_-_Tomato_flower_\(aka\).jpg?1416424387 "Tomato flower")   
+_Tomato flower_
+[ ![7527218846_2223a3364e_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/809/medium/7527218846_2223a3364e_z.jpg?1416423738) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/809/large/7527218846_2223a3364e_z.jpg?1416423738 "Flowers")   
+_Flowers_
+[ ![](https://web.archive.org/web/20141213093411im_/https://www.plantvillage.com/pics/medium/missing.png) ](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/pics/large/missing.png "Tomato plants")   
+_Tomato plants_
+[ ![5895837084_e093698589_o.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/230/medium/5895837084_e093698589_o.jpg?1416423908) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/230/large/5895837084_e093698589_o.jpg?1416423908 "Immature tomato")   
+_Immature tomato_
+[ ![9665653644_cf4c6f8fdb_b.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/233/medium/9665653644_cf4c6f8fdb_b.jpg?1391450012) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/233/large/9665653644_cf4c6f8fdb_b.jpg?1391450012 "Tomato stems and foliage")   
+_Tomato stems and foliage_
+[ ![7823563274_4bc7669fdb_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/810/medium/7823563274_4bc7669fdb_z.jpg?1416423974) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/810/large/7823563274_4bc7669fdb_z.jpg?1416423974 "Ripening fruits")   
+_Ripening fruits_
+[ ![800px-Tomato_plant_from_Kerala_5041.JPG](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/231/medium/800px-Tomato_plant_from_Kerala_5041.JPG?1391449523) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/231/large/800px-Tomato_plant_from_Kerala_5041.JPG?1391449523 "Unripe tomato fruits")   
+_Unripe tomato fruits_
+[ ![8744380853_25721b666e_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/234/medium/8744380853_25721b666e_z.jpg?1416424390) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/234/large/8744380853_25721b666e_z.jpg?1416424390 "Tomato leaf close-up")   
+_Tomato leaf close-up_
+[ ![2879994891_7819c8f0ef_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/811/medium/2879994891_7819c8f0ef_z.jpg?1416424104) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/811/large/2879994891_7819c8f0ef_z.jpg?1416424104 "Tomatoes ripening on the vine")   
+_Tomatoes ripening on the vine_
+‹ › ×
+  
+
+#### Uses
+Tomato fruit can be eaten raw or cooked and is used in many dishes. The fruit may also be processed into juice, soup, ketchup, puree, paste or powder.   
+  
+  
+
+#### Propagation
+  
+**Requirements**  
+Tomatoes grow very well in warm areas at temperatures between 21 and 24°C (69.8–75.2°F). They require a deep, loamy, well-draining soil with a pH between 5.5 and 6.8. If soil drainage is a problem then tomatoes can be planted in a raised bed. Like all fruiting plants, tomatoes require full sun for most of the day.  
+  
+**Tomato varieties**  
+Determinate (“bush”) tomatoes have been purposefully bred to grow vertically and remain relatively compact. The plant will stop growing once fruit begins developing on the terminal shoot and all the fruits ripen at around the same time. In contrast, indeterminate (“vining”) tomato varieties spread laterally and will continue to grow and produce fruit until frosts begin the the Fall. Indeterminate varieties can produce fruit all season and fruits will develop and ripen at different times. Heirloom tomatoes are generally open-pollinated varieties which have been conserved over many generations due to certain desirable characteristics such as flavor. Hybrid tomatoes are the product of cross-pollination between two parents with desirable characteristics such as high yield, early maturation, improved flavor or resistance to certain diseases.   
+  
+**Sowing seeds**  
+In most cases, tomato seeds should be started indoors 6–8 weeks before last Spring frost. Seeds can be direct seeded in areas with a long growing season. Seeds should be sown in flats or cell trays using a sterile seedling mix. Plant seeds to a depth of 0.6 cm (1/4 in) and water lightly. If cells are being used, plant several seeds in each cell and thin to 1 seedling after germination. Position trays in a bright South facing window or under fluorescent lighting. The optimum soil temperature for germination is 21–32°C (70–90°F). A heat mat can be used to warm the flats if required. Seedlings should emerge within 6-14 days and after the seedlings has developed the first set of true leaves then they can be moved to a larger (3-4 in) pot and moved to a cooler temperature (16–21°C/60–70°F).  
+  
+**Transplanting**  
+Tomato seedlings are ready to be transplanted once they are 15–25 cm (6–10 in) in height and have 3–5 true leaves assuming all danger of frost has passed. Beginning approximately 7-10 days before transplanting, plants should be set outside to harden off (see [https://www.plantvillage.com/posts/264](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/posts/264)). The transplanting site should be prepared by working in a balanced fertilizer according to the guidelines on the product label. Transplants should be spaced 76–123 cm (30–48 in) apart with a between row spacing of 123 cm (48 in). It is common practice to plant tomatoes in trenches on their side (see [https://www.plantvillage.com/posts/833-tomato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/posts/833-tomato)) as tomato stems will sprout roots along their length when buried. Avoid over-fertilizing transplants, particularly with nitrogen, at this stage of growth as it will promote growth of foliage rather than fruits. Water plants lightly at base instead of overhead as wet foliage is more prone to diseases and the buried stem needs time to adapt and sprout roots. It is important that tomato plants receive even watering to prevent the development of blossom end rot, drip or soaker hoses work best and mulching around the plants helps to conserve soil moisture.  
+  
+**Stakes, Cages and Trellises**  
+Staking, caging or trellising tomatoes supports the plants and helps to keep fruit off of the ground as well as increasing air circulation around the foliage which helps to prevent disease. The type of support system used depends on the type of tomatoes being grown. Determinate tomatoes have short or medium length vines and stop growing once fruit develops on the terminal branches. Determinates can be staked or caged but do not adapt to trellises. The position of the fruit means that little heavy pruning is required. In contrast, indeterminate tomatoes grow indefinitely and require a support system to prevent them trailing along the ground. The amount of pruning required depends on the support system being utilized - vines require only light pruning when caged, moderate pruning when staked and heavy pruning when using a trellis.  
+  
+  
+
+[ ![4566311133_53148e247e_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/235/medium/4566311133_53148e247e_z.jpg?1391531736) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/235/large/4566311133_53148e247e_z.jpg?1391531736 "Tomato cages give the plant support and keep fruit off of the ground")   
+_Tomato cages give the plant support and keep fruit off of the ground_
+[ ![2599342698_7dc066dd55_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/238/medium/2599342698_7dc066dd55_z.jpg?1391532616) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/238/large/2599342698_7dc066dd55_z.jpg?1391532616 "Tomatoes growing with a stake support system")   
+_Tomatoes growing with a stake support system_
+[ ![112595337_9a33e2fd18_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/241/medium/112595337_9a33e2fd18_z.jpg?1391533582) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/241/large/112595337_9a33e2fd18_z.jpg?1391533582 "Creative tomato trellis ")   
+_Creative tomato trellis_
+[ ![476369482_8588df9ffe_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/236/medium/476369482_8588df9ffe_z.jpg?1391532014) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/236/large/476369482_8588df9ffe_z.jpg?1391532014 "Young tomato plant positioned within a cage")   
+_Young tomato plant positioned within a cage_
+[ ![4980898503_814e59bc56_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/239/medium/4980898503_814e59bc56_z.jpg?1391532845) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/239/large/4980898503_814e59bc56_z.jpg?1391532845 "Tomato trellis")   
+_Tomato trellis_
+[ ![3613898081_67809b9696_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/242/medium/3613898081_67809b9696_z.jpg?1391534135) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/242/large/3613898081_67809b9696_z.jpg?1391534135 "Square tomato cage")   
+_Square tomato cage_
+[ ![7335177448_9c22e11c3d_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/237/medium/7335177448_9c22e11c3d_z.jpg?1391532468) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/237/large/7335177448_9c22e11c3d_z.jpg?1391532468 "Staked tomatoes growing in a raised bed")   
+_Staked tomatoes growing in a raised bed_
+[ ![2601558776_0e4b063a87_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/002/240/medium/2601558776_0e4b063a87_z.jpg?1391532969) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/002/240/large/2601558776_0e4b063a87_z.jpg?1391532969 "Tomatoes with trellis")   
+_Tomatoes with trellis_
+‹ › ×
+  
+
+#### Common Pests and Diseases
+**Bacterial canker** _Clavibacter michiganensis_
+[ ![Bacterial_canker_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/615/medium/Bacterial_canker_1.jpg?1369842337) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/615/large/Bacterial_canker_1.jpg?1369842337 "Bacterial canker and wilt of tomato")   
+_Bacterial canker and wilt of tomato_
+[ ![Bacterial_canker_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/158/medium/Bacterial_canker_1.jpg?1376574916) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/158/large/Bacterial_canker_1.jpg?1376574916 "Raised spots on unripe fruit")   
+_Raised spots on unripe fruit_
+[ ![9103784248_5359ffb5ac_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/634/medium/9103784248_5359ffb5ac_z.jpg?1415026880) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/634/large/9103784248_5359ffb5ac_z.jpg?1415026880 "Raised spots on unripe fruit")   
+_Raised spots on unripe fruit_
+[ ![Bacterial_canker_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/616/medium/Bacterial_canker_2.jpg?1369842458) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/616/large/Bacterial_canker_2.jpg?1369842458 "Symptoms of bacterial canker and wilt on tomato fruit")   
+_Symptoms of bacterial canker and wilt on tomato fruit_
+[ ![Bacterial_canker_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/159/medium/Bacterial_canker_2.jpg?1376576907) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/159/large/Bacterial_canker_2.jpg?1376576907 "Foliar symptoms of bacterial canker and wilt")   
+_Foliar symptoms of bacterial canker and wilt_
+[ ![Bacterial_canker_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/617/medium/Bacterial_canker_3.jpg?1369842680) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/617/large/Bacterial_canker_3.jpg?1369842680 "Symptoms of bacterial canker and wilt on tomato stems")   
+_Symptoms of bacterial canker and wilt on tomato stems_
+[ ![Bacterial_canker_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/160/medium/Bacterial_canker_3.jpg?1376577044) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/160/large/Bacterial_canker_3.jpg?1376577044 "Foliar symptoms of bacterial canker and wilt")   
+_Foliar symptoms of bacterial canker and wilt_
+‹ › ×
+##### Symptoms
+Sudden wilting of transplants; brown edges on the leaves; light brown streaks or cankers on stems; plant death; symptoms develop on one side of plant and spread; white raised spots on fruit; dark spots with white halos on fruit
+##### Cause
+Bacterium
+##### Comments
+Can cause serious crop losses
+##### Management
+Plant only certified seed and transplants; hot water treatment of seed to remove bacteria; rotate crops with non-host plants; turn crops into soil after harvest to promote decomposition
+**Bacterial speck** _Pseudomonas syringae_  
+
+[ ![Bacterial_speck_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/618/medium/Bacterial_speck_1.jpg?1369843043) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/618/large/Bacterial_speck_1.jpg?1369843043 "Bacterial speck on tomato leaf")   
+_Bacterial speck on tomato leaf_
+[ ![Bacterial_speck_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/162/medium/Bacterial_speck_2.jpg?1376577253) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/162/large/Bacterial_speck_2.jpg?1376577253 "Bacterial speck on tomato leaf")   
+_Bacterial speck on tomato leaf_
+[ ![Bacterial_speck_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/619/medium/Bacterial_speck_2.jpg?1369842982) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/619/large/Bacterial_speck_2.jpg?1369842982 "Bacterial speck on tomato leaf")   
+_Bacterial speck on tomato leaf_
+[ ![Bacterial_speck_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/163/medium/Bacterial_speck_3.jpg?1376577343) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/163/large/Bacterial_speck_3.jpg?1376577343 "Spots on tomato fruit caused by bacterial speck")   
+_Spots on tomato fruit caused by bacterial speck_
+[ ![Bacterial_speck_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/161/medium/Bacterial_speck_1.jpg?1376577163) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/161/large/Bacterial_speck_1.jpg?1376577163 "Bacterial speck on tomato leaf")   
+_Bacterial speck on tomato leaf_
+‹ › ×
+##### Symptoms
+Dark brown to black spots with yellow margins on leaves; raised brown specks on fruit
+##### Cause
+Bacterium  
+
+##### Comments
+Disease emergence favors cool weather
+##### Management
+Do not plant in same area in successive years; use disease free seed and transplants
+**Bacterial spot  
+** _Xanthomonas vesicatoria_
+[ ![Bacterial_spot_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/620/medium/Bacterial_spot_1.jpg?1369843465) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/620/large/Bacterial_spot_1.jpg?1369843465 "Bacterial spot symptoms on tomato foliage")   
+_Bacterial spot symptoms on tomato foliage_
+[ ![Bacterial_spot_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/165/medium/Bacterial_spot_2.jpg?1376578418) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/165/large/Bacterial_spot_2.jpg?1376578418 "Symptoms of bacterial spot on tomato foliage")   
+_Symptoms of bacterial spot on tomato foliage_
+[ ![Bacterial_spot_5.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/168/medium/Bacterial_spot_5.jpg?1376578867) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/168/large/Bacterial_spot_5.jpg?1376578867 "Symptoms of bacterial spot on tomato foliage")   
+_Symptoms of bacterial spot on tomato foliage_
+[ ![Bacterial_spot_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/621/medium/Bacterial_spot_2.jpg?1369843621) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/621/large/Bacterial_spot_2.jpg?1369843621 "Bacterial spot symptoms on tomato fruit")   
+_Bacterial spot symptoms on tomato fruit_
+[ ![Bacterial_spot_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/166/medium/Bacterial_spot_3.jpg?1376578553) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/166/large/Bacterial_spot_3.jpg?1376578553 "Symptoms of bacterial spot on tomato fruit")   
+_Symptoms of bacterial spot on tomato fruit_
+[ ![Bacterial_spot_6.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/169/medium/Bacterial_spot_6.jpg?1376579024) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/169/large/Bacterial_spot_6.jpg?1376579024 "Symptoms of bacterial spot on tomato foliage")   
+_Symptoms of bacterial spot on tomato foliage_
+[ ![Bacterial_spot_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/164/medium/Bacterial_spot_1.jpg?1376578312) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/164/large/Bacterial_spot_1.jpg?1376578312 "Symptoms of bacterial spot on tomato foliage")   
+_Symptoms of bacterial spot on tomato foliage_
+[ ![Bacterial_spot_4.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/167/medium/Bacterial_spot_4.jpg?1376578672) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/167/large/Bacterial_spot_4.jpg?1376578672 "Symptoms of bacterial spot on tomato fruit")   
+_Symptoms of bacterial spot on tomato fruit_
+[ ![9101555371_59311c1186_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/635/medium/9101555371_59311c1186_z.jpg?1415026941) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/635/large/9101555371_59311c1186_z.jpg?1415026941 "Symptoms of bacterial spot on tomato fruit")   
+_Symptoms of bacterial spot on tomato fruit_
+‹ › ×
+##### Symptoms
+Gray to brown spots with yellow edges on leaves; leaves turning brown 
+##### Cause
+Bacterium
+##### Comments
+Bacteria survive on crop debris; disease emergence favored by warm temperatures and wet weather
+##### Management
+Use only certified seed and healthy transplants; remove all crop debris from planting area; do not use sprinkler irrigation, instead water from base of plant; rotate crops
+**Anthracnose** _Colletotrichum coccodes_  
+
+[ ![Anthracnose_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/622/medium/Anthracnose_1.jpg?1369843842) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/622/large/Anthracnose_1.jpg?1369843842 "Anthracnose on tomato fruit")   
+_Anthracnose on tomato fruit_
+[ ![Anthracnose_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/171/medium/Anthracnose_2.jpg?1376579613) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/171/large/Anthracnose_2.jpg?1376579613 "Anthracnose on tomato fruit")   
+_Anthracnose on tomato fruit_
+[ ![15317503551_bed4d13424_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/633/medium/15317503551_bed4d13424_z.jpg?1415026751) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/633/large/15317503551_bed4d13424_z.jpg?1415026751 "Anthracnose symptoms on tomato leaf")   
+_Anthracnose symptoms on tomato leaf_
+[ ![Anthracnose_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/623/medium/Anthracnose_2.jpg?1369844007) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/623/large/Anthracnose_2.jpg?1369844007 "Anthracnose on tomato fruit")   
+_Anthracnose on tomato fruit_
+[ ![15134067418_ed1f285afe_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/631/medium/15134067418_ed1f285afe_z.jpg?1415026684) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/631/large/15134067418_ed1f285afe_z.jpg?1415026684 "Anthracnose symptoms on tomato leaf")   
+_Anthracnose symptoms on tomato leaf_
+[ ![Anthracnose_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/170/medium/Anthracnose_1.jpg?1376579478) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/170/large/Anthracnose_1.jpg?1376579478 "Anthracnose on tomato fruit")   
+_Anthracnose on tomato fruit_
+[ ![15320649305_3b274c6cf1_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/632/medium/15320649305_3b274c6cf1_z.jpg?1415026722) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/632/large/15320649305_3b274c6cf1_z.jpg?1415026722 "Anthracnose symptoms on tomato leaf")   
+_Anthracnose symptoms on tomato leaf_
+‹ › ×
+##### Symptoms
+Circular indentations on fruit which may have visible concentric brown and yellow rings; lesions turn tan in color as they mature and become dotted with small black fungal fruiting bodies (microsclerotia)
+##### Cause
+Fungus
+##### Comments
+Disease emergence favors warm weather; appears early in the spring
+##### Management
+Avoid sprinkler irrigation when fruit is ripening; rotate crops with other non-solanaceous plants
+**Early blight  
+** _Alternaria solani_
+[ ![Early_blight_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/624/medium/Early_blight_1.jpg?1369844143) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/624/large/Early_blight_1.jpg?1369844143 "Early blight symptoms on tomato foliage")   
+_Early blight symptoms on tomato foliage_
+[ ![Early_blight_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/172/medium/Early_blight_1.jpg?1376579808) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/172/large/Early_blight_1.jpg?1376579808 "Early blight symptoms on tomato foliage")   
+_Early blight symptoms on tomato foliage_
+[ ![Early_blight_4.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/175/medium/Early_blight_4.jpg?1376580263) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/175/large/Early_blight_4.jpg?1376580263 "Close up of early blight leaf lesion")   
+_Close up of early blight leaf lesion_
+[ ![Early_blight_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/625/medium/Early_blight_2.jpg?1369844262) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/625/large/Early_blight_2.jpg?1369844262 "Early blight symptoms on tomato stem")   
+_Early blight symptoms on tomato stem_
+[ ![Early_blight_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/173/medium/Early_blight_2.jpg?1376579915) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/173/large/Early_blight_2.jpg?1376579915 "Blighted tomato plants")   
+_Blighted tomato plants_
+[ ![Early_blight_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/626/medium/Early_blight_3.jpg?1369844363) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/626/large/Early_blight_3.jpg?1369844363 "Early blight symptoms on tomato fruit")   
+_Early blight symptoms on tomato fruit_
+[ ![Early_blight_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/174/medium/Early_blight_3.jpg?1376580079) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/174/large/Early_blight_3.jpg?1376580079 "Early blight symptoms on tomato foliage")   
+_Early blight symptoms on tomato foliage_
+‹ › ×
+##### Symptoms
+Premature dropping of lower leaves; brown-black spots on leaves; spots covering leaf surface; alternating rings of light and dark on leaves; yellowing dry leaves; large sunken area of concentric rings and black velvety texture at stem end of fruit
+##### Cause
+Fungus  
+
+##### Comments
+Disease can spread rapidly after plants have set fruit 
+##### Management
+Apply fungicide at first sign of disease; destroy any volunteer solanaceous plants (tomato, potato, nightshade etc); practice crop rotation
+**Fusarium wilt** _Fusarium oxysporum_
+[ ![Fusarium_wilt_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/627/medium/Fusarium_wilt_1.jpg?1369844509) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/627/large/Fusarium_wilt_1.jpg?1369844509 "Symptoms of fusarium wilt on tomato foliage")   
+_Symptoms of fusarium wilt on tomato foliage_
+[ ![Fusarium_wilt_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/177/medium/Fusarium_wilt_2.jpg?1376587232) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/177/large/Fusarium_wilt_2.jpg?1376587232 "Collapse of tomato plant infected with Fusarium wilt")   
+_Collapse of tomato plant infected with Fusarium wilt_
+[ ![Fusarium_wilt_5.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/180/medium/Fusarium_wilt_5.jpg?1376588116) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/180/large/Fusarium_wilt_5.jpg?1376588116 "Vascular discoloration caused by Fusarium wilt infection ")   
+_Vascular discoloration caused by Fusarium wilt infection_
+[ ![Fusarium_wilt_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/628/medium/Fusarium_wilt_2.jpg?1369844662) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/628/large/Fusarium_wilt_2.jpg?1369844662 "Discolored tomato stem tissue caused by fusarium wilt")   
+_Discolored tomato stem tissue caused by fusarium wilt_
+[ ![Fusarium_wilt_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/178/medium/Fusarium_wilt_3.jpg?1376587381) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/178/large/Fusarium_wilt_3.jpg?1376587381 "Wilting tomato plants with characteristic yellow discoloration at top of plant")   
+_Wilting tomato plants with characteristic yellow discoloration at top of plant_
+[ ![Fusarium_wilt_6.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/181/medium/Fusarium_wilt_6.jpg?1376588260) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/181/large/Fusarium_wilt_6.jpg?1376588260 "Wilting tomato plants")   
+_Wilting tomato plants_
+[ ![Fusarium_wilt_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/176/medium/Fusarium_wilt_1.jpg?1376586982) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/176/large/Fusarium_wilt_1.jpg?1376586982 "Symptoms of fusarium wilt on tomato foliage")   
+_Symptoms of fusarium wilt on tomato foliage_
+[ ![Fusarium_wilt_4.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/179/medium/Fusarium_wilt_4.jpg?1376587938) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/179/large/Fusarium_wilt_4.jpg?1376587938 "Fusarium wilt in tomato field")   
+_Fusarium wilt in tomato field_
+‹ › ×
+##### Symptoms
+Yellowing and wilting leaves; starts on one side of the leaf midrib or plant; dark discoloration of the inner stem tissue  
+
+##### Cause
+Fungus
+##### Comments
+Disease emergence favors warm, moist soil
+##### Management
+Plant resistant varieties; sanitize all equipment regularly; control root knot nematodes; rotate crops away from tomato for several years
+**Late blight** _Phytophthora infestans_
+[ ![Late_blight_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/629/medium/Late_blight_1.jpg?1369844853) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/629/large/Late_blight_1.jpg?1369844853 "Late blight symptoms on tomato foliage")   
+_Late blight symptoms on tomato foliage_
+[ ![5479899-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/183/medium/5479899-SMPT.jpg?1376588811) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/183/large/5479899-SMPT.jpg?1376588811 "Late blight symptoms on tomato fruit")   
+_Late blight symptoms on tomato fruit_
+[ ![1568028-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/186/medium/1568028-SMPT.jpg?1376589122) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/186/large/1568028-SMPT.jpg?1376589122 "Tomato plants damaged by late blight")   
+_Tomato plants damaged by late blight_
+[ ![5816738076_315ab6d2a5_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/637/medium/5816738076_315ab6d2a5_z.jpg?1415027319) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/637/large/5816738076_315ab6d2a5_z.jpg?1415027319 "Late blight symptoms on tomato fruit")   
+_Late blight symptoms on tomato fruit_
+[ ![5816739916_a3558a4738_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/640/medium/5816739916_a3558a4738_z.jpg?1415027472) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/640/large/5816739916_a3558a4738_z.jpg?1415027472 "Late blight symptoms on tomato")   
+_Late blight symptoms on tomato_
+[ ![5816170621_e1cce08736_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/643/medium/5816170621_e1cce08736_z.jpg?1415027628) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/643/large/5816170621_e1cce08736_z.jpg?1415027628 "Late blight symptoms on tomato foliage")   
+_Late blight symptoms on tomato foliage_
+[ ![5816738962_fecbc85e0b_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/646/medium/5816738962_fecbc85e0b_z.jpg?1415027802) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/646/large/5816738962_fecbc85e0b_z.jpg?1415027802 "Late blight symptoms on tomato stem")   
+_Late blight symptoms on tomato stem_
+[ ![5816739612_eb289f31e9_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/649/medium/5816739612_eb289f31e9_z.jpg?1415027964) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/649/large/5816739612_eb289f31e9_z.jpg?1415027964 "Late blight symptoms on tomato")   
+_Late blight symptoms on tomato_
+[ ![Late_blight_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/630/medium/Late_blight_2.jpg?1369844979) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/630/large/Late_blight_2.jpg?1369844979 "Late blight symptoms on tomato fruit")   
+_Late blight symptoms on tomato fruit_
+[ ![Picture27.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/184/medium/Picture27.jpg?1376588920) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/184/large/Picture27.jpg?1376588920 "Late blight symptoms on tomato fruit")   
+_Late blight symptoms on tomato fruit_
+[ ![5470381-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/187/medium/5470381-SMPT.jpg?1376589217) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/187/large/5470381-SMPT.jpg?1376589217 "Late blight lesion on tomato leaf")   
+_Late blight lesion on tomato leaf_
+[ ![5816739820_80e7dd06a0_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/638/medium/5816739820_80e7dd06a0_z.jpg?1415027367) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/638/large/5816739820_80e7dd06a0_z.jpg?1415027367 "Late blight symptoms on tomato")   
+_Late blight symptoms on tomato_
+[ ![5816170343_f4984cc653_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/641/medium/5816170343_f4984cc653_z.jpg?1415027511) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/641/large/5816170343_f4984cc653_z.jpg?1415027511 "Late blight symptoms on tomato")   
+_Late blight symptoms on tomato_
+[ ![5816170747_d4e013907d_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/644/medium/5816170747_d4e013907d_z.jpg?1415027695) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/644/large/5816170747_d4e013907d_z.jpg?1415027695 "Late blight symptoms on tomato stem")   
+_Late blight symptoms on tomato stem_
+[ ![5816739322_10537ccea5_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/647/medium/5816739322_10537ccea5_z.jpg?1415027911) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/647/large/5816739322_10537ccea5_z.jpg?1415027911 "Late blight stem lesion")   
+_Late blight stem lesion_
+[ ![5816171413_57a9512966_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/650/medium/5816171413_57a9512966_z.jpg?1415028033) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/650/large/5816171413_57a9512966_z.jpg?1415028033 "Late blight symptoms on tomato leaves")   
+_Late blight symptoms on tomato leaves_
+[ ![1573845-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/182/medium/1573845-SMPT.jpg?1376588669) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/182/large/1573845-SMPT.jpg?1376588669 "Late blight symptoms on tomato foliage")   
+_Late blight symptoms on tomato foliage_
+[ ![5479898-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/185/medium/5479898-SMPT.jpg?1376588991) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/185/large/5479898-SMPT.jpg?1376588991 "Late blight symptoms on tomato foliage")   
+_Late blight symptoms on tomato foliage_
+[ ![Picture31.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/188/medium/Picture31.jpg?1376589364) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/188/large/Picture31.jpg?1376589364 "Tomato plantation with late blight infestation")   
+_Tomato plantation with late blight infestation_
+[ ![5816738274_a55272b239_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/639/medium/5816738274_a55272b239_z.jpg?1415027412) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/639/large/5816738274_a55272b239_z.jpg?1415027412 "Late blight symptoms on tomato")   
+_Late blight symptoms on tomato_
+[ ![5816738680_36174a8c23_z_\(1\).jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/642/medium/5816738680_36174a8c23_z_\(1\).jpg?1415027597) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/642/large/5816738680_36174a8c23_z_\(1\).jpg?1415027597 "Late blight symptoms on tomato")   
+_Late blight symptoms on tomato_
+[ ![5816738844_e13cfeb784_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/645/medium/5816738844_e13cfeb784_z.jpg?1415027735) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/645/large/5816738844_e13cfeb784_z.jpg?1415027735 "Late blight symptoms on tomato stems")   
+_Late blight symptoms on tomato stems_
+[ ![5816171413_57a9512966_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/648/medium/5816171413_57a9512966_z.jpg?1415027913) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/648/large/5816171413_57a9512966_z.jpg?1415027913 "Late blight symptoms on tomato leaves")   
+_Late blight symptoms on tomato leaves_
+[ ![5816171779_df669cd70c_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/651/medium/5816171779_df669cd70c_z.jpg?1415028074) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/651/large/5816171779_df669cd70c_z.jpg?1415028074 "Late blight symptoms on tomato stem")   
+_Late blight symptoms on tomato stem_
+‹ › ×
+##### Symptoms
+Water-soaked green to black areas on leaves; fluffy white fungal growth on underside of leaves in wet weather; large, irregularly shaped brown blotches on unripe fruit  
+
+##### Cause
+Oomycete
+##### Comments
+Can devastate tomato plantings
+##### Management
+Plant resistant varieties; if signs of disease are present apply fungicides if rainy conditions are likely or if using overhead irrigation 
+**Septoria leaf spot** _Septoria lycopersici_
+[ ![Septoria_leaf_spot_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/631/medium/Septoria_leaf_spot_1.jpg?1369845122) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/631/large/Septoria_leaf_spot_1.jpg?1369845122 "Septoria leaf spot lesion on tomato leaf")   
+_Septoria leaf spot lesion on tomato leaf_
+[ ![5369149-PPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/190/medium/5369149-PPT.jpg?1376589694) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/190/large/5369149-PPT.jpg?1376589694 "Symptoms of Septoria leaf spot on tomato foliage")   
+_Symptoms of Septoria leaf spot on tomato foliage_
+[ ![14460168739_da1a134d90_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/653/medium/14460168739_da1a134d90_z.jpg?1415028260) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/653/large/14460168739_da1a134d90_z.jpg?1415028260 "Septoria leaf spot symptoms on tomato foliage")   
+_Septoria leaf spot symptoms on tomato foliage_
+[ ![Septoria_leaf_spot_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/632/medium/Septoria_leaf_spot_2.jpg?1369845222) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/632/large/Septoria_leaf_spot_2.jpg?1369845222 "Septoria leaf spot symptoms on tomato leaf")   
+_Septoria leaf spot symptoms on tomato leaf_
+[ ![5369150-PPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/191/medium/5369150-PPT.jpg?1376589865) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/191/large/5369150-PPT.jpg?1376589865 "Close-up of leaf lesion showing gray-white center with fungal fruiting bodies")   
+_Close-up of leaf lesion showing gray-white center with fungal fruiting bodies_
+[ ![5411325-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/189/medium/5411325-SMPT.jpg?1376589518) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/189/large/5411325-SMPT.jpg?1376589518 "Close-up of a Septoria lesion on tomato")   
+_Close-up of a Septoria lesion on tomato_
+[ ![14666697003_2d0c8fb5d8_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/652/medium/14666697003_2d0c8fb5d8_z.jpg?1415028206) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/652/large/14666697003_2d0c8fb5d8_z.jpg?1415028206 "Septoria leaf spot symptoms on tomato foliage")   
+_Septoria leaf spot symptoms on tomato foliage_
+‹ › ×
+##### Symptoms
+Small, water-soaked spots or circular spots on leaves; grayish white spots with dark borders on leaves; fungal fruiting bodies visible as tiny black specks in the center of spot
+##### Cause
+Fungus
+##### Comments
+Spread by water splash; fungus overwinters in plant debris
+##### Management
+Ensure all tomato crop debris is removed and destroyed in Fall or plowed deep into soil; plant only disease-free material; avoid overhead irrigation; stake plants to increase air circulation through the foliage; apply appropriate fungicide if necessary
+**Verticillium wilt** _Verticillium albo-atrum  
+Verticillium dahliae_
+[ ![Verticillium_wilt_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/633/medium/Verticillium_wilt_1.jpg?1369845343) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/633/large/Verticillium_wilt_1.jpg?1369845343 "Verticillium wilt of tomato")   
+_Verticillium wilt of tomato_
+[ ![1573867-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/193/medium/1573867-SMPT.jpg?1376590261) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/193/large/1573867-SMPT.jpg?1376590261 "Verticillium wilt symptoms on tomato foliage")   
+_Verticillium wilt symptoms on tomato foliage_
+[ ![Verticillium_wilt_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/634/medium/Verticillium_wilt_2.jpg?1369845407) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/634/large/Verticillium_wilt_2.jpg?1369845407 "Verticillium wilt symptoms on tomato leaf")   
+_Verticillium wilt symptoms on tomato leaf_
+[ ![1573872-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/192/medium/1573872-SMPT.jpg?1376590074) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/192/large/1573872-SMPT.jpg?1376590074 "Verticillium wilt symptoms on tomato leaf")   
+_Verticillium wilt symptoms on tomato leaf_
+‹ › ×
+##### Symptoms
+Symptoms appear first on lower leaves and spread upwards; yellow blotches on lower leaves; rapid yellowing of leaves; dropping of leaves; plants stunted; reduced yield
+##### Cause
+Fungi
+##### Comments
+Fungi survive in crop debris in soil; disease emergence favors cool weather
+##### Management
+Plant resistant varieties; sanitize all equipment on a regular basis; rotate with non-susceptible crops
+**Gray mold** _Botrytis cinerea_
+[ ![Gray_mold_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/675/medium/Gray_mold_1.jpg?1370024578) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/675/large/Gray_mold_1.jpg?1370024578 "Gray mold symptoms on tomato fruit")   
+_Gray mold symptoms on tomato fruit_
+[ ![Gray_mold_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/676/medium/Gray_mold_2.jpg?1370025235) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/676/large/Gray_mold_2.jpg?1370025235 "Gray mold symptoms on tomato stem")   
+_Gray mold symptoms on tomato stem_
+[ ![1573933-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/194/medium/1573933-SMPT.jpg?1376590366) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/194/large/1573933-SMPT.jpg?1376590366 "Gray mold symptoms on tomato stem")   
+_Gray mold symptoms on tomato stem_
+‹ › ×
+##### Symptoms
+Necrotic tissue with fuzzy gray-brown appearance; lesions on leaves enlarge to cover petiole and then stem; plant may wilt if stem is girdled; rotting areas on fruit touching infected leaves
+##### Cause
+Fungus
+##### Comments
+Gray mold is usually associated with wounds on plants; can develop in relatively cool conditions
+##### Management
+Liming soil to increase calcium content can help to reduce plant susceptibility to gray mold; application of appropriate fungicide prior to formation of dense canopy
+**Tomato spotted wilt** Tomato spotted wilt virus (TSWV) 
+[ ![TSWV_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/677/medium/TSWV_1.jpg?1370025734) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/677/large/TSWV_1.jpg?1370025734 "TSWV symptoms on tomato fruit")   
+_TSWV symptoms on tomato fruit_
+[ ![1568016-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/196/medium/1568016-SMPT.jpg?1376590733) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/196/large/1568016-SMPT.jpg?1376590733 "Tomato plants infected with TSWV")   
+_Tomato plants infected with TSWV_
+[ ![8226412941_8f016594e5_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/654/medium/8226412941_8f016594e5_z.jpg?1415028494) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/654/large/8226412941_8f016594e5_z.jpg?1415028494 "Symptoms of TSWV on tomato foliage")   
+_Symptoms of TSWV on tomato foliage_
+[ ![TSWV_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/678/medium/TSWV_2.jpg?1370025828) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/678/large/TSWV_2.jpg?1370025828 "TSWV symptoms on tomato fruit ")   
+_TSWV symptoms on tomato fruit_
+[ ![5487915-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/197/medium/5487915-SMPT.jpg?1376590833) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/197/large/5487915-SMPT.jpg?1376590833 "Symptoms of TSWV on tomato fruit")   
+_Symptoms of TSWV on tomato fruit_
+[ ![8226413633_ef9e6898c1_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/655/medium/8226413633_ef9e6898c1_z.jpg?1415028554) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/655/large/8226413633_ef9e6898c1_z.jpg?1415028554 "Symptoms of TSWV on tomato foliage")   
+_Symptoms of TSWV on tomato foliage_
+[ ![1575049-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/195/medium/1575049-SMPT.jpg?1376590588) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/195/large/1575049-SMPT.jpg?1376590588 "TSWV symptoms on tomato leaf")   
+_TSWV symptoms on tomato leaf_
+[ ![5472877-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/198/medium/5472877-SMPT.jpg?1376590988) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/198/large/5472877-SMPT.jpg?1376590988 "Necrotic spots on tomato leaf caused by TSWV")   
+_Necrotic spots on tomato leaf caused by TSWV_
+‹ › ×
+##### Symptoms
+Upper surface of leaves turning bronze color and developing necrotic spots; leaves may cup downwards; chlorotic spots and blotches with concentric rings on fruit; raised areas on unripe fruit  
+
+##### Cause
+Virus
+##### Comments
+Transmitted by several species of thrips; virus has a wide host range
+##### Management
+Control populations of western flower thrips and onion thrips
+**Blossom-end rot** n/a  
+
+[ ![Blossom-end_rot_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/679/medium/Blossom-end_rot_2.jpg?1370026432) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/679/large/Blossom-end_rot_2.jpg?1370026432 "Blossom-end rot on tomato fruit
+")   
+_Blossom-end rot on tomato fruit_
+[ ![Blossom-end_rot_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/000/680/medium/Blossom-end_rot_1.jpg?1370026434) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/000/680/large/Blossom-end_rot_1.jpg?1370026434 "Blossom-end rot on tomato fruit")   
+_Blossom-end rot on tomato fruit_
+[ ![5076083-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/199/medium/5076083-SMPT.jpg?1376591114) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/199/large/5076083-SMPT.jpg?1376591114 "Blossom-end rot on tomato fruit")   
+_Blossom-end rot on tomato fruit_
+‹ › ×
+##### Symptoms
+Small water-soaked area on end of fruit where the blossom was occurring on unripe fruit; lesion enlarges and turns sunken, black and leathery in appearance
+##### Cause
+Physiological disorder (low calcium in fruit)  
+
+##### Comments
+Low calcium may result from competition from other ions in soil e.g. potassium; can also be caused by drought stress; fluctuations in soil moisture or application of excessive amounts of nitrogen fertilizer which promotes rapid vegetative growth  
+
+##### Management
+Maintain soil pH at 6.5; lime soil to increase the concentration of calcium in soil and decrease competition with other ions; use mulch to reduce drought stress; avoid ammonium fertilizers as they may increase competition with calcium by increasing ammonium ions in soil, use nitrate instead; avoid over fertilizing  
+
+**Aphids (Peach aphid, Potato aphid)** _Myzus persicae  
+Macrosiphon euphorbiae_
+[ ![5429877-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/201/medium/5429877-SMPT.jpg?1376664833) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/201/large/5429877-SMPT.jpg?1376664833 "Aphids feeding on tomato \(note presence of 'mummies' - parasitized aphids\)")   
+_Aphids feeding on tomato (note presence of 'mummies' - parasitized aphids)_
+‹ › ×
+##### Symptoms
+Small soft bodied insects on underside of leaves and/or stems of plant; usually green or yellow in color, but may be pink, brown, red or black depending on species and host plant; if aphid infestation is heavy it may cause leaves to yellow and/or be distorted, necrotic spots on leaves and/or stunted shoots; aphids secrete a sticky, sugary substance called honeydew which encourages the growth of sooty mold on the plants
+##### Cause
+Insect
+##### Comments
+Distinguishing features of aphids include the presence of cornicles (tubular structures) which project backwards from the insect's body; aphids will generally not move very quickly when disturbed; aphids may also transmit plant viruses to the plant when they feed
+##### Management
+If aphid population is limited to just a few leaves or shoots then the infestation can be pruned out to provide control; check transplants for aphids before planting; use tolerant varieties if available; reflective mulches such as silver colored plastic can deter aphids from feeding on plants; sturdy plants can be sprayed with a strong jet of water to knock aphids from leaves; insecticides are generally only required to treat aphids if the infestation is very high - plants generally tolerate low and medium level infestation; insecticidal soaps or oils such as neem or canola oil are usually the best method of control; always check the labels of the products for specific usage guidelines prior to use
+**Beet armyworm** _Spodoptera exigua_
+[ ![Beet_armyworm_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/202/medium/Beet_armyworm_1.jpg?1376671414) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/202/large/Beet_armyworm_1.jpg?1376671414 "Beet armyworm larva")   
+_Beet armyworm larva_
+[ ![Beet_armyworm_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/203/medium/Beet_armyworm_2.jpg?1376671416) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/203/large/Beet_armyworm_2.jpg?1376671416 "Beet armyworm eggs covered in white hairs")   
+_Beet armyworm eggs covered in white hairs_
+[ ![Beet_armyworm_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/204/medium/Beet_armyworm_3.jpg?1376671418) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/204/large/Beet_armyworm_3.jpg?1376671418 "Young larvae")   
+_Young larvae_
+‹ › ×
+##### Symptoms
+Singular, or closely grouped circular to irregularly shaped holes in foliage; heavy feeding by young larvae leads to skeletonized leaves; shallow, dry wounds on fruit; egg clusters of 50-150 eggs may be present on the leaves; egg clusters are covered in a whitish scale which gives the cluster a cottony or fuzzy appearance; young larvae are pale green to yellow in color while older larvae are generally darker green with a dark and light line running along the side of their body and a pink or yellow underside
+##### Cause
+Insect
+##### Comments
+Insect can go through 3-5 generations a year
+##### Management
+Organic methods of controlling the beet armyworm include biological control by natural enemies which parasitize the larvae and the application of _Bacillus thuringiensis_ ; there are chemicals available for commercial control but many that are available for the home garden do not provide adequate control of the larvae  
+
+**Cutworms** Various species including:  
+_Agrotis_ spp.  
+_Peridroma saucia_  
+_Nephelodes minians_   
+etc. 
+[ ![Cutworm_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/205/medium/Cutworm_1.jpg?1376676169) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/205/large/Cutworm_1.jpg?1376676169 "Cutworms larva severing plant stem")   
+_Cutworms larva severing plant stem_
+[ ![Cutworm_2.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/206/medium/Cutworm_2.jpg?1376676401) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/206/large/Cutworm_2.jpg?1376676401 "Cutworms will curl up into a characteristic C shape when disturbed")   
+_Cutworms will curl up into a characteristic C shape when disturbed_
+[ ![Cutworm_3.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/207/medium/Cutworm_3.jpg?1376676620) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/207/large/Cutworm_3.jpg?1376676620 "Cutworm feeding on plant stem")   
+_Cutworm feeding on plant stem_
+‹ › ×
+##### Symptoms
+Stems of young transplants or seedlings may be severed at soil line; if infection occurs later, irregular holes are eaten into the surface of fruits; larvae causing the damage are usually active at night and hide during the day in the soil at the base of the plants or in plant debris of toppled plant; larvae are 2.5–5.0 cm (1–2 in) in length; larvae may exhibit a variety of patterns and coloration but are usually dirty gray or brown to black with dark spots or lines and will curl up into a characteristic C-shape when disturbed
+##### Cause
+Insect
+##### Comments
+Cutworms have a wide host range and attack vegetables including asparagus, bean, cabbage and other crucifers, carrot, celery, corn, lettuce, pea, pepper, potato and tomato
+##### Management
+Remove all plant residue from soil after harvest or at least two weeks before planting, this is especially important if the previous crop was another host such as alfalfa, beans or a leguminous cover crop; plastic or foil collars fitted around plant stems to cover the bottom 3 inches above the soil line and extending a couple of inches into the soil can prevent larvae severing plants; hand-pick larvae after dark; spread diatomaceous earth around the base of the plants (this creates a sharp barrier that will cut the insects if they try and crawl over it); apply appropriate insecticides to infested areas of garden or field if not growing organically
+**Flea beetles** _Epitrix_ spp. 
+[ ![Flea_beetles_1.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/208/medium/Flea_beetles_1.jpg?1376683607) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/208/large/Flea_beetles_1.jpg?1376683607 "Flea beetles causing damage to a young tomato seedling")   
+_Flea beetles causing damage to a young tomato seedling_
+[ ![Picture11.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/209/medium/Picture11.jpg?1376683829) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/209/large/Picture11.jpg?1376683829 "Flea beetle damage to tomato leaves and fruit")   
+_Flea beetle damage to tomato leaves and fruit_
+[ ![1243040-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/210/medium/1243040-SMPT.jpg?1376683919) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/210/large/1243040-SMPT.jpg?1376683919 "Feeding damage to tomato fruit")   
+_Feeding damage to tomato fruit_
+‹ › ×
+##### Symptoms
+Small holes or pits in leaves that give the foliage a characteristic “shothole” appearance; young plants and seedlings are particularly susceptible; plant growth may be reduced; if damage is severe the plant may be killed; feeding damage may also occur on the fruit; the pest responsible for the damage is a small (1.5–3.0 mm) dark colored beetle which jumps when disturbed; the beetles are often shiny in appearance
+##### Cause
+Insects
+##### Comments
+Flea beetles may overwinter on nearby weed species, in plant debris or in the soil; insects may go through a second or third generation in one year
+##### Management
+In areas where flea beetles are a problem, floating row covers may have to be used prior to the emergence of the beetles to provide a physical barrier to protect young plants; plant seeds early to allow establishment before the beetles become a problem - mature plants are less susceptible to damage; trap crops may provide a measure of control - cruciferous plants are best; application of a thick layer of mulch may help prevent beetles reaching surface; application on diamotecoeus earth or oils such as neem oil are effective control methods for organic growers; application of insecticides containing carbaryl, spinosad, bifenthrin and permethrin can provide adequate control of beetles for up to a week but will need reapplied
+**Hornworms (Tomato hornworm, Tobacco hornworm)** _Manduca quinquemaculata  
+Manduca sexta_
+[ ![Tomato_hornworm.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/236/medium/Tomato_hornworm.jpg?1377533691) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/236/large/Tomato_hornworm.jpg?1377533691 "Tomato hornworm \(note black spike on posterior\)")   
+_Tomato hornworm (note black spike on posterior)_
+[ ![Tobacco_hornworm.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/237/medium/Tobacco_hornworm.jpg?1377533840) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/237/large/Tobacco_hornworm.jpg?1377533840 "Tobacco hornworm ")   
+_Tobacco hornworm_
+[ ![Parasitized_hornworm.JPG](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/239/medium/Parasitized_hornworm.JPG?1377534112) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/239/large/Parasitized_hornworm.JPG?1377534112 "Parasitized tobacco hornworm with wasp cocoons on its back")   
+_Parasitized tobacco hornworm with wasp cocoons on its back_
+‹ › ×
+##### Symptoms
+Feeding damage to leaves or leaves stripped from plant; heavy infestation may result in damage to fruit appearing as large open scars; large green caterpillars may be spotted on plant; caterpillars may reach in excess of 7.5 cm (3 in) in length and possess a spike at the end of their body; most common species have 7 diagonal stripes on sides or 8 v-shaped markings on each side; single eggs may be present on leaves and measure approx 1.3 mm in diameter; eggs are in initially light green in color and turn white prior to hatching
+##### Cause
+Insect
+##### Comments
+Insect overwinters as pupa in soil; typically undergoes 2 generations per year; heavy infestations are more common in warm areas
+##### Management
+Hand pick larvae from plants leaving any parasitized larvae behind to promote populations of natural enemies (these larvae can be distinguished by the presence of white, oblong-shaped cocoons on their backs); sprays of Bacillus thuringiensis are organically acceptable and highly effective
+**Leafminers** _Lyriomyza_ spp.  
+_Tuta absoluta_
+[ ![1263040-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/240/medium/1263040-SMPT.jpg?1377543489) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/240/large/1263040-SMPT.jpg?1377543489 "Leafminer damage on tomato leaf")   
+_Leafminer damage on tomato leaf_
+[ ![Leaf-miner-tomato.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/241/medium/Leaf-miner-tomato.jpg?1377543901) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/241/large/Leaf-miner-tomato.jpg?1377543901 "Leafminer damage on tomato plant")   
+_Leafminer damage on tomato plant_
+‹ › ×
+##### Symptoms
+Thin, white, winding trails on leaves; heavy mining can result in white blotches on leaves and leaves dropping from the plant prematurely; early infestation can cause fruit yield to be reduced; adult leafminer is a small black and yellow fly which lays its eggs in the leaf; larvae hatch and feed on leaf interior  
+
+##### Cause
+Insect
+##### Comments
+Mature larvae drop from leaves into soil to pupate; entire lifecycle can take as little as 2 weeks in warm weather; insect may go through 7 to 10 generations per year
+##### Management
+Leafminer natural enemies normally keep populations under control; check transplants for signs of leafminer damage prior to planting; remove plants from soil immediately after harvest if making new plantings in same place or close by; only use insecticides when leafminer damage has been identified as unnecessary spraying will also reduce populations of their natural enemies
+**Loopers (Cabbage looper , Alfalfa looper)** _Trichoplusia ni  
+Autographa californica_
+[ ![Cabbage_looper.JPG](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/242/medium/Cabbage_looper.JPG?1377701514) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/242/large/Cabbage_looper.JPG?1377701514 "Cabbage looper and damage")   
+_Cabbage looper and damage_
+‹ › ×
+##### Symptoms
+Large or small holes in leaves; damage often extensive; caterpillars are pale green with a white lines running down either side of their body; caterpillars are easily distinguished by the way they arch their body when moving; eggs are laid singly, usually on the lower leaf surface close to the leaf margin, and are white or pale green in color
+##### Cause
+Insect
+##### Comments
+Insects overwinter as pupae in crop debris in soil; adult insect id a dark colored moth; caterpillars have a wide host range
+##### Management
+Looper populations are usually held in check by natural enemies; if they do become problematic larvae can be hand picked from the plants; an organically acceptable control method is the application of Bacillus thuringiensis which effectively kills younger larvae; chemical sprays may also damage populations of natural enemies and should only be considered if sunburn of fruit is likely 
+**Stinkbugs (Various)** Various 
+[ ![2511022-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/243/medium/2511022-SMPT.jpg?1377702792) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/243/large/2511022-SMPT.jpg?1377702792 "Brown stink bug feeding on tomato fruit")   
+_Brown stink bug feeding on tomato fruit_
+[ ![5203025-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/247/medium/5203025-SMPT.jpg?1377703130) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/247/large/5203025-SMPT.jpg?1377703130 "Red shouldered stink bug")   
+_Red shouldered stink bug_
+[ ![1460048-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/245/medium/1460048-SMPT.jpg?1377702927) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/245/large/1460048-SMPT.jpg?1377702927 "Brown marmorated stink bug")   
+_Brown marmorated stink bug_
+[ ![1460052-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/246/medium/1460052-SMPT.jpg?1377703027) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/246/large/1460052-SMPT.jpg?1377703027 "Newly hatched brown marmorated stink bug eggs and young larvae")   
+_Newly hatched brown marmorated stink bug eggs and young larvae_
+‹ › ×
+##### Symptoms
+Dark colored pinpricks on fruit surrounded by a lighter area that turns yellow or remains light green; stink bugs often carry pathogens in their mouthparts which can cause secondary infections and decay of fruit; adult insect is shield-shaped and brown or green in color; may have pink, red or yellow markings; eggs are drum shaped and laid in clusters on the leaves; larvae resemble the adults but are smaller
+##### Cause
+Insect
+##### Comments
+Several types of stink bug can cause damage to tomatoes; adult insects overwinter under leaves, on legumes, blackberries or on certain weeds such as mustard or Russian thistle
+##### Management
+Remove weeds around crop which may act as overwintering sites for stink bugs and practice good weed management throughout the year; organically accepted control methods include the use of insecticidal soaps, kaolin clay and preservation of natural enemies; chemical treatments are not recommended for tomatoes that are to be processed for paste or canning unless secondary infections with other pathogens are a concern
+**Root knot nematode** _Meloidogyne_ spp. 
+[ ![1575447-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/248/medium/1575447-SMPT.jpg?1377703911) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/248/large/1575447-SMPT.jpg?1377703911 "Extensive galling of tomato roots")   
+_Extensive galling of tomato roots_
+[ ![1575445-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/249/medium/1575445-SMPT.jpg?1377704021) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/249/large/1575445-SMPT.jpg?1377704021 "Tomato plant dug up to reveal galling on roots")   
+_Tomato plant dug up to reveal galling on roots_
+[ ![1570799-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/250/medium/1570799-SMPT.jpg?1377704130) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/250/large/1570799-SMPT.jpg?1377704130 "Healthy tomato plant \(left\) next to one infested with root knot nematodes \(right\)")   
+_Healthy tomato plant (left) next to one infested with root knot nematodes (right)_
+‹ › ×
+##### Symptoms
+Galls on roots which can be up to 3.3 cm (1 in) in diameter but are usually smaller; reduction in plant vigor; yellowing plants which wilt in hot weather  
+
+##### Cause
+Nematode
+##### Comments
+Galls can appear as quickly as a month prior to planting; nematodes prefer sandy soils and damage in areas of field or garden with this type of soil is most likely
+##### Management
+Plant resistant varieties if nematodes are known to be present in the soil ;check roots of plants mid-season or sooner if symptoms indicate nematodes; solarizing soil can reduce nematode populations in the soil and levels of inoculum of many other pathogens
+**Tomato fruit worm (Corn earworm)** _Helicoverpa zea_
+[ ![1233058-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/251/medium/1233058-SMPT.jpg?1377713062) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/251/large/1233058-SMPT.jpg?1377713062 "Tomato fruitworm feeding on fruit")   
+_Tomato fruitworm feeding on fruit_
+‹ › ×
+##### Symptoms
+Holes in tomato fruit, including entry holes near stem end; feeding turns inside of tomato into a watery cavity filled with cast skins and frass (insect feces); damaged fruit ripens prematurely; young caterpillars are cream-white in color with a black head and black hairs; older larvae may be yellow-green to almost black in color with fine white lines along their body and black spots at the base of hairs; eggs are laid singly on both upper and lower leaf surfaces and are initially creamy white but develop a brown-red ring after 24 hours and darken prior to hatching
+##### Cause
+Insect 
+##### Comments
+Adult insect is a pale green to tan, medium sized moth; can be one of the most damaging pests of tomato; insect overwinters as pupae in the soil; the insect is also a damaging pest of corn and is also referred to as the corn earworm
+##### Management
+Early treatment of tomato fruitworms is necessary as once they enter the fruit they are protected from sprays; monitor plants for eggs and young larvae and also natural enemies that could be damaged by chemicals; _Bacillus thuringiensis_ or Entrust SC may be applied to control insects on organically grown plants; appropriate chemical treatment may be required for control in commercial plantations
+**Spider mites (Two-spotted spider mite)** _Tetranychus urticae_
+[ ![1234228-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/283/medium/1234228-SMPT.jpg?1377877258) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/283/large/1234228-SMPT.jpg?1377877258 "Spider mites on tomato ")   
+_Spider mites on tomato_
+‹ › ×
+##### Symptoms
+Leaves stippled with yellow; leaves may appear bronzed; webbing covering leaves; mites may be visible as tiny moving dots on the webs or underside of leaves, best viewed using a hand lens; usually not spotted until there are visible symptoms on the plant; leaves turn yellow and may drop from plant
+##### Cause
+Arachnid
+##### Comments
+Spider mites thrive in dusty conditions; water-stressed plants are more susceptible to attack 
+##### Management
+In the home garden, spraying plants with a strong jet of water can help reduce buildup of spider mite populations; if mites become problematic apply insecticidal soap to plants; certain chemical insecticides may actually increase mite populations by killing off natural enemies and promoting mite reproduction
+**Thrips (Western flower thrips, Onion thrips, etc.)** _Frankliniella occidentalis  
+Thrips tabaci_  
+
+[ ![5427747-PPT_\(1\).jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/284/medium/5427747-PPT_\(1\).jpg?1377877694) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/284/large/5427747-PPT_\(1\).jpg?1377877694 "Western flower thrips")   
+_Western flower thrips_
+‹ › ×
+##### Symptoms
+If population is high leaves and buds may be distorted; leaves appear silvery and are speckled with black feces; most damage occurs through the transmission of Tomato spotted wilt virus (TSWV); insect is small (1.5 mm) and slender and best viewed using a hand lens; adult thrips are pale yellow to light brown and the nymphs are smaller and lighter in color
+##### Cause
+Insect
+##### Comments
+Transmit Tomato spotted wilt virus (see disease entry); once acquired, the insect retains the ability to transmit the virus for the remainder of its life
+##### Management
+Avoid planting next to onions, garlic or cereals where very large numbers of thrips can build up; use reflective mulches early in growing season to deter thrips; apply appropriate insecticide if thrips become problematic
+**Colorado potato beetle** _Leptinotarsa decemlineata_
+[ ![Adult.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/571/medium/Adult.jpg?1380122812) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/571/large/Adult.jpg?1380122812 "Adult beetle")   
+_Adult beetle_
+[ ![Larva.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/001/572/medium/Larva.jpg?1380122829) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/001/572/large/Larva.jpg?1380122829 "Larva")   
+_Larva_
+‹ › ×
+##### Symptoms
+Feeding damage to foliage; if infestation is severe or if left untreated plants can be completely defoliated; adult insect is a black and yellow striped beetle; larvae are bright red with black heads when they first hatch and change color to pink; larvae have two rows of black spots 
+##### Cause
+Insect
+##### Comments
+Adult beetles emerge in spring; female beetles lay eggs in batches of up to two dozen; eggs are orange-yellow and are laid on undersides of leaves; a female can lay 500 or more eggs over a four to five week period
+##### Management
+Control of Colorado potato beetle can be challenging as they have developed high levels of insecticide resistance; adults and larvae should be hand picked from plants and destroyed in soapy water; applications of _Bacillus thuringiensis_ can be effective at controlling larvae but should be applied frequently; some insecticides, including spinosad, are still effective against adult beetles
+**Curly top** Beet curly top virus (BCTV) 
+[ ![856282813_ff64ce09a5_z.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/636/medium/856282813_ff64ce09a5_z.jpg?1415027183) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/636/large/856282813_ff64ce09a5_z.jpg?1415027183 "Curly top symptoms on tomato")   
+_Curly top symptoms on tomato_
+‹ › ×
+##### Symptoms
+Young plants are usually killed by the virus; older plants are stunted and turn yellow to bronze in color with purple-tinged leaves; leave become thickened and roll upwards; leaf petioles roll downwards; green fruit turns red regardless of its age and becomes dull in color and wrinkled; plants do not recover form the disease and will not flower of produce fruit after infection
+##### Cause
+Virus
+##### Comments
+Virus is transmitted by beet leafhoppers; insects transmit the disease between over 300 species of plant, including beets, tomato, squash, swiss chard, cucumber and melon. 
+##### Management
+There is no resistance to Beet curly top virus in tomato so control relies on the management of the leafhopper vector; dense stands of tomato may discourage leafhoppers from visiting the plants; chemical spraying programs to protect against beet leafhoppers have been implemented in some areas of the US state of California ; in areas where the virus is a chronic problem, n areas where curly top is chronic, dense plant spacing, shading, row covers, and intercropping have been reported to reduce levels of infection
+**Black mold** _Alternaria alternata_
+##### Symptoms
+Disease causes the appearance of black or brown lesions on the surface of ripe fruit; lesions may be tiny flecks or may be large patches of decaying tissue; during periods of humid weather, the lesions may become covered in black, velvety spore masses
+##### Cause
+Fungus
+##### Comments
+Disease is found wherever tomatoes are grown; ripe fruit become increasingly susceptible to the fungus the longer they stay on the vine after ripening
+##### Management
+Cultural control methods such as avoiding wetting the foliage when watering and harvesting fruits as soon as they are ripe can help to reduce the incidence of the disease; in areas where disease is a persistent problem, chemical control may be necessary with an appropriate fungicide; fungicide is usually applied 4-6 weeks prior to the first anticipated fruit harvest
+**Buckeye rot** _Phytophthora_ spp. 
+[ ![1568019-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/065/medium/1568019-SMPT.jpg?1402934560) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/065/large/1568019-SMPT.jpg?1402934560 "Symptoms of buckeye rot on tomato fruit")   
+_Symptoms of buckeye rot on tomato fruit_
+[ ![5373350-PPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/068/medium/5373350-PPT.jpg?1402934744) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/068/large/5373350-PPT.jpg?1402934744 "Symptoms of buckeye rot on tomato fruit")   
+_Symptoms of buckeye rot on tomato fruit_
+[ ![1568020-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/066/medium/1568020-SMPT.jpg?1402934611) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/066/large/1568020-SMPT.jpg?1402934611 "Symptoms of buckeye rot on tomato fruit")   
+_Symptoms of buckeye rot on tomato fruit_
+[ ![5373349-PPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/069/medium/5373349-PPT.jpg?1402934782) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/069/large/5373349-PPT.jpg?1402934782 "Tomato fruits infected with buckeye rot")   
+_Tomato fruits infected with buckeye rot_
+[ ![5373351-PPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/067/medium/5373351-PPT.jpg?1402934692) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/067/large/5373351-PPT.jpg?1402934692 "Tomato fruits infected with buckeye rot")   
+_Tomato fruits infected with buckeye rot_
+‹ › ×
+##### Symptoms
+Disease begins as a brown spot on the fruit which enlarges over the fruit surface and forms concentric rings; lesions eventually cover up to half of the fruit and flesh develops a soft rot underneath the skin; green or red fruits can be affected and disease often develops where fruit is in contact with the soil
+##### Cause
+Fungi
+##### Comments
+Disease emergence is favored by periods of warm, wet weather; fungus can be spread by splashing water
+##### Management
+Cultural control methods such as mulching around the plants and practicing rotation away from tomato can help to reduce losses from the disease; fungicides applied for the control of late blight also help to control the development of buckeye rot; solarizing or fumigating soil can help to reduce levels of inoculum
+**Fusarium crown and root rot** _Fusarium oxysporum_
+[ ![5222033-SMPT.jpg](https://web.archive.org/web/20141213093411im_/http://s3.amazonaws.com/plantvillage/images/pics/000/003/070/medium/5222033-SMPT.jpg?1402938614) ](https://web.archive.org/web/20141213093411/http://s3.amazonaws.com/plantvillage/images/pics/000/003/070/large/5222033-SMPT.jpg?1402938614 "Tomato field infested with Fusarium root rot")   
+_Tomato field infested with Fusarium root rot_
+‹ › ×
+##### Symptoms
+Plants may wilt during hot weather; dark lesions develop on stems; leaves may turn yellow at edges; brown lesions are present on the roots and lateral roots are rotted
+##### Cause
+Fungus
+##### Comments
+Disease emergence is favored by cool temperatures; disease is commonly introduced to a field via infected transplants
+##### Management
+Once the disease is present in the tomato crop it is difficult to control; cultural practices to prevent the disease include disinfecting tools, pots and trays in the glasshouse; field transplants should be inspected for disease before planting; crop debris should be plowed into the soil after harvest; rotating the crop away from tomato helps reduce build up of the pathogen in the soil
+**Bacterial wilt** _Ralstonia solanacearum_
+##### Symptoms
+Wilting of plant that begins with the youngest leaflets and gradually affects the entire plant; roots may be possess a brown rot
+##### Cause
+Bacterium
+##### Comments
+Disease causes serious losses in tomatoes grown in tropical and subtropical regions
+##### Management
+Cultural practices may help to reduce incidence of the disease, rotate tomato with other, non-susceptible crops; avoid over-watering plants, 
+#### Useful resources
+[http://www.hort.purdue.edu/ext/HO-26.PDF](https://web.archive.org/web/20141213093411/http://www.hort.purdue.edu/ext/HO-26.PDF)  
+[http://extension.unh.edu/resources/files/resource000609_rep631.pdf](https://web.archive.org/web/20141213093411/http://extension.unh.edu/resources/files/resource000609_rep631.pdf)  
+[http://www.extension.iastate.edu/Publications/PM608.pdf](https://web.archive.org/web/20141213093411/http://www.extension.iastate.edu/Publications/PM608.pdf)  
+[http://vric.ucdavis.edu/pdf/TOMATO/tomatoes_HomeGarden.pdf](https://web.archive.org/web/20141213093411/http://vric.ucdavis.edu/pdf/TOMATO/tomatoes_HomeGarden.pdf)  
+[http://www.uky.edu/Ag/NewCrops/introsheets/tomatoes.pdf](https://web.archive.org/web/20141213093411/http://www.uky.edu/Ag/NewCrops/introsheets/tomatoes.pdf)  
+  
+  
+
+  * [Plant Library](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#plants)
+  * [Topics](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation#topics)
+
+
+  * A 
+  * [Alfalfa](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/alfalfa/infos/diseases_and_pests_description_uses_propagation)
+  * [Almond](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/almond/infos/diseases_and_pests_description_uses_propagation)
+  * [Aloe vera](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/aloe-vera/infos/diseases_and_pests_description_uses_propagation)
+  * [Amaranth](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/amaranth/infos/diseases_and_pests_description_uses_propagation)
+  * [Anise](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/anise/infos/diseases_and_pests_description_uses_propagation)
+  * [Apple](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/apple/infos/diseases_and_pests_description_uses_propagation)
+  * [Apricot](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/apricot/infos/diseases_and_pests_description_uses_propagation)
+  * [Artichoke](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/artichoke/infos/diseases_and_pests_description_uses_propagation)
+  * [Arugula](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/arugula/infos/diseases_and_pests_description_uses_propagation)
+  * [Asparagus](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/asparagus/infos/diseases_and_pests_description_uses_propagation)
+  * [Avocado](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/avocado/infos/diseases_and_pests_description_uses_propagation)
+  * [Azolla](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/azolla/infos/diseases_and_pests_description_uses_propagation)
+  * B 
+  * [Banana](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/banana/infos/diseases_and_pests_description_uses_propagation)
+  * [Barley](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/barley/infos/diseases_and_pests_description_uses_propagation)
+  * [Basil](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/basil/infos/diseases_and_pests_description_uses_propagation)
+  * [Bean](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/bean/infos/diseases_and_pests_description_uses_propagation)
+  * [Beet](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/beet/infos/diseases_and_pests_description_uses_propagation)
+  * [Bergamot](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/bergamot/infos/diseases_and_pests_description_uses_propagation)
+  * [Blackberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/blackberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Black pepper](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/black-pepper/infos/diseases_and_pests_description_uses_propagation)
+  * [Blueberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/blueberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Brazil nut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/brazil-nut/infos/diseases_and_pests_description_uses_propagation)
+  * [Broad bean, dry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/broad-bean-dry/infos/diseases_and_pests_description_uses_propagation)
+  * [Broccoli](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/broccoli/infos/diseases_and_pests_description_uses_propagation)
+  * [Brussels sprouts](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/brussels-sprouts/infos/diseases_and_pests_description_uses_propagation)
+  * [Buckwheat](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/buckwheat/infos/diseases_and_pests_description_uses_propagation)
+  * C 
+  * [Cabbage (red, white, Savoy)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cabbage-red-white-savoy/infos/diseases_and_pests_description_uses_propagation)
+  * [Cantaloupe](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cantaloupe/infos/diseases_and_pests_description_uses_propagation)
+  * [Cardamom](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cardamom/infos/diseases_and_pests_description_uses_propagation)
+  * [Carrot](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/carrot/infos/diseases_and_pests_description_uses_propagation)
+  * [Cashew nuts](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cashew-nuts/infos/diseases_and_pests_description_uses_propagation)
+  * [Cassava (manioc)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cassava-manioc/infos/diseases_and_pests_description_uses_propagation)
+  * [Cauliflower](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cauliflower/infos/diseases_and_pests_description_uses_propagation)
+  * [Celery](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/celery/infos/diseases_and_pests_description_uses_propagation)
+  * [Chard](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chard/infos/diseases_and_pests_description_uses_propagation)
+  * [Cherry (including sour)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cherry-including-sour/infos/diseases_and_pests_description_uses_propagation)
+  * [Chestnut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chestnut/infos/diseases_and_pests_description_uses_propagation)
+  * [Chickpea (gram pea)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chickpea-gram-pea/infos/diseases_and_pests_description_uses_propagation)
+  * [Chicory](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chicory/infos/diseases_and_pests_description_uses_propagation)
+  * [Chilli Pepper](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chilli-pepper/infos/diseases_and_pests_description_uses_propagation)
+  * [Chinese cabbage](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chinese-cabbage/infos/diseases_and_pests_description_uses_propagation)
+  * [Chives](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chives/infos/diseases_and_pests_description_uses_propagation)
+  * [Cinnamon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cinnamon/infos/diseases_and_pests_description_uses_propagation)
+  * [Clove](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/clove/infos/diseases_and_pests_description_uses_propagation)
+  * [Clover](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/clover/infos/diseases_and_pests_description_uses_propagation)
+  * [Cocoa (cacao)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cocoa-cacao/infos/diseases_and_pests_description_uses_propagation)
+  * [Coconut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/coconut/infos/diseases_and_pests_description_uses_propagation)
+  * [Cocoyam](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cocoyam/infos/diseases_and_pests_description_uses_propagation)
+  * [Coffee](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/coffee/infos/diseases_and_pests_description_uses_propagation)
+  * [Collard greens](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/collard-greens/infos/diseases_and_pests_description_uses_propagation)
+  * [Coriander (Cilantro)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/coriander-cilantro/infos/diseases_and_pests_description_uses_propagation)
+  * [Corn (maize)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/corn-maize/infos/diseases_and_pests_description_uses_propagation)
+  * [Cotton](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cotton/infos/diseases_and_pests_description_uses_propagation)
+  * [Cowpea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cowpea/infos/diseases_and_pests_description_uses_propagation)
+  * [Cranberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cranberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Cress](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cress/infos/diseases_and_pests_description_uses_propagation)
+  * [Cucumber](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cucumber/infos/diseases_and_pests_description_uses_propagation)
+  * D 
+  * [Dates](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/dates/infos/diseases_and_pests_description_uses_propagation)
+  * [Dill](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/dill/infos/diseases_and_pests_description_uses_propagation)
+  * E 
+  * [Eggplant](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/eggplant/infos/diseases_and_pests_description_uses_propagation)
+  * [Endive](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/endive/infos/diseases_and_pests_description_uses_propagation)
+  * F 
+  * [Fennel](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fennel/infos/diseases_and_pests_description_uses_propagation)
+  * [Fenugreek](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fenugreek/infos/diseases_and_pests_description_uses_propagation)
+  * [Fig](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fig/infos/diseases_and_pests_description_uses_propagation)
+  * [Finger Millet](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/finger-millet/infos/diseases_and_pests_description_uses_propagation)
+  * [Fonio](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fonio/infos/diseases_and_pests_description_uses_propagation)
+  * G 
+  * [Garlic](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/garlic/infos/diseases_and_pests_description_uses_propagation)
+  * [Ginger](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/ginger/infos/diseases_and_pests_description_uses_propagation)
+  * [Gooseberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/gooseberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Gourd](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/gourd/infos/diseases_and_pests_description_uses_propagation)
+  * [Grape](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/grape/infos/diseases_and_pests_description_uses_propagation)
+  * [Grapefruit](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/grapefruit/infos/diseases_and_pests_description_uses_propagation)
+  * [Guava](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/guava/infos/diseases_and_pests_description_uses_propagation)
+  * H 
+  * [Hazelnut (filbert)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/hazelnut-filbert/infos/diseases_and_pests_description_uses_propagation)
+  * [Hop](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/hop/infos/diseases_and_pests_description_uses_propagation)
+  * [Horseradish](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/horseradish/infos/diseases_and_pests_description_uses_propagation)
+  * K 
+  * [Kale](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/kale/infos/diseases_and_pests_description_uses_propagation)
+  * [Kiwi](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/kiwi/infos/diseases_and_pests_description_uses_propagation)
+  * [Kohlrabi](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/kohlrabi/infos/diseases_and_pests_description_uses_propagation)
+  * L 
+  * [Lavender](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lavender/infos/diseases_and_pests_description_uses_propagation)
+  * [Leek](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/leek/infos/diseases_and_pests_description_uses_propagation)
+  * [Lemon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lemon/infos/diseases_and_pests_description_uses_propagation)
+  * [Lemon grass](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lemon-grass/infos/diseases_and_pests_description_uses_propagation)
+  * [Lentil](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lentil/infos/diseases_and_pests_description_uses_propagation)
+  * [Lettuce](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lettuce/infos/diseases_and_pests_description_uses_propagation)
+  * [Lime, sour](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lime-sour/infos/diseases_and_pests_description_uses_propagation)
+  * M 
+  * [Macadamia](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/macadamia/infos/diseases_and_pests_description_uses_propagation)
+  * [Mandarin oranges](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mandarin-oranges/infos/diseases_and_pests_description_uses_propagation)
+  * [Mango](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mango/infos/diseases_and_pests_description_uses_propagation)
+  * [Marjoram](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/marjoram/infos/diseases_and_pests_description_uses_propagation)
+  * [Mint](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mint/infos/diseases_and_pests_description_uses_propagation)
+  * [Molokhia (Mallow)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/molokhia-mallow/infos/diseases_and_pests_description_uses_propagation)
+  * [Mulberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mulberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Mushrooms](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mushrooms/infos/diseases_and_pests_description_uses_propagation)
+  * [Mustard](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mustard/infos/diseases_and_pests_description_uses_propagation)
+  * N 
+  * [Nutmeg](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/nutmeg/infos/diseases_and_pests_description_uses_propagation)
+  * O 
+  * [Oats](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/oats/infos/diseases_and_pests_description_uses_propagation)
+  * [Oil palm](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/oil-palm/infos/diseases_and_pests_description_uses_propagation)
+  * [Okra](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/okra/infos/diseases_and_pests_description_uses_propagation)
+  * [Onion](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/onion/infos/diseases_and_pests_description_uses_propagation)
+  * [Orange](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/orange/infos/diseases_and_pests_description_uses_propagation)
+  * [Oregano](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/oregano/infos/diseases_and_pests_description_uses_propagation)
+  * P 
+  * [Papaya (pawpaw)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/papaya-pawpaw/infos/diseases_and_pests_description_uses_propagation)
+  * [Parsley](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/parsley/infos/diseases_and_pests_description_uses_propagation)
+  * [Parsnip](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/parsnip/infos/diseases_and_pests_description_uses_propagation)
+  * [Pea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pea/infos/diseases_and_pests_description_uses_propagation)
+  * [Peach](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/peach/infos/diseases_and_pests_description_uses_propagation)
+  * [Peanut (groundnut)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/peanut-groundnut/infos/diseases_and_pests_description_uses_propagation)
+  * [Pear](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pear/infos/diseases_and_pests_description_uses_propagation)
+  * [Pearl Millet](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pearl-millet/infos/diseases_and_pests_description_uses_propagation)
+  * [Pecan](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pecan/infos/diseases_and_pests_description_uses_propagation)
+  * [Pepper, bell](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pepper-bell/infos/diseases_and_pests_description_uses_propagation)
+  * [Pigeon pea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pigeon-pea/infos/diseases_and_pests_description_uses_propagation)
+  * [Pineapple](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pineapple/infos/diseases_and_pests_description_uses_propagation)
+  * [Pistachio](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pistachio/infos/diseases_and_pests_description_uses_propagation)
+  * [Plantain](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/plantain/infos/diseases_and_pests_description_uses_propagation)
+  * [Plum and prune](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/plum-and-prune/infos/diseases_and_pests_description_uses_propagation)
+  * [Pomegranate](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pomegranate/infos/diseases_and_pests_description_uses_propagation)
+  * [Potato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/potato/infos/diseases_and_pests_description_uses_propagation)
+  * [Pumpkin](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pumpkin/infos/diseases_and_pests_description_uses_propagation)
+  * Q 
+  * [Quince](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/quince/infos/diseases_and_pests_description_uses_propagation)
+  * R 
+  * [Radish](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/radish/infos/diseases_and_pests_description_uses_propagation)
+  * [Rapeseed (colza)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rapeseed-colza/infos/diseases_and_pests_description_uses_propagation)
+  * [Raspberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/raspberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Rhubarb](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rhubarb/infos/diseases_and_pests_description_uses_propagation)
+  * [Rice](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rice/infos/diseases_and_pests_description_uses_propagation)
+  * [Rosemary](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rosemary/infos/diseases_and_pests_description_uses_propagation)
+  * [Rutabaga](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rutabaga/infos/diseases_and_pests_description_uses_propagation)
+  * [Rye](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rye/infos/diseases_and_pests_description_uses_propagation)
+  * S 
+  * [Sage](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sage/infos/diseases_and_pests_description_uses_propagation)
+  * [Sorghum](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sorghum/infos/diseases_and_pests_description_uses_propagation)
+  * [Soybean](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/soybean/infos/diseases_and_pests_description_uses_propagation)
+  * [Spinach](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/spinach/infos/diseases_and_pests_description_uses_propagation)
+  * [Squash](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/squash/infos/diseases_and_pests_description_uses_propagation)
+  * [Starfruit (Carambola)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/starfruit-carambola/infos/diseases_and_pests_description_uses_propagation)
+  * [Strawberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/strawberry/infos/diseases_and_pests_description_uses_propagation)
+  * [Sugarcane](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sugarcane/infos/diseases_and_pests_description_uses_propagation)
+  * [Sunflower](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sunflower/infos/diseases_and_pests_description_uses_propagation)
+  * [Sweet potato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sweet-potato/infos/diseases_and_pests_description_uses_propagation)
+  * T 
+  * [Tarragon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tarragon/infos/diseases_and_pests_description_uses_propagation)
+  * [Tea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tea/infos/diseases_and_pests_description_uses_propagation)
+  * [Teff](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/teff/infos/diseases_and_pests_description_uses_propagation)
+  * [Thyme](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/thyme/infos/diseases_and_pests_description_uses_propagation)
+  * [Tobacco](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tobacco/infos/diseases_and_pests_description_uses_propagation)
+  * [Tomato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato/infos/diseases_and_pests_description_uses_propagation)
+  * [Turnip](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/turnip/infos/diseases_and_pests_description_uses_propagation)
+  * V 
+  * [Vanilla](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/vanilla/infos/diseases_and_pests_description_uses_propagation)
+  * W 
+  * [Walnut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/walnut/infos/diseases_and_pests_description_uses_propagation)
+  * [Watermelon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/watermelon/infos/diseases_and_pests_description_uses_propagation)
+  * [Wheat](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/wheat/infos/diseases_and_pests_description_uses_propagation)
+  * Y 
+  * [Yams](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/yams/infos/diseases_and_pests_description_uses_propagation)
+
+
+  * A 
+  * [Alfalfa](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/alfalfa)
+  * [Almond](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/almond)
+  * [Aloe vera](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/aloe-vera)
+  * [Amaranth](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/amaranth)
+  * [Anise](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/anise)
+  * [Apple](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/apple)
+  * [Apricot](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/apricot)
+  * [Artichoke](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/artichoke)
+  * [Arugula](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/arugula)
+  * [Asparagus](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/asparagus)
+  * [Avocado](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/avocado)
+  * [Azolla](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/azolla)
+  * B 
+  * [Banana](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/banana)
+  * [Barley](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/barley)
+  * [Basil](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/basil)
+  * [Bean](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/bean)
+  * [Beet](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/beet)
+  * [Bergamot](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/bergamot)
+  * [Blackberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/blackberry)
+  * [Black pepper](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/black-pepper)
+  * [Blueberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/blueberry)
+  * [Brazil nut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/brazil-nut)
+  * [Broad bean, dry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/broad-bean-dry)
+  * [Broccoli](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/broccoli)
+  * [Brussels sprouts](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/brussels-sprouts)
+  * [Buckwheat](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/buckwheat)
+  * C 
+  * [Cabbage (red, white, Savoy)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cabbage-red-white-savoy)
+  * [Cantaloupe](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cantaloupe)
+  * [Cardamom](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cardamom)
+  * [Carrot](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/carrot)
+  * [Cashew nuts](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cashew-nuts)
+  * [Cassava (manioc)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cassava-manioc)
+  * [Cauliflower](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cauliflower)
+  * [Celery](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/celery)
+  * [Chard](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chard)
+  * [Cherry (including sour)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cherry-including-sour)
+  * [Chestnut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chestnut)
+  * [Chickpea (gram pea)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chickpea-gram-pea)
+  * [Chicory](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chicory)
+  * [Chilli Pepper](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chilli-pepper)
+  * [Chinese cabbage](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chinese-cabbage)
+  * [Chives](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/chives)
+  * [Cinnamon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cinnamon)
+  * [Clove](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/clove)
+  * [Clover](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/clover)
+  * [Cocoa (cacao)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cocoa-cacao)
+  * [Coconut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/coconut)
+  * [Cocoyam](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cocoyam)
+  * [Coffee](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/coffee)
+  * [Collard greens](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/collard-greens)
+  * [Coriander (Cilantro)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/coriander-cilantro)
+  * [Corn (maize)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/corn-maize)
+  * [Cotton](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cotton)
+  * [Cowpea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cowpea)
+  * [Cranberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cranberry)
+  * [Cress](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cress)
+  * [Cucumber](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/cucumber)
+  * D 
+  * [Dates](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/dates)
+  * [Dill](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/dill)
+  * E 
+  * [Eggplant](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/eggplant)
+  * [Endive](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/endive)
+  * F 
+  * [Fennel](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fennel)
+  * [Fenugreek](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fenugreek)
+  * [Fig](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fig)
+  * [Finger Millet](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/finger-millet)
+  * [Fonio](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/fonio)
+  * G 
+  * [Garlic](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/garlic)
+  * [General](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/general)
+  * [Ginger](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/ginger)
+  * [Gooseberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/gooseberry)
+  * [Gourd](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/gourd)
+  * [Grape](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/grape)
+  * [Grapefruit](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/grapefruit)
+  * [Guava](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/guava)
+  * H 
+  * [Hazelnut (filbert)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/hazelnut-filbert)
+  * [Hop](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/hop)
+  * [Horseradish](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/horseradish)
+  * K 
+  * [Kale](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/kale)
+  * [Kiwi](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/kiwi)
+  * [Kohlrabi](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/kohlrabi)
+  * L 
+  * [Lavender](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lavender)
+  * [Leek](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/leek)
+  * [Lemon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lemon)
+  * [Lemon grass](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lemon-grass)
+  * [Lentil](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lentil)
+  * [Lettuce](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lettuce)
+  * [Lime, sour](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/lime-sour)
+  * M 
+  * [Macadamia](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/macadamia)
+  * [Mandarin oranges](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mandarin-oranges)
+  * [Mango](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mango)
+  * [Marjoram](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/marjoram)
+  * [Mint](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mint)
+  * [Molokhia (Mallow)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/molokhia-mallow)
+  * [Mulberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mulberry)
+  * [Mushrooms](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mushrooms)
+  * [Mustard](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/mustard)
+  * N 
+  * [Nutmeg](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/nutmeg)
+  * O 
+  * [Oats](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/oats)
+  * [Oil palm](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/oil-palm)
+  * [Okra](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/okra)
+  * [Onion](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/onion)
+  * [Orange](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/orange)
+  * [Oregano](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/oregano)
+  * P 
+  * [Papaya (pawpaw)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/papaya-pawpaw)
+  * [Parsley](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/parsley)
+  * [Parsnip](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/parsnip)
+  * [Pea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pea)
+  * [Peach](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/peach)
+  * [Peanut (groundnut)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/peanut-groundnut)
+  * [Pear](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pear)
+  * [Pearl Millet](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pearl-millet)
+  * [Pecan](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pecan)
+  * [Pepper, bell](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pepper-bell)
+  * [Pigeon pea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pigeon-pea)
+  * [Pineapple](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pineapple)
+  * [Pistachio](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pistachio)
+  * [Plantain](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/plantain)
+  * [PlantVillage](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/plantvillage)
+  * [Plum and prune](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/plum-and-prune)
+  * [Pomegranate](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pomegranate)
+  * [Potato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/potato)
+  * [Pumpkin](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/pumpkin)
+  * Q 
+  * [Quince](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/quince)
+  * R 
+  * [Radish](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/radish)
+  * [Rapeseed (colza)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rapeseed-colza)
+  * [Raspberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/raspberry)
+  * [Rhubarb](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rhubarb)
+  * [Rice](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rice)
+  * [Rosemary](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rosemary)
+  * [Rutabaga](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rutabaga)
+  * [Rye](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/rye)
+  * S 
+  * [Sage](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sage)
+  * [Sorghum](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sorghum)
+  * [Soybean](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/soybean)
+  * [Spinach](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/spinach)
+  * [Squash](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/squash)
+  * [Starfruit (Carambola)](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/starfruit-carambola)
+  * [Strawberry](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/strawberry)
+  * [Sugarcane](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sugarcane)
+  * [Sunflower](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sunflower)
+  * [Sweet potato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/sweet-potato)
+  * T 
+  * [Tarragon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tarragon)
+  * [Tea](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tea)
+  * [Teff](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/teff)
+  * [Thyme](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/thyme)
+  * [Tobacco](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tobacco)
+  * [Tomato](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/tomato)
+  * [Turnip](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/turnip)
+  * V 
+  * [Vanilla](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/vanilla)
+  * W 
+  * [Walnut](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/walnut)
+  * [Watermelon](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/watermelon)
+  * [Wheat](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/wheat)
+  * Y 
+  * [Yams](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/en/topics/yams)
+
+
+[About](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/about?locale=en) [FAQ](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/faq?locale=en) [Blog](https://web.archive.org/web/20141213093411/https://www.plantvillage.com/blog?locale=en) [Contact](https://web.archive.org/web/20141213093411/mailto:mayor@plantvillage.com)
+
+
+================================================================================
+

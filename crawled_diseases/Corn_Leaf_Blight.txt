@@ -1,0 +1,454 @@
+# Corn Leaf Blight
+
+Crawled: 2025-12-05 15:13:48
+Sources: 4
+
+================================================================================
+
+## Source 1: https://content.ces.ncsu.edu/gray-leaf-spot-in-corn
+Match Score: 1.0
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/gray-leaf-spot-in-corn?x=62750)
+[](https://content.ces.ncsu.edu/series/52/rss/ "Subscribe to Corn Disease Information")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/52/ "Browse Corn Disease Information publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Gray Leaf Spot in Corn [Corn Disease Information](https://content.ces.ncsu.edu/catalog/series/52/ "Browse Corn Disease Information publications")
+## Introduction
+[Skip to Introduction](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#section_heading_1229)
+Gray leaf spot of corn (GLS) is commonly seen in the Mid-Atlantic and Eastern corn belt states where favorable environmental conditions, high heat and humidity, occur annually. GLS is one of the most common foliar diseases in the Piedmont region of North Carolina. The disease rarely impacts corn yields, but may be severe when susceptible hybrids are planted in high risk areas: high disease pressure (inoculum), high humidity, low-lying areas of fields, and no-till/conservation tillage situations.
+## Pathogen and Disease Cycle
+[Skip to Pathogen and Disease Cycle](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#section_heading_15567)
+GLS is caused by the ascomycete fungus, _Cercospora zeae-maydis_. 
+The fungus survives on crop debris from previous growing seasons. In late spring, when conditions are warm (70-90°F) and humid (≥ 90%), the fungus will produce asexual spores (conidia) that are spread by wind to the lower leaves of growing corn plants. As long as conditions cause leaf wetness for at least 12 hours on infected plants, the fungus will continue to produce spores on the leaf lesions and spread through the wind. At the end of the growing season, the fungus remains in the crop debris sitting on top of or in the soil until susceptible plants and conducive conditions are present.
+## Symptoms
+[Skip to Symptoms](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#section_heading_1230)
+The lesions (spots) caused by the fungal disease are first found on the lower leaves, but may spread to higher leaves as the disease progresses. The lesions appear as yellow or tan rectangular spots with darkened margins (Figure 1). As lesions mature, they elongate and become more gray in color as spores are produced. Lesions may become several inches long, but are typically limited within the leaf veins. The amount and color of the lesions may vary among different hybrids.
+In early stages, several foliar diseases on corn may look similar to GLS:
+##### **Anthracnose leaf blight (_Colletotrichum graminicola_)**
+  * Early lesions are water-soaked and oval, but expand to irregular shapes.
+
+
+##### **Bacterial leaf streak (_Xanthomonas vasicola_)**
+  * This pathogen is not currently found in North Carolina, but may be transported here on infected plant materials. This pathogen produces rectangular lesions with a distinct yellow halo around the lesion when held up to the sun. Lesions are also devoid of fungal spores. Should bacterial leaf streak be suspected, contact local extension for assistance in identification.
+
+
+#####  [Common rust](https://content.ces.ncsu.edu/corn-rusts-common-and-southern-rust) (_Puccinia sorghi_)
+  * Early common rust lesions may produce small yellow lesions,but will form orange to brown pustules.
+
+
+##### **Curvularia leaf spot (_Curvularia lunata_) and Eyespot of Corn (_Aureobasidium zeae_)**
+  * Lesions are small and round with darkened margins and produce a characteristic halo around the lesions. Unlike GLS, the lesions do not elongate.
+
+
+##### **Northern corn leaf blight (_Exserohilum turcicum_)**
+  * The lesions of this disease will appear as yellow or tan rectangular spots, but will expand into large cigar-shaped lesions that are not limited by veins.
+
+
+##### **Southern corn leaf blight (_Bipolaris maydis_)**
+  * The lesions of this disease will appear as yellow or tan rectangular spots, but will not develop darkened margins.
+
+
+[ ![Gray leaf spot sysmptoms](https://content.ces.ncsu.edu/media/images/IMG-9693.mpo) ](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#img_dialog_15085)
+Early gray leaf spot symptoms
+Daisy Ahumada, NCSU 
+×
+##### Early gray leaf spot symptoms
+![Gray leaf spot sysmptoms](https://content.ces.ncsu.edu/media/images/IMG-9693.mpo)
+Daisy Ahumada, NCSU 
+[Print Image](https://content.ces.ncsu.edu/print_image/15085)
+[ ![Late gray leaf spot symptoms](https://content.ces.ncsu.edu/media/images/IMG-9391.mpo) ](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#img_dialog_15086)
+Developed gray leaf spot symptoms on lower leaves
+Daisy Ahumada, NCSU 
+×
+##### Developed gray leaf spot symptoms on lower leaves
+![Late gray leaf spot symptoms](https://content.ces.ncsu.edu/media/images/IMG-9391.mpo)
+Daisy Ahumada, NCSU 
+[Print Image](https://content.ces.ncsu.edu/print_image/15086)
+## Management
+[Skip to Management](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#section_heading_1231)
+#### **Crop Debris Destruction**
+  * Destroy all stalks and other debris from fields, as soon after harvest as possible. Till debris as deep into the soil as possible, while managing soil erosion.
+  * Burning is not an effective control method as it only removes the debris on the surface. If burning is used to remove excess debris, it should be combined with tillage to push debris to deeper levels of soil.
+
+
+#### **Crop Rotation**
+  * The GLS fungus is limited to corn, so crop rotation with any other crop is effective at reducing disease pressure.
+  * The longer the crop rotation, the more beneficial the rotation is at lowering the disease pressure.
+    * A 3 year crop rotation is more beneficial than a 2 year rotation, though a 2 year rotation is more beneficial than no rotation.
+
+
+#### **Resistant Varieties**
+  * Several hybrids are available with partial resistance to GLS. Ask your seed supplier for these hybrids.
+
+
+#### **Plant Health and Scouting**
+  * Reduce drought stress through irrigation.
+  * Reduce nutrient stress through proper fertilization.
+  * Scout for GLS on the lower leaves prior to VT (tasseling).
+
+
+#### **Chemical Control**
+  * Fungicide applications may be valuable to protect yield when applied between VT and R2.
+  * For fungicide efficacy ratings, see the efficacy table on the [NC State Corn extension portal](https://corn.ces.ncsu.edu/corn-fungicide-efficacy-table/).
+
+
+## Useful Resources
+[Skip to Useful Resources](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn#section_heading_15569)
+  * The [NC State University Plant Disease and Insect Clinic](https://pdic.ces.ncsu.edu/) provides diagnostics and control recommendations
+  * The [NC State Extension Plant Pathology portal](http://plantpathology.ces.ncsu.edu/) provides information on crop disease management
+  * The _[North Carolina Agricultural Chemicals Manual](https://content.ces.ncsu.edu/north-carolina-agricultural-chemicals-manual)_
+  * The Crop Protection Network [factsheet for gray leaf spot](https://cropprotectionnetwork.org/resources/articles/diseases/gray-leaf-spot-of-corn) provides other resources for ID and management.
+
+
+# Author 
+
+Daisy Ahumada 
+     Assistant Professor and Extension Field Crop Pathology Specialist   
+Entomology & Plant Pathology 
+  * Keywords:
+  * [Corn](https://content.ces.ncsu.edu/catalog?keywords=corn)
+  * [Corn Production](https://content.ces.ncsu.edu/catalog?keywords=corn-production)
+  * [Leaf Spot](https://content.ces.ncsu.edu/catalog?keywords=leaf-spot)
+  * [Plant Pathology](https://content.ces.ncsu.edu/catalog?keywords=plant-pathology)
+  * [Fungus](https://content.ces.ncsu.edu/catalog?keywords=fungus)
+  * [Vegetable](https://content.ces.ncsu.edu/catalog?keywords=vegetable)
+  * [Field Crop](https://content.ces.ncsu.edu/catalog?keywords=field-crop)
+  * [Grain](https://content.ces.ncsu.edu/catalog?keywords=grain)
+  * [Corn Disease](https://content.ces.ncsu.edu/catalog?keywords=corn-disease)
+
+
+Find more information at the following NC State Extension websites:
+[Corn](https://corn.ces.ncsu.edu) [Extension Plant Pathology](https://plantpathology.ces.ncsu.edu) [Integrated Pest Management](https://ipm.ces.ncsu.edu) [Organic Commodities](https://organiccommodities.ces.ncsu.edu) [Vernon James Center](https://vernonjames.ces.ncsu.edu)
+Publication date: Sept. 30, 2020   
+Reviewed/Revised: Sept. 28, 2023   
+
+[](https://content.ces.ncsu.edu/series/52/rss/ "Subscribe to Corn Disease Information")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/52/ "Browse Corn Disease Information publications")
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+NC Cooperative Extension prohíbe la discriminación por raza, color, nacionalidad, edad, sexo (incluyendo el embarazo), discapacidad, religión, orientación sexual, identidad de género, información genética, afiliación política, y estatus de veteran.
+Recommendations for the use of agricultural chemicals are included in this publication as a convenience to the reader. The use of brand names and any mention or listing of commercial products or services in this publication does not imply endorsement by NC State University or N.C. A&T State University nor discrimination against similar products or services not mentioned. Individuals who use agricultural chemicals are responsible for ensuring that the intended use complies with current regulations and conforms to the product label. Be sure to obtain current information about usage regulations and examine a current product label before applying any chemical. For assistance, contact your local N.C. Cooperative Extension county center.
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/gray-leaf-spot-in-corn)
+![](https://content.ces.ncsu.edu/gray-leaf-spot-in-corn)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 2: https://extension.sdstate.edu/northern-corn-leaf-blight-developing-corn
+Match Score: 1.0
+
+[ Skip to main content ](https://extension.sdstate.edu/northern-corn-leaf-blight-developing-corn#main-content)
+[ ](https://extension.sdstate.edu/)
+[ Menu Close ](https://extension.sdstate.edu/northern-corn-leaf-blight-developing-corn)
+  * [ Agriculture ](https://extension.sdstate.edu/agriculture)
+    * [ Livestock ](https://extension.sdstate.edu/agriculture/livestock)
+      * [ Beef ](https://extension.sdstate.edu/agriculture/livestock/beef)
+      * [ Dairy ](https://extension.sdstate.edu/agriculture/livestock/dairy)
+      * [ Swine ](https://extension.sdstate.edu/agriculture/livestock/swine)
+      * [ Sheep & Goats ](https://extension.sdstate.edu/agriculture/livestock/sheep-goats)
+      * [ Other Animals ](https://extension.sdstate.edu/agriculture/livestock/other-animals)
+      * [ Animal Health & Care ](https://extension.sdstate.edu/agriculture/livestock/animal-health-care)
+      * [ Pasture ](https://extension.sdstate.edu/agriculture/livestock/pasture)
+      * [ Facilities ](https://extension.sdstate.edu/agriculture/livestock/facilities)
+    * [ Crops ](https://extension.sdstate.edu/agriculture/crops)
+      * [ Corn ](https://extension.sdstate.edu/agriculture/crops/corn)
+      * [ Soybean ](https://extension.sdstate.edu/agriculture/crops/soybean)
+      * [ Wheat ](https://extension.sdstate.edu/agriculture/crops/wheat)
+      * [ Sunflower & Oilseeds ](https://extension.sdstate.edu/agriculture/crops/sunflower-oilseeds)
+      * [ Forage ](https://extension.sdstate.edu/agriculture/crops/forage)
+      * [ Cover Crops ](https://extension.sdstate.edu/agriculture/crops/cover-crops)
+      * [ Other Crops ](https://extension.sdstate.edu/agriculture/crops/other-crops)
+    * [ Ag Business ](https://extension.sdstate.edu/agriculture/ag-business)
+    * [ Safety & Training ](https://extension.sdstate.edu/agriculture/safety-training)
+    * [ Natural Resources & Conservation ](https://extension.sdstate.edu/agriculture/natural-resources-conservation)
+    * [ Climate and Weather ](https://extension.sdstate.edu/agriculture/climate-and-weather)
+    * [ Every Acre Counts ](https://extension.sdstate.edu/agriculture/every-acre-counts)
+  * [ 4-H ](https://extension.sdstate.edu/south-dakota-4-h)
+    * [ 4H Event Deadlines ](https://extension.sdstate.edu/south-dakota-4-h/4h-event-deadlines)
+    * [ Events & Opportunities ](https://extension.sdstate.edu/south-dakota-4-h/events-opportunities)
+      * [ Camps & Outdoor Education ](https://extension.sdstate.edu/south-dakota-4-h/events-opportunities/4-h-outdoor-education)
+      * [ Competitions ](https://extension.sdstate.edu/south-dakota-4-h/events-opportunities/competitions)
+      * [ Conferences and Teens ](https://extension.sdstate.edu/south-dakota-4-h/events-opportunities/conference-and-teens)
+      * [ Civic Education ](https://extension.sdstate.edu/civic-education)
+    * [ About 4-H ](https://extension.sdstate.edu/south-dakota-4-h/learn-about-sdsu-extension-4-h)
+      * [ 4-H Policies & Procedures ](https://extension.sdstate.edu/south-dakota-4-h/learn-about-sdsu-extension-4-h/4-h-policies-procedures)
+    * [ Competitions & State Fair ](https://extension.sdstate.edu/south-dakota-4-h/competitions-state-fair)
+    * [ Projects & Resources ](https://extension.sdstate.edu/south-dakota-4-h/projects-resources)
+    * [ Youth Development ](https://extension.sdstate.edu/south-dakota-4-h/youth-development)
+    * [ Volunteers & Supporters ](https://extension.sdstate.edu/south-dakota-4-h/volunteers-supporters)
+  * [ Garden & Yard ](https://extension.sdstate.edu/garden-yard)
+    * [ Fruit ](https://extension.sdstate.edu/garden-yard/fruit)
+    * [ Vegetables ](https://extension.sdstate.edu/garden-yard/vegetables)
+    * [ Flowers & Ornamental ](https://extension.sdstate.edu/garden-yard/flowers-ornamental)
+    * [ Lawns ](https://extension.sdstate.edu/garden-yard/lawns)
+    * [ Trees & Shrubs ](https://extension.sdstate.edu/garden-yard/trees-shrubs)
+    * [ Problems & Solutions ](https://extension.sdstate.edu/garden-yard/problems-and-solutions)
+    * [ Master Gardeners ](https://extension.sdstate.edu/garden-yard/master-gardener-volunteer-program)
+    * [ Community Gardens ](https://extension.sdstate.edu/garden-yard/community-gardens)
+  * [ Food ](https://extension.sdstate.edu/food)
+    * [ Local Foods ](https://extension.sdstate.edu/food/local-foods)
+    * [ Meat ](https://extension.sdstate.edu/food/meat)
+    * [ Nutrition ](https://extension.sdstate.edu/food/nutrition)
+    * [ Preservation ](https://extension.sdstate.edu/food/preservation)
+    * [ Safety ](https://extension.sdstate.edu/food/safety)
+  * [ Wellness ](https://extension.sdstate.edu/wellness)
+    * [ Children ](https://extension.sdstate.edu/wellness/children)
+    * [ Chronic Disease ](https://extension.sdstate.edu/wellness/chronic-disease)
+    * [ Mental Health ](https://extension.sdstate.edu/wellness/mental-health)
+    * [ Older Adults ](https://extension.sdstate.edu/wellness/older-adults)
+    * [ Personal Finances ](https://extension.sdstate.edu/wellness/personal-finances)
+    * [ Physical Activity ](https://extension.sdstate.edu/wellness/physical-activity)
+  * [ Community ](https://extension.sdstate.edu/community)
+
+
+  * [ About ](https://extension.sdstate.edu/about)
+    * [ Our Experts ](https://extension.sdstate.edu/about/our-experts)
+    * [ Volunteers ](https://extension.sdstate.edu/about/volunteers)
+    * [ Impact ](https://extension.sdstate.edu/about/impact)
+    * [ Newsletters ](https://extension.sdstate.edu/about/newsletters)
+  * [ News ](https://extension.sdstate.edu/news)
+  * [ Events ](https://extension.sdstate.edu/events)
+
+
+[ ](https://extension.sdstate.edu/northern-corn-leaf-blight-developing-corn)
+Keywords
+[Advanced Search](https://extension.sdstate.edu/search)
+[ ](javascript:window.print\(\))
+## Breadcrumb
+  1. [Home](https://extension.sdstate.edu/)
+
+
+#  Northern Corn Leaf Blight Developing in Corn
+![Professional portrait of Connie Strunk](https://extension.sdstate.edu/sites/default/files/styles/user_blurb_48x48_/public/2025-10/Strunk-Connie_2025_WEB.jpg?itok=ElsJIADu)
+####  [Connie Strunk](https://extension.sdstate.edu/about/our-experts/connie-strunk)
+SDSU Extension Plant Pathology Field Specialist 
+![Corn leaf with “cigar” shaped tan to gray lesions throughout.](https://extension.sdstate.edu/sites/default/files/styles/image_width_800/public/2019-08/W-00358-01-northern-corn-leaf-blight-symptoms.jpg?itok=wV77QsTs)
+Figure 1. Northern corn leaf blight symptoms.
+_Written with contributions by Emmanuel Byamukama, former SDSU Extension Plant Pathologist._
+Northern corn leaf blight (NCLB) was found in a few corn fields scouted recently. The disease was found at very low severity, except occasionally when an individual plant was found with several lesions on one leaf (Figure 1). The disease is characterized by long (1 to 6 inches) “cigar” shaped tan to gray lesions. The lesions have dark brown margin and can continue to expand in both directions over time.
+## Disease Cycle
+Northern corn leaf blight is caused by a fungal pathogen _Setosphaeria turcica_ (Syn. _Exserohilum turcium_). The pathogen overwinters in corn residue and is dispersed onto corn leaves by wind and splashing from rain (Figure 2). Under extended leaf wetness conditions (at least six hours) and warm temperatures (<81 F), spores germinate and disease development is initiated. The disease continues to develop throughout the season. Although spores of NCLB pathogen can be blown into the field, spores from corn residue within the field is the major source of the inoculum.
+![An illustration explaining the Northern Corn Blight disease cycle. The disease begins as fungus overwinters in corn residue. Wind and rain then spread the spores to corn leaves. After infection, lesions begin to appear. Lesions then spread to higher leaves and the cycle repeats.](https://extension.sdstate.edu/sites/default/files/styles/image_width_800/public/2019-08/W-00358-02-northern-corn-blight-disease-cycle.jpg?itok=QaCcL-E_)
+Figure 2. Northern corn leaf blight disease cycle. Source: Crop Protection 
+## Management Strategy
+Northern corn leaf blight is best managed by using resistant hybrids. Resistance to NCLB has been bred into most hybrids. Crop rotations and residue reduction can help in reducing inoculum but inoculum can also come from outside the field (blown in by wind). Susceptible hybrids with NCLB starting to develop at tasseling may benefit from a fungicide application. Several fungicides on market have good or very good efficacy against NCLB. A fungicide efficacy table for corn can be accessed [online](https://crop-protection-network.s3.amazonaws.com/publications/cpn-2011-corn-fungicide-efficacy-for-control-of-corn-diseases.pdf). The fungicide efficacy table is produced by the Corn Pathology Working Group, in the Central region, of which SDSU has contributed data.
+[ ](http://sdstate.edu)
+South Dakota State University 
+Brookings, SD 57007 
+Questions? Call [1.605.688.4792 ](tel:1-605-688-4792%E2%80%A8) or email sdsu.extension@sdstate.edu
+##  Follow Us 
+[ Facebook ](https://www.facebook.com/SDSUExtension/) [ Twitter ](https://twitter.com/SDSUExtension/) [ YouTube ](https://www.youtube.com/channel/UCj-FmcdznusII4O59us1BuQ) [ Instagram ](https://www.instagram.com/sdsuextension/)
+##  Sign Up for Our Newsletter 
+Receive the latest information from SDSU Extension
+[Subscribe](https://extension.sdstate.edu/about/sdsu-extension-newsletters)
+##  More Links 
+## Footer menu
+  * [ Civil Rights ](https://extension.sdstate.edu/civil-rights)
+  * [ Mesonet at SDState ](https://climate.sdstate.edu/)
+  * [ Legal ](https://extension.sdstate.edu/legal)
+
+
+© 2025 South Dakota Board of Regents. South Dakota State University, South Dakota counties, and USDA cooperating. All rights reserved. 
+South Dakota State University adheres to AA/EEO guidelines in offering educational programs and services. 
+
+
+================================================================================
+
+## Source 3: https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/disease/agron/corn/CoSCLB.html
+Match Score: 1.0
+
+The Wayback Machine - https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/disease/agron/corn/CoSCLB.html
+![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/images/lines/lvlogo.gif)
+# Southern Corn Leaf Blight
+![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/images/lines/orangeln.gif) ![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/Images/diseases/corn/sclb1s.gif) | ![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/Images/diseases/corn/sclb2s.gif)  
+---|---  
+![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/Images/diseases/corn/sclb3s.gif) | ![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/Images/diseases/corn/sclb4s.gif)  
+# Southern Leaf Blight
+  
+
+[Southern corn leaf blight ](https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/disease/agron/Expos/Helminth.html) is caused by the fungus _Bipolaris maydis_ (Nisikado & Miyake) Shoemaker, teleomorph _Cochliobolus heterostrophus_ (Drechs.)Drechs. This disease has many synonyms associated with both its common name and the scientific name of the causal organism. The imperfect stage of the fungus exists in two distinct races; Race O (old race) and Race T (virulent on corn containing Texas male sterile cytoplasm, Tm-sc). Both races produce phytotoxins. The phytotoxin produced by Race O is nonspecific to cytoplasm types and is produced in small amounts. Race T produces a phytotoxin that specifically affects corn containing Tm-sc. Common hosts of the fungus are corn, sorghum and teosinte. The fungus overwinters on crop debris, primarily on the soil surface, as mycelium, conidiospores and chlamydospores. Conidiospores are windblown or splashed by water to fresh plant tissue in the spring. The spores germinate on the leaf surface and infect the host directly and through stomata. Disease development is favored by warm ( 20-30oC) moist weather and the presence of free moisture on the host tissue surface. The fungus is very prolific; able to complete an entire life cycle in 60-72 hours under favorable weather conditions. 
+Southern corn leaf blight is of great significance in the history of American agriculture because of its epidemic (or epiphytotic) proportions in 1970 and subsequent devastation of much of the corn crop that year. The monetary estimate attached to the epidemic was $1 billion.   
+
+![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/Images/cycles/disgen.gif)
+## Symptoms
+  
+
+Symptoms associated with this disease vary greatly depending on which race is present. Infections by both races begin on lower leaves and progress up the plant. Leaf symptoms associated with both races are similar on corn that has normal cytoplasm but vary greatly on corn containing Texas male sterile cytoplasm (Tm-sc) Race O is typically thought of as the less virulent of the two races. Symptoms that occur with this race vary somewhat in size and shape depending on the genetic makeup of the corn hybrid or inbred. The O race is primarily a leaf pathogen. Lesions typically elongated and vein-limited with dimensions ranging from 2-6 cm in width by 3-22 cm in length. Leaf spots are tan in color with a buff to brown border. Race T can infect both normal and Tm-sc corn. Symptoms on normal cytoplasm hybrids are small leaf spots that are few in number. The most dramatic symptoms are seen on corn containing Tm-sc. On these plants leaves, leaf sheaves, ear husks, kernels and stalks. Leaf lesions are elliptical to spindle shaped and may be up to several cm in length. The lesions are tan with a dark red to purple border. It is very common to have large blighted areas form when the lesions merge. The fungus also produces large numbers of dark spores in infected areas. Other infected plant tissues exhibit similar symptoms. Ear infections are characterized by black moldy growth (conidia) on the kernels and ear and cob rot can occur. Inner husks that come in contact with infected kernels are also black in color. Stalk injury may be present in two forms; fungal lesions and stalk rot that occurs when plants are predisposed to this condition by premature leaf loss.  
+
+## Plant Health Management
+### Resistant Hybrids
+Resistant crop material is readily available to both races of the pathogen and should be used as the primary means of controlling plant health.   
+
+### Residue Management
+The causal organism survives in plant debris and burial of this material has proven effective in some instances. However, there are parts of the country where the fungus can survive on buried debris so a rotation to a nonhost crop would be most effective. Crop rotation may also be more practical in a farming operation that is conservation tillage oriented.  
+  
+  
+
+### Fungicide Application
+There are fungicides labeled for the control of southern corn leaf blight and stalk rot. The list includes mancozeb and propiconazole, labeled for field corn, popcorn and sweet corn. Maneb and maneb plus zinc are also labeled for control on popcorn and sweet corn (1997). These fungicides do have restrictions regarding application timing and feeding residue to livestock. They may also be cost prohibitive in general production situations.  
+
+
+## References
+Schurtleff, M.C. (ed.) 1980. Compendium of Corn Diseases (2nd ed.) American Phytopathological Society, St Paul, MN, PP.15-16.  
+
+Ullstrup, A.J. 1971. Southern corn leaf blight and other corn leaf diseases. BP-5- 9,7pp. Cooperative Extension Service, Purdue Univ.  
+
+Ullstrup, A.J. 1972.The impact of the southern corn leaf blight epidemics of 1970-71. Annu Rev. Phytopathol. 10:37-50.  
+
+
+
+## Useful Links 
+[ North Carolina State University](https://web.archive.org/web/20100723184952/http://ipm_www.ncsu.edu/corn/diseases/corn_diseases.html#S_Blight)
+[Purdue University ](https://web.archive.org/web/20100723184952/http://www.btny.purdue.edu/Extension/Pathology/CropDiseases/Corn/corn2.html#southerncornleafblight)
+
+
+* * *
+## Caveat
+This description is presented for information only and no endorsement is intended for products listed, nor criticism meant for products not mentioned. Always consult the product label before purchasing and using any pesticide.
+Material contained on the Links from the page are the responsibility of the linked page's author(s). 
+![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/images/lines/orangeln.gif)
+This page was drafted by: [Jane Christensen](https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/refs/contribs.html#christensen), Department of Plant Pathology, University of Nebraska-Lincoln
+Disease images were provided by:  
+
+[Dr. David Wysong](https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/refs/contribs.html#wysong), Department of Plant Pathology, University of Nebraska-Lincoln  
+and  
+[Dr. John Watkins](https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/refs/contribs.html#watkins), Department of Plant Pathology, University of Nebraska-Lincoln
+![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/images/lines/orangeln.gif)
+Questions, Comments, Complaints and Complements?
+This page is authored and maintained by:  
+Dr. J.E. Partridge, Department of Plant Pathology, University of Nebraska-Lincoln
+[![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/images/icon/mailbox.gif) ](https://web.archive.org/web/20100723184952/mailto:jpartridge1@unl.edu)E-Mail [![](https://web.archive.org/web/20100723184952im_/http://nu-distance.unl.edu/homer/images/icon/pphome.gif)](https://web.archive.org/web/20100723184952/http://nu-distance.unl.edu/homer/index.htm)Home Page
+Copyright (C) 2008 J.E. Partridge, University of Nebraska-Lincoln. All Rights Reserved. 
+
+
+================================================================================
+
+## Source 4: https://www.cropscience.bayer.us/articles/bayer/goss-wilt-identification-and-management
+Match Score: 1.0
+
+_location_off_ Add zip code
+* * *
+[![Crop Science](https://www.cropscience.bayer.us/_next/image?url=%2Flogo-bayer.svg&w=96&q=75)](https://www.cropscience.bayer.us/)
+Crop ScienceUnited States
+_search_
+_menu_
+
+3 MIN READ
+# Goss’s Wilt Identification and Management
+September 5, 2018
+## KEY POINTS
+  * Goss’s Wilt is a bacterial disease that has increased in frequency and severity since first identified in Nebraska during 1969.
+  * Management practices to reduce incidences of bacteria-caused diseases include planting disease tolerant seed products, if available, and reducing pathogen inoculum in crop residue by tillage or crop rotation.
+
+
+## SYMPTOMS
+Goss’s Wilt is an economically significant disease of dent corn, food-grade corn, sweetcorn, and popcorn.1 The disease occurs at one of two phases within the corn plant: seedling wilt that can result in a systemic infection, and an adult-plant wilt, which is typically associated with leaf blight. Although the seedling systemic wilt is observed less frequently than the leaf blight, early infection may result in wilted and dead seedlings.
+The leaf blight phase causes gray to light yellow lesions with wavy margins that roughly follow leaf veins. Two characteristic symptoms of Goss’s Wilt are the presence of dark green to black water-soaked spots near the edges of expanding lesions or the appearance of “freckles” within infected areas of leaves (Figure 1). Goss’s Wilt “freckles” are luminous when leaves are held to block the sun (Figure 2). Bacterial exudates (ooze) on leaf surfaces can also be used to differentiate Goss’s Wilt as they have a shiny, shellac-like appearance when dried (Figure 3). Goss’s Wilt can be mistaken with symptoms of northern corn leaf blight, Stewart’s wilt, or necrotic areas of leaves resulting from drought or nutrient deficiencies (Figure 4, page 2).
+![](https://cs-assets.bayer.com/is/image/bayer/GossWilt1)
+_Figure 1. Goss’s Wilt leaf freckles._
+![](https://cs-assets.bayer.com/is/image/bayer/GossWilt2)
+_Figure 2. Goss’s Wilt leaf freckles appear luminous when held up to block the sun._
+![](https://cs-assets.bayer.com/is/image/bayer/GossWilt3)
+_Figure 3. Goss’s Wilt bacterial ooze may have a shiny, shellac-like appearance._
+![](https://cs-assets.bayer.com/is/image/bayer/GossWilt4)
+_Figure 4. Corn leaf symptoms, left to right - northern corn leaf blight, heat stress, Stewart’s wilt, and Goss’s Wilt._
+## DISEASE CYCLE
+The pathogen that causes Goss’s Wilt overwinters in infested corn residue on the soil surface, which is the primary source of inoculum for the following corn crops. The pathogen enters plants through wounds created by wind, blowing soil (sandblasting effect), and hail. Additionally, the bacterium can enter plants through natural plant openings. The pathogen can survive in and on seed; however seed to seedling pathogen transmission is very low (about 2%).2 Insects have not been known to be a factor with the spread or development of Goss’s Wilt.1,2
+The initial infection usually occurs as rain or irrigation water splashes the inoculum from infested corn residue onto corn plants. The optimal temperature for disease development is 80 °F and all plant parts can be infected.1
+## MANAGEMENT
+Selecting seed products tolerant to Goss’s Wilt is the best management strategy to reduce the disease’s impact on yield potential. Other management practices that can contribute to reducing the amount of overwintering Goss’s Wilt inoculum include the following:
+  * Continuous corn rotations may increase the levels of overwintering Goss’s Wilt pathogen over time. Rotating to other non-host crops such as soybean, dry bean, small grains, or alfalfa will contribute to corn surface residue breakdown thus reducing the amount of overwintering inoculum for subsequent corn crops.
+  * Any tillage which buries infected crop residue, encouraging decomposition, can be effective in reducing the levels of the Goss’s Wilt pathogen. However, this may not be a viable option in all situations.
+  * Other hosts for the pathogen include foxtail species, shattercane, johnsongrass, large crabgrass, and a common cover crop annual ryegrass.3 Controlling these alternative plant hosts for Goss’s Wilt may contribute to reducing the amount of inoculum.
+
+
+## Sources:
+1 Jackson, T.A., Harveson, R.M., and Vidaver, A.K. 2007. Goss’s bacterial wilt and leaf blight of corn. NebGuide, G1675. University of Nebraska –Lincoln. [htttp://extensionpublications.unl.edu/](http://extensionpublications.unl.edu/assets/pdf/g1675.pdf)
+2 Wise, K., Ruhl, G., and Creswell, T. 2010. Goss’s bacterial wilt and leaf blight. BP-81-W. Purdue University Extension. <https://www.extension.purdue.edu>/
+3 Freije, A., Ikley, J., Wise, K., and Johnson, B. 2015. Goss’s wilt on grass hosts. BP-88-W. Purdue University Extension. <https://extension.purdue.edu>/
+4 Biddle, J.A., et. al. 1990. Seed transmission of Clavibacter michiganense subsp. Nebraskense in corn. Plant Disease 74:908-911. <https://www.apsnet.org>/
+Web sources verified 07/17/18.
+ID 180716122901
+###### Seed Brands & Traits
+[
+  * Deltapine® Seed](https://www.cropscience.bayer.us/brands/deltapine)[
+  * DEKALB® Seed](https://www.cropscience.bayer.us/brands/dekalb)[
+  * Asgrow® Seed](https://www.cropscience.bayer.us/brands/asgrow)[
+  * WestBred® Seed](https://www.cropscience.bayer.us/brands/westbred)[
+  * Channel® Seed](https://www.cropscience.bayer.us/brands/channel)[
+  * Bayer Traits](https://www.cropscience.bayer.us/traits) 
+
+###### Crop Protection
+[
+  * Fungicides](https://www.cropscience.bayer.us/crop-protection/catalog?productType=Fungicide&p=1)[
+  * Herbicides](https://www.cropscience.bayer.us/crop-protection/catalog?productType=Herbicide&p=1)[
+  * Insecticides](https://www.cropscience.bayer.us/crop-protection/catalog?productType=Insecticide&p=1)[
+  * Seed Treatments](https://www.cropscience.bayer.us/crop-protection/catalog?productType=Seed+Treatment) 
+
+###### Tools
+[
+  * Where to Buy](https://www.cropscience.bayer.us/tools/where-to-buy)[
+  * Local Yield Results](https://www.cropscience.bayer.us/tools/local-yield-results)[
+  * FieldView](https://www.cropscience.bayer.us/tools/fieldview)[
+  * Insect Forecast](https://www.insectforecast.com/) 
+
+###### Bayer
+[
+  * About Bayer Crop Science](https://www.cropscience.bayer.us/about-us)[
+  * Contact Us](https://www.cropscience.bayer.us/contact-us)[
+  * News & Press](https://www.cropscience.bayer.us/news-press)[
+  * Bayer PLUS Rewards](https://www.cropscience.bayer.us/bayer-plus-programs)[
+  * Bayer Global](https://www.bayer.com)[
+  * Investors](https://www.bayer.com/en/investors)[
+  * Careers](https://www.bayer.com/en/us/careers)[
+  * Bayer Crop Science Merchandise Store](https://bayer.corpmerchandise.com/)[
+  * Channel Seed Merchandise Store](https://channelbio.corpmerchandise.com/) 
+
+###### Disclaimer
+Always read and follow pesticide label directions, insect resistance management requirements (where applicable), and grain marketing and all other stewardship practices.
+Read More
+Follow Us
+  * [](https://www.facebook.com/Bayer4CropsUS)
+  * [](https://www.youtube.com/channel/UC4onFA8bcsYEzZet0AOlDgg)
+  * [](https://www.instagram.com/bayer4cropsus/)
+  * [](https://x.com/Bayer4CropsUS)
+
+
+©2025 Bayer Group. All rights reserved.
+[
+  * Conditions of Use](https://www.cropscience.bayer.us/conditions-of-use)[
+  * Privacy Statement](https://www.cropscience.bayer.us/privacy-statement)[
+  * Health Data Privacy Statement](https://www.cropscience.bayer.us/privacy-statement/health-data-privacy-statement)[
+  * Imprint](https://www.cropscience.bayer.us/imprint)[
+  * California Transparency in Supply Chains](https://www.bayer.com/en/sustainability/bayer-modern-slavery-statement)[
+  * Cookie Settings](https://www.cropscience.bayer.us/articles/bayer/goss-wilt-identification-and-management)[
+  * Intellectual Property (WestBred)](https://cs.bayerpatents.bayer.com/) 
+
+_expand_less_ Top
+
+
+================================================================================
+

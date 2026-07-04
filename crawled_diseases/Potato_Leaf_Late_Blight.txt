@@ -1,0 +1,842 @@
+# Potato Leaf Late Blight
+
+Crawled: 2025-12-05 15:15:01
+Sources: 4
+
+================================================================================
+
+## Source 1: https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/
+Match Score: 0.8780487804878049
+
+[Skip to main content](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#content)
+#  [![NC State Extension](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg)](https://www.ces.ncsu.edu)
+  * [County Centers](https://gardening.ces.ncsu.edu/local-county-center/)
+  * [View All Topics](https://gardening.ces.ncsu.edu/topics/)
+  * [Become a Student](https://cals.ncsu.edu/students/my-path-to-cals/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+
+
+Menu
+![](https://www.ces.ncsu.edu/wp-content/themes/extension-16/banners/16x5/gardening.jpg)
+## [Gardening](https://gardening.ces.ncsu.edu/)
+  * [Meet Our Staff](https://gardening.ces.ncsu.edu/people/)
+  * [Gardens, Lawns & Landscapes chevron_right](http://gardening.ces.ncsu.edu/#)
+    * [Community Gardens](https://nccommunitygardens.ces.ncsu.edu/)
+    * [Extension Gardener Handbook](https://extensiongardener.ces.ncsu.edu/extension-gardener-handbook/)
+    * [Extension Master Gardener Program](https://emgv.ces.ncsu.edu)
+    * [JC Raulston Arboretum](https://www.ncsu.edu/jcraulstonarboretum/index.php)
+    * [Online, Non-Credit Courses](https://extensiongardener.ces.ncsu.edu/online-non-credit-courses/)
+    * [Plant Toolbox](https://plants.ces.ncsu.edu/)
+    * [Programs & Publications](https://extensiongardener.ces.ncsu.edu)
+    * [Therapeutic Horticulture](https://therapeutic-hort.ces.ncsu.edu)
+    * [Youth Gardening](https://growforit.ces.ncsu.edu/)
+  * [Gardening chevron_right](https://gardening.ces.ncsu.edu/)
+    * [Extension Gardener Handbook](https://extensiongardener.ces.ncsu.edu/extension-gardener-handbook/)
+    * [Food Safety](https://growingsafergardens.files.wordpress.com/2012/10/foodsafetywebcurriculum-10-24-12.pdf)
+    * [Garden Calendars for Planning](https://gardening.ces.ncsu.edu/garden-calendars/)
+    * [Landscape Design](https://gardening.ces.ncsu.edu/landscape-design/)
+    * [Landscape Management](https://content.ces.ncsu.edu/catalog/department/70/horticultural-science/?keywords=landscaping)
+    * [Propagation](http://content.ces.ncsu.edu/13-propagation/)
+    * [Pruning](https://content.ces.ncsu.edu/catalog/department/70/horticultural-science/?keywords=pruning)
+    * [Soils](https://gardening.ces.ncsu.edu/soils/)
+    * [Water](https://gardening.ces.ncsu.edu/water-2/)
+    * [Weather and Fire](https://gardening.ces.ncsu.edu/weather-2-2/)
+    * [Youth](https://gardening.ces.ncsu.edu/youth/)
+      * [Gardening in Preschools](https://gardening.ces.ncsu.edu/youth/gardening-in-preschools/)
+  * [Animals in the Garden chevron_right](https://gardening.ces.ncsu.edu/)
+    * [Attracting Wildlife & Beneficial Insects](https://gardening.ces.ncsu.edu/attracting-birds-beneficial-insects-other-wildlife/)
+    * [Backyard Chickens](https://gardening.ces.ncsu.edu/backyard-chickens/)
+  * [Integrated Pest Management chevron_right](https://gardening.ces.ncsu.edu/integrated-pest-management/)
+    * [Managing Diseases in Your Landscape](https://gardening.ces.ncsu.edu/integrated-pest-management/diseases/)
+    * [Managing Insects in Your Landscape](https://gardening.ces.ncsu.edu/integrated-pest-management/insects-2/)
+    * [Managing Weeds in Your Landscape](https://gardening.ces.ncsu.edu/integrated-pest-management/weeds/)
+    * [Managing Wildlife in Your Landscape](https://gardening.ces.ncsu.edu/integrated-pest-management/wildlife-5/)
+    * [Pesticide Safety](http://pesticidestewardship.org/homeowner/Pages/introduction.aspx)
+  * [Plants & Mushrooms chevron_right](https://gardening.ces.ncsu.edu/gardening-plants/)
+    * [Plant Toolbox](http://plants.ces.ncsu.edu)
+    * [Extension Gardener Handbook](https://content.ces.ncsu.edu/extension-gardener-handbook/18-plants-grown-in-containers)
+    * [Flowers](https://gardening.ces.ncsu.edu/gardening-plants/flowers-2/)
+    * [Fruits & Nuts](https://gardening.ces.ncsu.edu/gardening-plants/fruit-3/)
+    * [Herbs](https://gardening.ces.ncsu.edu/fletcher/programs/herbs/crops/culinary/index.html)
+    * [Houseplants](https://gardening.ces.ncsu.edu/gardening-plants/houseplants/)
+    * [Lawns](https://gardening.ces.ncsu.edu/gardening-plants/lawns-2/)
+    * [Mushrooms](https://gardening.ces.ncsu.edu/growing-mushrooms)
+    * [Native Plants](https://gardening.ces.ncsu.edu/native-plant-resources/)
+    * [Poisonous Plants](https://gardening.ces.ncsu.edu/gardening-plants/poisonous/)
+    * [Shrubs](https://gardening.ces.ncsu.edu/gardening-plants/shrubs/)
+    * [Trees](https://gardening.ces.ncsu.edu/gardening-plants/trees-3/)
+    * [Vegetables](https://gardening.ces.ncsu.edu/gardening-plants/vegetables-2/)
+    * [NC State Introductions](https://gardening.ces.ncsu.edu/gardening-plants/nc-state-introductions/)
+  * [Plant ID ](https://gardening.ces.ncsu.edu/plant-id/)
+  * [Plant Selection ](https://gardening.ces.ncsu.edu/plant-selection/)
+  * [Early Child Care chevron_right](https://gardening.ces.ncsu.edu/youth/gardening-in-preschools/)
+    * [Preschool](https://gardening.ces.ncsu.edu/youth/gardening-in-preschools/)
+    * [Farm to Early Childcare](https://localfood.ces.ncsu.edu/local-food-farm-childcare/)
+    * [Natural Learning Initiative](https://naturalearning.org/)
+  * [Frequently Asked Questions ](https://gardening.ces.ncsu.edu/answers-to-frequently-asked-questions/)
+  * [Resources chevron_right](https://gardening.ces.ncsu.edu/)
+    * [Gardening Publications](https://extensiongardener.ces.ncsu.edu/gardening-publications-2/)
+    * [NC Extension Demonstration Gardens](https://gardening.ces.ncsu.edu/demonstration-gardens/)
+    * [Research](https://gardening.ces.ncsu.edu/research-2/)
+    * [Search Tips](https://gardening.ces.ncsu.edu/search-2-2/)
+    * [JC Raulston Arboretum](https://jcra.ncsu.edu/)
+      * [Bloom Calendar](https://jcra.ncsu.edu/visit/now-showing/)
+      * [Color Trial Results](https://jcra.ncsu.edu/publications/trial-reports/index.php)
+      * [Photographs](https://jcra.ncsu.edu/horticulture/our-plants/index.php)
+      * [Videos](https://www.youtube.com/user/jcraulstonarb)
+  * [Publications & Factsheets](https://gardening.ces.ncsu.edu/publications/)
+
+
+[![Have a Question](https://brand.ces.ncsu.edu/images/logos/have-a-question_2020_240x147.png)](https://www.ces.ncsu.edu/local-county-center/?ask)
+Search this website _search_
+# Potato Late Blight
+Find this article at:  
+go.ncsu.edu/readext?366170
+— Written By [Lucy Bradley](https://gardening.ces.ncsu.edu/profile/lucy-bradley/) en Español / em Português
+Español
+El inglés es el idioma de control de esta página. En la medida en que haya algún conflicto entre la traducción al inglés y la traducción, el inglés prevalece.
+Al hacer clic en el enlace de traducción se activa un servicio de traducción gratuito para convertir la página al español. Al igual que con cualquier traducción por Internet, la conversión no es sensible al contexto y puede que no traduzca el texto en su significado original. NC State Extension no garantiza la exactitud del texto traducido. Por favor, tenga en cuenta que algunas aplicaciones y/o servicios pueden no funcionar como se espera cuando se traducen.
+* * *
+Português
+Inglês é o idioma de controle desta página. Na medida que haja algum conflito entre o texto original em Inglês e a tradução, o Inglês prevalece.
+Ao clicar no link de tradução, um serviço gratuito de tradução será ativado para converter a página para o Português. Como em qualquer tradução pela internet, a conversão não é sensivel ao contexto e pode não ocorrer a tradução para o significado orginal. O serviço de Extensão da Carolina do Norte (NC State Extension) não garante a exatidão do texto traduzido. Por favor, observe que algumas funções ou serviços podem não funcionar como esperado após a tradução.
+* * *
+English
+English is the controlling language of this page. To the extent there is any conflict between the English text and the translation, English controls.
+Clicking on the translation link activates a free translation service to convert the page to Spanish. As with any Internet translation, the conversion is not context-sensitive and may not translate the text to its original meaning. NC State Extension does not guarantee the accuracy of the translated text. Please note that some applications and/or services may not function as expected when translated.
+Estoy de Acuerdo / Eu concordo / I agree
+![](https://www.google.com/images/cleardot.gif)[Select Language![](https://www.google.com/images/cleardot.gif)​![](https://www.google.com/images/cleardot.gif)▼](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/)
+Collapse ▲
+Both potatoes and tomatoes can quickly be defoliated by  _Phytophthora infestans_ , an oomycete active in wet cool conditions. In North Carolina disease damage occurs from June through the end of the season.
+[![Potato late blight image by Howard F. Schwartz --bugwood](https://www.ces.ncsu.edu/wp-content/uploads/2015/07/potato-late-blight-plant-Howard-F.-Schwartz-bugwood-300x197.jpg)](https://www.ces.ncsu.edu/wp-content/uploads/2015/07/potato-late-blight-plant-Howard-F.-Schwartz-bugwood.jpg)
+Potato late blight  
+image by Howard F. Schwartz –bugwood
+Management Strategies:
+  * Grow varieties known to be resistant to Potato late blight
+  * Use disease free seed potatoes
+  * Plant early to avoid disease
+  * Limit leaf wetness (water the soil, not the leaves, use drip irrigation, space plants to allow air circulations)
+  * Remove and discard infected plants
+
+
+[More information and images](http://content.ces.ncsu.edu/publication/potato-late-blight/).
+_share_ Share This Article
+If you're a North Carolina resident with a question about a topic on this site, your local N.C. Cooperative Extension office can help.   
+  
+Contact your [local county center](https://gardening.ces.ncsu.edu/local-county-center/).
+## Written By
+![Lucy Bradley, N.C. Cooperative Extension](https://xemp.ces.ncsu.edu/media/lkbradle/lkbradle_thumb.jpg)[**Dr. Lucy Bradley**](https://gardening.ces.ncsu.edu/profile/lucy-bradley/) Extension Specialist (Consumer & Community Horticulture) & Professor [Call Dr. Lucy](tel:+19195132001/)Email Dr. LucyHorticultural Science   
+NC State Extension, NC State University
+Updated on Oct 22, 2024
+**Was the information on this page helpful?** Yes _check_ No _close_
+What made it so helpful? _(Optional)_ [Send Explanation](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#1764947683c)
+![Scannable QR Code to Access Electronic Version](https://chart.googleapis.com/chart?cht=qr&chs=120x120&chl=http%3A%2F%2Fgo.ncsu.edu%2Freadext%3F366170&chld=H|0)
+## Share this Article
+Post **this Page**
+[**Share on** Facebook](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgardening.ces.ncsu.edu%2F2024%2F07%2Fpotato-late-blight%2F&src=sdkpreparse)
+[**Share on** LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgardening.ces.ncsu.edu%2F2024%2F07%2Fpotato-late-blight%2F)
+_email_ Email **this Article**
+[_print_ Print **this Article**](javascript:window.print\(\);)
+Article's Short URL: [go.ncsu.edu/readext?366170](http://go.ncsu.edu/readext?366170)
+**More on:**
+  * [Lawn & Garden](https://gardening.ces.ncsu.edu/categories/lawn-garden/)
+
+
+## Subscribe for Email Updates
+Receive periodic email updates on topics you care about.  
+[Subscribe _chevron_right_](https://apps.ces.ncsu.edu/activecampaign/sign-up/FAFE0A/29/)
+## Extension Careers
+What separates NC State University from other schools? The same thing that connects it to every corner of North Carolina: NC State Extension. Working hand-in-hand with our partners at N.C. A&T and 101 local governments, we conduct groundbreaking research that addresses real-world issues in communities across the state. 
+» [Why Work in Extension?](https://gardening.ces.ncsu.edu/jobs-in-extension/)
+» [View All Openings](https://gardening.ces.ncsu.edu/job-openings/)
+## Recent Contributors
+![Lucy Bradley, N.C. Cooperative Extension](https://xemp.ces.ncsu.edu/media/lkbradle/lkbradle_thumb.jpg)[**Dr. Lucy Bradley**](https://gardening.ces.ncsu.edu/profile/lucy-bradley/) Extension Specialist (Consumer & Community Horticulture) & Professor
+## About Extension
+NC State Extension is the largest outreach program at NC State University. Based in the College of Agriculture and Life Sciences, we reach millions of North Carolina citizens each year through local centers in the state's 100 counties and with the Eastern Band of Cherokee Indians. [Learn More About NC State Extension](https://gardening.ces.ncsu.edu/about-cooperative-extension/)
+### Social Media Accounts
+  * [Facebook](https://www.facebook.com/NCExtensionGardenerPage)
+  * [Pinterest](https://www.pinterest.com/ncextensiongardener)
+  * [Instagram](https://www.instagram.com/ncextensiongardener)
+  * [_rss_feed_](https://gardening.ces.ncsu.edu/author/gardening/feed/)
+
+
+## Let's Stay In Touch _email_
+We have several topic based email newsletters that are sent out periodically when we have new information to share. Want to see which lists are available?   
+[Subscribe By Email _chevron_right_](https://gardening.ces.ncsu.edu/email-me/)
+## About   
+Gardening
+The Gardening Portal at [NC State University](https://www.ncsu.edu/) provides access to a wealth of information, events, and resources for gardeners in North Carolina. Managed by the [State Consumer and Community Horticulture Specialist](http://cals.ncsu.edu/hort_sci/people/faculty/pages/bradley.php) and [Cooperative Extension Horticulture Agents throughout the state](https://www.ces.ncsu.edu/local-county-center/), it is your doorway to guidance about successfully growing vegetables, herbs, fruits, flowers, and ornamentals in your landscape.
+Whether you are growing at the coast or the mountains; at sea level or 4,000 ft; in red clay or sand, there is information specific to your needs. Whether you want to create a wildlife habitat or a lawn you will find sustainable strategies for success.
+[North Carolina Cooperative Extension](https://www.ces.ncsu.edu/) partners with communities to deliver education and technology that enrich the lives, land, and economy of North Carolinians.
+To find out more about this website, contact one of the people listed on the [staff page](https://gardening.ces.ncsu.edu/people/) or [search all of our websites](https://www.ces.ncsu.edu/search-results/).
+The information in this portal is based on research from [NC State University](https://www.ncsu.edu/) Departments of [Crop Science](http://www.cropsci.ncsu.edu/), [Entomology](http://cals.ncsu.edu/entomology/), [ Horticultural Science](http://cals.ncsu.edu/hort_sci/), [Plant Pathology](http://plantpath.cals.ncsu.edu/), [Soil Science](http://www.soil.ncsu.edu/), and [Youth, Family and Community Sciences](http://yfcs.cals.ncsu.edu/) as well as from other universities.
+[ ![N.C. Cooperative Extension](https://brand.ces.ncsu.edu/images/logos/2017/logo-nc-cooperative-extension-2017.svg) ![N.C. Cooperative Extension Logo Second Half](https://brand.ces.ncsu.edu/images/logos/2017/logo-nc-cooperative-extension-2017-right-half.svg) ](https://www.ces.ncsu.edu)
+[NC State University](https://www.ncsu.edu) and [N.C. A&T State University](http://www.ncat.edu) work in tandem, along with federal, state and local governments, to form a strategic partnership called N.C. Cooperative Extension, which staffs local offices in all 100 counties and with the Eastern Band of Cherokee Indians.
+Read Our [Commitment to Nondiscrimination](https://gardening.ces.ncsu.edu/nondiscrimination) | Read Our [Privacy Statement](https://www.ncsu.edu/privacy)
+N.C. Cooperative Extension prohibits discrimination and harassment on the basis of race, color, national origin, age, sex (including pregnancy), disability, religion, sexual orientation, gender identity, and veteran status. 
+Information on [Accessibility](https://accessibility.ncsu.edu/)
+## Where Next?
+  * [About Extension](https://gardening.ces.ncsu.edu/how-extension-works/)
+  * [Jobs](https://gardening.ces.ncsu.edu/job-openings/)
+  * [Departments & Partners](https://www.ces.ncsu.edu/departments-partners/)
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [Extension at N.C. A&T](http://www.ncat.edu/caes/cooperative-extension/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+
+
+[LOGIN](https://www.ces.ncsu.edu/wp-admin/)
+_close_
+N.C. Cooperative Extension has offices in every county
+### [Gardening](https://gardening.ces.ncsu.edu)
+Campus Box 7602   
+NC State University  
+Raleigh, NC 27695-7602 
+[(919) 515-2811](tel:9195152811) [gardening.ces.ncsu.edu](https://gardening.ces.ncsu.edu)
+[Skip List of Locations](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#topics)
+[Alamance](https://alamance.ces.ncsu.edu) [Alexander](https://alexander.ces.ncsu.edu) [Alleghany](https://alleghany.ces.ncsu.edu) [Anson](https://anson.ces.ncsu.edu) [Ashe](https://ashe.ces.ncsu.edu) [Avery](https://avery.ces.ncsu.edu) [Beaufort](https://beaufort.ces.ncsu.edu) [Bertie](https://bertie.ces.ncsu.edu) [Bladen](https://bladen.ces.ncsu.edu) [Brunswick](https://brunswick.ces.ncsu.edu) [Buncombe](https://buncombe.ces.ncsu.edu) [Burke](https://burke.ces.ncsu.edu)
+[Cabarrus](https://cabarrus.ces.ncsu.edu) [Caldwell](https://caldwell.ces.ncsu.edu) [Camden](https://camden.ces.ncsu.edu) [Carteret](https://carteret.ces.ncsu.edu) [Caswell](https://caswell.ces.ncsu.edu) [Catawba](https://catawba.ces.ncsu.edu) [Chatham](https://chatham.ces.ncsu.edu) [Cherokee](https://cherokee.ces.ncsu.edu) [Chowan](https://chowan.ces.ncsu.edu) [Clay](https://clay.ces.ncsu.edu) [Cleveland](https://cleveland.ces.ncsu.edu) [Columbus](https://columbus.ces.ncsu.edu) [Craven](https://craven.ces.ncsu.edu)
+[Cumberland](https://cumberland.ces.ncsu.edu) [Currituck](https://currituck.ces.ncsu.edu) [Dare](https://dare.ces.ncsu.edu) [Davidson](https://davidson.ces.ncsu.edu) [Davie](https://davie.ces.ncsu.edu) [Duplin](https://duplin.ces.ncsu.edu) [Durham](https://durham.ces.ncsu.edu) [EBCI Center](https://ebci.ces.ncsu.edu) [Edgecombe](https://edgecombe.ces.ncsu.edu) [Forsyth](https://forsyth.ces.ncsu.edu) [Franklin](https://franklin.ces.ncsu.edu) [Gaston](https://gaston.ces.ncsu.edu) [Gates](https://gates.ces.ncsu.edu)
+[Graham](https://graham.ces.ncsu.edu) [Granville](https://granville.ces.ncsu.edu) [Greene](https://greene.ces.ncsu.edu) [Guilford](https://guilford.ces.ncsu.edu) [Halifax](https://halifax.ces.ncsu.edu) [Harnett](https://harnett.ces.ncsu.edu) [Haywood](https://haywood.ces.ncsu.edu) [Henderson](https://henderson.ces.ncsu.edu) [Hertford](https://hertford.ces.ncsu.edu) [Hoke](https://hoke.ces.ncsu.edu) [Hyde](https://hyde.ces.ncsu.edu) [Iredell](https://iredell.ces.ncsu.edu) [Jackson](https://jackson.ces.ncsu.edu)
+[Johnston](https://johnston.ces.ncsu.edu) [Jones](https://jones.ces.ncsu.edu) [Lee](https://lee.ces.ncsu.edu) [Lenoir](https://lenoir.ces.ncsu.edu) [Lincoln](https://lincoln.ces.ncsu.edu) [Macon](https://macon.ces.ncsu.edu) [Madison](https://madison.ces.ncsu.edu) [Martin](https://martin.ces.ncsu.edu) [McDowell](https://mcdowell.ces.ncsu.edu) [Mecklenburg](https://mecklenburg.ces.ncsu.edu) [Mitchell](https://mitchell.ces.ncsu.edu) [Montgomery](https://montgomery.ces.ncsu.edu) [Moore](https://moore.ces.ncsu.edu)
+[Nash](https://nash.ces.ncsu.edu) [New Hanover](https://newhanover.ces.ncsu.edu) [Northampton](https://northampton.ces.ncsu.edu) [Onslow](https://onslow.ces.ncsu.edu) [Orange](https://orange.ces.ncsu.edu) [Pamlico](https://pamlico.ces.ncsu.edu) [Pasquotank](https://pasquotank.ces.ncsu.edu) [Pender](https://pender.ces.ncsu.edu) [Perquimans](https://perquimans.ces.ncsu.edu) [Person](https://person.ces.ncsu.edu) [Pitt](https://pitt.ces.ncsu.edu) [Polk](https://polk.ces.ncsu.edu) [Randolph](https://randolph.ces.ncsu.edu)
+[Richmond](https://richmond.ces.ncsu.edu) [Robeson](https://robeson.ces.ncsu.edu) [Rockingham](https://rockingham.ces.ncsu.edu) [Rowan](https://rowan.ces.ncsu.edu) [Rutherford](https://rutherford.ces.ncsu.edu) [Sampson](https://sampson.ces.ncsu.edu) [Scotland](https://scotland.ces.ncsu.edu) [Stanly](https://stanly.ces.ncsu.edu) [Stokes](https://stokes.ces.ncsu.edu) [Surry](https://surry.ces.ncsu.edu) [Swain](https://swain.ces.ncsu.edu) [Transylvania](https://transylvania.ces.ncsu.edu) [Tyrrell](https://tyrrell.ces.ncsu.edu)
+[Union](https://union.ces.ncsu.edu) [Vance](https://vance.ces.ncsu.edu) [Wake](https://wake.ces.ncsu.edu) [Warren](https://warren.ces.ncsu.edu) [Washington](https://washington.ces.ncsu.edu) [Watauga](https://watauga.ces.ncsu.edu) [Wayne](https://wayne.ces.ncsu.edu) [Wilkes](https://wilkes.ces.ncsu.edu) [Wilson](https://wilson.ces.ncsu.edu) [Yadkin](https://yadkin.ces.ncsu.edu) [Yancey](https://yancey.ces.ncsu.edu)
+More Centers, Systems and Services
+  * [Advisory Leadership System](https://als.ces.ncsu.edu/)
+  * [Center for Environmental Farming Systems](http://www.cefs.ncsu.edu/)
+  * [Extension in Other States](http://nifa.usda.gov/partners-and-extension-map/)
+  * [Mountain Horticultural Crops Research & Extension Center](https://mountainhort.ces.ncsu.edu/)
+  * [NC 4-H Centers](https://nc4h.ces.ncsu.edu/camps-centers/)
+  * [Vernon G. James Research & Extension Center](https://vernonjames.ces.ncsu.edu)
+  * [District Map](https://content.ces.ncsu.edu/nc-cooperative-extension-district-map)
+
+
+_close_
+## Extension Topics
+### 4-H Youth Development
+  * [Equine Husbandry](https://equinehusbandry.ces.ncsu.edu)
+  * [Grow For It](https://growforit.ces.ncsu.edu)
+  * [North Carolina 4-H](https://nc4h.ces.ncsu.edu)
+  * [Poultry 4-H & Youth](https://poultry4hyouth.ces.ncsu.edu)
+  * [Youth Livestock Program](https://youthlivestock.ces.ncsu.edu)
+
+
+### Agriculture & Food
+  * [Ag BioTech](https://agbiotech.ces.ncsu.edu)
+  * [Aquaculture](https://aquaculture.ces.ncsu.edu)
+  * [Entomology – Insect Biology and Management](https://entomology.ces.ncsu.edu)
+  * [Executive Farm Management](https://execfarmmgmt.ces.ncsu.edu)
+  * [Extension Plant Pathology](https://plantpathology.ces.ncsu.edu)
+  * [Farm Law and Tax for Producers and Landowners](https://farmlaw.ces.ncsu.edu)
+  * [Farm Planning Resources](https://farmplanning.ces.ncsu.edu)
+  * [Farm to School](https://farmtoschool.ces.ncsu.edu)
+  * [NC Farm School](https://ncfarmschool.ces.ncsu.edu)
+  * [NC FarmLink](https://ncfarmlink.ces.ncsu.edu)
+  * [Official Variety Testing](https://officialvarietytesting.ces.ncsu.edu)
+  * [Row Crops and Livestock](https://anr.ces.ncsu.edu)
+
+
+### Animal Agriculture
+  * [Animal Waste Management](https://animalwaste.ces.ncsu.edu)
+  * [Beef](https://beef.ces.ncsu.edu)
+  * [Dairy](https://dairy.ces.ncsu.edu)
+  * [Equine Husbandry](https://equinehusbandry.ces.ncsu.edu)
+  * [Feed Milling](https://feedmilling.ces.ncsu.edu)
+  * [Forages](https://forages.ces.ncsu.edu)
+  * [Pollinators](https://pollinators.ces.ncsu.edu)
+  * [Poultry Extension](https://poultry.ces.ncsu.edu)
+  * [Small Ruminants](https://smallruminants.ces.ncsu.edu)
+  * [Swine](https://swine.ces.ncsu.edu)
+  * [Youth Livestock Program](https://youthlivestock.ces.ncsu.edu)
+
+
+### Forest Resources
+  * [Christmas Trees](https://christmastrees.ces.ncsu.edu)
+  * [Extension Forestry](https://forestry.ces.ncsu.edu)
+
+
+### Commercial Horticulture, Nursery & Turf
+  * [Blackberry & Raspberry Information](https://rubus.ces.ncsu.edu)
+  * [Blueberries](https://blueberries.ces.ncsu.edu)
+  * [Cucurbits](https://cucurbits.ces.ncsu.edu)
+  * [Cut Flowers](https://cutflowers.ces.ncsu.edu)
+  * [Horticulture](https://horticulture.ces.ncsu.edu)
+  * [Mountain Horticultural Crops Research and Extension Center](https://mountainhort.ces.ncsu.edu)
+  * [Nursery Crop Science](https://nurserycrops.ces.ncsu.edu)
+  * [Peach Growers Information](https://peaches.ces.ncsu.edu)
+  * [Southern Appalachian Apples](https://apples.ces.ncsu.edu)
+  * [Strawberry Growers Information](https://strawberries.ces.ncsu.edu)
+  * [Therapeutic Horticulture](https://therapeutic-hort.ces.ncsu.edu)
+  * [Turf Pathology](https://turfpathology.ces.ncsu.edu)
+  * [TurfFiles](https://turf.ces.ncsu.edu)
+  * [Vegetable Production](https://vegetables.ces.ncsu.edu)
+  * [Viticulture](https://grapes.ces.ncsu.edu)
+
+
+### Community
+  * [#PassTheMicYouth](https://passthemicyouth.ces.ncsu.edu)
+  * [Advisory Leadership System](https://als.ces.ncsu.edu)
+  * [Career Pathways](https://careerpathways.ces.ncsu.edu)
+  * [Community Development](https://communitydevelopment.ces.ncsu.edu)
+  * [Military Outreach](https://militaryoutreach.ces.ncsu.edu)
+  * [NC AgVentures](https://agventures.ces.ncsu.edu)
+  * [NC Disaster Information Center](https://ncdisaster.ces.ncsu.edu)
+  * [Tourism Extension](https://tourism.ces.ncsu.edu)
+  * [Vernon James Center](https://vernonjames.ces.ncsu.edu)
+
+
+### Health & Nutrition
+  * [EFNEP - Expanded Food and Nutrition Education Program](https://efnep.ces.ncsu.edu)
+  * [Family & Consumer Sciences Program](https://fcs.ces.ncsu.edu)
+  * [Steps to Health](https://ncstepstohealth.ces.ncsu.edu)
+
+
+### Farm Health & Safety
+  * [NC Pesticide Safety Education](https://pesticidesafety.ces.ncsu.edu)
+
+
+### Field Crops
+  * [Corn](https://corn.ces.ncsu.edu)
+  * [Cotton](https://cotton.ces.ncsu.edu)
+  * [Cover Crops](https://covercrops.ces.ncsu.edu)
+  * [Hemp](https://hemp.ces.ncsu.edu)
+  * [Official Variety Testing](https://officialvarietytesting.ces.ncsu.edu)
+  * [Organic Commodities](https://organiccommodities.ces.ncsu.edu)
+  * [Peanut](https://peanut.ces.ncsu.edu)
+  * [Small Grains](https://smallgrains.ces.ncsu.edu)
+  * [Soybeans](https://soybeans.ces.ncsu.edu)
+  * [Tobacco Growers Information](https://tobacco.ces.ncsu.edu)
+
+
+### Food Safety & Processing
+  * [Food Safety](https://foodsafety.ces.ncsu.edu)
+  * [Food Business](https://foodbusiness.ces.ncsu.edu)
+  * [Food Safety for Processors](https://foodsafetyprocessors.ces.ncsu.edu)
+  * [Food Safety Repository](https://foodsafetyrepository.ces.ncsu.edu)
+  * [FoodCoVNET](https://foodcovnet.ces.ncsu.edu)
+  * [NC Fresh Produce Safety](https://ncfreshproducesafety.ces.ncsu.edu)
+  * [Seafood Science](https://seafoodscience.ces.ncsu.edu)
+
+
+### Lawn & Garden
+  * [Community Gardens](https://nccommunitygardens.ces.ncsu.edu)
+  * [Composting](https://composting.ces.ncsu.edu)
+  * [Extension Gardener](https://extensiongardener.ces.ncsu.edu)
+  * [Extension Gardener Travel Study Adventures](https://exploretheworld.ces.ncsu.edu)
+  * [Extension Master Gardener℠ Volunteers](https://emgv.ces.ncsu.edu)
+  * [Gardening](https://gardening.ces.ncsu.edu)
+  * [Horticulture](https://horticulture.ces.ncsu.edu)
+  * [Pollinators](https://pollinators.ces.ncsu.edu)
+  * [TurfFiles](https://turf.ces.ncsu.edu)
+
+
+### Local Foods
+  * [Farm Planning Resources](https://farmplanning.ces.ncsu.edu)
+  * [Food Safety](https://foodsafety.ces.ncsu.edu)
+  * [Local Food](https://localfood.ces.ncsu.edu)
+  * [NC Farm School](https://ncfarmschool.ces.ncsu.edu)
+  * [NC Fresh Produce Safety](https://ncfreshproducesafety.ces.ncsu.edu)
+
+
+### Home & Family
+  * [Family & Consumer Sciences Program](https://fcs.ces.ncsu.edu)
+  * [Healthy Homes](https://healthyhomes.ces.ncsu.edu)
+
+
+### Pest Management
+  * [Entomology – Insect Biology and Management](https://entomology.ces.ncsu.edu)
+  * [Extension Plant Pathology](https://plantpathology.ces.ncsu.edu)
+  * [Integrated Pest Management](https://ipm.ces.ncsu.edu)
+  * [NC Pesticide Safety Education](https://pesticidesafety.ces.ncsu.edu)
+  * [Plant Disease and Insect Clinic](https://pdic.ces.ncsu.edu)
+  * [Weed Management in Nurseries, Landscapes & Christmas Trees](https://weeds.ces.ncsu.edu)
+
+
+### Soil, Water & Air
+  * [Soil Fertility](https://soilfertility.ces.ncsu.edu)
+  * [Soil Health and Management](https://soilmanagement.ces.ncsu.edu)
+  * [Water Resources](https://waterresources.ces.ncsu.edu)
+
+
+### Specialty Crops
+  * [Growing Small Farms](https://growingsmallfarms.ces.ncsu.edu)
+  * [New Crops & Organics](https://newcropsorganics.ces.ncsu.edu)
+
+
+cc 
+bcc 
+subject 
+body 
+[open in Gmail](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-gmail)[open in Outlook](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-outlook)[open default](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-open)[copy](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-copy)[mailgo.js.org](https://mailgo.js.org?ref=mailgo-modal)
+[open in Telegram](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-telegram)[open in WhatsApp](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-wa)[open in Skype](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-skype)[call as default](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-call)[copy](https://gardening.ces.ncsu.edu/2024/07/potato-late-blight/#mailgo-copy)[mailgo.js.org](https://mailgo.js.org?ref=mailgo-modal)
+![](https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg)
+Original text
+Rate this translation
+Your feedback will be used to help improve Google Translate
+
+
+================================================================================
+
+## Source 2: https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/
+Match Score: 0.8571428571428571
+
+[Skip to site navigation](https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/#wsu-site-menu) [Skip to site navigation](https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/#wsu-navigation-mobile-control) [Skip to content](https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/#wsu-content)
+  * [Washington State University](https://wsu.edu)
+
+
+[ Hortsense ](https://wsu.edu) [ WSU CAHNRS and WSU Extension Hortsense ](https://hortsense.cahnrs.wsu.edu)
+Menu
+Quicklinks / Search  [Give](https://foundation.wsu.edu/give/)
+Close Quick Links
+Close Search
+hortsense.cahnrs.wsu.edu All wsu.edu
+## Quick Links
+  * [Home and Garden Fact Sheets](https://pep.wsu.edu/h_g_pesticide_info/ "WSU Pesticide Resources and Education Program | Home and Garden Fact Sheets")
+  * [Using IPM in the Landscape](https://pep.wsu.edu/urban_integrated_pest_managment/ "WSU Pesticide Resources and Education Program | Using IPM in the Landscape")
+  * [WSU Extension Publications](https://pubs.extension.wsu.edu/ "Find and download relevant publications")
+  * [CAHNRS Home](https://cahnrs.wsu.edu/ "College of Agriculture, Human, and Natural Resource Sciences")
+  * [Extension Home](https://extension.wsu.edu/ "WSU Extension connects with individuals and communities")
+  * [Master Gardener Program](https://mastergardener.wsu.edu/ "Cultivating plants, people, and communities")
+
+
+Close Menu
+Close Menu
+Search/Quicklinks
+  * [Home](https://hortsense.cahnrs.wsu.edu/)
+  * [Ornamentals](https://hortsense.cahnrs.wsu.edu/ornamentals/)
+  * [Tree Fruits](https://hortsense.cahnrs.wsu.edu/tree-fruits/)
+  * [Small Fruits](https://hortsense.cahnrs.wsu.edu/small-fruits/)
+  * [Vegetables](https://hortsense.cahnrs.wsu.edu/vegetables/)
+  * [Lawn and Turf](https://hortsense.cahnrs.wsu.edu/lawn-and-turf/)
+  * [Vertebrates](https://hortsense.cahnrs.wsu.edu/vertebrates/)
+  * [Weeds](https://hortsense.cahnrs.wsu.edu/weeds/)
+    * [Weed Photo Gallery](https://hortsense.cahnrs.wsu.edu/weeds/weed-photo-search/)
+  * [Common Problems](https://hortsense.cahnrs.wsu.edu/common-problems/)
+  * [Natural Enemies](https://hortsense.cahnrs.wsu.edu/natural-enemies/)
+  * [Pollinators](https://hortsense.cahnrs.wsu.edu/pollinators/)
+  * [Plant List](https://hortsense.cahnrs.wsu.edu/plant-list/)
+  * [Glossary](https://hortsense.cahnrs.wsu.edu/glossary/)
+  * [FAQ](https://hortsense.cahnrs.wsu.edu/faq/ "Frequently Asked Questions")
+
+
+  * [Home](https://hortsense.cahnrs.wsu.edu/)
+  * [Ornamentals](https://hortsense.cahnrs.wsu.edu/ornamentals/)
+  * [Tree Fruits](https://hortsense.cahnrs.wsu.edu/tree-fruits/)
+  * [Small Fruits](https://hortsense.cahnrs.wsu.edu/small-fruits/)
+  * [Vegetables](https://hortsense.cahnrs.wsu.edu/vegetables/)
+  * [Lawn and Turf](https://hortsense.cahnrs.wsu.edu/lawn-and-turf/)
+  * [Vertebrates](https://hortsense.cahnrs.wsu.edu/vertebrates/)
+  * [Weeds](https://hortsense.cahnrs.wsu.edu/weeds/)
+    * [Weed Photo Gallery](https://hortsense.cahnrs.wsu.edu/weeds/weed-photo-search/)
+  * [Common Problems](https://hortsense.cahnrs.wsu.edu/common-problems/)
+  * [Natural Enemies](https://hortsense.cahnrs.wsu.edu/natural-enemies/)
+  * [Pollinators](https://hortsense.cahnrs.wsu.edu/pollinators/)
+  * [Plant List](https://hortsense.cahnrs.wsu.edu/plant-list/)
+  * [Glossary](https://hortsense.cahnrs.wsu.edu/glossary/)
+  * [FAQ](https://hortsense.cahnrs.wsu.edu/faq/ "Frequently Asked Questions")
+
+
+[CAHNRS](https://cahnrs.wsu.edu/ "Go to CAHNRS Home.") > [Hortsense](https://hortsense.cahnrs.wsu.edu "Go to Hortsense.") > [Fact Sheets](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/?post_type=fact_sheet "Go to the Fact Sheets FS Category archives.") > [Vegetables](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/?post_type=fact_sheet "Go to the Vegetables FS Category archives.") > [Potato](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/potato/?post_type=fact_sheet "Go to the Potato FS Category archives.") > [Potato Diseases](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/potato/potato-diseases/?post_type=fact_sheet "Go to the Potato Diseases FS Category archives.") > Potato: Late blight
+  * [Share on Twitter](https://twitter.com/intent/tweet?text=Potato:%20Late%20blight&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+  * [Share on FaceBook](https://www.facebook.com/sharer/sharer.php?u=https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+  * [Share on Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+  * [ ](https://bsky.app/intent/compose?text=Potato:%20Late%20blight%20https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/ "share on bluesky")
+  * share with email
+  * [share with link](https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+
+
+  
+
+# Potato: Late blight
+**categories:** [Potato](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/potato/) [Potato Diseases](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/potato/potato-diseases/) [Vegetables](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/)
+**last review date** : 2025-02-26 04:05
+[![Potato late blight foliar symptoms.](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight3.jpg)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight3.jpg) Potato late blight foliar symptoms  
+Photo by: R.S. Byther
+## Biology
+Late blight of potato is caused by a fungus which also causes disease on tomato, eggplant, and other members of the potato family (_Solanaceae_). Gray-green, water-soaked spots appear on leaves and stems. These quickly enlarge into dark blotches which may be surrounded by a pale green margin. During moist weather, a sparse, whitish fungal growth may be seen on the underside of leaf lesions. Tubers may be infected either by spores washed into the soil or during harvest. Infected tubers show areas of somewhat metallic brown or purple discoloration followed by a brownish dry or wet rot. Disease development is favored by cool, rainy weather and may be more severe under sprinkler irrigation. The fungus overwinters primarily on potato tubers and is spread by wind.
+## Management Options
+Use [Integrated Pest Management (IPM)](https://pep.wsu.edu/urban_integrated_pest_management/) for successful plant problem management.
+### Non-chemical Management
+Select non-chemical management options as your first choice!
+  * Plant only healthy, disease-free seedlings.
+  * Do not plant potatoes and tomatoes in close proximity.
+  * Remove infected plants or plant parts when symptoms are noticed to reduce spread of disease.
+  * Diseased plant materials should be destroyed or buried deeply (two feet or more).
+  * Remove plant debris from the garden in the fall. Do not compost diseased materials.
+  * Space plantings to provide good air circulation.
+  * Avoid overhead watering.
+  * Do not dig tubers from infected vines until at least two weeks after vines are completely dead (no green stems remaining). Avoid injuring tubers.
+
+
+### Chemical Management
+IMPORTANT: Visit [Home and Garden Fact Sheets](https://pep.wsu.edu/h_g_pesticide_info/) for more information on using pesticides.
+  * Apply at first sign of late blight.
+  * Make repeat applications according to label directions.
+  * Copper products offer limited control and their use alone to control late blight is not recommended.
+  * Copper fungicide applications can be alternated with other fungicide applications.
+
+
+#### Approved Pesticides
+Listed below are examples of pesticides that are legal in Washington. Always read and follow all label directions.
+  * **Bonide Copper Fungicide Spray or Dust RTU [Organic]**  
+Active ingredient: basic copper sulfate [_EPA registration number: 4-58_]
+  * **Bonide Fung-onil Multi-Purpose Fungicide Concentrate**  
+Active ingredient: chlorothalonil [_EPA registration number: 60063-9-4_]
+  * **Bonide Liquid Copper Fungicide Concentrate/Organic Gardening**  
+Active ingredient: copper octanoate [_EPA registration number: 67702-2-4_]
+  * **Monterey Liqui-Cop Copper Fungicidal Garden Spray**  
+Active ingredient: copper-ammonia complex [_EPA registration number: 54705-7_]
+  * **Soap-Shield Flowable Liquid Copper Fungicide [Organic]**  
+Active ingredient: copper octanoate [_EPA registration number: 67702-2-56872_]
+  * **GardenTech Daconil Fungicide Concentrate**  
+Active ingredient: chlorothalonil [_EPA registration number: 67572-82-71004_]
+  * **Ortho Max Garden Disease Control Concentrate**  
+Active ingredient: chlorothalonil [_EPA registration number: 239-2522_]
+  * _This list may not include all products registered for this use._
+
+
+## Additional Images
+[![Potato late blight sporulation on underside of leaf.](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight1-300x300.jpg)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight1.jpg) Potato late blight sporulation on underside of leaf  
+Photo by: R.S. Byther
+[![Potato late blight infection on tuber.](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight4-300x300.jpg)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/potatolateblight4.jpg) Potato late blight infection on tuber  
+Photo by: R.S. Byther
+  
+
+  
+![cougar head logo](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/2024/09/Cougar-head.png)
+WSU Extension programs and employment are available to all without discrimination.  
+Evidence of noncompliance may be reported through your local Extension office. 
+  
+
+  * [Share on Twitter](https://twitter.com/intent/tweet?text=Potato:%20Late%20blight&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+  * [Share on FaceBook](https://www.facebook.com/sharer/sharer.php?u=https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+  * [Share on Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+  * [ ](https://bsky.app/intent/compose?text=Potato:%20Late%20blight%20https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/ "share on bluesky")
+  * share with email
+  * [share with link](https://hortsense.cahnrs.wsu.edu/fact-sheet/potato-late-blight/)
+
+
+  * [Pestsense](https://pestsense.cahnrs.wsu.edu)
+  * [Pesticide Resources and Education](http://pep.wsu.edu/)
+  * [School IPM](http://schoolipm.wsu.edu/)
+  * [Pesticide Information Center OnLine (PICOL)](https://picol.cahnrs.wsu.edu/)
+  * [Contributors](https://hortsense.cahnrs.wsu.edu/contributors/)
+  * [Disclaimer](https://hortsense.cahnrs.wsu.edu/disclaimer/)
+  * [FAQ](https://hortsense.cahnrs.wsu.edu/faq/ "Frequently Asked Questions")
+
+
+Pesticide Resources and Education Program, PO Box 645912, Pullman, WA, 99164-5912, [(509) 335-2830](tel:\(509\)%20335-2830)
+Washington State University
+© Washington State University 2025 
+  * [Access](https://access.wsu.edu/)
+  * [Policies](https://policies.wsu.edu/)
+  * [MyWSU](https://portal.wsu.edu/)
+  * [Follow WSU](https://socialmedia.wsu.edu/)
+
+
+
+
+================================================================================
+
+## Source 3: https://knowledge-farm.agentcrop.com/articles/potato-late-blight/
+Match Score: 0.8571428571428571
+
+[ ![Agent Crop Icon](https://knowledge-farm.agentcrop.com/agent-crop-icon.svg) ](https://knowledge-farm.agentcrop.com/)
+  * [Home](https://knowledge-farm.agentcrop.com/)
+  * [Articles](https://knowledge-farm.agentcrop.com/articles)
+  * [Agent Crop Mobile App ](https://agentcrop.com/mobile_app)
+  * [Agent Crop Website ](https://agentcrop.com)
+
+
+[](https://knowledge-farm.agentcrop.com/search)
+#  Understanding Potato Late Blight: Causes, Symptoms, and Management 
+Publish Date: 2024-12-29
+* * *
+  
+
+Potato late blight is a devastating disease that significantly impacts potato production worldwide. Caused by the pathogen _Phytophthora infestans_ , this disease was responsible for the infamous Irish Potato Famine in the 19th century and continues to pose challenges for farmers today. This article delves into the causes, symptoms, and effective management strategies for late blight in potatoes.
+  
+![Potato Late Blight | Agent Crop knowledge Farm](https://knowledge-farm.agentcrop.com/article-images/potato-late-blight.webp)
+  
+  
+
+## What is Late Blight?
+Late blight is a fungal-like disease caused by the oomycete pathogen _Phytophthora infestans_. While it primarily affects potatoes, it can also infect tomatoes and other members of the Solanaceae family. The disease thrives in cool, wet, and humid conditions, making it a significant concern in regions with such climates.
+  
+
+## Causes of Late Blight
+The primary cause of late blight is the rapid spread of _P. infestans_ spores through various means:
+  1. **Airborne Spores** : The pathogen releases sporangia that can travel long distances with the wind.
+  2. **Infected Seed Tubers** : Planting infected tubers can introduce the disease into a field.
+  3. **Contaminated Soil and Debris** : The pathogen can survive in infected plant residues, serving as a source of infection in subsequent seasons.
+  4. **Favorable Conditions** : Cool temperatures (10–25°C) and prolonged leaf wetness from dew, rain, or irrigation create ideal conditions for the pathogen to thrive.
+
+  
+
+## Symptoms of Late Blight
+Recognizing the symptoms of late blight is crucial for early intervention. The disease can affect both the foliage and tubers of potato plants:
+#### Foliage Symptoms
+  * Small, water-soaked lesions appear on the leaves, often at the edges.
+  * These lesions rapidly enlarge and turn brown or black, often surrounded by a yellow halo.
+  * In humid conditions, white fungal growth (sporulation) may be visible on the undersides of leaves.
+  * Stems may develop dark brown or black streaks.
+
+
+#### Tuber Symptoms
+  * Tubers exhibit firm, brown, or purplish lesions on the surface.
+  * The internal flesh beneath the lesions shows a reddish-brown discoloration.
+  * Infected tubers are prone to secondary bacterial infections, causing soft rot and foul odors.
+
+  
+
+## The Disease Cycle
+Late blight follows a cyclical pattern that facilitates its rapid spread:
+  1. **Inoculation** : Spores land on susceptible plants or soil.
+  2. **Germination** : Under favorable conditions, spores germinate and infect the plant tissue.
+  3. **Infection** : The pathogen colonizes the plant, causing visible symptoms.
+  4. **Sporulation** : New spores form on infected tissues, ready to infect other plants.
+
+
+This cycle can repeat multiple times during a growing season, leading to widespread damage.
+  
+
+## Management Strategies for Late Blight
+Effective management of late blight requires an integrated approach combining cultural, chemical, and genetic measures.
+#### 1. Cultural Practices
+  * **Crop Rotation** : Avoid planting potatoes or tomatoes in the same field for consecutive years to reduce pathogen survival.
+  * **Remove Infected Debris** : Destroy infected plant residues after harvest to prevent overwintering.
+  * **Ensure Proper Spacing** : Maintain adequate spacing between plants to improve air circulation and reduce humidity.
+  * **Irrigation Management** : Water plants early in the day to allow foliage to dry quickly.
+
+
+#### 2. Use of Resistant Varieties
+Planting late-blight-resistant potato cultivars can significantly reduce disease impact. Some resistant varieties include 'Sarpo Mira' and 'Cara.'
+#### 3. Chemical Control
+  * Apply fungicides as a preventive measure, especially during periods of high risk.
+  * Commonly used fungicides include **chlorothalonil** , **mancozeb** , and systemic options like **metalaxyl** or **fluopicolide**.
+  * Always follow local guidelines for fungicide application to avoid resistance development.
+
+
+#### 4. Monitoring and Early Detection
+  * Regularly scout fields for early signs of infection.
+  * Use disease forecasting tools that predict late blight outbreaks based on weather conditions.
+
+  
+
+## Economic and Environmental Impacts
+Late blight can cause significant economic losses due to reduced yields and the need for repeated fungicide applications. Additionally, heavy reliance on chemical control poses environmental risks, such as water contamination and harm to beneficial organisms. Adopting sustainable management practices is crucial to balance productivity and environmental health.
+  
+
+## Conclusion
+Potato late blight remains one of the most challenging diseases for farmers. However, with a combination of cultural practices, resistant varieties, and timely fungicide applications, it is possible to mitigate its impact. By staying vigilant and adopting sustainable farming techniques, growers can protect their crops and ensure a steady food supply.
+* * *
+**References** :  
+This article is based on general agricultural knowledge and original research. Always consult local agricultural extension services for region-specific guidance.
+[ ![Agent Crop Icon](https://knowledge-farm.agentcrop.com/agent-crop-icon.svg) Agent Crop ](https://knowledge-farm.agentcrop.com/)
+  * ![India Flag](https://knowledge-farm.agentcrop.com/india-flag.webp) Proudly Made With ❤️ In INDIA 
+  * © 2025 Agent Crop™. All Rights Reserved. 
+  * [ ](https://www.linkedin.com/company/agent-crop) [ ](https://www.facebook.com/agentcrop) [ ](https://x.com/AgentCrop)
+
+
+##### Links
+  * [Home](https://knowledge-farm.agentcrop.com/)
+  * [Articles](https://knowledge-farm.agentcrop.com/articles)
+  * [Search Articles](https://knowledge-farm.agentcrop.com/search)
+  * [Disclaimer](https://agentcrop.com/disclaimer)
+  * [Terms and Conditions](https://agentcrop.com/terms-and-conditions)
+  * [Privacy Policy](https://agentcrop.com/privacy-policy)
+
+
+##### Company
+  * [Agent Crop Mobile App](https://agentcrop.com/mobile_app)
+  * [Contact Us](https://agentcrop.com/contact-us)
+  * [About](https://agentcrop.com/about)
+  * [Sitemap](https://knowledge-farm.agentcrop.com/sitemap.xml)
+
+
+
+
+================================================================================
+
+## Source 4: https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato
+Match Score: 0.7567567567567568
+
+[Skip to main navigation](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato#block-main-menu) [Skip to main content](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato#main-content)
+## Extension (Secondary)
+  * [Subscribe](https://www.ndsu.edu/agriculture/extension/subscribe)
+  * [Events](https://www.ndsu.edu/agriculture/ag-home/events)
+  * [Contact](https://www.ndsu.edu/agriculture/extension/contact-us-0)
+  * [About](https://www.ndsu.edu/agriculture/extension/about-ndsu-extension)
+
+
+[ ![Home](https://www.ndsu.edu/agriculture/themes/citizen_patterns/logo.svg) ](https://www.ndsu.edu "Home")
+## Main navigation
+Open main menu
+  * [Ag Home](https://www.ndsu.edu/agriculture)
+  * [Academics](https://www.ndsu.edu/agriculture/academics)
+  * [Ag Hub](https://www.ndsu.edu/agriculture/ag-hub)
+  * [Ag Research](https://www.ndsu.edu/agriculture/ag-research)
+  * [Extension](https://www.ndsu.edu/agriculture/extension)
+
+
+[](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato)
+[Close search](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato)
+Search
+  * [Extension Topics](https://www.ndsu.edu/agriculture/extension/extension-topics)
+    * [4-H Youth Development](https://www.ndsu.edu/agriculture/extension/extension-topics/north-dakota-4-h-youth-development)
+    * [Agriculture](https://www.ndsu.edu/agriculture/ag-hub)
+    * [Disasters](https://www.ndsu.edu/agriculture/ag-hub/ag-topics/disasters)
+    * [Food and Nutrition](https://www.ndsu.edu/agriculture/extension/extension-topics/food-and-nutrition)
+    * [Gardening and Horticulture](https://www.ndsu.edu/agriculture/extension/extension-topics/gardening-and-horticulture)
+    * [Family](https://www.ndsu.edu/agriculture/extension/extension-topics/family)
+    * [Leadership and Civic Engagement](https://www.ndsu.edu/agriculture/extension/extension-topics/leadership-and-civic-engagement)
+    * [Your Home](https://www.ndsu.edu/agriculture/extension/extension-topics/your-home)
+  * [County Extension Offices](https://www.ndsu.edu/agriculture/extension/county-extension-offices)
+
+
+## Breadcrumb
+  1. [Ag Home](https://www.ndsu.edu/agriculture)
+  2. [Extension](https://www.ndsu.edu/agriculture/extension)
+  3. publications 
+  4. Late Blight in Potato 
+
+
+Title
+# Late Blight in Potato
+(PP1849, Reviewed May 2022)
+File
+Publication File: [PP1849 Late Blight in Potato](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/pp1849.pdf)
+Summary
+Late blight is caused by the fungal-like oomycete pathogen Phytophthora infestans. The primary host is potato, but P. infestans also can infect other solanaceous plants, including tomatoes, petunias and hairy nightshade. These infected species can act as source of inoculum to potato.
+Lead Author
+Lead Author:
+Andy Robinson, Assistant Professor and Potato Extension Agronomist, NDSU/University of Minnesota 
+Other Authors
+**Gary Secor,** Professor, Plant Pathology Department, NDSU  
+**Julie Pasche,** Associate Professor and the Neil C. Gudmestad Endowed Chair of Potato Pathology, Plant Pathology Department, NDSU
+Availability
+Availability:
+Available in print from the NDSU Distribution Center.
+Contact [your county NDSU Extension office](https://www.ndsu.edu/agriculture/extension/county-extension-offices) to request a printed copy.   
+NDSU staff can [order copies online](https://ndusbpos.sharepoint.com/sites/NDSU_agcomm/SitePages/Ag-Comm-Project-Requests.aspx "\(opens in a new window\)") (login required).
+Publication Sections
+## Table of Contents
+[Symptoms](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato#symptoms)
+[Disease Cycle](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato#disease-cycle)
+[Management](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato#management)
+[For more information ](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato#for-more-information-)
+Late blight is caused by the fungal-like oomycete pathogen Phytophthora infestans. The primary host is potato, but P. infestans also can infect other solanaceous plants, including tomatoes, petunias and hairy nightshade. These infected species can act as source of inoculum to potato.
+In North America, late blight survives between seasons in infected seed tubers, cull piles and volunteer plants. This potentially devastating disease can infect potato foliage and tubers at any stage of crop development. Knowing the symptoms and disease cycle of this rapidly destructive disease is necessary to implement management options.
+## Symptoms
+![Figure 1.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_1_LB.jpg)
+Photo Credit:
+Andy Robinson, NDSU/University of Minnesota 
+Figure 1. Initial symptoms of late blight are small, light to dark green, circular to irregular-shaped water-soaked spots. 
+The first symptoms of late blight in the field are small, light to dark green, circular to irregular-shaped water-soaked spots (Figure 1). These lesions usually appear first on the lower leaves. Lesions often begin to develop near the leaf tips or edges, where dew is retained the longest.
+During cool, moist weather, these lesions expand rapidly into large, dark brown or black lesions, often appearing greasy (Figure 2). Leaf lesions also frequently are surrounded by a yellow chlorotic halo (Figure 3).
+![Figure 2.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_2.jpg)
+Photo Credit:
+Andy Robinson, NDSU/University of Minnesota 
+Figure 2. Late blight lesions expand rapidly into large, dark brown or black lesions, often  
+appearing greasy. 
+![Figure 3.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_3.jpg)
+Photo Credit:
+Andy Robinson, NDSU/University of Minnesota 
+Figure 3. Leaf lesions frequently are surrounded by a yellow chlorotic halo. 
+The lesions are not limited by leaflet veins, and as new infections occur and existing infections coalesce, entire leaves can become blighted and killed within just a few days. The lesions also may be present on petioles and stems of the plant (Figure 4).
+![Figure 4.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_4.jpg)
+Photo Credit:
+Andy Robinson, NDSU/University of Minnesota 
+Figure 4. Late blight lesions may be present on petioles and stems of the plant, especially in new growth where moisture persists. 
+During active growth, especially in cool, wet weather, a white mildew-appearing area is visible at the edge of the lesions (Figure 5) or along petioles (Figure 6). This is the area where the late blight pathogen actively is producing spores. As the weather changes to warm and dry, these lesions become dry, stop sporulating and become tan (Figure 7).
+![Figure 5.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_5._E.jpg)
+Photo Credit:
+Eugenia Banks, Ontario Ministry of Agriculture and Food 
+Figure 5. During active late blight growth, especially in cool, wet weather, a white mildew-appearing area is visible at the edge of the lesions. 
+![Figure 6.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_6_%28Gudmestad%29.jpg)
+Photo Credit:
+Neil Gudmestad, NDSU 
+Figure 6. Actively growing late blight can cause a white mildew-appearing area along petioles. 
+![Figure 7.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_7_%28Gudmestad%29.jpg)
+Photo Credit:
+Neil Gudmestad, NDSU 
+Figure 7. Brown, dry lesions can develop following warm and dry weather. 
+A pale green to yellow border often surrounds the lesions. Severely infected fields often produce a distinct odor.
+Late blight infection of tubers is characterized by irregularly shaped, slightly depressed areas that can vary considerably in size and in color from brown to purplish on the skin (Figure 8). These symptoms may be less obvious on russet and red-skinned cultivars.
+![Figure 8.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_8_Eugenia_Banks.png)
+Photo Credit:
+Eugenia Banks, Ontario Ministry of Agriculture and Food 
+Figure 8. Late blight infection of tubers is characterized by irregularly shaped, slightly  
+depressed areas that can vary considerably from brown to purplish of variable size on  
+the skin. 
+A tan to reddish-brown, dry, granular rot is found under the skin in the discolored areas and extending into the tuber usually less than ½ inch (Figure 9). The extent of the rotting in a tuber depends on the susceptibility of the cultivar, temperature and length of time after the initial infection.
+![Figure 9.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_9_%28Jeff_Miller%2C_Miller_Research_LLC%29_2.jpg)
+Photo Credit:
+Andy Robinson, NDSU/University of Minnesota 
+Figure 9. Late blight causes a tan to reddish-brown, dry, granular rot found under the skin in the discolored areas and extending into the tuber. 
+The margin of the diseased tissue is not always distinct but can be, particularly in seed potatoes that have been stored at cold storage temperatures (Figure 10). However, the margin between late blight-infected tissue and healthy tissue frequently is marked by a brown fingerlike extension into the healthy flesh of the tuber.
+![Figure 10.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_10_Molina_Late_blight_3213.jpg)
+Photo Credit:
+Francisco Bittara Molina, NDSU 
+Figure 10. The margin of the diseased tissue is not always distinct but can be, particularly in seed potatoes that have been stored at cold storage temperatures 
+Infections of other tuber rot organisms such as soft rot bacteria, pink rot or leak frequently may use late blight-affected areas as infection courts and often progress more rapidly than P. infestans, making diagnosis difficult.
+Positive identification of late blight can be made by microscopic examination of sporulating samples from infected leaves or tubers. Identification of nonsporulating samples and identification of late blight genotypes can be done by PCR. This service is available at NDSU.
+Some late blight genotypes have been documented to have resistance to the fungicide mefenoxam/metalaxyl. When late blight is confirmed, determining the late blight genotype is essential to ensure effective chemical treatments. Contact your local Extension office for current information on fungicide-resistant late blight genotypes.
+## Disease Cycle
+P. infestans, the cause of late blight, is a heterothallic fungal-like pathogen, meaning two mating types are required for sexual reproduction and are referred to as A1 and A2. The pathogen needs living plant or tuber tissue to survive in the field in the absence of oospores.
+However, in some areas of the world where both mating types of the pathogen are present, a sexual spore that is capable of soil survival is produced. Although soil survival is not known to occur definitively in the U.S., anecdotal evidence indicates that sexual combination has occurred, suggesting soil survival is possible.
+Infected potato tubers are the primary source of inoculum for P. infestans. That includes potatoes in storage, infected tubers missed during harvest that remain unfrozen during the winter (volunteers), seed tubers and infected cull piles, and P. infestans on other host plants. The pathogen can be transmitted from infected seed tubers to newly emerging potato plants, where it produces airborne spores that can move to neighboring plants.
+The late blight pathogen is favored by free moisture and cool to moderate temperatures. Night temperatures of 50 to 60 F and day temperatures of 60 to 70 F are most favorable for disease development. Free water from rain, dew and overhead irrigation sprinkler irrigation all provide the water necessary for pathogen infection and development.
+Spores develop in three to five days and require 12 hours of free moisture for infection to occur. Lesions on leaves and stems become visible as small flecks within a few days after infection.
+The lesions expand to water-soaked, gray-green areas on the leaf and sporulate if conditions are favorable. The spores are carried by wind and rain to healthy plants, where the disease cycle begins again. A disease cycle can occur every five to seven days, resulting in rapid spread and movement of late blight.
+Tubers are infected by spores washed from lesions to the soil. Spores germinate and swim to tubers in free water and infect primarily the eyes. Tuber infections are characterized by patches of brown to purple discoloration on the potato skin. Cutting just below the skin reveals a dark, reddish-brown, dry, corky rot.
+![Figure 11.](https://www.ndsu.edu/agriculture/sites/default/files/2022-05/Figure_11.jpg)
+Photo Credit:
+D. Inglis; Reprinted from Schumann and D’Arcy, 2000 
+Figure 11. Late blight infected seed often decays, but can move up the seed piece into  
+the stem. 
+## Management
+Effective control of this disease requires implementation of an integrated disease management approach. Late blight is a community disease, and effective management requires community management. Here are methods to help control the disease:
+  * Destroy all cull and volunteer potatoes.
+  * Plant late blight-free seed tubers.
+  * Do not mix seed lots because cutting can transmit late blight.
+  * Use a seed piece fungicide treatment labeled for control of late blight (current list of fungicides can be found in the North Dakota Field Crop Plant Disease Management Guide, PP622). Recommended seed treatments include Revus, Reason and mancozeb.
+  * Avoid planting problem areas that may remain wet for extended periods or may be difficult to spray (the field near the center of the pivot, along powerlines and tree lines).
+  * Avoid excessive and/or nighttime irrigation.
+  * Eliminate sources of inoculum such as hairy nightshade weed species and volunteer potatoes.
+  * Scout fields regularly, especially in low, wet areas, along tree lines, at the center of the pivot and other areas that remain wet for longer periods where late blight first may occur.
+  * Use foliar fungicides on a regular and continuing schedule. Once late blight is present, only foliar fungicide applications can manage late blight in the field. (A current list of fungicides can be found in the NDSU “Fungicide Guide,” PP622).
+  * Keep up to date on late blight forecasts. In our region, the NDSU Potato Blightline (<https://ndawn.ndsu.nodak.edu/potato-late-blight.html>) operates during the growing season and provides weekly late blight updates and forecasting.
+  * Quickly destroy hot spots of late blight.
+  * Kill vines completely two to three weeks before harvest. Consider adding a fungicide when vine killing if there is late blight pressure.
+  * Applying phosphorous acid to potatoes after harvest and before piling can prevent infection and the spread of late blight in storage.
+  * Monitor home garden and market tomatoes near you for late blight. Late blight can move from these local sources to potato fields.
+
+
+## For more information 
+For more information on this and other topics, see [www.ag.ndsu.edu](http://www.ag.ndsu.edu)
+![NDSU Extension logo](https://www.ndsu.edu/agriculture/sites/default/files/2021-11/NDSU%20Extension%20logo.png)
+The NDSU Extension Service does not endorse commercial products or companies even though reference may be made to tradenames, trademarks or service names. NDSU encourages you to use and share this content, but please do so under the conditions of our Creative Commons license. You may copy, distribute, transmit and adapt this work as long as you give full attribution, don’t use the work for commercial purposes and share your resulting work similarly. For more information, visit [www.ag.ndsu.edu/agcomm/creative-commons](http://www.ag.ndsu.edu/agcomm/creative-commons).
+## This is the prefooter section
+![NDSU logo](https://www.ndsu.edu/agriculture/sites/default/files/2025-09/NDSU-logo.png)
+1230 Albrecht Blvd, Fargo ND 58102  
+Mailing address: NDSU Dept. 7520, PO Box 6050, Fargo, ND 58108-6050
+North Dakota State University is distinctive as a student-focused, land-grant, research university. NDSU Agriculture educates students with interests in agriculture, food systems and natural resources; fosters communities through partnerships that educate the public; provides creative, cost-effective solutions to current problems; and pursues fundamental and applied research to help shape a better world.
+## Quicklinks
+  * [About](https://www.ndsu.edu/agriculture/ag-home/about)
+  * [News](https://www.ndsu.edu/agriculture/ag-home/news)
+  * [Events](https://www.ndsu.edu/agriculture/ag-home/events)
+  * [Directory](https://www.ndsu.edu/agriculture/ag-home/directory)
+  * [Employment](https://www.ndsu.edu/employment/)
+  * [Media](https://www.ndsu.edu/agriculture/ag-home/media)
+  * [Employees](https://ndusbpos.sharepoint.com/sites/NDSU_Agriculture/SitePages/Ag_Home.aspx "\(opens in a new window\)")
+
+
+©2025
+North Dakota State University, an equal opportunity, affirmative action institution.
+[Privacy Statement](https://www.ndsu.edu/privacy/) | [Non-discrimination Statement](https://www.ndsu.edu/equity/about/required_non_discrimination_statement/)
+[](https://www.ndsu.edu/agriculture/extension/publications/late-blight-potato)
+
+
+================================================================================
+

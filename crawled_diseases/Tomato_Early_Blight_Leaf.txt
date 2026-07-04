@@ -1,0 +1,841 @@
+# Tomato Early Blight Leaf
+
+Crawled: 2025-12-05 15:15:50
+Sources: 5
+
+================================================================================
+
+## Source 1: https://eorganic.org/node/4961
+Match Score: 0.7
+
+[![eOrganic](https://eorganic.org/images/eorganic_logo_small.png)](https://eorganic.org/node/\\)
+  * [Home](https://eorganic.org/)
+  * [Topics](https://eorganic.org/node/4961)
+[Dairy Production](https://eorganic.org/node/2539) [Fruit Production](https://eorganic.org/menu/1129) [Grain Production](https://eorganic.org/menu/1201) [Poultry Production](https://eorganic.org/menu/1206) [Vegetable Production](https://eorganic.org/node/2399) [Introduction to Organic Agriculture](https://eorganic.org/menu/904) [Certification](https://eorganic.org/menu/869) [Cover Cropping](https://eorganic.org/menu/872) [Farm Case Studies](https://eorganic.org/menu/1227) [Insect Management](https://eorganic.org/menu/878) [Marketing and Food Systems](https://eorganic.org/menu/874) [Plant Breeding](https://eorganic.org/menu/870) [Plant Disease Management](https://eorganic.org/menu/876) [Research in Organic Farming Systems](https://eorganic.org/menu/1141) [Seeds and Seed Production](https://eorganic.org/menu/905) [Soil and Fertility Management](https://eorganic.org/menu/867) [Weed Management](https://eorganic.org/node/2551)
+  * [Webinars](https://eorganic.org/node/4942)
+  * [Projects](https://eorganic.org/node/33845)
+  * [About](https://eorganic.org/node/4961)
+[eOrganic](https://eorganic.org/node/33858) [Leadership Team](https://eorganic.org/node/33859)
+
+
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+# Early Blight Management for Organic Tomato Production
+eOrganic authors:
+Fulya Baysal-Gurel, Department of Plant Pathology, Ohio State University
+Sally Miller, Department of Plant Pathology, Ohio State University
+## Introduction
+Early blight is caused by _Alternaria solani_ and _A. tomatophila_ , which survive between crops on infected crop residues and on solanaceous host weeds. These fungi can also be carried on tomato seed. Early blight is common on tomatoes and potatoes, and it occasionally infects eggplants and peppers. It causes direct losses by the infection of fruits and indirect losses through leaf lesions, which reduce plant vigor. The disease is favored by warm temperatures and extended periods of leaf wetness from frequent rain, overhead irrigation, or dew. The fungal spores can be spread by wind and rain, irrigation, insects, workers, and on tools and equipment. Once the primary infections have occurred, they become the most important source of new spore production and are responsible for rapid disease spread. Early blight can develop quickly mid- to late season and is more severe when plants are stressed by poor nutrition, drought, other diseases, or pests.
+## Symptoms
+Early blight first appears as small brown-to-black lesions on older foliage. The tissue surrounding the primary lesions may become bright yellow, and when lesions are numerous, entire leaves may become chlorotic. As the lesions enlarge, they often develop concentric rings giving them a bull's-eye or target-spot appearance (Fig. 1). When conditions are favorable for disease development, lesions can become numerous and plants defoliate, reducing both fruit quantity and quality. Fruit can become infected either in the green or ripe stage through the stem attachment. Lesions can become quite large, involve the whole fruit, and have characteristic concentric rings. Infected fruit often drops, and losses of immature fruit may occur. Fruit on defoliated plants are also subject to sunscald. Stems and petioles affected by early blight have elliptical concentric lesions, which severely weaken the plant (Fig. 2). Lesions at the base of emerging seedlings can cause collar rot. If this arises consecutively on many seedlings, it may indicate contamination of tomato seeds or soil used for planting.
+![Figure 1 Early blight on tomato leaf](https://eorganic.org/sites/eorganic.info/files/u424/Picture2.jpg)  
+_Figure 1. Early blight on tomato leaf. Figure credit: Fulya Baysal-Gurel, The Ohio State University_
+![Figure 2 Early blight on tomato stems](https://eorganic.org/sites/eorganic.info/files/u424/13_StemsTomato4.jpg)  
+_Figure 2. Early blight on tomato stems. Figure credit: Thomas A Zitter, Cornell University_
+## Management
+### Seed selection and treatments
+The planting of pathogen-free organically produced tomato seed is an important first step in managing early blight disease. Further information on organic tomato seed selection can be found in the related eOrganic article [Sourcing Certified Organic Seed and the National Organic Program Regulations](https://eorganic.org/node/2304). Fungicidal seed treatments are not an option for organic growers; however, there are some seed treatments—such as hot water sanitation or [National Organic Program (NOP)](http://www.ams.usda.gov/nop/)-compliant protectants—that can be used by organic farmers to eradicate some pathogens from seed. Hot water seed treatment at 122°F for 25 minutes is recommended to control early blight on tomato seed. Chlorine seed treatment is not an acceptable treatment. Growers should always check with their certifying agency prior to using any seed treatment. For more information on organic seed treatments, see the eOrganic article [Organic Seed Treatments and Coatings](https://eorganic.org/node/749).
+### Variety selection
+A number of tomato varieties have been developed that are partially resistant to early blight, such as the Mountain series—including Mountain Pride, Mountain Supreme, Mountain Gold, Mountain Fresh, and Mountain Belle. Such varieties are sometimes inaccurately described as "tolerant" to early blight. Partially resistant varieties are not immune to a particular disease; in the case of partial resistance to early blight, infected plants may develop lesions or defoliate to some degree, often depending on environmental conditions, plant stress, and other factors. Further information on disease-resistant tomato varieties can be found in databases provided by Cornell University at <http://vegetablemdonline.ppath.cornell.edu/>.
+### Propagation and Nursery Management
+The planting of pathogen-free organically produced tomato transplants is essential in managing early blight disease. Seeds should be sown in a [pathogen-free planting mix that meets organic standards](https://eorganic.org/node/3442). Field soil may contain pathogens, weed seeds, and insect pests, so it is not recommended for seedling production. Flats with larger cells allow greater air movement between seedlings, which promote rapid drying of foliage and discourages disease development. Mulch (black plastic, straw, and newspaper, for example) helps to protect the plant from inoculum splashing from the soil onto lower leaves.
+### Crop Rotation
+Early blight is a soilborne disease, so rotation can be a good management tool. A good practice is to treat members of the same plant family as a group and rotate based on groups rather than individual crops. Solanaceous crops include tomatoes, potatoes, peppers, chilies, eggplants, and tobacco. Using a three or four year crop rotation with non-solanaceous crops will allow infested plant debris to decompose in the soil. Rotations with small grains, corn, or legumes are preferable.
+### Organic amendments
+[Good quality compost](http://ohioline.osu.edu/anr-fact/0015.html) improves soil structure and its ability to hold water and nutrients; it also supports microorganisms that contribute to biological control. Our research has shown that early blight severity was less in tomato plants grown in compost-amended soil in the high tunnel than in non-amended soil; furthermore, incorporating the amendments into soil increased the total and marketable yield (Baysal-Gurel et al., 2009).
+### Sanitation
+Early blight survives between crops in or on the residue from diseased plants, so it is important to remove diseased plants or destroy them immediately after harvest. Alternatively, bury diseased crop debris by deep-plowing to reduce spore levels available for infection of new plants. Solanaceous weeds, such as jimsonweed, horse nettle, ground-cherry, and the numerous nightshades, should be eliminated as they may harbor pathogen inoculum. Volunteer potatoes and tomatoes can also be a source of inoculum for early blight. Frequent disinfection of pruning tools should be disinfected frequently during use to help prevent the spread of spores. Stakes and cages can be disinfected each season before use with an approved product, such as ethanol, hydrogen peroxide, or peracetic acid. Disinfection with sodium hypochlorite (bleach) at 0.5% is effective, but must be followed by rinsing.
+### Materials
+Early detection is important in disease management, so it is important to scout plants regularly. Disease forecasting is another important practice used to predict the probability of disease incidence. Weather monitoring instruments are placed in the field to collect data on canopy temperature, leaf wetness periods, and other factors that affect the likelihood of disease occurrence. The data collected from these monitoring stations are used to time fungicidal sprays for their optimum effect, generally resulting in fewer spray applications each growing season. If the uses of preventive and cultural methods for disease control are insufficient to manage early blight, [National Organic Program (NOP)](http://www.ams.usda.gov/nop/)-compliant inputs can be applied to reduce disease spread. NOTE: Before applying any pest control product, be sure to (1) read the label to be sure that the product is labeled for the crop you intend to apply it to and the disease you intend to control, (2) read and understand the safety precautions and application restrictions, and (3) make sure that the brand name product is listed in your [Organic System Plan](https://eorganic.org/node/2237) and is approved by your certifier. For more information on how to determine whether a disease management product can be used on your farm, see the eOrganic article [Can I Use this Product for Disease Management on my Organic Farm](https://eorganic.org/node/2472)?
+Copper products are considered synthetic and allowed with restrictions. Fixed copper products, hydrogen dioxide (=hydrogen peroxide), and potassium bicarbonate can be used against early blight. However, over-application of copper products can lead to copper accumulation in the soil, contamination of run-off water, and subsequent toxicity to non-target organisms. Biorational products represent an important option for the management of plant diseases. Research has shown that _A. solani_ -inoculated tomato plants treated with compost extract, prepared in a ratio of 1:5 compost:water (v/v), showed a significant reduction in disease index as compared with the untreated inoculated plants (Tsror, 1999). Other research has shown that the efficacy of compost tea was improved when combined with the biofungicides Serenade Max™ (_Bacillus subtilis_) and Sonata™ (_Bacillus pumilis_). These results indicate that the use of compost tea for control of tomato early blight disease may be of some benefit to greenhouse tomato growers, and to growers of organic field tomatoes who are limited in their disease management options (Kouyoumjian, 2007). Garlic- and neem oils and seaweed extract have also been shown to be effective in reducing the severity of early blight disease on tomato compared to untreated controls in another research project (Wszelaki and Miller, 2005). For more information about microbial biopesticides, see the related eOrganic article [Biopesticides for Plant Disease Management in Organic Farming](https://eorganic.org/node/4959).
+## References and Citations
+  * Baysal-Gurel, F., N. Subedi, J. Mera, and S. A. Miller. 2009. Evaluation of composted dairy manure and biorational products for the control of diseases of fresh market tomatoes in high tunnels. The sixth international IPM symposium, March 24–26, 2009, Portland, Oregon. (Available online at: <http://www.ipmcenters.org/ipmsymposium09/148_Baysal-Gurel_Miller.pdf>) (verified 14 Sept 2010).
+  * Kouyoumjian, R. E. 2007. Comparison of compost tea and biological fungicides for control of early blight in organic heirloom tomato production. MS Thesis. Clemson University, South Carolina.
+  * Agricultural Marketing Service—National Organic Program [Online]. United States Department of Agriculture. Available at: <http://www.ams.usda.gov/nop/> (verified 3 Sept 2010).
+  * Tsror, L. 1999. Biological control of early blight in tomatoes. Acta Horticulturae 487: 271–273.
+  * Vegetable MD Online [Online]. Department of Plant Pathology and Plant-Microbe Biology, Cornell University. Available at: <http://vegetablemdonline.ppath.cornell.edu/> (verified 26 March 2010).
+  * Watson, M.E. 2003. Testing compost. Ohio State University Fact Sheet. ANR-15-03. Ohio State University Extension. (Available at: <http://ohioline.osu.edu/anr-fact/0015.html>) (verified 16 Sept 2010).
+  * Wszelaki, A. L., and S. A. Miller. 2005. Determining the efficacy of disease management products in organically-produced tomatoes [Online]. Plant Health Progress. Available at: <http://dx.doi.org/10.1094/PHP-2005-0713-01-RS> (verified 3 Sept 2010).
+
+
+_Published September 14, 2010_
+This is an eOrganic article and was reviewed for compliance with National Organic Program regulations by members of the eOrganic community. Always check with your organic certification agency before adopting new practices or using new materials. For more information, refer to eOrganic's articles on organic certification.
+[ ![](https://eorganic.org/images/cropped-Extension-Foundation-Logo-New.png) ](https://extension.org/national-cooperative-extension-projects/)
+Welcome to the public website of eOrganic, the Organic Agriculture Community of the [Extension Foundation](https://extension.org/national-cooperative-extension-projects/).
+#### Have a question?
+[ ![Ask an Expert](https://eorganic.org/images/Ask_An_Expert_logo_color.png) ](https://eorganic.org/ask-an-expert)
+### [Subscribe to our newsletter](https://eorganic.info/newsletter/subscriptions)
+##### Connect with us!
+[ ](https://www.youtube.com/eorganic) [ ](https://www.facebook.com/eorganic/?ref=eorganic.org) [ ](https://www.instagram.com/eOrganicofficial/)
+Funding for eOrganic is provided by [USDA NIFA](https://nifa.usda.gov/) and other grant programs including [Western SARE](https://www.westernsare.org/)
+[![USDA NIFA](https://eorganic.org/images/usda-nifa.png)](https://nifa.usda.gov/)  
+[![Western SARE](https://eorganic.org/images/SARE_Western_CMYK.gif)](https://www.westernsare.org/)  
+
+##### Please join us! If you have experience and expertise in organic agriculture and would like to join our community and submit content for publication, contact us by creating an account at [eOrganic.info](http://eorganic.info)
+©2025 eOrganic
+Contact Us: joineorganic@gmail.com   
+eOrganic is hosted by [Oregon State University](https://oregonstate.edu)   
+OSU [Web Disclaimer](https://oregonstate.edu/official-web-disclaimer)
+|   
+---|---
+
+
+================================================================================
+
+## Source 2: https://content.ces.ncsu.edu/early-blight-of-tomato
+Match Score: 0.717948717948718
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/early-blight-of-tomato)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/early-blight-of-tomato?x=90934)
+[](https://content.ces.ncsu.edu/series/116/rss/ "Subscribe to Vegetable Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Early Blight of Tomato [Vegetable Pathology Factsheets](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+## Pathogen
+[Skip to Pathogen](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7222)
+Early blight of tomato is caused primarily by the fungus _Alternaria_ _linariae_(=_A. tomatophila_ ; formerly known as _A. solani),_ although other species of _Alternaria_ may be isolated from lesions.
+[ ![Early blight symptoms on tomato](https://content.ces.ncsu.edu/media/images/IMG_1301.JPG) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_9451)
+Early blight symptoms on tomato.
+Inga Meadows 
+×
+##### Early blight symptoms on tomato.
+![Early blight symptoms on tomato](https://content.ces.ncsu.edu/media/images/IMG_1301.JPG)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/9451)
+[ ![Early blight symptoms on tomato](https://content.ces.ncsu.edu/media/images/Shoemaker_7068.JPG) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_9453)
+Early blight symptoms on tomato.
+Inga Meadows 
+×
+##### Early blight symptoms on tomato.
+![Early blight symptoms on tomato](https://content.ces.ncsu.edu/media/images/Shoemaker_7068.JPG)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/9453)
+[ ![Symptoms of early blight on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_1302.jpeg) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_12275)
+Symptoms of early blight on tomato leaf
+Inga Meadows 
+×
+##### Symptoms of early blight on tomato leaf
+![Symptoms of early blight on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_1302.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12275)
+## Host Crops and Plants
+[Skip to Host Crops and Plants](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7678)
+Tomato is the most agriculturally important crop known to be affected by _Alternaria linariae,_ although other members of Solanaceae and members of other plant families (Cucurbitaceae, Scrophulariaceae) can be affected.
+## Host Parts Affected
+[Skip to Host Parts Affected](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7286)
+The leaves, fruit, and stem may be affected by _Alternaria linariae_.
+[ ![Blighted tomato plants due to early blight](https://content.ces.ncsu.edu/media/images/IMG_1394.JPG) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_9452)
+Blighted tomato plants due to early blight.
+Inga Meadows 
+×
+##### Blighted tomato plants due to early blight.
+![Blighted tomato plants due to early blight](https://content.ces.ncsu.edu/media/images/IMG_1394.JPG)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/9452)
+## Identification
+[Skip to Identification](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7679)
+Symptoms of early blight can occur on the foliage, fruit, and stem at any stage of development. The disease is more commonly observed in the field, however, seedlings in the greenhouse can be affected by [collar rot](https://content.ces.ncsu.edu/collar-rot-and-alternaria-stem-canker-of-tomato) (also caused by species of _Alternaria_).
+Lesions first develop on lower leaves as small, brownish-black spots which can expand to about 1⁄4 - 1⁄2-inch in diameter with characteristic concentric rings in the darkened area. The area surrounding the lesions may become yellow and, as disease progresses, the entire leaf may turn yellow. In later stages, lesions may appear in the upper leaves and defoliation may occur in the lower part of the plant leaving the fruit susceptible to sunscald.
+Fruit may become infected through the calyx around the stem attachment and are susceptible in the green or red stage. Lesions can expand to cover the entire fruit and are typically sunken, leathery, and dark brown to black with concentric rings.
+Spores may be abundant on lesions on any part of the plant.
+_Look alike diseases:_ Several fungal diseases occur on the foliage of tomato and can make identification difficult. [Septoria leaf spot ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato)produces smaller lesions with tan or light gray centers. Gray leaf spot also produces smaller and lighter brown lesions than what you would see with early blight, and the center of the gray leaf spot lesions tend to crack. Also, most hybrid tomatoes have resistance to gray leaf spot; however, most, if not all, heirloom varieties lack this resistance. [Late blight](https://content.ces.ncsu.edu/tomato-late-blight) produces lighter tan colored lesions that typically have a light green halo. Late blight will occur all over the plant including young leaves, whereas early blight would be found primarily on the lower leaves. Bacterial spot also may be confused with early blight when the early blight lesions are young and small or when both are present. In general, [bacterial spot ](https://content.ces.ncsu.edu/bacterial-spot-of-pepper-and-tomato)will be smaller (~1/16 in), may be water-soaked on the underside of the leaf, and the center of the lesion may fall out.
+[ ![Early blight of tomato](https://content.ces.ncsu.edu/media/images/IMG_1780.jpeg) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_12376)
+Early blight of tomato
+Inga Meadows 
+×
+##### Early blight of tomato
+![Early blight of tomato](https://content.ces.ncsu.edu/media/images/IMG_1780.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12376)
+[ ![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0675.jpeg) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_12276)
+Septoria leaf spot on tomato leaf
+Inga Meadows 
+×
+##### Septoria leaf spot on tomato leaf
+![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0675.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12276)
+[ ![Gray leaf spot on tomato foliage](https://content.ces.ncsu.edu/media/images/IMG_2043.jpeg) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_12277)
+Gray leaf spot on tomato foliage
+Inga Meadows 
+×
+##### Gray leaf spot on tomato foliage
+![Gray leaf spot on tomato foliage](https://content.ces.ncsu.edu/media/images/IMG_2043.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12277)
+[ ![Late blight on tomato foliage](https://content.ces.ncsu.edu/media/images/IMG_0600.jpeg) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_12278)
+Late blight on tomato foliage
+Inga Meadows 
+×
+##### Late blight on tomato foliage
+![Late blight on tomato foliage](https://content.ces.ncsu.edu/media/images/IMG_0600.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12278)
+[ ![Water-soaked lesions of bacterial spot on tomato](https://content.ces.ncsu.edu/media/images/spot_3.jpeg) ](https://content.ces.ncsu.edu/early-blight-of-tomato#img_dialog_12377)
+Water-soaked lesions of bacterial spot on tomato
+Erin Eure 
+×
+##### Water-soaked lesions of bacterial spot on tomato
+![Water-soaked lesions of bacterial spot on tomato](https://content.ces.ncsu.edu/media/images/spot_3.jpeg)
+Erin Eure 
+[Print Image](https://content.ces.ncsu.edu/print_image/12377)
+## Favorable Environmental Conditions for Disease
+[Skip to Favorable Environmental Conditions for Disease](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7287)
+Disease is favored by warm temperatures (>80F) and moderate to heavy rainfall.
+The fungus can survive between seasons on crop debris in the soil. Volunteer tomato plants also can be a primary source of inoculum.
+## Disease Transmission
+[Skip to Disease Transmission](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7680)
+Spores of _Alternaria linariae_ are primarily spread by wind, air currents, and water splash. The fungus survives in plant debris in soil and, in milder climates, can survive on volunteer tomato plants.
+## General Disease Management
+[Skip to General Disease Management](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7681)
+  * Maintain plant vigor. Maintaining adequate fertilization and improving host vigor can reduce susceptibility to early blight.
+  * Remove volunteer weeds. Removing volunteer tomatoes can reduce disease as they can serve as an inoculum source.
+  * Rotate every 2-3 years. Rotating away from tomato can reduce inoculum density in a field.
+  * Apply fungicides preventatively.
+  * Plant tolerant varieties. There is no resistance to early blight, however, some varieties are more tolerant to the disease: 'Mountain Magic', 'Mountain Fresh Plus F1', 'Bush Celebrity Hybrid', 'Big Beef Hybrid', 'Celebrity Hybrid', 'Rutgers', 'Juliet F1', 'Tommy Toe', 'Old Brooks', or 'Cabernet F1'.
+
+
+## Disease Control for Conventional Growers
+[Skip to Disease Control for Conventional Growers](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7288)
+In addition to the cultural practices listed above, there are several products that are effective at controlling the disease. In general, apply on a 7-14 day interval except where the label specifies otherwise. For the latest fungicide recommendations for early blight, consult the _[_Southeastern US Vegetable Crop Handbook_](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook.pdf)_.
+* * *
+Example products for control of early blight in tomato.
+Active Ingredient | Example Product | PHI (days) | FRAC Group  
+---|---|---|---  
+azoxystrobin + chlorothalonil | Quadris Opti | 0 | 11 + M  
+azoxystrobin + difenoconazole | Quadris Top | 0 | 11 + 3  
+boscalid | Endura | 0 | 7  
+chlorothalonil | Bravo | 0 | M  
+cyprodinil + fludioxinil | Switch | 0 | 9 + 12  
+difenoconazole + benzovindiflupyr | Aprovia Top | 0 | 7 + 3  
+difenoconazole + cyprodinil | Inspire Super | 0 | 3 + 9  
+fenamidone | Reason | 14 | 11  
+flutriafol | Rhyme | 0 | 3  
+fluopyram + trifloxystrobin | Luna Sensation | 3 | 7 + 11  
+fluopyram + pyrimethanil | Luna Tranquility | 1 | 7 + 9  
+fluxaypyroxad + pyraclostrobin | Priaxor | 7 | 7 + 11  
+mandipropamid + difenoconazole | Revus Top | 1 | 40 + 3  
+penthiopyrad | Fontelis | 0 | 7  
+pydiflumetofen + fludioxonil | Miravis Prime | 0 | 7 + 12  
+pyrimethanil | Scala | 1 | 9  
+strobilurin[R](https://content.ces.ncsu.edu/early-blight-of-tomato#footnoteR) | Quadris, Cabrio, Gem, Evito | 0 | 11  
+R Resistance to this group of fungicides has been reported in North Carolina.  
+* * *
+## Disease Control for Organic Growers
+[Skip to Disease Control for Organic Growers](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7682)
+For organic control, the cultural control measures described above are the best means of control.
+Some products are listed below, but consult the [Organic Materials Review Institute (OMRI)](http://www.omri.org/omri-lists) for a complete list of approved products.
+Active Ingredient | Example Product  
+---|---  
+_Bacillus amyloliquefaciens_ strain D747 | Double Nickel 55  
+_Bacillus mycoides_ isolate J | LifeGard WG  
+Bacillus pumilus strain QST 2808 | Sonata  
+_Bacillus subtilius_ strain IAB/BS03 | AVIV  
+_Bacillus subtilis_ strain QST 713 | Cease, Serenad ASO, Serenade Opti  
+extract of _Reynoutria sachalinensis_ | Regalia  
+fixed copper | various  
+polyoxin D zinc salt | OSO 5%SC  
+potassium bicarbonate | Carb-O-Nator  
+_Streptomyces lydicus_ WYEC 108 | Actinovate AG  
+## Disease Control for Home Gardeners
+[Skip to Disease Control for Home Gardeners](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7683)
+In addition to the cultural practices mentioned above, home gardeners may reduce disease by the following.
+  * Trellis tomatoes to increase air flow and to prevent spores splashing up from the soil.
+  * Use a mulch to prevent spores from splashing up onto plants.
+  * Prune the bottom most leaves as the plant grows. These leaves are usually more infected than the upper parts of the plant.
+
+
+## Additional Resources
+[Skip to Additional Resources](https://content.ces.ncsu.edu/early-blight-of-tomato#section_heading_7669)
+  * The [NC State University Plant Disease and Insect Clinic](http://www.cals.ncsu.edu/plantpath/extension/clinic/) provides diagnostics and control recommendations
+  * The [NC State Extension Plant Pathology Portal](http://plantpathology.ces.ncsu.edu/) provides information on crop disease management
+  * The [_Southeastern US Vegetable Crop Handbook_](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook.pdf) provides information on vegetable disease management
+  * The [USDA Fungus-Host Distributions Database](https://nt.ars-grin.gov/fungaldatabases/fungushost/fungushost.cfm) provides information about reported hosts for plant pathogenic fungi and oomycetes
+
+
+# Author 
+
+Inga Meadows 
+     Extension Associate, Vegetable and Herbaceous Ornamental Pathology   
+Entomology & Plant Pathology 
+  * Keywords:
+  * [Tomato](https://content.ces.ncsu.edu/catalog?keywords=tomato)
+  * [Disease Management](https://content.ces.ncsu.edu/catalog?keywords=disease-management)
+  * [Tomato Disease](https://content.ces.ncsu.edu/catalog?keywords=tomato-disease)
+  * [Blight](https://content.ces.ncsu.edu/catalog?keywords=blight)
+  * [Vegetable](https://content.ces.ncsu.edu/catalog?keywords=vegetable)
+  * [Vegetable Disease](https://content.ces.ncsu.edu/catalog?keywords=vegetable-disease)
+
+
+Find more information at the following NC State Extension websites:
+[Extension Gardener](https://extensiongardener.ces.ncsu.edu) [Extension Plant Pathology](https://plantpathology.ces.ncsu.edu) [Horticulture](https://horticulture.ces.ncsu.edu) [Mountain Horticultural Crops Research and Extension Center](https://mountainhort.ces.ncsu.edu) [Vegetable Production](https://vegetables.ces.ncsu.edu)
+Publication date: Dec. 11, 2015   
+Reviewed/Revised: April 24, 2025   
+
+[](https://content.ces.ncsu.edu/series/116/rss/ "Subscribe to Vegetable Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+The use of brand names in this publication does not imply endorsement by NC State University or N.C. A&T State University of the products or services named nor discrimination against similar products or services not mentioned.
+Recommendations for the use of agricultural chemicals are included in this publication as a convenience to the reader. The use of brand names and any mention or listing of commercial products or services in this publication does not imply endorsement by NC State University or N.C. A&T State University nor discrimination against similar products or services not mentioned. Individuals who use agricultural chemicals are responsible for ensuring that the intended use complies with current regulations and conforms to the product label. Be sure to obtain current information about usage regulations and examine a current product label before applying any chemical. For assistance, contact your local N.C. Cooperative Extension county center.
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/early-blight-of-tomato)
+![](https://content.ces.ncsu.edu/early-blight-of-tomato)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 3: https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/
+Match Score: 0.717948717948718
+
+## [Flowers & Plants ](https://www.flowers-plants.com)
+  * [Outdoor Plants](https://www.flowers-plants.com/outdoor-plants/)
+  * [Indoor Plants](https://www.flowers-plants.com/indoor-plants/)
+      * [Low-Light Plants](https://www.flowers-plants.com/indoor-plants/low-light-plants/)
+      * [Air-Purifying Plants](https://www.flowers-plants.com/indoor-plants/air-purifying-plants/)
+      * [Small Space Gardening](https://www.flowers-plants.com/indoor-plants/small-space-gardening/)
+      * [Flowering Indoor Plants](https://www.flowers-plants.com/indoor-plants/flowering-indoor-plants/)
+  * [Plant Care](https://www.flowers-plants.com/plant-care/)
+      * [Pruning and Repotting](https://www.flowers-plants.com/plant-care/pruning-and-repotting/)
+      * [Watering and Feeding](https://www.flowers-plants.com/plant-care/watering-and-feeding/)
+  * [Vegetable Gardening](https://www.flowers-plants.com/outdoor-plants/vegetable-gardening/)
+  * [Events](https://www.flowers-plants.com/events/)
+
+
+  * [Outdoor Plants](https://www.flowers-plants.com/outdoor-plants/)
+  * [Indoor Plants](https://www.flowers-plants.com/indoor-plants/)
+  * [Plant Care](https://www.flowers-plants.com/plant-care/)
+  * [Vegetable Gardening](https://www.flowers-plants.com/outdoor-plants/vegetable-gardening/)
+  * [Events](https://www.flowers-plants.com/events/)
+
+
+Indoor Plants
+  * [Low-Light Plants](https://www.flowers-plants.com/indoor-plants/low-light-plants/)
+  * [Air-Purifying Plants](https://www.flowers-plants.com/indoor-plants/air-purifying-plants/)
+
+
+  * [Small Space Gardening](https://www.flowers-plants.com/indoor-plants/small-space-gardening/)
+  * [Flowering Indoor Plants](https://www.flowers-plants.com/indoor-plants/flowering-indoor-plants/)
+
+
+Plant Care
+  * [Pruning and Repotting](https://www.flowers-plants.com/plant-care/pruning-and-repotting/)
+
+
+  * [Watering and Feeding](https://www.flowers-plants.com/plant-care/watering-and-feeding/)
+
+
+[Home](https://www.flowers-plants.com) [Caring](https://www.flowers-plants.com/caring/)
+Preventing Early Blight on Tomato Plants
+# Preventing Early Blight on Tomato Plants
+Updated May 31, 2025 at 10:18 pm
+Share to Social Networks
+Share through Email [ Share to Facebook ](https://www.flowers-plants.com/#facebook) [ Share to Twitter ](https://www.flowers-plants.com/#twitter) [ Share to Instagram ](https://www.flowers-plants.com/#instagram) [ See other ways to share ](https://www.addtoany.com/share#url=https%3A%2F%2Fwww.flowers-plants.com%2Fcaring%2Fpreventing-early-blight-on-tomato-plants-2%2F&title=Preventing%20Early%20Blight%20on%20Tomato%20Plants%20-%20Flowers%20%26%20Plants)
+Discover practical strategies to safeguard your tomato plants against early blight, a common and potentially devastating fungal disease, with our expert advice on prevention, identification, and control.
+[Shop more on Amazon](https://www.amazon.com/gp/search?ie=UTF8&tag=checkcheck-20&linkCode=ur2&linkId=84aff6fe48e19773466050d16946782d&camp=1789&creative=9325&index=arts-crafts&keywords=gifts)
+![An educational image showcasing organic prevention methods against early blight on tomato plants. The image features healthy tomato plants growing in a well-maintained garden. Surrounding them is natural mulch and these plants are protected by copper-based organic fungicides, represented by a small generic spray bottle. A diverse variety of other common gardening tools are scattered around. The sky is bright and the sun is shining, indicating a favorable weather for plant health. All elements in the image are artistically drawn and there are no brand names, logos, or people present.](https://www.flowers-plants.com/wp-content/uploads/2024/04/image-574.png)
+## Understanding Early Blight and Its Impact on Tomato Plants
+Early Blight is a common fungal disease that affects tomato plants, manifested through dark, concentric rings on leaves, stems, and fruit. It’s caused by the pathogen Alternaria solani which thrives in warm, moist environments. Being a hardy grower’s favourite, a tomato plant suffering from early blight can be quite a setback. Let’s dig into understanding this condition and how you can prevent it in your garden.
+## Identifying Early Blight Symptoms
+Early detection is critical in the fight against early blight. Look out for small brown spots with concentric rings which later enlarge causing yellowing of leaves, often leading to defoliation. In severe cases, the stems and fruit develop dark, sunken lesions. It’s essential to catch these symptoms early to prevent widespread damage to your tomato crop.
+Regular inspection of your plants is crucial – this means examining the lower leaves as the fungus often starts there and moves up the plant. By catching the disease early, you have a better chance of controlling it and minimizing harm to your crop.
+## Preventive Strategies for Early Blight
+Maintaining a healthy garden environment is your first line of defense against early blight. Here are some preventive measures:
+  * **Crop rotation:** Avoid planting tomatoes or other plants from the nightshade family in the same spot year after year. This disrupts the disease cycle and reduces the chances of infection.
+  * **Proper spacing:** Ensure adequate space between your tomato plants to improve air circulation, reducing the humidity levels that favor the development of early blight.
+  * **Watering practices:** Water the soil, not the foliage, to keep leaves dry and less susceptible to fungal spores. Drip irrigation or soaker hoses are ideal for this.
+  * **Mulching:** Use organic mulch like straw or wood chips to prevent the spores present in the soil from splashing onto the plants during rain or watering.
+  * **Pruning:** Regularly prune the lower leaves to reduce contact with the soil where pathogens may reside.
+
+
+Following these steps creates a less inviting environment for early blight and supports the overall health of your plants.
+## Effective Treatment Options
+If you find that despite your preventive efforts, your tomato plants are showing signs of early blight, it’s essential to act quickly and decisively. There are several effective treatment options available:
+  * **Organic fungicides:** Copper-based sprays have been known to be effective in treating early blight. They prevent the fungus from spreading but must be applied consistently throughout the growing season.
+  * **Biological controls:** There are beneficial microorganisms that can outcompete the early blight pathogen for space and nutrients on the plant surface.
+  * **Chemical fungicides:** For more severe cases, chemical fungicides might be necessary. It’s crucial to follow the instructions carefully and only use them as a last resort, considering their environmental impact.
+
+
+It is essential to remove and discard any infected plant parts to prevent the disease from spreading. Do not compost these parts as the spores can survive and spread the disease in future seasons.
+## Product Spotlight: Copper Fungicides
+One of the most widely recommended fungicides for treating early blight is a copper-based fungicide. One exemplary product is the “Bonide Copper Fungicide” which is favored by gardeners for its effectiveness and ease of use. It is said to adhere well to the plant’s surface, providing lasting protection.
+The reviews of the Bonide Copper Fungicide are generally positive, with users noting that it helps keep the blight at bay when used as part of a regular preventative routine. Customers reflect on its simple mixing instructions and commend its ability to be used up until the day of harvest, an essential factor for home gardeners.
+**Pros and Cons of Bonide Copper Fungicide**
+  * Effective against a wide range of fungal diseases
+  * Can be used on tomatoes, fruits, vegetables, and ornamentals
+  * Approved for organic gardening
+
+
+  * Requires routine application
+  * Can cause copper build-up in the soil over time
+  * Might be harmful to some aquatic organisms
+
+
+### Find This and More on Amazon
+[Shop Now](https://www.amazon.com/gp/search?ie=UTF8&tag=checkcheck-20&linkCode=ur2&linkId=3e57a861364ad0f0a0d79840fad50a9b&camp=1789&creative=9325&index=aps&keywords=Bonide+Copper+Fungicide)
+## Echoing Natural Solutions
+In maintaining a holistic garden approach, you might be seeking natural solutions to bolster plant defense. Companion planting is a practice you might consider. Certain plants, such as marigolds or basil, could deter pests and possibly reduce fungal disease incidence through natural means. Although not a guaranteed solution for early blight, this method enhances your garden’s biodiversity, which can contribute to overall plant health.
+Additionally, strengthening your tomato plants through proper nutrition can’t be overstated. Just as a well-nourished body can fend off illness more effectively, a well-fed plant is better equipped to resist disease. Using a balanced fertilizer and ensuring your plants have access to essential nutrients like potassium and calcium can make a significant difference.
+## Long-term Health and Cultivation
+As a tomato grower, it’s rewarding to grow vigorous plants that yield an abundance of fruit. Achieving this means focusing not only on disease prevention but also on the cultivation practices that contribute to a plant’s long-term health. Implement crop rotations, enhance soil quality with organic matter, and choose disease-resistant tomato varieties whenever possible.
+If you’re growing tomatoes in containers, using high-quality potting soil and ensuring proper drainage can play a pivotal role in disease prevention. Moreover, keeping the garden clean of debris and plant refuse limits the potential for disease spread.
+## Sharing the Knowledge
+If you’re interested in expanding your indoor gardening skills, you may want to read about [cultivating spider plants](https://www.flowers-plants.com/indoor-plants/low-light-plants/cultivating-spider-plants-in-low-light-a-detailed-guide/) in low-light conditions. Spider plants are not only easy to grow but also act as great air purifiers. Additionally, the principles of care for spider plants have some overlaps with tomato plant care, such as attention to watering and issues with leaf discoloration.
+Understanding plant care across a variety of species sharpens your skills as a grower and makes you more attuned to the signs of stress, disease, or malnutrition in your plants. By broadening your horticultural knowledge, you develop a well-rounded approach to garden maintenance that contributes to the success of all your plants, tomatoes included.
+## Community and Support
+No gardener is an island, and sometimes the best solutions come from shared experiences. Engaging with local gardening groups or online communities can provide fresh insights into preventing early blight on tomato plants. Fellow gardeners can offer anecdotal advice and tips that have worked for them, such as timing of planting, homemade remedies, or other cultural practices.
+Don’t hesitate to reach out and ask questions or share your own experiences. A problem shared can be a problem halved, and community wisdom might be the tool you need to finally gain the upper hand against early blight.
+## Conclusion
+Battling early blight on tomato plants can certainly be challenging, but with the right knowledge and approach, you can mitigate the effects and even prevent the disease from taking hold. Keep an eye out for symptoms, maintain a healthy garden environment, and act quickly at the first sign of trouble. By incorporating some of the products we discussed into your gardening routine and learning from fellow enthusiasts, you’re on your way to healthier, more productive tomato plants.
+Remember that gardening is a learning process, filled with trials and triumphs. Every challenge is an opportunity to grow and improve. So keep nurturing your plants, keep learning, and enjoy the rewards of your hard work. Happy gardening!
+## Cultural Practices to Enhance Resistance
+Adopting sound cultural practices can significantly reduce the risk of early blight. Selecting the right tomato varieties is crucial; opt for those that are labeled as resistant to early blight, which can give you a head start in the battle against this fungal adversary.
+Enhancing your garden’s soil health can also work wonders. Introducing compost, well-rotted manure, or other organic amendments improves soil structure, promotes beneficial microbial activity, and ensures that your tomato plants have a robust immune system to ward off diseases.
+## Monitoring and Early Intervention
+Vigilance in monitoring is key to managing early blight. Regular walk-throughs in your garden help spot warning signs before they escalate. When you notice affected leaves, immediately remove them to prevent the spread of the disease. Be sure to wash your hands and sanitize your tools afterward to avoid transmitting fungal spores to healthy plants.
+Early intervention can thwart the progression of early blight. Upon detecting the slightest hint of infection, consider using a baking soda spray—a mix of water, baking soda, and a small amount of dish soap—sprayed on the plants can create an alkaline environment that inhibits the growth of the fungus.
+## Natural Remedies and Homemade Solutions
+For those who prefer natural remedies, there are several homemade solutions that can play a part in managing early blight. A popular choice is a neem oil spray, a natural fungicide with the added benefit of deterring pests. Apply it carefully following the manufacturer’s guidelines for the best results.
+Another regimen includes a weekly application of compost tea, which can boost the plant’s immune system while providing beneficial nutrients. This liquid gold not only feeds the plant but fills the soil with health-promoting microbes that can outcompete harmful pathogens.
+## The Role of Resistant Varieties
+With tomato plants, genetics matter. Investing in resistant varieties can pay dividends in your fight against early blight. These specially bred tomato plants possess traits that enable them to either resist or tolerate the attack of certain diseases, including early blight.
+Some notable disease-resistant tomato varieties include ‘Iron Lady’, ‘Defiant PhR’, and ‘Mountain Magic’. While resistance does not mean immunity, these types can significantly lessen the severity of early blight and other potential tomato afflictions.
+## Understanding Fungal Life Cycles
+Knowledge of the life cycle of early blight-causing fungi enables more effective disease management. This fungus can overwinter on old plant debris and initiate new infections when conditions are right. Therefore, cleaning up after the growing season is imperative to breaking the cycle of infection.
+Garden hygiene tip: Remove and destroy any tomato plant residue at the end of the season. Don’t leave dead leaves, stems, or unharvested fruit in your garden; these are the sanctuaries where the enemy hides and thrives.
+## Tackling Early Blight Organically
+For the organic gardener, tackling early blight without resorting to synthetic chemicals is a high priority. In addition to copper fungicides, consider the use of sulfur powders or sprays. When applied correctly, sulfur acts as both a fungicide and miticide, providing double-duty protection for your precious tomatoes.
+However, be mindful of temperatures when using sulfur as it can damage plants in hot weather. Always follow the label’s temperature guidelines to avoid harm to your plants.
+## Integrating Pest Management with Early Blight Control
+Pest management goes hand-in-hand with disease control; many pests act as vectors for disease. By keeping pest populations in check, you reduce the chances of them spreading early blight amongst your tomato plants.
+Insect exclusion techniques, such as floating row covers, can provide a physical barrier against many common garden pests. When combined with other methods in an integrated pest management (IPM) approach, you create a stronghold against the onslaught of diseases and pests.
+## Revitalize with Soil Tests
+Understanding the specific needs of your soil can greatly influence the health and productivity of your tomato plants. Soil tests provide invaluable information about pH levels, nutrient content, and any imbalances that may exist. By addressing these issues, you create an environment where early blight is less likely to take hold.
+Consider sending a soil sample to a local extension service or soil lab. The insight from a soil test can guide you in making precise amendments, ensuring that your garden has just what it needs for optimum plant health.
+## Utilize Disease Forecasting Models
+Did you know that there are disease forecasting models that can predict the risk of early blight? These tools consider factors like temperature, humidity, and leaf wetness to estimate disease pressure, thus guiding gardeners on when to take action.
+The Tom-Cast disease forecasting system, for instance, can alert you to high-risk periods for early blight, enabling a timely and effective response. These models can serve as valuable aids in your integrated disease management program.
+## Regular Maintenance Pays Off
+Main markdown of your tomato plants will keep your garden on the front line of defense against early blight. Remove any suckers and lower leaves to promote better airflow and reduce moisture, a key condition for fungal development. Equally, regular harvesting not only stimulates more fruit but also allows for routine visual inspections for signs of disease.
+Focused attention and consistent maintenance create unfavorable conditions for early blight and support the vigor and productivity of your beloved tomato plants.
+## Balancing High-Tech Solutions with Tradition
+While folk remedies and traditional garden lore have their place, modern technology can offer advanced solutions for managing early blight. Apps that track plant health, moisture sensors that prevent overwatering, and even drones that monitor crop conditions from above can all contribute to a high-tech arsenal against disease.
+However, while these modern tools are impressive, they should balance out rather than replace the tried-and-true methods. Even technologies must be employed thoughtfully and never at the expense of fundamental horticultural practices.
+## Empower Your Garden with Diversity
+Monocultures are vulnerable to a host of issues, including disease outbreaks like early blight. By embracing diversity in your garden, interspersing tomato plants with other vegetable varieties or flowers, you not only beautify your space but also create a more resilient ecosystem.
+Such a mixed garden promotes beneficial insect and microbial activity and can interrupt disease and pest cycles. This diversification is a simple but potent tactic in your overall garden management strategy.
+## Stay Educated and Updated
+Finally, staying informed about the latest research and advancements in plant pathology is crucial to your success. As science evolves, new insights and methods emerge for managing diseases like early blight.
+Consider attending workshops or webinars, subscribing to gardening magazines, or reading articles on reliable gardening websites. Be open to new ideas and ready to adapt your methods to the latest knowledge for the health and productivity of your tomato plants.
+## Join a Global Gardening Community
+When you face gardening challenges like early blight, remember you’re not alone. Joining a global community of gardeners, like those you might find in online forums, can expose you to a wealth of collective knowledge and shared experiences from around the world.
+Whether you’re seeking advice or offering it, these communities provide a platform for mutual support and learning that can make all the difference in your gardening journey.
+“`html
+## Exploring Resilient Gardening Techniques
+Gardening is an enriching experience that can, at times, present challenges such as early blight. Resilient gardening techniques help you develop a stronger, more productive garden ecosystem. By integrating permaculture principles and using cover crops or green manure to enrich the soil, your garden can be a showcase of sustainability and vigor.
+Moreover, embracing these practices not only helps in managing diseases like early blight but also contributes to more bountiful harvests. Enhanced soil health encourages beneficial microbial activity, which in turn bolsters the plants’ disease resistance.
+## Fostering Innovation in Garden Planning
+Innovation in garden planning, such as the use of garden mapping software, can help in optimizing plant health and resisting diseases like early blight. This technology allows for careful planning of crop rotation, planting dates, and even companion planting schemes. Intelligently designing your garden layout ensures good air circulation and sunlight penetration, which are vital in keeping your plants healthy.
+With these tools at your disposal, you can create a more efficient garden that reduces labor, maximizes space, and minimizes the risk of disease.
+## Understanding the Importance of Proper Tomatoes’ Nutrition
+It’s imperative to understand the role of nutrition in fighting against early blight. Tomatoes require a balanced diet that includes essential nutrients like nitrogen, phosphorus, and potassium, along with trace minerals. Deficiencies in any of these can contribute to increased susceptibility to early blight and other diseases.
+To ensure your tomatoes are getting what they need, consider organic fertilizers that slowly release nutrients or foliar feeding for quick nutrient uptake. Your plants’ cravings for certain nutrients might reflect in their growth and fruiting patterns, so observing your plants closely can reveal much about their nutritional needs.
+## Leveraging the Power of Data Logging
+Data logging and tracking the environmental conditions of your garden can be a game-changer. By meticulously recording temperature, humidity levels, and rainfall, you can identify patterns that may predispose your garden to outbreaks of early blight. This data allows you to adjust your watering schedule and cultural practices to preemptively strike against conditions favorable to the disease’s spread.
+Simple weather stations or moisture meters can be invaluable for this purpose, providing real-time feedback that aids in making informed gardening decisions.
+## Early Blight Resistant Tomato Varieties
+If you’re considering planting new tomato varieties, look for those specifically bred for resistance to early blight. Varieties such as ‘Legend’, ‘Juliet’, and ‘Matt’s Wild Cherry’ are known for their resilience against the disease. While they might not be completely blight-proof, their genetic makeup enables them to withstand and recover better from the infection.
+By choosing these varieties, you can give your garden a fighting chance and potentially reduce your reliance on fungicidal interventions.
+## Sharing Wisdom: Books and Resources
+Consider expanding your gardening library with books that cover organic disease management and tomato cultivation. There are numerous excellent resources available that provide in-depth information on dealing with early blight and other common tomato ailments. These can be a cornerstone for your gardening knowledge and a quick reference during the growing season.
+For instance, books like “Tomatoland” by Barry Estabrook or “The Tomato Grower’s Handbook” by Tomatomania’s Scott Daigre offer valuable insights that can enhance your understanding and improve your practices.
+## Creating a Legacy of Garden Health
+Your garden is more than just a space to grow plants; it’s a living system that you curate and influence. By implementing a strategy geared towards preventing early blight and fostering plant health, you’re establishing a legacy. Future generations may learn from the methods you’ve proven to be effective and carry on the tradition of healthy, productive gardening.
+Remember, every effort you put into understanding and combating early blight contributes to a more sustainable and rewarding gardening experience, not just for you but for anyone who follows in your footsteps.
+## Reflecting on our Journey: Combating Early Blight Together
+As we wrap up our in-depth exploration of preventing early blight on tomato plants, it’s clear that a proactive, informed approach is key. From understanding the signs to implementing resistant varieties and using data logging for environmental control, each action plays an integral part in protecting your tomatoes.
+Our focus on creating a healthy, resistant garden environment, backed by a wealth of resources and community support, illustrates how much impact you can have on your garden’s success. Together, we can turn the tide against early blight and bask in the satisfaction of a thriving tomato harvest. Happy gardening, and thank you for embarking on this pursuit of horticultural excellence with me.
+“`
+[Shop more on Amazon](https://www.amazon.com/gp/search?ie=UTF8&tag=checkcheck-20&linkCode=ur2&linkId=84aff6fe48e19773466050d16946782d&camp=1789&creative=9325&index=arts-crafts&keywords=gifts)
+### Table of Contents
+  * [Understanding Early Blight and Its Impact on Tomato Plants](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#understanding-early-blight-and-its-impact-on-tomato-plants)
+  * [Identifying Early Blight Symptoms](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#identifying-early-blight-symptoms)
+  * [Preventive Strategies for Early Blight](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#preventive-strategies-for-early-blight)
+  * [Effective Treatment Options](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#effective-treatment-options)
+  * [Product Spotlight: Copper Fungicides](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#product-spotlight-copper-fungicides)
+  * [Echoing Natural Solutions](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#echoing-natural-solutions)
+  * [Long-term Health and Cultivation](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#long-term-health-and-cultivation)
+  * [Sharing the Knowledge](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#sharing-the-knowledge)
+  * [Community and Support](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#community-and-support)
+  * [Conclusion](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#conclusion)
+  * [Cultural Practices to Enhance Resistance](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#cultural-practices-to-enhance-resistance)
+  * [Monitoring and Early Intervention](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#monitoring-and-early-intervention)
+  * [Natural Remedies and Homemade Solutions](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#natural-remedies-and-homemade-solutions)
+  * [The Role of Resistant Varieties](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#the-role-of-resistant-varieties)
+  * [Understanding Fungal Life Cycles](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#understanding-fungal-life-cycles)
+  * [Tackling Early Blight Organically](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#tackling-early-blight-organically)
+  * [Integrating Pest Management with Early Blight Control](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#integrating-pest-management-with-early-blight-control)
+  * [Revitalize with Soil Tests](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#revitalize-with-soil-tests)
+  * [Utilize Disease Forecasting Models](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#utilize-disease-forecasting-models)
+  * [Regular Maintenance Pays Off](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#regular-maintenance-pays-off)
+  * [Balancing High-Tech Solutions with Tradition](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#balancing-high-tech-solutions-with-tradition)
+  * [Empower Your Garden with Diversity](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#empower-your-garden-with-diversity)
+  * [Stay Educated and Updated](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#stay-educated-and-updated)
+  * [Join a Global Gardening Community](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#join-a-global-gardening-community)
+  * [Exploring Resilient Gardening Techniques](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#exploring-resilient-gardening-techniques)
+  * [Fostering Innovation in Garden Planning](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#fostering-innovation-in-garden-planning)
+  * [Understanding the Importance of Proper Tomatoes’ Nutrition](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#understanding-the-importance-of-proper-tomatoes-nutrition)
+  * [Leveraging the Power of Data Logging](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#leveraging-the-power-of-data-logging)
+  * [Early Blight Resistant Tomato Varieties](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#early-blight-resistant-tomato-varieties)
+  * [Sharing Wisdom: Books and Resources](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#sharing-wisdom-books-and-resources)
+  * [Creating a Legacy of Garden Health](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#creating-a-legacy-of-garden-health)
+  * [Reflecting on our Journey: Combating Early Blight Together](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#reflecting-on-our-journey-combating-early-blight-together)
+
+[Shop on Amazon](https://www.amazon.com/gp/search?ie=UTF8&tag=checkcheck-20&linkCode=ur2&linkId=84aff6fe48e19773466050d16946782d&camp=1789&creative=9325&index=arts-crafts&keywords=gifts)
+![Flowers & Plants Team](https://www.flowers-plants.com/wp-content/uploads/2024/01/DALL%C2%B7E-2024-01-02-11.42.31-A-logo-for-Flowers-Plants-Team-featuring-an-elegant-and-modern-design-that-incorporates-elements-of-flowers-plants-and-gardening.-The-logo-shou-150x150.png)
+Flowers & Plants Team 
+Flowers & Plants Team
+[Read more articles by Flowers & Plants Team](https://www.flowers-plants.com/authors/flowers-plants-team/)
+## Need a Landscaper?
+[ Find a Local Professional Landscaper ](https://goodstuart.com/landscapers-near-me/)
+### More Like This
+[ ![An intricate cityscape of Washington D.C.'s diverse neighborhood featuring urban gardening spaces. The gardens are brimming with a wide array of greenery, including harmless and hazardous plants identified by signs. Strikingly, each garden contrasts with the city's typically urban elements such as skyscrapers, and traffic lights. Weather is sunny with a clear, blue sky accentuating the colors in the garden. Take note, there's no presence of any humans, text, brand names, or logos in this vivid depiction. The focus is solely on the native flora of D.C., showcasing the beauty and potential dangers of urban gardening.](https://www.flowers-plants.com/wp-content/uploads/2024/01/image-468.png) ](https://www.flowers-plants.com/outdoor-plants/native-plants/washington-d-c-s-urban-garden-hazards-plant-awareness/)
+### [Washington D.C.’s Urban Garden Hazards: Plant Awareness ](https://www.flowers-plants.com/outdoor-plants/native-plants/washington-d-c-s-urban-garden-hazards-plant-awareness/)
+[ ![An illustration that would fit for an article titled 'Combatting Mealybugs on Succulents'. The imagery should contain an overhead shot of a collection of various succulents, some perfectly healthy and vibrant, while others are infested with small white, fuzzy bugs, representing the mealybugs. There should be a clear contrast between the two groups of plants. The infested ones show signs of distress such as yellowing leaves and stunted growth. A shadowy image of gardening tools for pest control like neem oil in a spray bottle, a small brush and some cotton swabs should be subtly located in the corner, hinting at the actionable steps for managing the mealybug invasion. Please ensure the image is free of people, text, brand names and logos.](https://www.flowers-plants.com/wp-content/uploads/2024/04/image-237.png) ](https://www.flowers-plants.com/caring/combatting-mealybugs-on-succulents/)
+### [Combatting Mealybugs on Succulents ](https://www.flowers-plants.com/caring/combatting-mealybugs-on-succulents/)
+[ ![A vibrant and detailed image of a healthy hollyhock plant standing tall in a well-maintained garden. The hollyhock has layers of bright colored petals and strong green leaves. Nearby is a display of organic gardening tools including a rust-free pair of shears, a small pair of gloves, and a watering can. In the background is a wooden fence covered with a protective varnish, deterring rust formation. The composition of the scene illustrates cautionary measures taken against rust-related ailments affecting plants, specifically Hollyhock.](https://www.flowers-plants.com/wp-content/uploads/2024/04/image-268.png) ](https://www.flowers-plants.com/caring/guarding-against-hollyhock-rust/)
+### [Guarding Against Hollyhock Rust ](https://www.flowers-plants.com/caring/guarding-against-hollyhock-rust/)
+[See More](https://www.flowers-plants.com)
+  * [](https://www.pinterest.com/flowersandplantsweb/)
+
+
+Copyright © 2025  
+plants.  
+All Rights Reserved. 
+##### About
+[Advertisement Disclosure](https://www.flowers-plants.com/advertisement-disclosure/) [About Us](https://www.flowers-plants.com/about-us/) [Contact Us](https://www.flowers-plants.com/contact-us/)
+##### Trending Now
+[Protecting Walnut Trees from Thousand Cankers Disease](https://www.flowers-plants.com/caring/protecting-walnut-trees-from-thousand-cankers-disease/) [How to Identify and Manage Common Ragweed in Your Garden](https://www.flowers-plants.com/outdoor-plants/how-to-identify-and-manage-common-ragweed-in-your-garden/) [How to Protect Orchids from Mealybugs](https://www.flowers-plants.com/caring/how-to-protect-orchids-from-mealybugs/) [Cultivating an Indoor Azalea for Bright](https://www.flowers-plants.com/indoor-plants/flowering-indoor-plants/cultivating-an-indoor-azalea-for-bright/) [Compost Tea: A Natural Boost for Plant Growth](https://www.flowers-plants.com/plant-care/watering-and-feeding/compost-tea-a-natural-boost-for-plant-growth/) [Preventing Red Spider Mites on Indoor Ivies](https://www.flowers-plants.com/caring/preventing-red-spider-mites-on-indoor-ivies/) [Indoor Care Tips for the Stunning Silver Sword Philodendron](https://www.flowers-plants.com/indoor-plants/indoor-care-tips-for-the-stunning-silver-sword-philodendron/)
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://www.flowers-plants.com/caring/preventing-early-blight-on-tomato-plants-2/#addtoany "Show all")
+## Privacy Preferences
+We and our partners share information on your use of this website to help improve your experience. For more information, or to opt out click the Do Not Sell My Information button below.
+Consent Do Not Sell My Information
+
+
+================================================================================
+
+## Source 4: https://hort.extension.wisc.edu/articles/early-blight/
+Match Score: 0.7
+
+## Cookie Notice
+We use cookies on this site. By continuing to browse without changing your browser settings to block or delete cookies, you agree to the [UW–Madison Cookie Notice](https://www.wisc.edu/privacy-notice/cookies-and-tracking/).
+Accept cookie notice
+[Skip to content](https://hort.extension.wisc.edu/articles/early-blight/#content)
+[ ](https://hort.extension.wisc.edu/ "Division of Extension")
+# [Wisconsin Horticulture](https://hort.extension.wisc.edu/)
+Division of Extension
+Menu
+  * [Articles](https://hort.extension.wisc.edu/article-search/)
+    * [Deciduous Trees & Shrubs](https://hort.extension.wisc.edu/deciduous-trees-shrubs/)
+    * [Evergreen Trees & Shrubs](https://hort.extension.wisc.edu/evergreen-trees-shrubs/)
+    * [Tree Fruits](https://hort.extension.wisc.edu/tree-fruits/)
+    * [Small Fruits](https://hort.extension.wisc.edu/small-fruits/)
+    * [Herbaceous Ornamentals](https://hort.extension.wisc.edu/herbaceous-ornamentals/)
+    * [Vegetables](https://hort.extension.wisc.edu/vegetables/)
+    * [Lawns](https://hort.extension.wisc.edu/lawns/)
+    * [Weeds & Invasive Plants](https://hort.extension.wisc.edu/wisconsin-weeds/)
+    * [Pollinators](https://hort.extension.wisc.edu/pollinators/)
+    * [Other Important Topics](https://hort.extension.wisc.edu/other-important-topics/)
+  * [Programs](https://hort.extension.wisc.edu/events/)
+    * [Calendar of Events](https://hort.extension.wisc.edu/calendar/)
+    * [Free Online Gardening Programs](https://hort.extension.wisc.edu/free-online-programs/)
+    * [Growing and Caring for Plants in Wisconsin: Foundations in Gardening](https://hort.extension.wisc.edu/foundations-in-gardening/)
+    * [2025 Landscape & Grounds Maintenance Short Course](https://hort.extension.wisc.edu/landscape-and-grounds-maintenance-short-course/)
+    * [Plant Diagnostics: The Step-by-Step Approach to Identifying Plant Problems](https://hort.extension.wisc.edu/plant-diagnostics-course/)
+    * [Online Programs Archive](https://hort.extension.wisc.edu/online-programs-archive/)
+  * [About](https://hort.extension.wisc.edu/about/)
+  * [Resources](https://hort.extension.wisc.edu/resources/)
+    * [Soil Testing](https://hort.extension.wisc.edu/soil-testing/)
+    * [Plant Disease Diagnostics & Identification](https://pddc.wisc.edu/sample-collection-and-submission/)
+    * [Turfgrass Diagnostics](https://tdl.wisc.edu/)
+    * [Insect Diagnostics & Identification](https://insectlab.russell.wisc.edu/)
+    * [Fruit Home Gardener Guides](https://fruit.wisc.edu/home-gardeners-guides/)
+    * [Weeds and Invasive Plant Management & Identification](https://renzweedscience.cals.wisc.edu/)
+  * [Yard & Garden Weekly](https://hort.extension.wisc.edu/wisconsin-yard-garden/)
+  * [News](https://hort.extension.wisc.edu/newsletter/)
+  * [Master Gardener Program](https://mastergardener.extension.wisc.edu/)
+  * [Ask Your Gardening Question](https://hort.extension.wisc.edu/ask-a-gardening-question/)
+
+
+[Search](https://hort.extension.wisc.edu/articles/early-blight/)
+Search for:
+Search for:
+![](https://hort.extension.wisc.edu/wp-content/themes/ext-discovery/images/print-logo.png)
+[ Articles ](https://hort.extension.wisc.edu/articles/) > [Diseases & Disorders](https://hort.extension.wisc.edu/article-topic/vegetable-diseases-disorders/)
+# Early Blight
+[Share ](https://hort.extension.wisc.edu/articles/early-blight/)
+  * Share:
+  * [Share on Facebook](https://facebook.com/sharer/sharer.php?u=https%3A%2F%2Fhort.extension.wisc.edu%2Farticles%2Fearly-blight%2F&t=Early+Blight)
+  * [Share on X (Twitter) ](http://twitter.com/intent/tweet?text=Early+Blight%20-%20https%3A%2F%2Fhort.extension.wisc.edu%2Farticles%2Fearly-blight%2F)
+  * Share via Email
+  * [Copy Link](https://hort.extension.wisc.edu/articles/early-blight/)
+
+
+Copied!
+_This article is provided by the[UW Plant Disease Diagnostics Clinic](https://pddc.wisc.edu/)._
+[![Early blight of tomato. Note spots with concentric rings \(arrow\) and yellow haloes.](https://hort.extension.wisc.edu/files/2014/11/early_blight-285x252.png)](https://hort.extension.wisc.edu/files/2014/11/early_blight.png)Early blight of tomato. Note spots with concentric rings (arrow) and yellow haloes.
+##  **What is early blight?**
+Early blight is one of two common fungal diseases that can devastate tomatoes in both commercial settings and home gardens. Early blight can also be a serious disease on other popular vegetables including eggplants, peppers, and potatoes. The second common tomato blight, [Septoria leaf spot](https://hort.extension.wisc.edu/articles/septoria-leaf-spot/).
+##  **What does early blight look like?**
+Symptoms of early blight first appear at the base of affected plants, where roughly circular, brown spots appear on leaves and stems. As these spots enlarge, concentric rings appear giving the areas a target-like appearance. Often spots have a yellow halo. Eventually multiple spots on a single leaf will merge, leading to extensive destruction of leaf tissue. Early blight can lead to total defoliation of lower leaves and even the death of an infected plant.
+##  **Where does early blight come from?**
+Early blight is caused by the fungus _Alternaria solani_ , which survives on infected plants or in plant debris. Early blight symptoms typically begin as plant canopies start to close. Denser foliage leads to high humidity and longer periods of leaf wetness that favor the disease.
+##  **How do I save a plant with early blight?**
+Once symptoms of early blight appear, control is difficult. Thinning of whole plants or removal of selected branches from individual plants  _**may**_ slow the disease by increasing airflow and thus reducing humidity and the length of time that leaves remain wet. Fungicides labeled for use on vegetables and containing copper or chlorothalonil  _**may**_ also provide control of early blight if they are carefully applied ** _very early_** in the course of the disease (before symptoms develop is best) and on a regular basis throughout the rest of the growing season. If you decide to use fungicides for disease control, be sure to read and follow all label instructions of the fungicide that you select to ensure that you use the product in the safest and most effective manner possible.
+##  **How do I avoid problems with early blight in the future?**
+Destroy infected plants and plant debris by burning (where allowed by local ordinance) or burying them. Move vegetables to different parts of your garden each year to avoid areas where the early blight fungus may be present. See _[Using Crop Rotation in the Home Vegetable Garden](https://hort.extension.wisc.edu/articles/using-crop-rotation-home-vegetable-garden-0/) _for details on this technique. Use early blight-resistant vegetable varieties whenever possible. Increase spacing between plants to increase airflow, and decrease humidity and foliage drying time. Mulch your garden with approximately one inch of a high quality mulch, but **do not** over-mulch as this can lead to wet soils that can contribute to increased humidity. Finally, where the disease has been a chronic problem, use of preventative applications of a copper or chlorothalonil-containing fungicide labeled for use on vegetables may be warranted.
+## **For more information on early blight:**
+Contact the University of Wisconsin Plant Disease Diagnostics Clinic (PDDC) at (608) 262-2863 or pddc@wisc.edu.
+_**[UW Plant Disease Facts](https://pddc.wisc.edu/fact-sheet-listing-all/)**_
+**Authors:** Brian Hudelson, UW-Madison Plant Pathology  
+**Last Revised:** 02/29/2024  
+**D-number:** D0046
+References to pesticide products in this publication are for your convenience and are not an endorsement or criticism of one product over similar products. You are responsible for using pesticides according to the manufacturer’s current label directions. Follow directions exactly to protect the environment and people from pesticide exposure. Failure to do so violates the law.
+Thanks to Karen Delahaut, Lisa Johnson and Ann Joy for reviewing this document.
+A complete inventory of UW Plant Disease Facts is available at the University of Wisconsin-Madison Plant Disease Diagnostics Clinic website: [https://pddc.wisc.edu](https://pddc.wisc.edu/).
+### Send a Plant Sample for Analysis
+Be cautious when self-diagnosing plant health issues. Very few diseases can accurately be diagnosed by eye.
+Contact the [UW Plant Disease Diagnostics Clinic (PDDC)](https://pddc.wisc.edu/sample-collection-and-submission-2/), and for a small fee, clinic staff can examine a plant, determine the cause of the disease/disorder, and provide advice on how to control or prevent the issue.
+[Submit a Sample](https://pddc.wisc.edu/sample-collection-and-submission-2/)
+  
+[Download Article](https://pddc.wisc.edu//wp-content/blogs.dir/39/files/Fact_Sheets/FC_PDF/Early_Blight.pdf "Download Article")
+### Ask Your Gardening Question
+If you’re unable to find the information you need, please submit your gardening question here:
+[Ask Your Gardening Question](https://hort.extension.wisc.edu/ask-a-gardening-question/)
+### Latest from Wisconsin Yard & Garden
+  * [Pros and Cons of Snow for Plants](https://hort.extension.wisc.edu/2025/12/01/pros-and-cons-of-snow-for-plants/)
+  * [Spruces in Wisconsin Landscapes & Forests](https://hort.extension.wisc.edu/2025/11/24/spruces-in-wisconsin-landscapes-forests/)
+  * [Reducing Deicing Salt Damage This Winter](https://hort.extension.wisc.edu/2025/11/17/reducing-deicing-salt-damage-this-winter/)
+
+
+### Featured Articles by Season
+![](https://hort.extension.wisc.edu/files/2023/12/pexels-irina-iriser-2781760.jpg)
+[Spring](https://hort.extension.wisc.edu/article-topic/articles-for-spring/)
+![](https://hort.extension.wisc.edu/files/2023/12/pexels-adonyi-gabor-1458377.jpg)
+[Summer](https://hort.extension.wisc.edu/article-topic/articles-for-summer/)
+![](https://hort.extension.wisc.edu/files/2023/12/pexels-irina-iriser-1379636.jpg)
+[Fall](https://hort.extension.wisc.edu/article-topic/articles-for-fall/)
+![](https://hort.extension.wisc.edu/files/2023/12/pexels-andreas-schnabl-19328791.jpg)
+[Winter](https://hort.extension.wisc.edu/article-topic/articles-for-winter/)
+### You May Also Like 
+  * [![](https://hort.extension.wisc.edu/files/2014/11/blossom_end_rot-287x275.png)Blossom End Rot](https://hort.extension.wisc.edu/articles/blossom-end-rot/)
+  * [![](https://hort.extension.wisc.edu/files/2014/11/Late-Blight-on-Tomatoes-440x275.png)Late Blight](https://hort.extension.wisc.edu/articles/late-blight/)
+  * [![](https://hort.extension.wisc.edu/files/2014/11/septoria-leaf-279x275.png)Septoria Leaf Spot](https://hort.extension.wisc.edu/articles/septoria-leaf-spot/)
+  * [![Sunken, scabby bacterial spot lesions on ripening tomato fruit. \(Photo courtesy of Mary Ann Hansen, Virginia Polytechnic Institute and State University\)](https://hort.extension.wisc.edu/files/2017/03/Bacterial-spot-tomato-e1721249468183-326x275.jpg)Bacterial Spot of Tomato](https://hort.extension.wisc.edu/articles/bacterial-spot-of-tomato/)
+
+
+[ ](https://wisc.edu)
+* * *
+## Division of Extension
+Connecting people with the University of Wisconsin
+[ ](https://www.facebook.com/uwmadisonextension) [ ](https://twitter.com/uwmadisonext)
+  * [Agriculture](https://extension.wisc.edu/agriculture/)
+  * [Community Development](https://extension.wisc.edu/community-development/)
+  * [Health & Well-Being](https://extension.wisc.edu/health/)
+  * [Families & Finances](https://extension.wisc.edu/family/)
+  * [Natural Resources](https://extension.wisc.edu/natural-resources/)
+  * [Positive Youth Development](https://extension.wisc.edu/youth/)
+
+
+## Agriculture at Extension
+  * [Agriculture Water Quality](https://agwater.extension.wisc.edu/)
+  * [Crops and Soils](https://cropsandsoils.extension.wisc.edu/)
+  * [Dairy](https://dairy.extension.wisc.edu/)
+  * [Farm Management](https://farms.extension.wisc.edu/)
+  * [Livestock](https://livestock.extension.wisc.edu/)
+  * [Discovery Farms](http://www.uwdiscoveryfarms.org/)
+  * [Master Gardener](https://mastergardener.extension.wisc.edu/)
+
+
+## Find us on Facebook
+## Horticulture Social Media
+  * [Facebook](https://www.facebook.com/WisconsinGarden "Link to Facebook")
+  * [YouTube](https://www.youtube.com/playlist?list=PLWYkTfJ_LDJZ4qkPRzfn7EybC7SZ2d4Ex "Link to YouTube")
+  * [Instagram](https://www.instagram.com/wisconsinhorticultureextension/ "Link to Instagram")
+  * [Email Us](https://hort.extension.wisc.edu/ask-a-gardening-question/ "Link to Email Us")
+
+  
+
+## Horticulture Newsletter
+To stay up to date on the latest information and upcoming learning opportunities from Wisconsin Horticulture, sign up for our newsletter.
+[Sign Up Now](https://signup.e2ma.net/signup/1919891/1915401/)
+[University of Wisconsin-Madison](https://wisc.edu) | [Explore Extension:](https://extension.wisc.edu) [Agriculture ](https://extension.wisc.edu/agriculture/) [Community Development ](https://extension.wisc.edu/community-development/) [Families & Finances ](https://extension.wisc.edu/family/) [Health ](https://extension.wisc.edu/health/) [Natural Resources ](https://extension.wisc.edu/natural-resources/) [Youth ](https://extension.wisc.edu/youth/)
+Connect With Us
+[Support Extension](https://go.wisc.edu/extfund)   
+
+[Extension Home](https://extension.wisc.edu/)
+We teach, learn, lead and serve, connecting people with the University of Wisconsin, and engaging with them in transforming lives and communities.
+[Explore Extension »](https://extension.wisc.edu/)
+[County Offices](https://counties.extension.wisc.edu/)
+[Connect with your County Extension Office »](https://counties.extension.wisc.edu/)
+[![Map of Wisconsin counties](https://hort.extension.wisc.edu/wp-content/plugins/cets-global-banner/images/countiesmap.png)](https://counties.extension.wisc.edu/)
+[Staff Directory](https://people.extension.wisc.edu/)
+[Find an Extension employee in our staff directory »](https://people.extension.wisc.edu/)
+[![staff directory](https://hort.extension.wisc.edu/wp-content/plugins/cets-global-banner/images/staff.png)](https://people.extension.wisc.edu/)
+[Social Media](https://www.facebook.com/uwmadisonextension)
+Get the latest news and updates on Extension's work around the state
+[![facebook icon](https://hort.extension.wisc.edu/wp-content/plugins/cets-global-banner/images/facebook.png)](https://www.facebook.com/uwmadisonextension)[Facebook](https://www.facebook.com/uwmadisonextension)  
+
+[![twitter icon](https://hort.extension.wisc.edu/wp-content/plugins/cets-global-banner/images/twitter.png)](https://twitter.com/uwmadisonext)[Twitter](https://twitter.com/uwmadisonext)
+  
+
+[Facebook](https://www.facebook.com/uwmadisonextension)
+[Twitter](https://twitter.com/uwmadisonext)
+Search all sites
+Feedback, questions or accessibility issues: info@extension.wisc.edu |  [© 2025 The Board of Regents of the University of Wisconsin System ](https://legal.wisc.edu/copyright-law/)   
+[Privacy Policy](https://www.wisc.edu/privacy-notice/) | [Non-Discrimination Statement & How to File a Complaint](https://blogs.extension.wisc.edu/oaic/how-to-file-a-program-discrimination-complaint/) | [Disability Accommodation Requests](https://extension.wisc.edu/disability-accommodations/)
+The University of Wisconsin–Madison Division of Extension provides equal opportunities in employment and programming in compliance with state and federal law. 
+
+
+================================================================================
+
+## Source 5: https://site.extension.uga.edu/fannin-gilmer/2020/07/tomato-troubles/
+Match Score: 0.7
+
+[Skip to content](https://site.extension.uga.edu/fannin-gilmer/2020/07/tomato-troubles/#wp--skip-link--target)
+A website from [UGA Cooperative Extension](https://extension.uga.edu)
+Search
+Search for:
+[A Fruitful Discussion](https://site.extension.uga.edu/fannin-gilmer)
+Agriculture & Natural Resources Updates for Fannin & Gilmer Counties
+  * [Extension Resources](https://site.extension.uga.edu/fannin-gilmer/extension-resources/)
+  * [Services](https://site.extension.uga.edu/fannin-gilmer/services/)
+  * [About](https://site.extension.uga.edu/fannin-gilmer/about/)
+
+
+# Tomato Troubles
+Written by
+caesweb
+July 7, 2020
+  * [ Share on Facebook, opens in new window ](https://www.facebook.com/sharer/sharer.php?u=https://site.extension.uga.edu/fannin-gilmer/2020/07/tomato-troubles/)
+  * [ Share on X, opens in new window ](https://twitter.com/intent/tweet?text=A%20Fruitful%20Discussion%20%7C%20Tomato%20Troubles%3A%20https://site.extension.uga.edu/fannin-gilmer/2020/07/tomato-troubles/)
+  * [ Share on LinkedIn ](http://www.linkedin.com/shareArticle?mini=true&url=https://site.extension.uga.edu/fannin-gilmer/2020/07/tomato-troubles/&title=A%20Fruitful%20Discussion%20%7C%20Tomato%20Troubles)
+  * Share with email, opens in email application
+
+
+Many gardeners are trying their hand at growing tomatoes this season, and many have some nice tomatoes that will be ready soon. With all the rain we’ve been having, “What’s wrong with my tomatoes?” is a question that I’ve been fielding a lot lately.
+Tomato problems may be caused by a myriad of factors, including nutrient deficiencies, diseases, fungi or insects. Fortunately, good cultural control practices can reduce or eliminate many of your tomato troubles. Now is about the time I get calls about blossom end rot. Most say their tomatoes look good, with a healthy vine, but some tomatoes are “turning black and rotting on the bottom end” (opposite the stem). 
+What those gardeners are describing is blossom end rot, and it is not at all uncommon in tomatoes. It is a physiological disorder that occurs where there is a calcium deficiency in the fruit. It can be caused by low calcium in the soil or other cultural factors, such as fluctuating soil moisture (either too dry or too wet). Such conditions result in a deficiency in calcium available to the maturing fruit. 
+![Tomato Diseases | Piedmont Master Gardeners](https://piedmontmastergardeners.org/wp-content/uploads/2015/06/Blossom-End-Rot-.jpg)Blackened or rotten appearance on the blossom end of the fruit. Caused by calcium deficiency and affects all fruiting vegetables. Secondary fungal infections may occur on the affected areas. David B. Langston, University of Georgia, Bugwood.org
+But don’t worry – while blossom end rot is bound to occur, it is treatable and cultural practices can be done to reduce its occurrence. Here are some tips for managing and preventing the occurrence of blossom end rot on your prize-winning tomatoes:
+  1. Apply lime to the soil several months before planting. This will put calcium in the soil well before your plants are in the ground.
+  2. Avoid use of high nitrogen fertilizers. Too much nitrogen can promote blossom end rot by causing excessive vegetative growth, which can “rob” calcium that would otherwise go to the fruit.
+  3. Remove tomatoes showing symptoms of blossom end rot. While they can still be eaten if the spot is small, their removal may help the plant reallocate nutrients to produce new, healthy fruit.
+  4. Water regularly. Watering deeply two or three times a week is better than frequent light watering. Note, if your tomatoes are in pots or buckets, they may not be able to hold that much water and may need it more frequently. 
+  5. Don’t overwater! Too much water can be just as bad as not enough. Make sure the plants aren’t water-logged. Remember, extreme fluctuations in soil moisture can cause an increase in blossom end rot.
+  6. Many people have tried foliar calcium sprays such as “Blossom End Rot Stop.” These treatments are only short-term fixes and often work poorly because of poor absorption and movement to the fruit area where it is needed. They may help some, but don’t rely solely on them to prevent blossom end rot.
+
+
+Another common issue gardeners run into with their tomatoes is the fungal disease _Alternaria_ leaf spot, commonly known as early blight. Anyone who has attempted to grow their own tomatoes should be familiar with this disease.
+As the weather becomes warmer and more humid, early blight will move up the plant, infecting a major part of the tomato plant’s foliage. By the end of the summer you may actually have single stalks and just a few green leaves at the top of your tomato plants. 
+If you’re new to gardening then you may not be familiar with the various tomato problems that occur throughout the season. So, if your plants look like they are in a slump, especially this time of year, then it’s probably because they are infected with early blight. Heirlooms are particularly susceptible.
+Signs to look for include brown to black, target-like spots on older leaves. Leaves will eventually turn yellow and wither. If severe, the fungus also attacks stems and fruit. Affected leaves may turn yellow, then drop, leaving the fruit exposed to sunburn.
+![](https://site.extension.uga.edu/fannin-gilmer/files/2020/07/Blight.jpg)  
+Early blight symptoms on tomato.
+Sanitation, a cultural control method, is the best measure you can take against this disease. Remove all diseased plant tissue on the plants and on the ground, as the fungus overwinters on leaf debris. Do not plant tomatoes in the same place year after year! Improve air circulation by spacing plants further apart so their leaves can dry more quickly. If possible, avoid overhead irrigation.
+Tomato plants infected with early blight disease often produce fewer flowers, thus, much less fruit as well. To control early blight, at the first indication of early blight disease on the foliage, pick those leaves off and destroy them. Keep your tomato plants mulched well to prevent disease spores from splashing from the ground onto the lower foliage. 
+If the disease persists, then you may want to consider using a fungicide. Just remember, fungicides are preventative, not curative. Just as you wouldn’t run to the doctor to get a flu shot after being diagnosed with it, spraying a severely infected plant will not save it from the disease. To get the most out of your fungicide application, the best practice is to remove and dispose of any infected foliage as soon as it’s detected, and then spray the plants with a recommended garden fungicide.For more information on growing tomatoes, contact your County Agent at the Extension office. Follow us on Facebook for more gardening tips at UGA Extension – Fannin County or UGA Extension- Gilmer County.
+Posted in: [Diseases](https://site.extension.uga.edu/fannin-gilmer/category/diseases/), [Vegetables](https://site.extension.uga.edu/fannin-gilmer/category/vegetables/)
+![](https://secure.gravatar.com/avatar/300709608978ec00c4683bc506d3a7a874ec9476ac8176fb52ea2094fd6f3cb1?s=96&d=mm&r=g)
+[caesweb](https://site.extension.uga.edu/fannin-gilmer/author/caesweb/)
+Previous:  [Don’t Feed the Bears!](https://site.extension.uga.edu/fannin-gilmer/2020/07/dont-feed-the-bears/)
+Next:  [Anthracnose leaf spot on oaks](https://site.extension.uga.edu/fannin-gilmer/2020/07/anthracnose-leaf-spot-on-oaks/)
+## Subscribe to receive blog posts and be added to our mailing list here
+Email Address *
+First Name
+Last Name
+* = required field
+Leave this field empty if you’re human: 
+## Recent Posts
+  * [Carpenter bees may cause damage to homes and wooden structures](https://site.extension.uga.edu/fannin-gilmer/2022/03/carpenter-bees-may-cause-damage-to-homes-and-wooden-structures/)
+  * [Advective Freeze Warning for Fruit Growers](https://site.extension.uga.edu/fannin-gilmer/2022/03/advective-freeze-warning-for-fruit-growers/)
+  * [The gift that keeps on giving](https://site.extension.uga.edu/fannin-gilmer/2022/02/the-gift-that-keeps-on-giving-2/)
+  * [Georgia Commercial Apple Production Meeting Announcement](https://site.extension.uga.edu/fannin-gilmer/2022/01/georgia-commercial-apple-production-meeting-announcement/)
+  * [Avoid Aggressively Pruning Crape Myrtles](https://site.extension.uga.edu/fannin-gilmer/2022/01/avoid-aggressively-pruning-crape-myrtles/)
+
+
+## Categories
+  * [Algae](https://site.extension.uga.edu/fannin-gilmer/category/algae/)
+  * [Birds](https://site.extension.uga.edu/fannin-gilmer/category/birds/)
+  * [Diseases](https://site.extension.uga.edu/fannin-gilmer/category/diseases/)
+  * [Events](https://site.extension.uga.edu/fannin-gilmer/category/events/)
+  * [Flowers](https://site.extension.uga.edu/fannin-gilmer/category/flowers/)
+  * [Fruit](https://site.extension.uga.edu/fannin-gilmer/category/fruit/)
+  * [Houseplants](https://site.extension.uga.edu/fannin-gilmer/category/houseplants/)
+  * [Insects](https://site.extension.uga.edu/fannin-gilmer/category/insects/)
+  * [Invasive Species](https://site.extension.uga.edu/fannin-gilmer/category/invasive-species/)
+  * [Irrigation](https://site.extension.uga.edu/fannin-gilmer/category/irrigation/)
+  * [Landscaping](https://site.extension.uga.edu/fannin-gilmer/category/landscaping/)
+  * [Lawns](https://site.extension.uga.edu/fannin-gilmer/category/lawns/)
+  * [Mosquitoes](https://site.extension.uga.edu/fannin-gilmer/category/mosquitoes/)
+  * [Ornamentals](https://site.extension.uga.edu/fannin-gilmer/category/ornamentals/)
+  * [Pasture](https://site.extension.uga.edu/fannin-gilmer/category/pasture/)
+  * [Pesticides](https://site.extension.uga.edu/fannin-gilmer/category/pesticides/)
+  * [Pollinators](https://site.extension.uga.edu/fannin-gilmer/category/pollinators/)
+  * [Pruning](https://site.extension.uga.edu/fannin-gilmer/category/pruning/)
+  * [School Gardens](https://site.extension.uga.edu/fannin-gilmer/category/school-gardens/)
+  * [Seed saving](https://site.extension.uga.edu/fannin-gilmer/category/seed-saving/)
+  * [Soils](https://site.extension.uga.edu/fannin-gilmer/category/soils/)
+  * [Trees](https://site.extension.uga.edu/fannin-gilmer/category/trees/)
+  * [Uncategorized](https://site.extension.uga.edu/fannin-gilmer/category/uncategorized/)
+  * [Vegetables](https://site.extension.uga.edu/fannin-gilmer/category/vegetables/)
+  * [Weeds](https://site.extension.uga.edu/fannin-gilmer/category/weeds/)
+  * [Well Water](https://site.extension.uga.edu/fannin-gilmer/category/well-water/)
+  * [Wildlife](https://site.extension.uga.edu/fannin-gilmer/category/wildlife/)
+
+
+## Archives
+Archives Select Month March 2022  February 2022  January 2022  December 2021  November 2021  October 2021  September 2021  August 2021  July 2021  June 2021  May 2021  April 2021  March 2021  February 2021  January 2021  December 2020  November 2020  October 2020  September 2020  August 2020  July 2020  June 2020  May 2020 
+[ Back to top ](https://site.extension.uga.edu/fannin-gilmer/2020/07/tomato-troubles/)
+[ ![University of Georgia Extension](https://site.extension.uga.edu/fannin-gilmer/wp-content/themes/caes-faculty-2023/blocks/assets/images/EXTENSION.png) ](https://extension.uga.edu)
+  * [Facebook](https://www.facebook.com/UGA.Extension)
+  * [X](https://twitter.com/UGAExtension)
+  * [Instagram](https://www.instagram.com/ugaextension/)
+  * [YouTube](https://www.youtube.com/user/ugaExtension)
+
+
+Administration
+[Log in](https://site.extension.uga.edu/fannin-gilmer/wp-login.php?redirect_to=https%3A%2F%2Fsite.extension.uga.edu%2Ffannin-gilmer%2F2020%2F07%2Ftomato-troubles%2F)
+[UGA Extension](https://extension.uga.edu) © 2012-2025. All Rights Reserved.  
+The [University of Georgia](https://www.uga.edu) is an Equal Opportunity Institution.  
+[Privacy Policy](https://eits.uga.edu/access_and_security/infosec/pols_regs/policies/privacy/) | [Accessibility Policy](https://www.caes.uga.edu/accessibility.html)
+
+
+================================================================================
+

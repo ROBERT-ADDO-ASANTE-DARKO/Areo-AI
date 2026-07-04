@@ -1,0 +1,1059 @@
+# Tomato Leaf Yellow Virus
+
+Crawled: 2025-12-05 15:17:57
+Sources: 4
+
+================================================================================
+
+## Source 1: https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus
+Match Score: 0.7027027027027027
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus?x=79593)
+[](https://content.ces.ncsu.edu/series/217/rss/ "Subscribe to Plant Disease Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/217/ "Browse Plant Disease Factsheets publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Tomato Yellow Leaf Curl Virus [Plant Disease Factsheets](https://content.ces.ncsu.edu/catalog/series/217/ "Browse Plant Disease Factsheets publications")
+## Introduction
+[Skip to Introduction](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17726)
+Tomato yellow leaf curl virus (TYLCV) is a viral disease of tomato that has limited distribution in the United States. TYLCV can cause devastating losses to tomato growers once established in the production site. This viral disease can also be found in temperate, tropical, and sub-tropical regions of the world. TYLCV is transmitted by adult whiteflies and is difficult to control once introduced to an area.
+## Pathogen
+[Skip to Pathogen](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17718)
+TYLCV is within the genus _Begomovirus_ and family _Geminiviridae_. TYLCV causes yellowing of young leaves, upward and downward leaf curl ([Figure 1](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14756)), stunting, bushy appearance, and flower drop, which occurs prior to fruit set and dramatically reduces fruit yield.
+[ ![Figure 1. Symptomatic tomato plant infected with TYLCV. Note the leaf curl.](https://content.ces.ncsu.edu/media/images/IMG_5369.jpeg) ](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14756)
+Figure 1. Symptomatic tomato plant infected with TYLCV. Note the leaf curl.
+Inga Meadows 
+×
+##### Figure 1. Symptomatic tomato plant infected with TYLCV. Note the leaf curl.
+![Figure 1. Symptomatic tomato plant infected with TYLCV. Note the leaf curl.](https://content.ces.ncsu.edu/media/images/IMG_5369.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/14756)
+## Host Plants
+[Skip to Host Plants](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17719)
+TYLCV predominately causes disease in tomatoes. It can infect other hosts in the _Solanaceae_ family (pepper, eggplant, potato, tobacco, jimsonweed), as well as common bean (_Phaseolis vulgaris_ L.), and ornamentals including petunia and lisianthus. In the absence of symptoms, these hosts may serve as a reservoir of the pathogen.
+## Signs and Symptoms
+[Skip to Signs and Symptoms](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17720)
+On tomatoes, the primary symptoms of TYLCV are interveinal and marginal chlorosis of young leaves ([Figure 2](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14757)), an overall crumpled appearance of the leaves, and upward and downward leaf-curling. Plants infected with TYLCV will also be stunted in height ([Figure 3](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14759)), and appear bushy due to shortened internode length. Flower drop will occur with an accompanying reduction in yield. When young plants are infected, the disease may be so severe that no fruit is produced. Symptoms can take up to three weeks to develop after infection.
+### **Look-alike conditions**
+Initial symptoms of TYLCV can resemble other disorders that affect tomatoes, including potassium deficiency, magnesium deficiency, micronutrient deficiencies, and leaf curl. In general, any of these nutrient deficiencies are likely to be consistent across the entire crop whereas plants infected with TYLCV will be patchy across the field and not uniform. This pattern may be used to help diagnose the problem. Potassium deficiency causes the margins of mature leaves to turn necrotic along with interveinal chlorosis. In severe cases, interveinal chlorosis will progress to middle-aged leaves. The primary symptom of magnesium deficiency consists of interveinal chlorosis on the older leaves. TYLCV differs from symptoms of nutrient deficiencies in that the marginal and interveinal chlorosis first appears on young leaves. Deficiencies in micronutrients such as iron, zinc, manganese, and boron may cause chlorosis and deformation of young leaves. Leaf curl can occur during periods of high temperatures and/or drought when the plant’s water supply is disrupted; however, this is often not accompanied by interveinal chlorosis and will first appear on lower leaves. Curling of new leaves may also be caused by excessive aphid feeding or other viruses. It is highly recommended to confirm the diagnosis by a plant disease clinic or extension specialist since there are several lookalike diseases and disorders.
+[ ![Figure 2. Interveinal and marginal chlorosis on young tomato leaves infected with TYLCV](https://content.ces.ncsu.edu/media/images/IMG_4525.jpeg) ](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14757)
+Figure 2. Interveinal and marginal chlorosis on young tomato leaves infected with TYLCV
+Inga Meadows 
+×
+##### Figure 2. Interveinal and marginal chlorosis on young tomato leaves infected with TYLCV
+![Figure 2. Interveinal and marginal chlorosis on young tomato leaves infected with TYLCV](https://content.ces.ncsu.edu/media/images/IMG_4525.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/14757)
+[ ![Figure 3. Stunted and bushy tomato infected with tomato yellow leaf curl virus](https://content.ces.ncsu.edu/media/images/IMG_4522_GvdJ98j.jpeg) ](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14759)
+Figure 3. Stunted and bushy tomato infected with tomato yellow leaf curl virus
+Inga Meadows 
+×
+##### Figure 3. Stunted and bushy tomato infected with tomato yellow leaf curl virus
+![Figure 3. Stunted and bushy tomato infected with tomato yellow leaf curl virus](https://content.ces.ncsu.edu/media/images/IMG_4522_GvdJ98j.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/14759)
+[ ![Figure 4. Marginal chlorosis and leaf curl on tomato plant infected with TYLCV](https://content.ces.ncsu.edu/media/images/IMG_6342_2.jpeg) ](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#img_dialog_14760)
+Figure 4. Marginal chlorosis and leaf curl on tomato plant infected with TYLCV
+Inga Meadows 
+×
+##### Figure 4. Marginal chlorosis and leaf curl on tomato plant infected with TYLCV
+![Figure 4. Marginal chlorosis and leaf curl on tomato plant infected with TYLCV](https://content.ces.ncsu.edu/media/images/IMG_6342_2.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/14760)
+## Disease Cycle and Epidemiology
+[Skip to Disease Cycle and Epidemiology](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17721)
+TYLCV is transmitted by adult whiteflies (_Bemisia tabaci_)_._ A whitefly can acquire the virus within their salivary glands after 15-30 minutes of feeding on an infected plant. After a latent period (time between acquisition and transmission of virus) of ~6 hours, the whitefly is able to transmit the virus to another plant within 15-30 minutes of feeding. Adult whiteflies can retain and spread the virus for several weeks after initially feeding on infected plants and can travel over distances of at least 10 miles. TYLCV can also be acquired by immature whiteflies developing on infected plants, although only adult whiteflies are known to spread the virus. The virus has been detected on seed collected from infected plants. Yet, the virus survives only on the surface of the seed and is not transmissible to seedlings following seed-surface disinfestation. Following infection it may take up to three weeks for symptoms on tomato to appear due to the movement of symptomless infected plant material spreading the disease over long distances. A high population of white flies in mature stages of field-grown tomato production may serve as an inoculum source for younger plantings nearby.
+This disease currently poses a threat to tomato production in the Mediterranean, Caribbean, Mexico, Japan, and the southern United States. _Bemesia_ whiteflies are intolerant of winter temperatures. Therefore, the virus is not as much of a threat where the climate does not currently support populations of _Bemesia_ whiteflies, such as in western North Carolina. Tomato transplants produced in other regions infected with TYLCV have been observed in tomato fields in western North Carolina.
+## General Disease Management
+[Skip to General Disease Management](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17722)
+### **Use disease resistant cultivars**
+In both field and greenhouse production, planting resistant cultivars is an economical option to manage this disease. Resistant varieties are less effective if tomatoes are infected early in the season. Seed suppliers usually provide disease resistance information. Included below is a table in the [Southeastern Vegetable Crop Handbook](http://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook) that includes resistance information for numerous tomato cultivars.
+Fruit Type | Tomato yellow leaf curl resistant variety  
+---|---  
+Cherry/grape | Apple Yellow F1  
+Ella Bella  
+Carina  
+Conde  
+Conan F1  
+Mistral  
+Red Coral F1  
+Plum | BHN-1050  
+BHN-1045  
+Brenda F1 (Roma)  
+Buena Vista  
+Corleone F1  
+Davinci (Saladette)  
+Daytona F1 (Saladette)  
+Invincible  
+Katya  
+Mochomo  
+Oyamel (Saladette)  
+Pomodoro (Squisito)  
+Roble  
+Santa Lucia  
+Shelby  
+Valerio  
+Round | Bejo 3353 (aka Patsy)  
+Botero  
+Camaro F1  
+Carina F1  
+Champion II F1  
+Charger F1  
+Fenda F1  
+Grand Marshall  
+Gurney Gir’s Hybrid  
+Jolene  
+Katana F1  
+Laguna Red F1  
+Marmont F1  
+Marnouar F1  
+Mountain Gem  
+Pamella  
+Purple Zebra  
+Rally F1  
+Red Eclipse F1  
+Red Snapper F1  
+RidgeRunner  
+Security 28 F1  
+Seventy III  
+Simplicity  
+Skyway F1  
+Skyway 687 F1  
+Sophya F1  
+STM 2255  
+STM 8135  
+Sunfresh  
+Thunderbird  
+Tribute F1  
+Varsity F1  
+### **Source clean transplants**
+Avoid planting transplants that look unhealthy. Look for transplants grown in cooler climates such as western North Carolina since virus transmitting whiteflies do not overwinter in cooler climates. Therefore, avoid transplants from Florida and Georgia.
+### **Rotate with non-host crops on an annual basis**
+These include non-solanaceous crops such as brassicas (broccoli, kale, cabbage), grain crops (corn, wheat), and winter cover crops (rye, winter pea, etc.). Crop rotation helps prevent the spread of TYLCV and minimizes the chance of the virus being present during the next growing season.
+### **Avoid planting other host plants close to tomato**
+As a preventative measure, it is best to avoid planting within close proximity to other fields of tomato, pepper, or bean, as they may be reservoirs of the virus.
+### **Monitor the whitefly population in and near the field**
+Whitefly population management involves the use of pesticides and cultural practices. Adult whiteflies are attracted to white and yellow colors. Placing white and yellow sticky traps in and around a tomato field can help monitor the population. Whiteflies are often found on the undersides of leaves where they lay their eggs. Whitefly eggs are white in color and change to dark blue before hatching. Whitefly nymphs begin feeding with their piercing mouthparts just hours after they hatch. Leaves that have been fed on will exhibit chlorosis and whiteflies will often be visible.
+### **Use reflective mulch**
+Reflective mulches repel whiteflies and reduce the spread of the virus.
+### **Utilize whitefly proof screening, and ultraviolet (UV) absorbing plastic screens or 50-mesh density covers in greenhouse production**
+In closed greenhouse production, these measures aim to prevent initial infection with TYLCVvia whiteflies. UV blocking plastic screens and 50-mesh density covers can be purchased at agricultural supply stores, home improvement stores, and hardware stores.
+### **Remove infected plants and destroy them**
+Infected plants should be removed from the greenhouse or field and disposed of in the landfill or burned.
+### **Disease management for conventional growers**
+There are various insecticides available for use on tomatoes to reduce whitefly populations which will aid in preventing the spread of TYLCV. Insecticide applications are recommended 4-5 weeks after seedlings are initially planted and should continue as the fruit ripens.**Rotate the pesticides to manage whiteflies and avoid insecticide resistance in the pest.** Please refer to the list of insecticides labeled for management of whitefly on tomato in the 2023 [Southeastern U.S. Vegetable Crop Handbook](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook).
+### **Disease management for organic growers**
+Implementing preventative measures is the most effective way for growers to avoid TYLCV. Using disease resistant cultivars and rotating the fields with non-susceptible crops are important methods that can reduce the occurrence of TYLCV.
+### **Disease management for homeowners**
+Homeowners should use the disease management recommendations listed above. Additional products are available for homeowners from home improvement and hardware stores. Neem, pyrethrin, or insecticidal soaps can minimize severe whitefly infestations. Treatments should be applied to the undersides of leaves. The previously listed treatments are most effective when at least two insecticides are rotated during each spraying.
+## References
+[Skip to References](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17723)
+Cranshaw, W. 2013. [Greenhouse Whitefly](https://extension.colostate.edu/topic-areas/insects/greenhouse-whitefly-5-587/) - 5.587.
+[Disease-resistant tomato varieties](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/disease-resistant-vegetable-varieties/disease-resistant-tomato-varieties/). 2022. Cornell Vegetables.
+Flint, M. 2015. [Extension Entomologist Emerita](https://ipm.ucanr.edu/PMG/PESTNOTES/pn7401.html), Department of Entomology, UC Davis Produced by University of California Statewide IPM Program.
+Gilbertson, R., Rojas, M., and Natwick, E. 2013. [Tomato Yellow Leaf Curl: A New Disease in California Tomatoes](https://ipm.ucanr.edu/legacy_assets/pdf/pmg/tombrochure04notrifold.pdf). University of California Agriculture and Natural Resources Statewide IPM Program.
+Jones, J., et al. 2016. [Compendium of Tomato Diseases and Pests, Second Edition](https://apsjournals.apsnet.org/doi/book/10.1094/9780890544341). , 15-119.
+Moriones, E., Navas-Castillo, J.[ Tomato yellow leaf curl virus, an emerging virus complex causing epidemics worldwide](https://www.sciencedirect.com/science/article/pii/S0168170200001933), Virus Research, Volume 71, Issues 1–2, 2000, Pages 123-134, ISSN 0168-1702, https://doi.org/10.1016/S0168-1702(00)00193-3.
+Osborne, L. [Pest Alert: Whiteflies](https://sfyl.ifas.ufl.edu/agriculture/whiteflies/).
+Perez-Padilla, V., Fortes, I. M., Romero-Rodriguez, B., Arroyo-Mateos, M., Castillo, A. G., Moyano, C., De Leon, L., Moriones, E. 2019. [Revisiting seed transmission of the type strain of tomato yellow leaf curl virus in tomato plants](https://doi.org/10.1094/phyto-07-19-0232-fi). Phytopathology 110:121-129.
+Simone, G. [Tomato Yellow Leaf Curl Virus Management for Homeowners](https://ipm.ifas.ufl.edu/agricultural_ipm/tylcv_home_mgmt.shtml).
+Smith, H. et al. 2019. [Management of whiteflies, whitefly-vectored plant virus, and insecticide resistance for tomato production in southern Florida](https://edis.ifas.ufl.edu/publication/IN695).
+Walker, K. 2006. [Tomato yellow leaf curl virus (TYLCV) Begomovirus](https://www.padil.gov.au/pests-and-diseases/pest/136657).
+## Additional Resources
+[Skip to Additional Resources](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17724)
+[The ](https://plantpathology.ces.ncsu.edu/publications/)[NC State Plant Disease and Insect Clinic](https://pdic.ces.ncsu.edu/) provides diagnostics and control recommendations
+The [NC State Extension Plant Pathology Portal ](http://plantpathology.ces.ncsu.edu/)provides information on crop disease management
+The [_Southeastern US Vegetable Crop Handbook_](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook.pdf) provides information on vegetable disease management
+## Acknowledgements
+[Skip to Acknowledgements](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus#section_heading_17725)
+This disease fact sheet was prepared by the [Meadows Plant Pathology Lab](https://meadows.wordpress.ncsu.edu/).
+Additional review of this factsheet done by Cora McGehee.
+# Authors 
+
+Leighann Murray 
+     Research Technician   
+Entomology & Plant Pathology  
+
+Ella Reeves 
+     Research Associate   
+Entomology & Plant Pathology  
+
+Inga Meadows 
+     Extension Associate, Vegetable and Herbaceous Ornamental Pathology   
+Entomology & Plant Pathology 
+  * Keywords:
+  * [Virus](https://content.ces.ncsu.edu/catalog?keywords=virus)
+  * [Tomato Disease](https://content.ces.ncsu.edu/catalog?keywords=tomato-disease)
+  * [Plant Pathology](https://content.ces.ncsu.edu/catalog?keywords=plant-pathology)
+  * [Plant Disease](https://content.ces.ncsu.edu/catalog?keywords=plant-disease)
+
+
+Find more information at the following NC State Extension websites:
+[Extension Plant Pathology](https://plantpathology.ces.ncsu.edu) [Integrated Pest Management](https://ipm.ces.ncsu.edu) [Vegetable Production](https://vegetables.ces.ncsu.edu)
+Publication date: July 14, 2023   
+
+[](https://content.ces.ncsu.edu/series/217/rss/ "Subscribe to Plant Disease Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/217/ "Browse Plant Disease Factsheets publications")
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus)
+![](https://content.ces.ncsu.edu/tomato-yellow-leaf-curl-virus)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 2: https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/
+Match Score: 0.7027027027027027
+
+[ ![Logo for Statewide Integrated Pest Management Program, University of California Agriculture and Natural Resources Logo](https://ipm.ucanr.edu/assets_v6/images/logo/header-logo-ipm.svg) ](https://ipm.ucanr.edu/)
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+Web
+Image
+|  Sort by: Relevance Relevance Date  
+---|---  
+  * [Home, Garden, Turf and Landscape](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#HGTF)
+  * [Home and Garden](https://ipm.ucanr.edu/home-and-landscape/)
+  * [Plant Pest Diagnostic Tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/)
+  * [Retail Nurseries & Garden Centers ](https://ipm.ucanr.edu/home-and-landscape/resources-for-retail-nurseries-and-garden-centers/)
+  * [Landscape Professionals](https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/)
+  * [UC Master Gardeners](https://ipm.ucanr.edu/home-and-landscape/master-gardeners/)
+  * [Agriculture](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#Ag)
+  * [Pest Management Guidelines](https://ipm.ucanr.edu/agriculture/)
+  * [Decision Support Tool](https://ipm.ucanr.edu/agriculture/decision-support-tool/)
+  * [Weather, Models & Degree-Days](https://ipm.ucanr.edu/WEATHER/index.html)
+  * [Invasive and Exotic Pests](https://ipm.ucanr.edu/invasive-and-exotic-pests/)
+  * [Natural Environments](https://ipm.ucanr.edu/NATURAL/index.html)
+  * [About UC IPM](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#UCIPM)
+  * [What We Do](https://ipm.ucanr.edu/IPMPROJECT/about.html)
+  * [Strategic Plan 2015–2025](https://ipm.ucanr.edu/strategic-plan/)
+  * [Annual Report](https://ipm.ucanr.edu/highlights/)
+  * [UC IPM Programs](https://ipm.ucanr.edu/IPMPROJECT/programs.html)
+  * [Program Review](https://ipm.ucanr.edu/IPMPROJECT/programreview.html)
+  * [Galleries](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#Galleries)
+  * [Video Gallery](https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html)
+  * [Weed Gallery](https://ipm.ucanr.edu/PMG/weeds_intro.html)
+  * [Natural Enemies Gallery](https://ipm.ucanr.edu/natural-enemies/)
+  * [Glossary](https://ipm.ucanr.edu/PMG/glossary.html)
+  * [Links](https://ipm.ucanr.edu/GENERAL/links.html)
+  * [Publications and Newsletters](https://ipm.ucanr.edu/IPMPROJECT/pubsmenu.html)
+  * [Pesticide Information](https://ipm.ucanr.edu/GENERAL/pesticides.html)
+  * [Tools](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#Tools)
+  * [Bee precaution pesticide ratings](https://ipm.ucanr.edu/bee-precaution-pesticide-ratings/)
+  * [Decision Support Tool](https://ipm.ucanr.edu/agriculture/decision-support-tool/)
+  * [Plant Problem Diagnostic Tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/)
+  * [Seasonal Landscape IPM Checklist](https://ipm.ucanr.edu/home-and-landscape/seasonal-landscape-ipm-checklist/)
+  * [Weather, models, & degree-days](https://ipm.ucanr.edu/WEATHER/index.html)
+  * [Trainings and Events](https://ipm.ucanr.edu/IPMPROJECT/workshops.html)
+  * [What is IPM](https://ipm.ucanr.edu/what-is-ipm/)
+  * [Recursos en español](https://ipm.ucanr.edu/IPMPROJECT/recursos-espanol.html)
+
+
+×Close
+![modal image place holder](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/)
+[Image information and credit](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/)
+### Feedback
+×
+![Tomato plant infected with Tomato yellow leaf curl virus.](https://ipm.ucanr.edu/PMG/IMAGES/T/D-TO-TYLV-FO.005banner.png)
+  1. [UC IPM](https://ipm.ucanr.edu/)
+  2. [Agriculture](https://ipm.ucanr.edu/agriculture/)
+  3. [Tomato](https://ipm.ucanr.edu/agriculture/tomato/)
+  4. Tomato Yellow Leaf Curl
+
+
+Agriculture: Tomato Pest Management Guidelines
+# Tomato Yellow Leaf Curl
+* _Tomato yellow leaf curl virus_ (TYLCV)
+On This Page
+  * [ Symptoms and Signs ](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#SYMPTOMS)
+  * [ Comments on the Disease ](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#COMMENTS)
+  * [ Management ](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#MANAGEMENT)
+  * [ Important Links ](https://ipm.ucanr.edu/agriculture/tomato/tomato-yellow-leaf-curl/#IMPORTANT)
+
+
+## Symptoms and Signs
+Tomato yellow leaf curl is a disease of tomato caused by _Tomato yellow leaf curl virus._ In March 2007, it was identified for the first time in California and currently has a limited distribution. An [educational brochure](https://ipm.ucanr.edu/PDF/PMG/TomBrochure04NoTriFold.pdf) (PDF) was created at that time and is available to print. 
+Infected tomato plants initially show stunted and erect or upright plant growth; plants infected at an early stage of growth will show severe stunting. However, the most diagnostic symptoms are those in leaves. 
+Leaves of infected plants are small and curl upward; and show strong crumpling and interveinal and marginal [yellowing](https://ipm.ucanr.edu/PMG/T/D-TO-TYLV-FO.007.html). The internodes of infected plants become shortened and, together with the stunted growth, plants often take on a [bushy appearance](https://ipm.ucanr.edu/PMG/T/D-TO-TYLV-FO.006.html), which is sometimes referred to as 'bonsai' or broccoli'-like growth. Flowers formed on infected plants commonly do not develop and fall off (abscise). Fruit production is dramatically reduced, particularly when plants are infected at an early age, and it is not uncommon for losses of 100% to be experienced in fields with heavily infected plants.
+## Comments on the Disease
+_Tomato yellow leaf curl virus_ is undoubtedly one of the most damaging pathogens of tomato, and it limits production of tomato in many tropical and subtropical areas of the world. It is also a problem in many countries that have a Mediterranean climate such as California. Thus, the spread of the virus throughout California must be considered as a serious potential threat to the tomato industry. 
+There are a number of factors why it has not yet spread to all the major tomato-producing areas of California, including the Sacramento and San Joaquin valleys. First, its vector, _Bemisia_ whitefly species are not typically found in these tomato-producing areas because it is intolerant of winter temperatures there. Second, the Central Valley's winter season provides a 'natural' tomato-free period, which usually goes from late November through early February. Although the virus can infect other plants, tomato is the host in which it builds-up most quickly. Thus, by having an annual 'tomato-free period', it is likely that the amount of viral inoculum (as well as whitefly populations) will be significantly reduced by the time the tomato planting season starts again in late winter-early spring. This would mean that, even if the virus is able to overwinter, it may take a long time to reach levels that cause economic damage.
+_Tomato yellow leaf curl virus_ is a geminivirus (family Geminiviridae). Although it can infect a relatively wide range of plant species, tomato is the host to which the virus is best adapted and that facilitates the build-up of the virus to high incidences in the field. Other hosts include solanaceous crops, which may develop symptomless infections, and weeds (e.g., nightshade and jimsonweed). 
+In addition, the virus causes leaf curl in certain varieties of common bean _(Phaseolus vulgaris)_ and the ornamental plant lisianthus _(Eustoma grandiflorum)_. A range of weeds from other families can be infected by this virus, but most of these do not develop obvious disease symptoms. It is not known how well whiteflies acquire the virus from symptomless hosts. However, it has been hypothesized that these hosts serve as a 'bridge' for the virus in the absence of tomato crops, and that perennial weeds help allow the virus to become permanently established. 
+The primary way the virus is spread short distances is by _Bemisia_ whitefly species. Over long distance, the virus is primarily spread through the movement of infected plants, especially tomato transplants. Because it can take up to 3 weeks for disease symptoms to develop, infected symptomless plants could be unknowingly transported. The virus also can be moved long distance by virus-carrying whiteflies that are transported on tomatoes or other plants (e.g., ornamentals) or via high winds, hurricanes, or tropical storms. 
+## Management
+Rapid and precise tests for _Tomato yellow leaf curl virus_ are available at UC Davis and CDFA. These tests can be carried out in less than 24 hours. Anyone finding tomatoes with TYLC-like symptoms can contact their county farm advisor, [Robert L. Gilbertson](https://biology.ucdavis.edu/people/robert-gilbertson) at UC Davis, or [Tongyan Tian](https://directory.cdfa.ca.gov/u-839) at CDFA. 
+Strategies to effectively manage the disease include:
+### Before Planting
+  * Select TYLCV-resistant varieties.
+  * Use virus- and whitefly-free transplants.
+  * DO NOT import tomato (or any potential whitefly host) transplants from areas known to have the virus (Florida, Georgia and Texas in the U.S.; and Mexico).
+
+
+### During the Growing Season
+  * Plant immediately after any tomato-free period or true winter season.
+  * Avoid planting new fields near older fields (especially those with TYLCV-infected plants).
+  * Manage [WHITEFLIES](https://ipm.ucanr.edu/agriculture/tomato/Whiteflies/).
+  * Cover plants with floating row covers of fine mesh (Agryl or Agribon) to protect from whitefly infestations.
+  * Rogue diseased plants when incidence of virus infection is low.
+  * Practice good weed management in and around fields to the extent feasible.
+
+
+### After the Growing Season
+  * Remove and destroy old crop residue and volunteers on a regional basis.
+  * A voluntary or enforced regional host-free period in areas lacking a true winter season (i.e., temperatures low enough to prevent crop cultivation and whitefly survival) might be a useful management tool. The crops to be included in a region will depend on the agroecosystem.
+
+
+## Important Links
+  * _[Tomato Yellow Leaf Curl Virus](https://ipm.ucanr.edu/PDF/PMG/TomBrochure04NoTriFold.pdf)_ brochure (PDF)
+
+
+![UC Peer Reviewed logo](https://ipm.ucanr.edu/assets_v6/images/uc-peer-reviewed.png)
+**UC IPM Pest Management Guidelines: Tomato  
+UC ANR Publication 3470**
+[R.M. Davis](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=494) (emeritus), Plant Pathology, UC Davis
+[G. Miyao](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=1570) (emeritus), UC Cooperative Extension Yolo County
+[K.V. Subbarao](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=2195), Plant Pathology, UC Davis
+[J.J. Stapleton](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=2159), UC IPM and Kearney Agricultural Research and Extension Center, Parlier
+[B.J. Aegerter](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=11), UC Cooperative Extension San Joaquin County (powdery mildew on field-grown tomatoes)
+Acknowledgement for Contributions to Diseases
+[B.W. Falk](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=645), Plant Pathology, UC Davis
+[R.L. Gilbertson](https://ucanr.edu/About/DirectorySearch/index.cfm?facultyid=789), Plant Pathology, UC Davis (tomato yellow leaf curl)
+Text Updated: 12/13  
+
+[Home, Garden, Turf, and Landscape](https://ipm.ucanr.edu/home-and-landscape/)
+  * [Plant Pest Diagnostic Tool](https://ipm.ucanr.edu/home-and-landscape/plant-problem-diagnostic-tool/)
+  * [Retail Nurseries & Garden Centers](https://ipm.ucanr.edu/home-and-landscape/resources-for-retail-nurseries-and-garden-centers/)
+  * [Landscape Professionals](https://ipm.ucanr.edu/home-and-landscape/resources-for-landscape-professionals/)
+  * [UC Master Gardeners](https://ipm.ucanr.edu/home-and-landscape/master-gardeners/)
+
+
+[Agriculture Pest Management Guidelines](https://ipm.ucanr.edu/agriculture/)
+  * [Decision Support Tool](https://ipm.ucanr.edu/agriculture/decision-support-tool/)
+  * [Weather Models & Degree-Days](https://ipm.ucanr.edu/WEATHER/index.html)
+
+
+[Invasive and Exotic Pests](https://ipm.ucanr.edu/invasive-and-exotic-pests/)
+[Natural Environment](https://ipm.ucanr.edu/NATURAL/index.html)
+About UC IPM
+  * [What We Do](https://ipm.ucanr.edu/IPMPROJECT/about.html)
+  * [Strategic Plan 2015–2025](https://ipm.ucanr.edu/strategic-plan/)
+  * [Annual Report](https://ipm.ucanr.edu/highlights/)
+  * [UC IPM Programs](https://ipm.ucanr.edu/IPMPROJECT/programs.html)
+  * [Program Review](https://ipm.ucanr.edu/IPMPROJECT/programreview.html)
+
+
+Galleries
+  * [Videos](https://ipm.ucanr.edu/IPMPROJECT/videolibrary.html)
+  * [Weeds](https://ipm.ucanr.edu/PMG/weeds_intro.html)
+  * [Natural Enemies](https://ipm.ucanr.edu/natural-enemies/)
+
+
+  * [Glossary](https://ipm.ucanr.edu/PMG/glossary.html)
+  * [Links](https://ipm.ucanr.edu/GENERAL/links.html)
+  * [Publications & Newsletters](https://ipm.ucanr.edu/IPMPROJECT/pubsmenu.html)
+  * [Pesticide Information](https://ipm.ucanr.edu/GENERAL/pesticides.html)
+  * [Training & Events](https://ipm.ucanr.edu/IPMPROJECT/workshops.html)
+  * [What is IPM?](https://ipm.ucanr.edu/what-is-ipm/)
+  * [Recursos en español](https://ipm.ucanr.edu/IPMPROJECT/recursos-espanol.html)
+
+
+![Ipm logo](https://ipm.ucanr.edu/assets_v6/images/logo/footer-logo-ipm-white.svg)
+Statewide Integrated Pest Management Program
+University of California Agriculture and Natural Resources
+Follow Us 
+  * [](https://twitter.com/ucipm?lang=en)
+  * [](https://www.facebook.com/UCIPM/)
+  * [](https://www.instagram.com/ucipm/)
+  * [](https://www.youtube.com/user/UCIPM)
+  * [](https://www.linkedin.com/showcase/uc-integrated-pest-management/)
+  * [](https://ipm.ucanr.edu/GENERAL/rssfeeds.html)
+
+
+  * Home and Landscape: [Twitter](https://twitter.com/ucipmurban/)
+  * [Facebook](https://www.facebook.com/ucipmurban/)
+  * [Instagram](https://www.instagram.com/ucipmurban/)
+
+
+[©1996—2025 Statewide IPM Program, Agriculture and Natural Resources, University of California Regents of the University of California unless otherwise noted.](https://ucanr.edu/?copyright)
+[ Find Your Local Cooperative Extension Office ](https://ipm.ucanr.edu/GENERAL/ceofficefinder.html)
+  * [Use Permissions & Citation](https://ipm.ucanr.edu/GENERAL/copyright.html)
+  * [Nondiscrimination Statement](https://ipm.ucanr.edu/nondiscrimination-statements/)
+  * [Acknowledgements](https://ipm.ucanr.edu/GENERAL/acknowledgments.html)
+  * [Accessibility](https://ipm.ucanr.edu/accessibility/)
+  * [Privacy](https://ucanr.edu/?privacyStatement)
+  * [Staff-Only Pages](https://ipm.ucanr.edu/ADMIN/)
+  * Contact UC IPM
+  * Contact Webmaster
+
+
+|   
+---|---
+
+
+================================================================================
+
+## Source 3: https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus
+Match Score: 0.7027027027027027
+
+[Jump to content](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#bodyContent)
+Main menu
+Main menu
+move to sidebar hide
+Navigation 
+  * [Main page](https://en.wikipedia.org/wiki/Main_Page "Visit the main page \[alt-z\]")
+  * [Contents](https://en.wikipedia.org/wiki/Wikipedia:Contents "Guides to browsing Wikipedia")
+  * [Current events](https://en.wikipedia.org/wiki/Portal:Current_events "Articles related to current events")
+  * [Random article](https://en.wikipedia.org/wiki/Special:Random "Visit a randomly selected article \[alt-x\]")
+  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About "Learn about Wikipedia and how it works")
+  * [Contact us](https://en.wikipedia.org/wiki/Wikipedia:Contact_us "How to contact Wikipedia")
+
+
+Contribute 
+  * [Help](https://en.wikipedia.org/wiki/Help:Contents "Guidance on how to use and edit Wikipedia")
+  * [Learn to edit](https://en.wikipedia.org/wiki/Help:Introduction "Learn how to edit Wikipedia")
+  * [Community portal](https://en.wikipedia.org/wiki/Wikipedia:Community_portal "The hub for editors")
+  * [Recent changes](https://en.wikipedia.org/wiki/Special:RecentChanges "A list of recent changes to Wikipedia \[alt-r\]")
+  * [Upload file](https://en.wikipedia.org/wiki/Wikipedia:File_upload_wizard "Add images or other media for use on Wikipedia")
+  * [Special pages](https://en.wikipedia.org/wiki/Special:SpecialPages)
+
+
+[ ![](https://en.wikipedia.org/static/images/icons/wikipedia.png) ![Wikipedia](https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-wordmark-en.svg) ![The Free Encyclopedia](https://en.wikipedia.org/static/images/mobile/copyright/wikipedia-tagline-en.svg) ](https://en.wikipedia.org/wiki/Main_Page)
+[Search ](https://en.wikipedia.org/wiki/Special:Search "Search Wikipedia \[alt-f\]")
+Search
+Appearance
+Appearance
+move to sidebar hide
+Text
+  * Small
+Standard
+Large
+
+This page always uses small font size
+Width
+  * Standard
+Wide
+
+The content is as wide as possible for your browser window.
+Color (beta)
+  * Automatic
+Light
+Dark
+
+This page is always in light mode.
+  * [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [Create account](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Tomato+yellow+leaf+curl+virus "You are encouraged to create an account and log in; however, it is not mandatory")
+  * [Log in](https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Tomato+yellow+leaf+curl+virus "You're encouraged to log in; however, it's not mandatory. \[alt-o\]")
+
+
+Personal tools
+  * [Donate](https://donate.wikimedia.org/?wmf_source=donate&wmf_medium=sidebar&wmf_campaign=en.wikipedia.org&uselang=en)
+  * [Create account](https://en.wikipedia.org/w/index.php?title=Special:CreateAccount&returnto=Tomato+yellow+leaf+curl+virus "You are encouraged to create an account and log in; however, it is not mandatory")
+  * [Log in](https://en.wikipedia.org/w/index.php?title=Special:UserLogin&returnto=Tomato+yellow+leaf+curl+virus "You're encouraged to log in; however, it's not mandatory. \[alt-o\]")
+
+
+December 5: An important update for readers in the United States. 
+Please don't skip this 1-minute read. It's Friday, December 5, and this moment matters for Wikipedia because we haven't hit our goal yet. If you're like us, you've used Wikipedia countless times. To settle an argument with a friend. To satisfy a curiosity. Whether it's 3 in the morning or afternoon, Wikipedia is useful in your life. Please give $2.75. 
+After nearly 25 years, Wikipedia is still the internet we were promised—created by people, not by machines. It's not perfect, but it's not here to push a point of view. It's owned by a nonprofit, not a giant technology company or a billionaire. 
+Just 2% of our readers donate, so if you have given in the past and Wikipedia still provides you with $2.75 worth of knowledge, donate today. If you are undecided, remember any contribution helps. 
+25 years of the internet at its **best**
+How often would you like to donate? 
+  * Once
+  * Monthly
+  * Annual
+
+Please select an amount (USD)  
+The average donation in the United States is around $13.
+  * $2.75
+  * $15
+  * $25
+Celebrate & Give 🎉
+  * $50
+  * $100
+  * $250
+  * $500
+  * Other amount Other
+
+
+I'll generously add a little to cover the transaction fees so you can keep 100% of my donation.
+Please select a payment method 
+![](https://upload.wikimedia.org/wikipedia/donate/b/be/Trustly_logos_only.png) Online Banking
+Credit / Debit Card Visa Mastercard American Express JCB Discover
+PayPal
+Venmo
+Apple Pay
+Google Pay
+Continue Donate  Donate  Donate 
+Please select an amount (minimum $1)
+We cannot accept donations greater than 25000 USD through our website. Please contact our major gifts staff at benefactors@wikimedia.org.
+Please select a payment method
+Maybe later 
+Can we follow up and let you know if we need your help again? The support and advice we get from donors in the United States is priceless, but many donors don't let us stay in touch. Will you commit today, this Friday, to staying in touch with the Wikimedia Foundation?
+  * Yes
+  * No
+
+
+Sorry to hear that. We don't email often; would you consider changing your mind?
+Thanks for changing your mind! We’ll respect your inbox.
+Your information is handled in accordance with our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en), and each email you receive will include easy unsubscribe options. 
+Continue 
+Please select an email option
+Monthly support is the best way to ensure that Wikipedia keeps thriving.
+No thanks! I'll make a one-time donation of  Yes, I'll donate  Yes, I'll donate monthly, but for a different amount 
+Thank you for your support!
+Enter your monthly donation amount
+Please select an amount (minimum $1)
+We cannot accept donations greater than 25000 USD through our website. Please contact our major gifts staff at benefactors@wikimedia.org.
+Donate 
+[Problems donating?](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Problems_donating&country=US&language=en&uselang=en&wmf_medium=sitenotice&wmf_campaign=WMF_FR_C2526_en6C_dsk_1202&wmf_source=B2526_120509_en6C_dsk_p1_lg_txt_cnt) | [Frequently asked questions](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=FAQ&country=US&language=en&uselang=en&wmf_medium=sitenotice&wmf_campaign=WMF_FR_C2526_en6C_dsk_1202&wmf_source=B2526_120509_en6C_dsk_p1_lg_txt_cnt) | Where your donation goes | [Other ways to give](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Ways_to_Give&country=US&language=en&uselang=en&wmf_medium=sitenotice&wmf_campaign=WMF_FR_C2526_en6C_dsk_1202&wmf_source=B2526_120509_en6C_dsk_p1_lg_txt_cnt) |  I already donated
+We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en) and to sharing your information with the [Wikimedia Foundation](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Tax_deductibility&language=en) and its service providers in the USA and elsewhere. Donations to the Wikimedia Foundation are likely not tax-deductible outside the USA. We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en). The Wikimedia Foundation is a nonprofit, [tax-exempt organization](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Tax_deductibility&language=en). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en) and to sharing your information with the Wikimedia Foundation and its service providers in the U.S. and elsewhere. The Wikimedia Foundation is a recognized [public welfare institution (ANBI)](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Tax_deductibility&language=en). If you make a recurring donation, you will be debited by the Wikimedia Foundation until you notify us to stop. We’ll send you an email which will include a link to [easy cancellation instructions](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Cancel_or_change_recurring_giving&language=en).
+$2.75? 
+No, but maybe later when I have more time Yes, I'll donate $2.75
+How would you like to be reminded?
+Whether you give now or later, any contribution helps. We can send you an email or text message reminder to join the 2% of readers who donate.
+Send me an email Send me a text message
+Send me an email reminder 
+We’ll gladly send you an email reminder and get out of your way so you can get back to reading. 
+Email address Submit
+Please enter a valid email address i.e. name@domain.com 
+We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en). The Wikimedia Foundation is a nonprofit, [tax-exempt organization](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Tax_deductibility&language=en). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en) and to sharing your information with the Wikimedia Foundation and its service providers in the U.S. and elsewhere. The Wikimedia Foundation is a recognized [public welfare institution (ANBI)](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Tax_deductibility&language=en). We never sell your information. By submitting, you are agreeing to our [donor privacy policy](https://foundation.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Donor_privacy_policy&language=en) and to sharing your information with the [Wikimedia Foundation](https://donate.wikimedia.org/wiki/Special:LandingCheck?basic=true&landing_page=Tax_deductibility&language=en) and its service providers in the USA and elsewhere. Donations to the Wikimedia Foundation are likely not tax-deductible outside the USA.
+Send me a reminder
+We’ll gladly send you a reminder and get out of your way so you can get back to reading.
+Mobile phone number I would like to receive text messages such as donation reminders and appeals from Wikimedia at the number I have provided.  Submit
+Please enter a valid phone number e.g. (201) 555-0123 
+Please check the box to consent to receive messages. 
+By participating, you consent to receive recurring updates through automated text messages from Wikimedia to the phone number you provide. Message frequency varies. For text messages, Msg&Data rates may apply. Text STOP to cancel or HELP for help. [Terms of Service and Privacy Policy.](https://foundation.wikimedia.org/wiki/Policy:Donor_SMS_Supplementary_Terms)
+Thank you! We will send you a reminder. 
+Thank you for donating recently! 
+Your support means the world to us. We'll hide banners in this browser for the rest of our campaign. 
+Want to show off your support? **Donors get 20% off Wikipedia Store merchandise automatically applied at checkout.** Click the button below to shop hats, tees, and more! 
+Go to the Wikipedia Store 
+Close 
+Other ways to give
+[ ![](https://upload.wikimedia.org/wikipedia/donate/7/73/Badge-daf.png) Donor-Advised Fund (DAF) Unlock tax benefits by directing your donation via your Donor-Advised Fund (DAF) ](https://wikimediafoundation.org/give/donor-advised-funds/) [ ![](https://upload.wikimedia.org/wikipedia/donate/a/ad/Badge-ira.png) Individual Retirement Account (IRA) Qualified Charitable Distributions from a tax efficient eligible IRA ](https://wikimediafoundation.org/give/individual-retirement-account/) [ ![](https://upload.wikimedia.org/wikipedia/donate/d/de/Badge-workplace-giving.png) Workplace Giving Involve your employer and increase the impact of your donation ](https://wikimediafoundation.org/give/workplace-giving/) [ ![](https://upload.wikimedia.org/wikipedia/donate/e/ed/WP20Symbols_MediaWiki.svg) Try Editing Wikipedia Editing Wikipedia is easier than you might think! You will get suggestions and help as you start. ](https://en.wikipedia.org/wiki/Special:CreateAccount?campaign=wtg-enUS-2025)
+[More ways to give](https://wikimediafoundation.org/give/#ways-to-give)
+Where your donation goes
+Accountability and transparency are core values at the Wikimedia Foundation. We manage funds and resources to ensure that every contribution supports our mission. We have earned the Platinum Seal of Transparency from Candid (formerly GuideStar), and Charity Navigator awarded us its highest rating. You can [read our most recent annual report](https://annual.wikimedia.org/) for more information about our financial health. 
+45% $80.3M Technology 34% $60.7M Support 12% $21.4M General 11% $19.6M Fundraising $178.4M Total Funding
+Investment in Technology 45%
+Nearly half of our budget goes toward supporting the technology that powers Wikipedia and other Wikimedia projects. We are constantly working to enhance the user experience for both contributors and readers, improve site security, and ensure reliable access to our websites globally. This infrastructure and product support sustain one of the top ten most visited websites in the world, all at a fraction of the cost of popular for-profit websites. 
+Support for Volunteers 34%
+The global reach of Wikimedia projects is made possible by the hard work of volunteers from across the globe. We provide grants, legal support, and other resources to help build vibrant volunteer communities. Additionally, we promote community engagement through outreach initiatives and advocate for the growth and protection of free knowledge. 
+General and Administrative Expenses 12%
+Operational costs are essential for the smooth management and governance of the Wikimedia Foundation. These expenses help us recruit top talent and support staff around the world, empowering them to carry out the mission of the Wikimedia Foundation. 
+Allocation to Fundraising Efforts 11%
+Donor support is crucial to sustaining Wikipedia and our other free knowledge endeavors. Our team is committed to efficient and effective fundraising throughout the year, ensuring that every contribution helps advance our mission. 
+Toggle the table of contents
+## Contents
+move to sidebar hide
+  * [ (Top) ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+  * [ 1 Genome ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#Genome)
+  * [ 2 Transmission ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#Transmission)
+  * [ 3 Agricultural importance ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#Agricultural_importance)
+  * [ 4 Epidemiology ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#Epidemiology)
+  * [ 5 Management ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#Management)
+  * [ 6 Resources ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#Resources)
+  * [ 7 References ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#References)
+  * [ 8 External links ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#External_links)
+
+
+# Tomato yellow leaf curl virus
+4 languages
+  * [Français](https://fr.wikipedia.org/wiki/Virus_des_feuilles_jaunes_en_cuill%C3%A8re_de_la_tomate "Virus des feuilles jaunes en cuillère de la tomate – French")
+  * [Bahasa Indonesia](https://id.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus "Tomato yellow leaf curl virus – Indonesian")
+  * [עברית](https://he.wikipedia.org/wiki/%D7%A0%D7%92%D7%99%D7%A3_%D7%A6%D7%94%D7%91%D7%95%D7%9F_%D7%90%D7%9E%D7%99%D7%A8_%D7%94%D7%A2%D7%92%D7%91%D7%A0%D7%99%D7%99%D7%94 "נגיף צהבון אמיר העגבנייה – Hebrew")
+  * [日本語](https://ja.wikipedia.org/wiki/%E3%83%88%E3%83%9E%E3%83%88%E9%BB%84%E5%8C%96%E8%91%89%E5%B7%BB%E3%82%A6%E3%82%A4%E3%83%AB%E3%82%B9 "トマト黄化葉巻ウイルス – Japanese")
+
+
+[Edit links](https://www.wikidata.org/wiki/Special:EntityPage/Q3560937#sitelinks-wikipedia "Edit interlanguage links")
+  * [Article](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus "View the content page \[alt-c\]")
+  * [Talk](https://en.wikipedia.org/wiki/Talk:Tomato_yellow_leaf_curl_virus "Discuss improvements to the content page \[alt-t\]")
+
+
+English
+  * [Read](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+  * [Edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit "Edit this page \[alt-e\]")
+  * [View history](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=history "Past revisions of this page \[alt-h\]")
+
+
+Tools
+Tools
+move to sidebar hide
+Actions 
+  * [Read](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+  * [Edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit "Edit this page \[alt-e\]")
+  * [View history](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=history)
+
+
+General 
+  * [What links here](https://en.wikipedia.org/wiki/Special:WhatLinksHere/Tomato_yellow_leaf_curl_virus "List of all English Wikipedia pages containing links to this page \[alt-j\]")
+  * [Related changes](https://en.wikipedia.org/wiki/Special:RecentChangesLinked/Tomato_yellow_leaf_curl_virus "Recent changes in pages linked from this page \[alt-k\]")
+  * [Upload file](https://en.wikipedia.org/wiki/Wikipedia:File_Upload_Wizard "Upload files \[alt-u\]")
+  * [Permanent link](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&oldid=1316316038 "Permanent link to this revision of this page")
+  * [Page information](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=info "More information about this page")
+  * [Cite this page](https://en.wikipedia.org/w/index.php?title=Special:CiteThisPage&page=Tomato_yellow_leaf_curl_virus&id=1316316038&wpFormIdentifier=titleform "Information on how to cite this page")
+  * [Get shortened URL](https://en.wikipedia.org/w/index.php?title=Special:UrlShortener&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTomato_yellow_leaf_curl_virus)
+  * [Download QR code](https://en.wikipedia.org/w/index.php?title=Special:QrCode&url=https%3A%2F%2Fen.wikipedia.org%2Fwiki%2FTomato_yellow_leaf_curl_virus)
+  * [Edit interlanguage links](https://www.wikidata.org/wiki/Special:EntityPage/Q3560937#sitelinks-wikipedia "Edit interlanguage links")
+
+
+Print/export 
+  * [Download as PDF](https://en.wikipedia.org/w/index.php?title=Special:DownloadAsPdf&page=Tomato_yellow_leaf_curl_virus&action=show-download-screen "Download this page as a PDF file")
+  * [Printable version](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&printable=yes "Printable version of this page \[alt-p\]")
+
+
+In other projects 
+  * [Wikispecies](https://species.wikimedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+  * [Wikidata item](https://www.wikidata.org/wiki/Special:EntityPage/Q3560937 "Structured data on this page hosted by Wikidata \[alt-g\]")
+
+
+From Wikipedia, the free encyclopedia
+Species of virus
+Tomato yellow leaf curl virus   
+---  
+[Virus classification](https://en.wikipedia.org/wiki/Virus_classification "Virus classification") [![Edit this classification](https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/OOjs_UI_icon_edit-ltr.svg/20px-OOjs_UI_icon_edit-ltr.svg.png)](https://en.wikipedia.org/wiki/Template:Taxonomy/Begomovirus "Edit this classification")  
+(unranked):  |  [Virus](https://en.wikipedia.org/wiki/Virus "Virus")  
+Realm:  |  [_Monodnaviria_](https://en.wikipedia.org/wiki/Monodnaviria "Monodnaviria")  
+Kingdom:  |  [_Shotokuvirae_](https://en.wikipedia.org/wiki/Shotokuvirae "Shotokuvirae")  
+Phylum:  |  [_Cressdnaviricota_](https://en.wikipedia.org/wiki/Cressdnaviricota "Cressdnaviricota")  
+Class:  |  [_Repensiviricetes_](https://en.wikipedia.org/wiki/Geplafuvirales "Geplafuvirales")  
+Order:  |  [_Geplafuvirales_](https://en.wikipedia.org/wiki/Geplafuvirales "Geplafuvirales")  
+Family:  |  [_Geminiviridae_](https://en.wikipedia.org/wiki/Geminiviridae "Geminiviridae")  
+Genus:  |  [_Begomovirus_](https://en.wikipedia.org/wiki/Begomovirus "Begomovirus")  
+Species:  |  _**Begomovirus coheni**_  
+[![](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Yellow_curl_leaf_disease_Pj_IMG_3162.jpg/250px-Yellow_curl_leaf_disease_Pj_IMG_3162.jpg)](https://en.wikipedia.org/wiki/File:Yellow_curl_leaf_disease_Pj_IMG_3162.jpg) Symptom of yellow curl leaf disease in chilli pepper leaves
+**Tomato yellow leaf curl virus** (**TYLCV**) is a [DNA virus](https://en.wikipedia.org/wiki/DNA_virus "DNA virus") from the genus _[Begomovirus](https://en.wikipedia.org/wiki/Begomovirus "Begomovirus")_ and the family _[Geminiviridae](https://en.wikipedia.org/wiki/Geminiviridae "Geminiviridae")_. TYLCV is one of the most serious diseases affecting tomato plants, especially in tropical and subtropical areas, where it often causes major crop losses. This virus is transmitted by an insect vector from the family _Aleyrodidae_ and order _Hemiptera_ , the whitefly _[Bemisia tabaci](https://en.wikipedia.org/wiki/Bemisia_tabaci "Bemisia tabaci")_ , commonly known as the silverleaf whitefly or the sweet potato whitefly. The primary host for TYLCV is the tomato plant, and other plant hosts where TYLCV infection has been found include eggplants, potatoes, tobacco, beans, and peppers.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1) Due to the rapid spread of TYLCV in the last few decades, there is an increased focus in research trying to understand and control this damaging pathogen. Some interesting findings include the virus being sexually transmitted from infected males to non-infected females (and vice versa), and an evidence that TYLCV is transovarially transmitted to offspring for two generations.[[2]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-b-2)[[3]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-c-3)
+## Genome
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=1 "Edit section: Genome")]
+This virus consists of a single circular single-stranded (ss) DNA molecule (2787 nt in size) which is a common distinction among viruses in the family _Geminiviridae_. The coat protein is an essential component for successful insect transmission of this virus. The ssDNA genome encodes for six open reading frames (ORF): two in the virion sense orientation, V1 and V2, and four in the complementary orientation, C1, C2, C3, and C4. The V1 and V2 protein encoded by the _v1_ and _v2_ gene are the coat protein and pre-coat protein, respectively.[[4]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-4) The function of the V1 protein, identified as the coat protein, is to encapsulate the ssDNA and form the virus particle to protect the viral DNA, while the pre-coat protein is believed to be involved in movement of the virus.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1)
+The six open reading frames encoded by the TYLCV genome are V1, V2, C1, C2, C3, and C4. V1 protein is the coat protein and its function is to protect the viral DNA by encapsulating it. V2 protein is the pre-coat protein, which function is still not clear, but it might be associated with viral movement. C1 protein is also known as the viral replication protein, which makes it essential for virus replication. C2, C3, and C4 proteins have been associated to function as a post-transcriptional gene silencing suppressor, a virus accumulation enhancer, and a symptom induction determinant, respectively.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1) In the insect vector, a study found that TYLCV had a high binding affinity to a GroEL homolog, a molecular chaperon essential for [protein folding](https://en.wikipedia.org/wiki/Protein_folding "Protein folding"). Therefore, after feeding _B. tabaci_ with a diet containing antiserum against GroEL, they found TYLCV transmission to be reduced. This study demonstrated that the GroEL homolog is involved in the virus transmission.[[5]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-5)
+## Transmission
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=2 "Edit section: Transmission")]
+TYLCV is transmitted by the insect vector _Bemisia tabaci_ in a persistent-circulative nonpropagative manner. The virus can be efficiently transmitted during the adult stages. This virus transmission has a short acquisition access period of 15–20 minutes, and latent period of 8–24 hours. In this plant-virus and vector system, females are more effective than males transmitting the virus.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1) A study demonstrated that TYLCV is transmitted to offspring for at least two generations.[[3]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-c-3) Also, it has been demonstrated that a TYLCV isolate from Israel is sexually transmitted from one insect to another. In this study, they found that the virus was transmitted to males from virus-infected females and to females from virus-infected males.[[2]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-b-2)
+## Agricultural importance
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=3 "Edit section: Agricultural importance")]
+Symptoms of TYLCV infection include severe stunting, reduction of leaf size, upward cupping/curling of leaves, [chlorosis](https://en.wikipedia.org/wiki/Chlorosis "Chlorosis") on leaves and flowers, and reduction of fruit production. This virus can cause significant yield losses from 90–100%, and it is estimated that about 7 million hectares can experience TYLCV infection or mixed virus infections annually. Treatments that are commonly used for this disease include [insecticides](https://en.wikipedia.org/wiki/Insecticide "Insecticide"), hybrid seeds, and growing tomatoes under greenhouse conditions. Developing countries are most affected by this crop disease due to both the climate and the high costs of treatments used in order to control it.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1) The primary plant host impacted by TYLCV infection are tomato plants, but other plant hosts used for food such as peppers (_[Capsicum annuum](https://en.wikipedia.org/wiki/Capsicum_annuum "Capsicum annuum")_) and beans (_[Phaseolus vulgaris](https://en.wikipedia.org/wiki/Phaseolus_vulgaris "Phaseolus vulgaris")_), as well as weeds/flowers (_[Datura stramonium](https://en.wikipedia.org/wiki/Datura_stramonium "Datura stramonium")_ and _[Malva parviflora](https://en.wikipedia.org/wiki/Malva_parviflora "Malva parviflora")_) can be affected by TYLCV.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1)
+## Epidemiology
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=4 "Edit section: Epidemiology")]
+TYLCV is found in tropical and subtropical regions, and it is one of the most important pathogens against tomato crops around the world. This virus was first detected in Israel around 1930, and now it affects more than 30 countries around the world that grow tomatoes. TYLCV has been found in different countries from Africa, Asia, Australia, and Central and North America. The two isolates of TYLCV that are most commonly found in affected countries are Tomato yellow leaf curl Sardinia virus (TYLCSV) and Tomato yellow leaf curl virus-Israel (TYLCV-Isr). The first detection of TYLCV was confirmed through blot hybridization, PCR, and genome sequencing in the Dominican Republic in 1994. From here, it was then found in Jamaica and Cuba. One of the most effective techniques to detect geminiviruses in tomato is the visualization of inclusion bodies using a light microscope, as well as the immunological detection with antibodies.[[6]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-d-6) Not only has the virus spread over the last few decades, but its insect vector has a wide distribution range as well. _Bemisia tabaci_ has a wide geographical distribution, and it can be found in Asia, Africa, North, Central, and South America, and Australia. Since the insect vector has a wide distribution range, the virus can be spread to new areas where it has not been found but the insect is present. 
+## Management
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=5 "Edit section: Management")]
+Currently, the most effective treatments used to control the spread of TYLCV are insecticides and resistant crop varieties. The effectiveness of insecticides is not optimal in tropical areas due to whitefly resistance against the insecticides; therefore, insecticides should be alternated or mixed to provide the most effective treatment against virus transmission.[[6]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-d-6) Developing countries experience the most significant losses due to TYLCV infections due to the warm climate as well as the expensive costs of insecticides used as the control strategy. Other methods to control the spread of TYLCV include planting resistant/tolerant lines, crop rotation, and breeding for resistance of TYLCV. As with many other plant viruses, one of the most promising methods to control TYLCV is the production of [transgenic tomato](https://en.wikipedia.org/wiki/Genetically_modified_tomato "Genetically modified tomato") plants resistant to TYLCV.[[1]](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_note-a-1)
+## Resources
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=6 "Edit section: Resources")]
+  * Description of Family Groups: <http://www.virology.net/Big_Virology/BVFamilyGroup.html>
+  * Tomato Leaves Rolling?: <http://www.clemson.edu/extension/hgic/hot_topics/2008/05tomato_leaf_roll.html>
+  * Bemisia tabaci distribution: <http://www.cabi.org/isc/datasheet/8927>
+
+
+## References
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=7 "Edit section: References")]
+  1. ^ [Jump up to: _**a**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-0) [_**b**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-1) [_**c**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-2) [_**d**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-3) [_**e**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-4) [_**f**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-5) [_**g**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-a_1-6) Glick, M; Levy, Y; Gafni, Y (2009). ["The Viral Etiology of Tomato Yellow Leaf Curl Dsisease – A Review"](https://doi.org/10.17221%2F26%2F2009-PPS). _Plant Protection Science_. **45** (3): 81–97. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.17221/26/2009-PPS](https://doi.org/10.17221%2F26%2F2009-PPS).
+  2. ^ [Jump up to: _**a**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-b_2-0) [_**b**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-b_2-1) Ghanim, M; Czosnek, H (2000). ["Tomato Yellow Leaf Curl Geminivirus (TYLCV-Is) Is Transmitted among Whiteflies (Bemisia tabaci) in a Sex-Related Manner"](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC111996). _Journal of Virology_. **74** (10): 4738–4745. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1128/jvi.74.10.4738-4745.2000](https://doi.org/10.1128%2Fjvi.74.10.4738-4745.2000). [PMC](https://en.wikipedia.org/wiki/PMC_\(identifier\) "PMC \(identifier\)") [111996](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC111996). [PMID](https://en.wikipedia.org/wiki/PMID_\(identifier\) "PMID \(identifier\)") [10775612](https://pubmed.ncbi.nlm.nih.gov/10775612).
+  3. ^ [Jump up to: _**a**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-c_3-0) [_**b**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-c_3-1) Ghanim, M; Morin, S; Zeidan, M; Czosneck, H (1998). ["Evidence for transovarial transmission of tomato yellow leaf curl virus by its vector, the whitefly Bemisia tabaci"](https://doi.org/10.1006%2Fviro.1997.8937). _Journal of Virology_. **240** (2): 295–303. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1006/viro.1997.8937](https://doi.org/10.1006%2Fviro.1997.8937). [PMID](https://en.wikipedia.org/wiki/PMID_\(identifier\) "PMID \(identifier\)") [9454703](https://pubmed.ncbi.nlm.nih.gov/9454703).
+  4. **[^](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-4 "Jump up")** Navot, J.E.; Pichersky, E; Zeidan, M; Zamir, D (1991). ["Tomato Yellow Leaf Curl Virus: A Whitefly-Transmitted Geminivirus with a Single Genomic Component"](https://deepblue.lib.umich.edu/bitstream/2027.42/29562/1/0000650.pdf) (PDF). _Journal of Virology_. **185** (1): 151–161. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1016/0042-6822(91)90763-2](https://doi.org/10.1016%2F0042-6822%2891%2990763-2). [hdl](https://en.wikipedia.org/wiki/Hdl_\(identifier\) "Hdl \(identifier\)"):[2027.42/29562](https://hdl.handle.net/2027.42%2F29562). [PMID](https://en.wikipedia.org/wiki/PMID_\(identifier\) "PMID \(identifier\)") [1926771](https://pubmed.ncbi.nlm.nih.gov/1926771).
+  5. **[^](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-5 "Jump up")** Morin, S; Ghanim, M; Zeidan, M; Czosnek, H; Verbeek, M; van den Heuvel, J (1999). ["A GroEL homologue from endosymbiotic bacteria of the whitefly Bemisia tabaci is implicated in the circulative transmission of tomato yello leaf curl virus"](https://doi.org/10.1006%2Fviro.1999.9631). _Journal of Virology_. **256** (1): 75–84. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1006/viro.1999.9631](https://doi.org/10.1006%2Fviro.1999.9631). [PMID](https://en.wikipedia.org/wiki/PMID_\(identifier\) "PMID \(identifier\)") [10087228](https://pubmed.ncbi.nlm.nih.gov/10087228).
+  6. ^ [Jump up to: _**a**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-d_6-0) [_**b**_](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus#cite_ref-d_6-1) Poston, J.E.; Anderson, P.K. (1997). "The Emergency of Whitefly-Transmitted Geminiviruses in Tomato in the Western Hemisphere". _Plant Disease_. **81** (12): 1358–1369. [doi](https://en.wikipedia.org/wiki/Doi_\(identifier\) "Doi \(identifier\)"):[10.1094/pdis.1997.81.12.1358](https://doi.org/10.1094%2Fpdis.1997.81.12.1358). [hdl](https://en.wikipedia.org/wiki/Hdl_\(identifier\) "Hdl \(identifier\)"):[10568/44169](https://hdl.handle.net/10568%2F44169). [PMID](https://en.wikipedia.org/wiki/PMID_\(identifier\) "PMID \(identifier\)") [30861786](https://pubmed.ncbi.nlm.nih.gov/30861786).
+
+
+## External links
+[[edit](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&action=edit&section=8 "Edit section: External links")]
+  * ViralZone-Geminiviridae: <http://viralzone.expasy.org/viralzone/all_by_species/109.html>
+  * ViralZone-Begomovirus: <http://viralzone.expasy.org/viralzone/all_by_species/111.html>
+
+
+[Taxon identifiers](https://en.wikipedia.org/wiki/Help:Taxon_identifiers "Help:Taxon identifiers")  
+---  
+_Tomato yellow leaf curl virus_ | 
+  * [Wikidata](https://en.wikipedia.org/wiki/Wikidata "Wikidata"): [Q3560937](https://www.wikidata.org/wiki/Q3560937 "wikidata:Q3560937")
+  * [Wikispecies](https://en.wikipedia.org/wiki/Wikispecies "Wikispecies"): [Tomato yellow leaf curl virus](https://species.wikimedia.org/wiki/Tomato_yellow_leaf_curl_virus "wikispecies:Tomato yellow leaf curl virus")
+  * [CoL](https://en.wikipedia.org/wiki/Catalogue_of_Life "Catalogue of Life"): [57CKW](https://www.catalogueoflife.org/data/taxon/57CKW)
+  * [EPPO](https://en.wikipedia.org/wiki/EPPO_Code "EPPO Code"): [TYLCV0](https://gd.eppo.int/taxon/TYLCV0)
+  * [IRMNG](https://en.wikipedia.org/wiki/Interim_Register_of_Marine_and_Nonmarine_Genera "Interim Register of Marine and Nonmarine Genera"): [11461050](https://www.irmng.org/aphia.php?p=taxdetails&id=11461050)
+  * [ISC](https://en.wikipedia.org/wiki/Invasive_Species_Compendium "Invasive Species Compendium"): [55402](https://www.cabi.org/isc/datasheet/55402)
+  * [NCBI](https://en.wikipedia.org/wiki/National_Center_for_Biotechnology_Information "National Center for Biotechnology Information"): [10832](https://www.ncbi.nlm.nih.gov/Taxonomy/Browser/wwwtax.cgi?mode=Info&id=10832)
+
+  
+Retrieved from "[https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&oldid=1316316038](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&oldid=1316316038)"
+[Categories](https://en.wikipedia.org/wiki/Help:Category "Help:Category"): 
+  * [Begomovirus](https://en.wikipedia.org/wiki/Category:Begomovirus "Category:Begomovirus")
+  * [Viral plant pathogens and diseases](https://en.wikipedia.org/wiki/Category:Viral_plant_pathogens_and_diseases "Category:Viral plant pathogens and diseases")
+
+
+Hidden categories: 
+  * [Articles with short description](https://en.wikipedia.org/wiki/Category:Articles_with_short_description "Category:Articles with short description")
+  * [Short description matches Wikidata](https://en.wikipedia.org/wiki/Category:Short_description_matches_Wikidata "Category:Short description matches Wikidata")
+  * [Articles with 'species' microformats](https://en.wikipedia.org/wiki/Category:Articles_with_%27species%27_microformats "Category:Articles with 'species' microformats")
+
+
+  * This page was last edited on 11 October 2025, at 19:05 (UTC).
+  * Text is available under the [Creative Commons Attribution-ShareAlike 4.0 License](https://en.wikipedia.org/wiki/Wikipedia:Text_of_the_Creative_Commons_Attribution-ShareAlike_4.0_International_License "Wikipedia:Text of the Creative Commons Attribution-ShareAlike 4.0 International License"); additional terms may apply. By using this site, you agree to the [Terms of Use](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Terms_of_Use "foundation:Special:MyLanguage/Policy:Terms of Use") and [Privacy Policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy "foundation:Special:MyLanguage/Policy:Privacy policy"). Wikipedia® is a registered trademark of the [Wikimedia Foundation, Inc.](https://wikimediafoundation.org/), a non-profit organization.
+
+
+  * [Privacy policy](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Privacy_policy)
+  * [About Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:About)
+  * [Disclaimers](https://en.wikipedia.org/wiki/Wikipedia:General_disclaimer)
+  * [Contact Wikipedia](https://en.wikipedia.org/wiki/Wikipedia:Contact_us)
+  * [Code of Conduct](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Universal_Code_of_Conduct)
+  * [Developers](https://developer.wikimedia.org)
+  * [Statistics](https://stats.wikimedia.org/#/en.wikipedia.org)
+  * [Cookie statement](https://foundation.wikimedia.org/wiki/Special:MyLanguage/Policy:Cookie_statement)
+  * [Mobile view](https://en.wikipedia.org/w/index.php?title=Tomato_yellow_leaf_curl_virus&mobileaction=toggle_view_mobile)
+  * [Edit preview settings](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+
+
+  * [![Wikimedia Foundation](https://en.wikipedia.org/static/images/footer/wikimedia.svg)](https://www.wikimedia.org/)
+  * [![Powered by MediaWiki](https://en.wikipedia.org/w/resources/assets/mediawiki_compact.svg)](https://www.mediawiki.org/)
+
+
+Search
+Search
+Toggle the table of contents
+Tomato yellow leaf curl virus
+[](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus) [](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus) [](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus) [](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus) [](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus) [](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus) [](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+4 languages [Add topic ](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus)
+[](https://en.wikipedia.org/wiki/Tomato_yellow_leaf_curl_virus?action=edit)
+
+
+================================================================================
+
+## Source 4: https://pubmed.ncbi.nlm.nih.gov/32371058/
+Match Score: 0.7027027027027027
+
+Clipboard, Search History, and several other advanced features are temporarily unavailable. 
+[ Skip to main page content ](https://pubmed.ncbi.nlm.nih.gov/32371058/#article-details)
+![U.S. flag](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/favicons/favicon-57.png)
+An official website of the United States government
+Here's how you know
+![Dot gov](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/icon-dot-gov.svg)
+**The .gov means it’s official.**   
+Federal government websites often end in .gov or .mil. Before sharing sensitive information, make sure you’re on a federal government site. 
+![Https](https://cdn.ncbi.nlm.nih.gov/coreutils/uswds/img/icon-https.svg)
+**The site is secure.**   
+The **https://** ensures that you are connecting to the official website and that any information you provide is encrypted and transmitted securely. 
+[ ![NIH NLM Logo](https://cdn.ncbi.nlm.nih.gov/coreutils/nwds/img/logos/AgencyLogo.svg) ](https://www.ncbi.nlm.nih.gov/)
+[Log in](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F32371058%2F) Show account info
+Close
+#### Account
+Logged in as:  
+**username**
+  * [Dashboard](https://www.ncbi.nlm.nih.gov/myncbi/)
+  * [Publications](https://www.ncbi.nlm.nih.gov/myncbi/collections/bibliography/)
+  * [Account settings](https://www.ncbi.nlm.nih.gov/account/settings/)
+  * [Log out](https://www.ncbi.nlm.nih.gov/account/signout/?back_url=https%3A//pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+[Access keys](https://www.ncbi.nlm.nih.gov/guide/browsers/#ncbi_accesskeys) [NCBI Homepage](https://www.ncbi.nlm.nih.gov) [MyNCBI Homepage](https://pubmed.ncbi.nlm.nih.gov/myncbi/) [Main Content](https://pubmed.ncbi.nlm.nih.gov/32371058/#maincontent) [Main Navigation](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+[ ![pubmed logo](https://cdn.ncbi.nlm.nih.gov/pubmed/6aa07a65-6caa-4bbc-acaa-48623b669c29/core/images/pubmed-logo-blue.svg) ](https://pubmed.ncbi.nlm.nih.gov/) [ ](https://pubmed.ncbi.nlm.nih.gov/32371058/ "Show search bar")
+Search:  [](https://pubmed.ncbi.nlm.nih.gov/32371058/ "Clear search input")Search
+[Advanced](https://pubmed.ncbi.nlm.nih.gov/advanced/) [ Clipboard ](https://pubmed.ncbi.nlm.nih.gov/clipboard/)
+[ User Guide ](https://pubmed.ncbi.nlm.nih.gov/help/)
+Save  Email 
+Send to
+  * [ Clipboard ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * [My Bibliography](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F32371058%2F%23open-bibliography-panel)
+  * [Collections](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F32371058%2F%23open-collections-panel)
+  * [Citation manager](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+Display options
+Display options 
+Format  Abstract PubMed PMID
+##  Save citation to file 
+Format:  Summary (text) PubMed PMID Abstract (text) CSV
+Create file  Cancel 
+##  Email citation 
+Email address has not been verified. Go to [ My NCBI account settings ](https://account.ncbi.nlm.nih.gov/settings/) to confirm your email and then refresh this page. 
+To: 
+Subject: 
+Body: 
+Format:  Summary Summary (text) Abstract Abstract (text)
+MeSH and other data 
+Send email  Cancel 
+###  Add to Collections 
+  * Create a new collection
+  * Add to an existing collection
+
+
+Name your collection: 
+Name must be less than 100 characters 
+Choose a collection: 
+Unable to load your collection due to an error  
+[Please try again](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+Add  Cancel 
+###  Add to My Bibliography 
+  * My Bibliography
+
+
+Unable to load your delegates due to an error  
+[Please try again](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+Add  Cancel 
+##  Your saved search 
+Name of saved search: 
+Search terms: 
+[Test search terms](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+Would you like email updates of new search results?  Saved Search Alert Radio Buttons
+  * Yes
+  * No
+
+
+Email:  [change](https://www.ncbi.nlm.nih.gov/account/settings/))
+Frequency:  Monthly Weekly Daily
+Which day?  The first Sunday The first Monday The first Tuesday The first Wednesday The first Thursday The first Friday The first Saturday The first day The first weekday
+Which day?  Sunday Monday Tuesday Wednesday Thursday Friday Saturday
+Report format:  Summary Summary (text) Abstract Abstract (text) PubMed
+Send at most:  1 item 5 items 10 items 20 items 50 items 100 items 200 items
+Send even when there aren't any new results 
+Optional text in email: 
+Save  Cancel 
+##  Create a file for external citation management software 
+Create file  Cancel 
+##  Your RSS Feed 
+Name of RSS Feed: 
+Number of items displayed:  5 10 15 20 50 100
+Create RSS  Cancel 
+RSS Link Copy 
+###  Full text links 
+[![Elsevier Science full text link](https://cdn.ncbi.nlm.nih.gov/corehtml/query/egifs/https:--linkinghub.elsevier.com-ihub-images-cellhub.gif) Elsevier Science ](https://linkinghub.elsevier.com/retrieve/pii/S1360-1385\(20\)30115-1 "See full text options at Elsevier Science")
+[ Full text links ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+### Actions
+Cite
+Collections
+Add to Collections
+  * Create a new collection
+  * Add to an existing collection
+
+
+Name your collection: 
+Name must be less than 100 characters 
+Choose a collection: 
+Unable to load your collection due to an error  
+[Please try again](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+Add  Cancel 
+Permalink
+Permalink
+Copy
+Display options
+Display options 
+Format Abstract PubMed PMID
+###  Page navigation 
+  * [ Title & authors ](https://pubmed.ncbi.nlm.nih.gov/32371058/#heading)
+  * [ Abstract ](https://pubmed.ncbi.nlm.nih.gov/32371058/#abstract)
+  * [Similar articles](https://pubmed.ncbi.nlm.nih.gov/32371058/#similar)
+  * [Cited by](https://pubmed.ncbi.nlm.nih.gov/32371058/#citedby)
+  * [ Publication types ](https://pubmed.ncbi.nlm.nih.gov/32371058/#publication-types)
+  * [ MeSH terms ](https://pubmed.ncbi.nlm.nih.gov/32371058/#mesh-terms)
+  * [ Supplementary concepts ](https://pubmed.ncbi.nlm.nih.gov/32371058/#supplementary-concepts)
+  * [Related information](https://pubmed.ncbi.nlm.nih.gov/32371058/#related-links)
+  * [ LinkOut - more resources ](https://pubmed.ncbi.nlm.nih.gov/32371058/#linkout)
+
+
+Title & authors Abstract Similar articles Cited by Publication types MeSH terms Supplementary concepts Related information LinkOut - more resources
+Review
+Trends Plant Sci 
+Actions
+  * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Trends+Plant+Sci%22%5Bjour%5D&sort=date&sort_order=desc)
+  * [ Search in NLM Catalog ](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=%22Trends+Plant+Sci%22%5BTitle+Abbreviation%5D)
+  * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+. 2020 Sep;25(9):897-911.
+doi: 10.1016/j.tplants.2020.03.015.  Epub 2020 May 1. 
+#  Tomato Yellow Leaf Curl Virus: Impact, Challenges, and Management 
+[Ashish Prasad](https://pubmed.ncbi.nlm.nih.gov/?term=Prasad+A&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#full-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Namisha Sharma](https://pubmed.ncbi.nlm.nih.gov/?term=Sharma+N&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#full-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Gunaseelen Hari-Gowthem](https://pubmed.ncbi.nlm.nih.gov/?term=Hari-Gowthem+G&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#full-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Mehanathan Muthamilarasan](https://pubmed.ncbi.nlm.nih.gov/?term=Muthamilarasan+M&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#full-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Manoj Prasad](https://pubmed.ncbi.nlm.nih.gov/?term=Prasad+M&cauthor_id=32371058)[ 2 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#full-view-affiliation-2 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India. Electronic address: manoj_prasad@nipgr.ac.in.")
+Affiliations  Expand 
+###  Affiliations 
+  * 1 National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India.
+  * 2 National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India. Electronic address: manoj_prasad@nipgr.ac.in.
+
+
+  * PMID:  **32371058**
+  * DOI:  [ 10.1016/j.tplants.2020.03.015 ](https://doi.org/10.1016/j.tplants.2020.03.015)
+
+
+Item in Clipboard 
+Review
+#  Tomato Yellow Leaf Curl Virus: Impact, Challenges, and Management 
+Ashish Prasad et al. Trends Plant Sci. 2020 Sep.
+Show details
+Display options
+Display options 
+Format  Abstract PubMed PMID
+Trends Plant Sci 
+Actions
+  * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Trends+Plant+Sci%22%5Bjour%5D&sort=date&sort_order=desc)
+  * [ Search in NLM Catalog ](https://www.ncbi.nlm.nih.gov/nlmcatalog?term=%22Trends+Plant+Sci%22%5BTitle+Abbreviation%5D)
+  * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+. 2020 Sep;25(9):897-911.
+doi: 10.1016/j.tplants.2020.03.015.  Epub 2020 May 1. 
+###  Authors 
+[Ashish Prasad](https://pubmed.ncbi.nlm.nih.gov/?term=Prasad+A&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#short-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Namisha Sharma](https://pubmed.ncbi.nlm.nih.gov/?term=Sharma+N&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#short-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Gunaseelen Hari-Gowthem](https://pubmed.ncbi.nlm.nih.gov/?term=Hari-Gowthem+G&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#short-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Mehanathan Muthamilarasan](https://pubmed.ncbi.nlm.nih.gov/?term=Muthamilarasan+M&cauthor_id=32371058)[ 1 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#short-view-affiliation-1 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India."), [Manoj Prasad](https://pubmed.ncbi.nlm.nih.gov/?term=Prasad+M&cauthor_id=32371058)[ 2 ](https://pubmed.ncbi.nlm.nih.gov/32371058/#short-view-affiliation-2 "National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India. Electronic address: manoj_prasad@nipgr.ac.in.")
+###  Affiliations 
+  * 1 National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India.
+  * 2 National Institute of Plant Genome Research, Aruna Asaf Ali Marg, New Delhi 110067, India. Electronic address: manoj_prasad@nipgr.ac.in.
+
+
+  * PMID:  **32371058**
+  * DOI:  [ 10.1016/j.tplants.2020.03.015 ](https://doi.org/10.1016/j.tplants.2020.03.015)
+
+
+Item in Clipboard 
+Full text links Cite
+Display options
+Display options 
+Format Abstract PubMed PMID
+##  Abstract 
+Tomato yellow leaf curl virus (TYLCV) is one of the most studied plant viral pathogens because it is the most damaging virus for global tomato production. In order to combat this global threat, it is important that we understand the biology of TYLCV and devise management approaches. The prime objective of this review is to highlight management strategies for efficiently tackling TYLCV epidemics and global spread. For that purpose, we focus on the impact TYLCV has on worldwide agriculture and the role of recent advances for our understanding of TYLCV interaction with its host and vector. Another important focus is the role of recombination and mutations in shaping the evolution of TYLCV genome and geographical distribution. 
+**Keywords:** Geminiviridae; Tomato yellow leaf curl virus; disease management; plant–virus interaction; virus–vector interaction. 
+Copyright © 2020 Elsevier Ltd. All rights reserved. 
+[PubMed Disclaimer](https://pubmed.ncbi.nlm.nih.gov/disclaimer/)
+##  Similar articles 
+  * [ Accumulation and transmission of alphasatellite, betasatellite and tomato yellow leaf curl virus in susceptible and Ty-1-resistant tomato plants. ](https://pubmed.ncbi.nlm.nih.gov/29908896/)
+Conflon D, Granier M, Tiendrébéogo F, Gentit P, Peterschmitt M, Urbino C.Conflon D, et al.Virus Res. 2018 Jul 15;253:124-134. doi: 10.1016/j.virusres.2018.06.003. Epub 2018 Jun 15.Virus Res. 2018.PMID: 29908896
+  * [ Pathogenicity and insect transmission of a begomovirus complex between tomato yellow leaf curl virus and Ageratum yellow vein betasatellite. ](https://pubmed.ncbi.nlm.nih.gov/22105924/)
+Ueda S, Onuki M, Yamashita M, Yamato Y.Ueda S, et al.Virus Genes. 2012 Apr;44(2):338-44. doi: 10.1007/s11262-011-0691-8. Epub 2011 Nov 22.Virus Genes. 2012.PMID: 22105924
+  * [ Post-transcriptional gene silencing in controlling viruses of the Tomato yellow leaf curl virus complex. ](https://pubmed.ncbi.nlm.nih.gov/16862387/)
+Abhary MK, Anfoka GH, Nakhla MK, Maxwell DP.Abhary MK, et al.Arch Virol. 2006 Dec;151(12):2349-63. doi: 10.1007/s00705-006-0819-7. Epub 2006 Jul 27.Arch Virol. 2006.PMID: 16862387
+  * [ Tomato yellow leaf curl virus, an emerging virus complex causing epidemics worldwide. ](https://pubmed.ncbi.nlm.nih.gov/11137167/)
+Moriones E, Navas-Castillo J.Moriones E, et al.Virus Res. 2000 Nov;71(1-2):123-34. doi: 10.1016/s0168-1702(00)00193-3.Virus Res. 2000.PMID: 11137167Review.
+  * [ A rapid detection of tomato yellow leaf curl virus using recombinase polymerase amplification-lateral flow dipstick assay. ](https://pubmed.ncbi.nlm.nih.gov/34822723/)
+Zhou Y, Zheng HY, Jiang DM, Liu M, Zhang W, Yan JY.Zhou Y, et al.Lett Appl Microbiol. 2022 May;74(5):640-646. doi: 10.1111/lam.13611. Epub 2021 Dec 14.Lett Appl Microbiol. 2022.PMID: 34822723Review.
+
+
+[ See all similar articles ](https://pubmed.ncbi.nlm.nih.gov/?linkname=pubmed_pubmed&from_uid=32371058)
+##  Cited by 
+  * [ CRISPR/Cas9-Mediated Generation of Pathogen-Resistant Tomato against _Tomato Yellow Leaf Curl Virus_ and Powdery Mildew. ](https://pubmed.ncbi.nlm.nih.gov/33668636/)
+Pramanik D, Shelake RM, Park J, Kim MJ, Hwang I, Park Y, Kim JY.Pramanik D, et al.Int J Mol Sci. 2021 Feb 13;22(4):1878. doi: 10.3390/ijms22041878.Int J Mol Sci. 2021.PMID: 33668636Free PMC article.
+  * [ Physiological and transcriptomic analyses revealed gene networks involved in heightened resistance against tomato yellow leaf curl virus infection in salicylic acid and jasmonic acid treated tomato plants. ](https://pubmed.ncbi.nlm.nih.gov/36187991/)
+Wang P, Sun S, Liu K, Peng R, Li N, Hu B, Wang L, Wang H, Afzal AJ, Geng X.Wang P, et al.Front Microbiol. 2022 Sep 14;13:970139. doi: 10.3389/fmicb.2022.970139. eCollection 2022.Front Microbiol. 2022.PMID: 36187991Free PMC article.
+  * [ Presence of disease resistance genes in tomato germplasm revealed by gene-based or gene-linked molecular markers. ](https://pubmed.ncbi.nlm.nih.gov/40123851/)
+Yang L, Ren J, Yang H, Zhou T, Yang W.Yang L, et al.Mol Breed. 2025 Mar 21;45(4):34. doi: 10.1007/s11032-025-01557-1. eCollection 2025 Apr.Mol Breed. 2025.PMID: 40123851
+  * [ Development and Application of a Multiplex PCR Assay for Simultaneous Detection of Tomato Yellow Leaf Curl Virus and Tomato Leaf Curl New Delhi Virus. ](https://pubmed.ncbi.nlm.nih.gov/40143256/)
+Hu H, Zhang J, Wu X, Li L, Qian Y.Hu H, et al.Viruses. 2025 Feb 27;17(3):322. doi: 10.3390/v17030322.Viruses. 2025.PMID: 40143256Free PMC article.
+  * [ Advances in understanding the interaction between _Solanaceae_ NLR resistance proteins and the viral effector Avr. ](https://pubmed.ncbi.nlm.nih.gov/39312190/)
+Wei J, Li Y, Chen X, Tan P, Muhammad T, Liang Y.Wei J, et al.Plant Signal Behav. 2024 Dec 31;19(1):2382497. doi: 10.1080/15592324.2024.2382497. Epub 2024 Sep 23.Plant Signal Behav. 2024.PMID: 39312190Free PMC article.Review.
+
+
+[ See all "Cited by" articles ](https://pubmed.ncbi.nlm.nih.gov/?linkname=pubmed_pubmed_citedin&from_uid=32371058)
+##  Publication types 
+  * Research Support, Non-U.S. Gov't 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Research+Support%2C+Non-U.S.+Gov%27t%22%5Bpt%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Research+Support%2C+Non-U.S.+Gov%27t)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * Review 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Review%22%5Bpt%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Review)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+##  MeSH terms 
+  * Agriculture 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Agriculture%22%5BMeSH%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Agriculture)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * Begomovirus* / genetics 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Begomovirus%2Fgenetics%22%5BMAJR%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Begomovirus)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * Plant Diseases 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Plant+Diseases%22%5BMeSH%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Plant+Diseases)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * Solanum lycopersicum* 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Solanum+lycopersicum%22%5BMAJR%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Solanum+lycopersicum)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+##  Supplementary concepts 
+  * Tomato yellow leaf curl virus 
+Actions
+    * [ Search in PubMed ](https://pubmed.ncbi.nlm.nih.gov/?term=%22Tomato+yellow+leaf+curl+virus%22%5Bnm%5D&sort=date&sort_order=desc)
+    * [ Search in MeSH ](https://www.ncbi.nlm.nih.gov/mesh?term=Tomato+yellow+leaf+curl+virus)
+    * [ Add to Search ](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+
+##  Related information 
+  * [ MedGen ](https://www.ncbi.nlm.nih.gov/medgen?linkname=pubmed_medgen&from_uid=32371058 "Related information in MedGen")
+
+
+##  LinkOut - more resources 
+  * ### Full Text Sources
+    * [ Elsevier Science ](https://linkinghub.elsevier.com/retrieve/pii/S1360-1385\(20\)30115-1)
+
+
+**Full text links** [x]
+[![Elsevier Science full text link](https://cdn.ncbi.nlm.nih.gov/corehtml/query/egifs/https:--linkinghub.elsevier.com-ihub-images-cellhub.gif) Elsevier Science ](https://linkinghub.elsevier.com/retrieve/pii/S1360-1385\(20\)30115-1 "See full text options at Elsevier Science")
+[x]
+Cite
+Copy  Download .nbib .nbib
+Format: AMA  APA  MLA  NLM 
+**Send To**
+  * [Clipboard](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * [Email](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F32371058%2F%23open-email-panel)
+  * [Save](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+  * [My Bibliography](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F32371058%2F%23open-bibliography-panel)
+  * [Collections](https://account.ncbi.nlm.nih.gov/?back_url=https%3A%2F%2Fpubmed.ncbi.nlm.nih.gov%2F32371058%2F%23open-collections-panel)
+  * [Citation Manager](https://pubmed.ncbi.nlm.nih.gov/32371058/)
+
+[x]
+NCBI Literature Resources
+[MeSH](https://www.ncbi.nlm.nih.gov/mesh/) [PMC](https://www.ncbi.nlm.nih.gov/pmc/) [Bookshelf](https://www.ncbi.nlm.nih.gov/books) [Disclaimer](https://pubmed.ncbi.nlm.nih.gov/disclaimer/)
+The PubMed wordmark and PubMed logo are registered trademarks of the U.S. Department of Health and Human Services (HHS). Unauthorized use of these marks is strictly prohibited.
+Follow NCBI
+[ Twitter ](https://twitter.com/ncbi) [ Facebook ](https://www.facebook.com/ncbi.nlm) [ LinkedIn ](https://www.linkedin.com/company/ncbinlm) [ GitHub ](https://github.com/ncbi) [ ](https://ncbiinsights.ncbi.nlm.nih.gov/)
+[Connect with NLM](https://www.nlm.nih.gov/socialmedia/index.html)
+  * [ Twitter ](https://twitter.com/NLM_NIH)
+  * [ SM-Facebook ](https://www.facebook.com/nationallibraryofmedicine)
+  * [ SM-Youtube ](https://www.youtube.com/user/NLMNIH)
+
+
+National Library of Medicine  
+[8600 Rockville Pike  
+Bethesda, MD 20894](https://www.google.com/maps/place/8600+Rockville+Pike,+Bethesda,+MD+20894/@38.9959508,-77.101021,17z/data=!3m1!4b1!4m5!3m4!1s0x89b7c95e25765ddb:0x19156f88b27635b8!8m2!3d38.9959508!4d-77.0988323)
+[Web Policies](https://www.nlm.nih.gov/web_policies.html)  
+[FOIA](https://www.nih.gov/institutes-nih/nih-office-director/office-communications-public-liaison/freedom-information-act-office)  
+[HHS Vulnerability Disclosure](https://www.hhs.gov/vulnerability-disclosure-policy/index.html)
+[Help](https://support.nlm.nih.gov/?pagename=pubmed%3Apubmed%3Aabstract%3ANONE)  
+[Accessibility](https://www.nlm.nih.gov/accessibility.html)  
+[Careers](https://www.nlm.nih.gov/careers/careers.html)
+  * [NLM](https://www.nlm.nih.gov/)
+  * [NIH](https://www.nih.gov/)
+  * [HHS](https://www.hhs.gov/)
+  * [USA.gov](https://www.usa.gov/)
+
+
+
+
+================================================================================
+

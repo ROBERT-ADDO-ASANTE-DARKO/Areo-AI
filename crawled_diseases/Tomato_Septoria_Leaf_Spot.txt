@@ -1,0 +1,1254 @@
+# Tomato Septoria Leaf Spot
+
+Crawled: 2025-12-05 15:16:19
+Sources: 5
+
+================================================================================
+
+## Source 1: https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato
+Match Score: 0.7
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato?x=87518)
+[](https://content.ces.ncsu.edu/series/116/rss/ "Subscribe to Vegetable Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Septoria Leaf Spot of Tomato [Vegetable Pathology Factsheets](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+## Pathogen
+[Skip to Pathogen](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9210)
+Septoria leaf spot is caused by the fungus _Septoria lycopersici_. The disease is particularly destructive in seasons of moderate temperature and abundant rainfall, with the ability to reduce tomato yields dramatically.
+## Host Crops and Plants
+[Skip to Host Crops and Plants](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9211)
+This disease primarily affects tomato, although some solanaceous weeds like horsenettle (_Solanum carolinense_ L.) are known to be hosts.
+## Host Parts Affected
+[Skip to Host Parts Affected](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9212)
+Symptoms generally develop on the lower leaves first and then the disease progresses up the plant. Lesions also develop on stems, petioles, and calyx, although fruit are rarely affected.
+## Identification
+[Skip to Identification](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9213)
+Circular, tan to gray, lesions develop on the lower leaves and stems of the plant. Lesions are typically small (<1/8 in), but as lesions become more numerous the entire leaf may become blighted. The lesions generally have a dark-brown perimeter and a yellow halo may develop around the leaf lesions. Small dark spots may appear in the center of the lesion – these are pycnidia, the fruiting body of the fungus where spores are produced. On the underside of the leaves, spots may appear as a darker green color or “water-soaked.” As the disease progresses, traveling from older growth to younger growth, spots may coalesce and the leaves may become entirely blighted. The fruit is rarely infected by this fungus.
+_Look alike diseases_ : It can be difficult to distinguish among numerous fungal, foliar leaf spots on tomato. Keep in mind, multiple fungal diseases may be present on a plant making identification even more challenging. Lesions caused by the [early blight ](https://content.ces.ncsu.edu/early-blight-of-tomato)pathogen will be larger and darker brown than Septoria leaf spots and will have concentric rings. Gray leaf spot, caused by species of _Stemphylium_ , will be very similar to Septoria leaf spots where they are small, circular, with a tan or light brown center, but the center part of the lesion tends to crack open or fall out in gray leaf spot lesions. Most hybrid varieties have resistance to gray leaf spot, but many or most heirloom tomatoes do not have resistance, so it may be difficult to distinguish Septoria leaf spots from gray leaf spot on these varieties.
+View this [brief video](https://www.youtube.com/watch?v=EueZRKL7uMA&t=4s) to help you diagnose Septoria leaf spot of tomato!
+[ ![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0675_NLNaTrA.jpeg) ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#img_dialog_12370)
+Septoria leaf spot on tomato leaf.
+Inga Meadows 
+×
+##### Septoria leaf spot on tomato leaf.
+![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0675_NLNaTrA.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12370)
+[ ![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0677_2Oy4X17.jpeg) ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#img_dialog_12371)
+Septoria leaf spot on tomato leaf.
+Inga Meadows 
+×
+##### Septoria leaf spot on tomato leaf.
+![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0677_2Oy4X17.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12371)
+[ ![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0679_1lAlIYx.jpeg) ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#img_dialog_12372)
+Septoria leaf spot on tomato leaf.
+Inga Meadows 
+×
+##### Septoria leaf spot on tomato leaf.
+![Septoria leaf spot on tomato leaf](https://content.ces.ncsu.edu/media/images/IMG_0679_1lAlIYx.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12372)
+[ ![Pycnidia and spores of Septoria lycopersici on tomato leaf](https://content.ces.ncsu.edu/media/images/Image_58.jpeg) ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#img_dialog_12373)
+Pycnidia and spores of Septoria lycopersici on tomato leaf.
+Inga Meadows 
+×
+##### Pycnidia and spores of Septoria lycopersici on tomato leaf.
+![Pycnidia and spores of Septoria lycopersici on tomato leaf](https://content.ces.ncsu.edu/media/images/Image_58.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12373)
+[ ![Early blight of tomato](https://content.ces.ncsu.edu/media/images/IMG_1753.jpeg) ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#img_dialog_12374)
+Early blight of tomato
+Inga Meadows 
+×
+##### Early blight of tomato
+![Early blight of tomato](https://content.ces.ncsu.edu/media/images/IMG_1753.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12374)
+[ ![Gray leaf spot on tomato foliage](https://content.ces.ncsu.edu/media/images/IMG_0634.jpeg) ](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#img_dialog_12375)
+Gray leaf spot on tomato foliage
+Inga Meadows 
+×
+##### Gray leaf spot on tomato foliage
+![Gray leaf spot on tomato foliage](https://content.ces.ncsu.edu/media/images/IMG_0634.jpeg)
+Inga Meadows 
+[Print Image](https://content.ces.ncsu.edu/print_image/12375)
+## Favorable Environmental Conditions for Disease
+[Skip to Favorable Environmental Conditions for Disease](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9214)
+Areas with high humidity and warm temperatures are most susceptible to this disease. The fungus is known to overwinter on infected tomato debris and solanaceous weed hosts (such as horsenettle). Once an area has become infected, spores are generally spread by rain splash. Water is needed to spread the spores and even workers, equipment, or insects travelling through wet foliage infected with Septoria leaf spot can aid in the spreading of the disease.
+## General Disease Management
+[Skip to General Disease Management](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9215)
+  * Rotate away from tomato for 2 or more years
+  * Control presence of horsenettle and other weeds
+  * Remove crop debris from planting areas (particularly tomato crop debris)
+  * Reduce the amount of time plants are wet, when possible
+  * Stake plants to improve air circulation and drying of leaves
+  * Use mulches or plastic to reduce contact between leaves and soil
+  * Avoid working in fields when leaves are wet
+  * Scout plants often and remove infected plants
+  * Clean tools and equipment after leaving a field
+  * Use fungicides listed as effective against Septoria leaf spot
+
+
+## Disease Control for Conventional Growers
+[Skip to Disease Control for Conventional Growers](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9216)
+In addition to the cultural practices listed above, there are several products that are effective at controlling the disease. For the latest fungicide recommendations for Septoria leaf spot, consult the _[_Southeastern US Vegetable Crop Handbook_](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook.pdf)_.
+* * *
+Example products for control of Septoria leaf spot in tomato.
+Active Ingredient | Example Product | PHI (days) | FRAC Group  
+---|---|---|---  
+azoxystrobin | Quadris | 0 | 11  
+chlorothalonil | Bravo | 0 | M  
+chlorothalonil + cymoxanil | Ariston | 3 | M + 27  
+difenoconazole +cyprodinil | Inspire Super | 0 | 3 + 9  
+penthiopyrad | Fontelis | 0 | 7  
+famoxadone + cymoxanil | Tanos | 3 | 11 + 27  
+fluopyram + trifloxystrobin | Luna Sensation | 3 | 7 + 11  
+fluxapyroxad + pyraclostrobin | Priaxor | 7 | 7 + 11  
+fixed copper | Kocide | 0 | M  
+mancozeb | Penncozeb | 5 | M  
+mancozeb + fixed copper | ManKocide | 7 | M + M  
+mancozeb + zoxamide | Gavel | 5 | M + 22  
+mandipropamid + difenoconazole | Revus Top | 1 | 40 + 3  
+penthiopyrad | Fontelis | 0 | 7  
+zinc dimethyldithiocarbamate | Ziram | 7 | M  
+* * *
+## Disease Control for Organic Growers
+[Skip to Disease Control for Organic Growers](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9217)
+There are limited products available for controlling Septoria leaf spot on tomato. Organic fungicides have limited efficacy, so it is important to implement cultural practices before considering organic fungicides. Some formulations of copper are certified for organic use and may provide adequate control. Be sure to follow directions on the product label.
+Active Ingredient | Example Product  
+---|---  
+fixed copper | (various)  
+potassium bicarbonate | Carb-O-Nator  
+## Disease Control for Home Gardeners
+[Skip to Disease Control for Home Gardeners](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9218)
+Home gardeners should first implement the cultural management practices outlined above. Below are some additional practices for home owners.
+  * Use raised beds and rotate which bed has tomatoes from year to year
+  * Consider mulching the garden to prevent watersplash from soil to the lower leaves
+  * If symptoms of Septoria leaf spot appear on the lower leaves, removing affected leaves may reduce disease. But, avoid removing too many leaves.
+  * For gardens with a history of Septoria leaf spot, fungicides with active ingredients such as chlorothalonil, copper, or mancozeb will help reduce disease, but they must be applied before disease occurs as they can only provide preventative protection. They will not cure the plant.
+
+
+## Additional Resources
+[Skip to Additional Resources](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato#section_heading_9219)
+  * The [NC State University Plant Disease and Insect Clinic](https://pdic.ces.ncsu.edu/) provides diagnostics and control recommendations
+  * The [Extension Plant Pathology portal](http://plantpathology.ces.ncsu.edu/) provides information on crop disease management
+  * The [_Southeastern US Vegetable Crop Handbook_](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook.pdf) provides information on vegetable disease management
+  * The [USDA Fungus-Host Distributions Database](https://nt.ars-grin.gov/fungaldatabases/fungushost/fungushost.cfm) provides information about reported hosts for plant pathogenic fungi and oomycetes
+
+
+# Authors 
+
+Inga Meadows 
+     Extension Associate   
+Entomology & Plant Pathology  
+
+Tyler Clabby 
+     Laboratory Technician   
+Entomology & Plant Pathology 
+  * Keywords:
+  * [Tomato](https://content.ces.ncsu.edu/catalog?keywords=tomato)
+  * [Disease Control](https://content.ces.ncsu.edu/catalog?keywords=disease-control)
+  * [Vegetable Production](https://content.ces.ncsu.edu/catalog?keywords=vegetable-production)
+  * [Septoria](https://content.ces.ncsu.edu/catalog?keywords=septoria)
+  * [Vegetable](https://content.ces.ncsu.edu/catalog?keywords=vegetable)
+  * [Vegetable Disease](https://content.ces.ncsu.edu/catalog?keywords=vegetable-disease)
+  * [Heirloom Tomato](https://content.ces.ncsu.edu/catalog?keywords=heirloom-tomato)
+
+
+Find more information at the following NC State Extension websites:
+[Extension Gardener](https://extensiongardener.ces.ncsu.edu) [Extension Plant Pathology](https://plantpathology.ces.ncsu.edu) [Integrated Pest Management](https://ipm.ces.ncsu.edu) [Vegetable Production](https://vegetables.ces.ncsu.edu)
+Publication date: Dec. 19, 2016   
+Reviewed/Revised: Sept. 22, 2021   
+
+[](https://content.ces.ncsu.edu/series/116/rss/ "Subscribe to Vegetable Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+The use of brand names in this publication does not imply endorsement by NC State University or N.C. A&T State University of the products or services named nor discrimination against similar products or services not mentioned.
+Recommendations for the use of agricultural chemicals are included in this publication as a convenience to the reader. The use of brand names and any mention or listing of commercial products or services in this publication does not imply endorsement by NC State University or N.C. A&T State University nor discrimination against similar products or services not mentioned. Individuals who use agricultural chemicals are responsible for ensuring that the intended use complies with current regulations and conforms to the product label. Be sure to obtain current information about usage regulations and examine a current product label before applying any chemical. For assistance, contact your local N.C. Cooperative Extension county center.
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato)
+![](https://content.ces.ncsu.edu/septoria-leaf-spot-of-tomato)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 2: https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/
+Match Score: 0.7
+
+[University of Maryland](https://umd.edu)
+[ Skip to main content ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/#main-content)
+[ ![University of Maryland Extension logo](https://extension.umd.edu/themes/ume/logo.svg) ](https://extension.umd.edu/ "University of Maryland Extension logo")
+Search Submit Search
+[ English](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ العربية](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Български](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 简体中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 繁體中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hrvatski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Čeština‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Dansk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Nederlands](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Suomi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Français](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Deutsch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ελληνικά](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ हिन्दी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Italiano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 日本語](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 한국어](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Norsk bokmål](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Polski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Português](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Română](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Русский](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Español](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Svenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Català](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Filipino](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ עִבְרִית](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Indonesia](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latviešu valoda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lietuvių kalba](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Српски језик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenčina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenščina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Українська](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Tiếng Việt](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shqip](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Eesti](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Galego](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Magyar](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Maltese](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ไทย](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Türkçe](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ فارسی](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afrikaans](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Melayu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kiswahili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gaeilge](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cymraeg](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Беларуская мова](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Íslenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Македонски јазик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ יידיש](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Հայերեն](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Azərbaycan dili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Euskara](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ქართული](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kreyol ayisyen](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ اردو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ বাংলা](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bosanski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cebuano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Esperanto](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ગુજરાતી](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Harshen Hausa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hmong](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Igbo](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Jawa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ພາສາລາວ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latin](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Te Reo Māori](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ मराठी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Монгол](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ नेपाली](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afsoomaali](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ தமிழ்](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ తెలుగు](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Yorùbá](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Zulu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ဗမာစာ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Chichewa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Қазақ тілі](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Malagasy](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ മലയാളം](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ සිංහල](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Sesotho](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Sunda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Тоҷикӣ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ O‘zbekcha](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ አማርኛ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Corsu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ كوردی‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Кыргызча](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lëtzebuergesch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ پښتو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Samoan](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gàidhlig](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shona](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ سنڌي](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Frysk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ isiXhosa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+[ English](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ العربية](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Български](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 简体中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 繁體中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hrvatski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Čeština‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Dansk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Nederlands](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Suomi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Français](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Deutsch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ελληνικά](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ हिन्दी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Italiano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 日本語](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 한국어](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Norsk bokmål](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Polski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Português](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Română](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Русский](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Español](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Svenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Català](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Filipino](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ עִבְרִית](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Indonesia](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latviešu valoda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lietuvių kalba](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Српски језик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenčina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenščina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Українська](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Tiếng Việt](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shqip](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Eesti](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Galego](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Magyar](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Maltese](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ไทย](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Türkçe](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ فارسی](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afrikaans](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Melayu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kiswahili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gaeilge](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cymraeg](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Беларуская мова](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Íslenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Македонски јазик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ יידיש](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Հայերեն](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Azərbaycan dili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Euskara](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ქართული](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kreyol ayisyen](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ اردو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ বাংলা](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bosanski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cebuano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Esperanto](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ગુજરાતી](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Harshen Hausa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hmong](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Igbo](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Jawa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ພາສາລາວ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latin](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Te Reo Māori](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ मराठी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Монгол](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ नेपाली](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afsoomaali](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ தமிழ்](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ తెలుగు](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Yorùbá](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Zulu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ဗမာစာ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Chichewa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Қазақ тілі](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Malagasy](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ മലയാളം](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ සිංහල](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Sesotho](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Sunda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Тоҷикӣ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ O‘zbekcha](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ አማርኛ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Corsu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ كوردی‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Кыргызча](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lëtzebuergesch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ پښتو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Samoan](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gàidhlig](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shona](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ سنڌي](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Frysk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ isiXhosa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+Menu
+  * [Get Involved](https://extension.umd.edu/get-involved)
+  * [Give](https://extension.umd.edu/give-extension)
+  * [Contact](https://extension.umd.edu/contact)
+  * [Ask Extension](https://extension.umd.edu/ask-extension)
+
+
+Search Submit Search
+[ English](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ العربية](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Български](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 简体中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 繁體中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hrvatski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Čeština‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Dansk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Nederlands](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Suomi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Français](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Deutsch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ελληνικά](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ हिन्दी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Italiano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 日本語](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 한국어](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Norsk bokmål](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Polski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Português](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Română](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Русский](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Español](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Svenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Català](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Filipino](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ עִבְרִית](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Indonesia](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latviešu valoda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lietuvių kalba](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Српски језик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenčina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenščina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Українська](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Tiếng Việt](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shqip](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Eesti](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Galego](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Magyar](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Maltese](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ไทย](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Türkçe](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ فارسی](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afrikaans](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Melayu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kiswahili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gaeilge](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cymraeg](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Беларуская мова](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Íslenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Македонски јазик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ יידיש](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Հայերեն](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Azərbaycan dili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Euskara](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ქართული](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kreyol ayisyen](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ اردو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ বাংলা](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bosanski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cebuano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Esperanto](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ગુજરાતી](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Harshen Hausa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hmong](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Igbo](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Jawa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ພາສາລາວ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latin](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Te Reo Māori](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ मराठी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Монгол](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ नेपाली](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afsoomaali](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ தமிழ்](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ తెలుగు](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Yorùbá](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Zulu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ဗမာစာ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Chichewa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Қазақ тілі](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Malagasy](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ മലയാളം](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ සිංහල](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Sesotho](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Sunda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Тоҷикӣ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ O‘zbekcha](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ አማርኛ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Corsu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ كوردی‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Кыргызча](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lëtzebuergesch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ پښتو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Samoan](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gàidhlig](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shona](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ سنڌي](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Frysk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ isiXhosa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+[ English](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ العربية](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Български](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 简体中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 繁體中文](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hrvatski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Čeština‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Dansk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Nederlands](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Suomi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Français](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Deutsch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ελληνικά](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ हिन्दी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Italiano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 日本語](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ 한국어](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Norsk bokmål](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Polski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Português](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Română](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Русский](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Español](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Svenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Català](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Filipino](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ עִבְרִית](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Indonesia](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latviešu valoda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lietuvių kalba](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Српски језик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenčina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Slovenščina](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Українська](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Tiếng Việt](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shqip](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Eesti](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Galego](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Magyar](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Maltese](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ไทย](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Türkçe](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ فارسی](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afrikaans](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bahasa Melayu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kiswahili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gaeilge](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cymraeg](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Беларуская мова](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Íslenska](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Македонски јазик](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ יידיש](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Հայերեն](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Azərbaycan dili](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Euskara](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ქართული](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Kreyol ayisyen](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ اردو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ বাংলা](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Bosanski](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Cebuano](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Esperanto](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ગુજરાતી](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Harshen Hausa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Hmong](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Igbo](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Jawa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ພາສາລາວ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Latin](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Te Reo Māori](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ मराठी](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Монгол](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ नेपाली](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Afsoomaali](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ தமிழ்](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ తెలుగు](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Yorùbá](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Zulu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ ဗမာစာ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Chichewa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Қазақ тілі](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Malagasy](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ മലയാളം](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ සිංහල](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Sesotho](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Basa Sunda](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Тоҷикӣ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ O‘zbekcha](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ አማርኛ](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Corsu](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ كوردی‎](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Кыргызча](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Lëtzebuergesch](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ پښتو](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Samoan](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Gàidhlig](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Shona](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ سنڌي](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ Frysk](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)[ isiXhosa](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+  * About
+    * [Leadership](https://extension.umd.edu/about/leadership)
+    * [UMD Extension Impact](https://extension.umd.edu/about/extension-impact "Impact and outreach of University of Maryland Extension programs")
+    * [Careers](https://agnr.umd.edu/careers)
+    * [Directory](https://agnr.umd.edu/about/directory)
+    * [Civil Rights Compliance](https://agnr.umd.edu/about/agnr-compliance/)
+    * [Extension Advisory Council and Committees](https://extension.umd.edu/about/extension-advisory-council-and-committees)
+    * [Program and Organizational Development](https://extension.umd.edu/about/program-and-organizational-development)
+    * [About UMD Extension](https://extension.umd.edu/about)
+  * Resources
+    * [Animal Agriculture](https://extension.umd.edu/resources#!/category/1)
+    * [Plant Agriculture](https://extension.umd.edu/resources#!/category/2)
+    * [Yard & Garden](https://extension.umd.edu/resources#!/category/3)
+    * [Pests](https://extension.umd.edu/resources#!/category/4)
+    * [Natural Resources](https://extension.umd.edu/resources#!/category/5)
+    * [Environment & Energy](https://extension.umd.edu/resources#!/category/6)
+    * [Agribusiness Management](https://extension.umd.edu/resources#!/category/7)
+    * [Food & Nutrition](https://extension.umd.edu/resources#!/category/8)
+    * [Health & Well-Being](https://extension.umd.edu/resources#!/category/9)
+    * [4-H & Youth Education](https://extension.umd.edu/resources#!/category/10)
+    * [View All Resources](https://extension.umd.edu/resources)
+  * Programs
+    * [4-H Youth Development](https://extension.umd.edu/programs/4-h-youth-development)
+    * [Family & Consumer Sciences](https://extension.umd.edu/programs/family-consumer-sciences)
+    * [Agriculture & Food Systems](https://extension.umd.edu/programs/agriculture-food-systems)
+    * [Environment & Natural Resources](https://extension.umd.edu/programs/environment-natural-resources)
+    * [Home & Garden Information Center](https://extension.umd.edu/programs/environment-natural-resources/program-areas/home-and-garden-information-center)
+    * [View All Programs](https://extension.umd.edu/programs)
+  * [Locations](https://extension.umd.edu/locations)
+  * [Publications](https://extension.umd.edu/publications)
+  * News & Events
+    * [All News](https://extension.umd.edu/news-events/news)
+    * [Events](https://extension.umd.edu/news-events/events)
+    * [View All News & Events](https://extension.umd.edu/news-events)
+
+
+#  Septoria Leaf Spot of Tomatoes
+[Back to Resources](https://extension.umd.edu/resources)
+Found In
+  * [Vegetable Diseases](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-diseases)
+  * [Tomatoes](https://extension.umd.edu/resources/yard-garden/vegetables/tomatoes)
+
+
+Related Programs
+  * [Home and Garden Information Center](https://extension.umd.edu/programs/environment-natural-resources/program-areas/home-and-garden-information-center)
+
+
+![closeup of tomato plant leaves with septoria leaf spots](https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2021-05/hgic_veg_septoria%20leaf%20spot1_1600.jpg?itok=JcaVf2-g)
+Updated: June 6, 2024
+[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fextension.umd.edu%2Fresource%2Fseptoria-leaf-spot-tomatoes%2F&title=Septoria%20Leaf%20Spot%20of%20Tomatoes%20%7C%20University%20of%20Maryland%20Extension) [Facebook](https://extension.umd.edu/#facebook) [Twitter](https://extension.umd.edu/#twitter) [Pinterest](https://extension.umd.edu/#pinterest) [Email](https://extension.umd.edu/#email) [PrintFriendly](https://extension.umd.edu/#printfriendly)
+## _Leaf spots on tomato leaves_
+**Septoria leaf spot** starts on lower leaves as small, circular gray lesions (spots) with dark borders. Fungal lesions enlarge, coalesce, and cause leaves to yellow and die. Lesions usually appear when the first fruit begins to form. Tiny black pycnidia (fungal fruiting bodies) can be seen in the lesions. Favored by wet weather.
+![tomato leaf with septoria leaf spot](https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2021-05/hgic_veg_septoria%20leaf%20spot_400.jpg?itok=vNpVrb8e) Septoria leaf spot closeup
+## Management
+  1. Provide adequate spacing to increase air circulation and remove all suckers that emerge from the plant base
+  2. Monitor transplants carefully for signs of this disease.
+  3. Keep plants well mulched to minimize soil splashing.
+  4. Water plants at their base. Avoid wetting the foliage.
+  5. Prune off the lowest 3-4 leaf branches once plants are well established and starting to develop fruits.
+  6. Remove infected leaves during the growing season and remove all infected plant parts at the end of the season.
+  7. Apply a synthetic fungicide or an organic fungicide (fixed copper) according to label directions, early in the season, when symptoms appear to slow the spread of the disease. This may be helpful where the disease causes severe blighting each year leading to reduced yields.
+  8. Diseased plant parts can be shredded and composted if "hot composting" techniques are used (pile temperatures should exceed 120° F throughout and piles should be turned two to three times).
+
+
+## Related information
+[Tomatoes](https://extension.umd.edu/resource/tomatoes)
+[Vegetable Problems Caused by Nonliving Factors](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-problems-caused-nonliving-factors)
+[Vegetable Problems Caused by Insects](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-problems-caused-insects)
+[Vegetable Problems Caused by Wildlife](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-problems-caused-wildlife)
+**Still have a question? Contact us at[Ask Extension.](https://extension.umd.edu/programs/environment-natural-resources/program-areas/home-and-garden-information-center/ask-extension "Ask Extension")**
+[![University of Maryland Extension logo](https://extension.umd.edu/themes/ume/logo.svg)](https://extension.umd.edu/ "University of Maryland Extension logo")
+  * [Faculty & Staff Affairs](https://extension.umd.edu/faculty-and-staff-affairs-0)
+  * [Find an Extension Office](https://agnr.umd.edu/about/directory)
+  * [Browse Directory](https://agnr.umd.edu/about/directory)
+
+
+  * [_University of Maryland Extension on Facebook_](https://www.facebook.com/UMDExtension/)
+  * [_University of Maryland Extension on Instagram_](https://www.instagram.com/UMDExtension/)
+  * [_University of Maryland Extension on Twitter_](https://twitter.com/#!/UMdExtension)
+  * [_University of Maryland Extension on Youtube_](https://www.youtube.com/channel/UCO6WnuI2jsIhv7Gth4ANv6Q)
+
+
+  * [Login](https://extension.umd.edu/caslogin?returnto=/resource/septoria-leaf-spot-tomatoes)
+
+
+© 2018-2025 College of Agriculture and Natural Resources   
+[Web Accessibility](https://umd.edu/web-accessibility) | [Privacy Policy](https://umd.edu/privacy-notice)   
+  
+University programs, activities, and facilities are available to all without regard to race, color, sex, gender identity or expression, sexual orientation, marital status, age, national origin, political affiliation, physical or mental disability, religion, protected veteran status, genetic information, personal appearance, or any other legally protected class.
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://extension.umd.edu/resource/septoria-leaf-spot-tomatoes/#addtoany "Show all")
+
+
+================================================================================
+
+## Source 3: https://www.epicgardening.com/septoria-leaf-spot-tomatoes/
+Match Score: 0.8372093023255814
+
+[ Free Shipping On Orders $79+  ](https://shop.epicgardening.com)
+  * [](https://gardenplanner.epicgardening.com/)
+  * [](https://shop.epicgardening.com/pages/store-finder)
+  * [](https://shop.epicgardening.com/pages/garden-setup-quiz)
+  * [](https://epicgardening.customerdesk.io)
+
+
+[ ](https://www.epicgardening.com)
+  * Learn
+  * [Shop](https://shop.epicgardening.com)
+
+
+[ ](https://shop.epicgardening.com/account) [ ](https://shop.epicgardening.com/?viewcart=true)
+  * [Edible Gardening ](https://www.epicgardening.com/gardening/edible/)
+    * [Companion Planting](https://www.epicgardening.com/basics/companion-planting/)
+    * [Fruits](https://www.epicgardening.com/gardening/edible/fruits/)
+    * [Grains](https://www.epicgardening.com/gardening/edible/grains/)
+    * [Harvesting](https://www.epicgardening.com/basics/harvesting/)
+    * [Microgreens](https://www.epicgardening.com/gardening/edible/microgreens/)
+    * [Nut Trees](https://www.epicgardening.com/gardening/edible/nut-trees/)
+    * [Vegetables](https://www.epicgardening.com/gardening/edible/vegetables/)
+  * [Ornamental Gardening ](https://www.epicgardening.com/gardening/ornamental/)
+    * [Bulbs](https://www.epicgardening.com/gardening/ornamental/bulbs/)
+    * [Cacti & Succulents](https://www.epicgardening.com/gardening/ornamental/cacti-succulents/)
+    * [Flowers](https://www.epicgardening.com/gardening/ornamental/flowers/)
+    * [Foliage](https://www.epicgardening.com/gardening/ornamental/foliage/)
+    * [Ground Cover](https://www.epicgardening.com/gardening/ornamental/ground-cover/)
+    * [Houseplants](https://www.epicgardening.com/houseplants/)
+    * [Shrubs](https://www.epicgardening.com/gardening/ornamental/shrubs/)
+    * [Trees](https://www.epicgardening.com/gardening/ornamental/trees/)
+    * [Vines](https://www.epicgardening.com/gardening/ornamental/vines/)
+  * [Soil & Compost ](https://www.epicgardening.com/soil-building/)
+    * [Mulching](https://www.epicgardening.com/soil-building/mulch/)
+    * [Fertilizers](https://www.epicgardening.com/soil-building/fertilizer/)
+    * [Soil Improvement](https://www.epicgardening.com/soil-building/soil-improvement/)
+  * [Basics ](https://www.epicgardening.com/basics/)
+    * [Accessible Gardens](https://www.epicgardening.com/basics/accessible-gardens/)
+    * [Gardening Tips](https://www.epicgardening.com/basics/gardening-tips/)
+    * [Gardening Inspiration](https://www.epicgardening.com/basics/gardening-inspiration/)
+    * [Homesteading](https://www.epicgardening.com/homesteading/)
+    * [Hydroponics](https://www.epicgardening.com/basics/hydroponics/)
+    * [Raised Bed Gardening](https://www.epicgardening.com/basics/raised-bed-gardening/)
+    * [Projects](https://www.epicgardening.com/basics/projects/)
+    * [Propagation](https://www.epicgardening.com/basics/propagation/)
+    * [Seeds](https://www.epicgardening.com/basics/seeds/)
+  * [Plant Problems ](https://www.epicgardening.com/plant-problems/)
+    * [Garden Pests](https://www.epicgardening.com/plant-problems/garden-pests/)
+    * [Organic Treatments](https://www.epicgardening.com/plant-problems/organic-pest-control/)
+    * [Plant Diseases](https://www.epicgardening.com/plant-problems/plant-diseases/)
+    * [Weeds](https://www.epicgardening.com/plant-problems/weeds/)
+  * [Products ](https://shop.epicgardening.com/)
+    * [Bundles](https://shop.epicgardening.com/collections/shop-bundles)
+    * [Garden Beds](https://shop.epicgardening.com/collections/garden-beds-planters)
+    * [Live Plants](https://shop.epicgardening.com/collections/plants)
+    * [Seeds](https://shop.epicgardening.com/collections/seeds)
+    * [Soil](https://shop.epicgardening.com/collections/soil-amendments-fertilizers)
+
+
+  * [Edible Gardening ](https://www.epicgardening.com/gardening/edible/)
+    * [Companion Planting](https://www.epicgardening.com/basics/companion-planting/)
+    * [Fruits](https://www.epicgardening.com/gardening/edible/fruits/)
+    * [Grains](https://www.epicgardening.com/gardening/edible/grains/)
+    * [Harvesting](https://www.epicgardening.com/basics/harvesting/)
+    * [Microgreens](https://www.epicgardening.com/gardening/edible/microgreens/)
+    * [Nut Trees](https://www.epicgardening.com/gardening/edible/nut-trees/)
+    * [Vegetables](https://www.epicgardening.com/gardening/edible/vegetables/)
+  * [Ornamental Gardening ](https://www.epicgardening.com/gardening/ornamental/)
+    * [Bulbs](https://www.epicgardening.com/gardening/ornamental/bulbs/)
+    * [Cacti & Succulents](https://www.epicgardening.com/gardening/ornamental/cacti-succulents/)
+    * [Flowers](https://www.epicgardening.com/gardening/ornamental/flowers/)
+    * [Foliage](https://www.epicgardening.com/gardening/ornamental/foliage/)
+    * [Ground Cover](https://www.epicgardening.com/gardening/ornamental/ground-cover/)
+    * [Houseplants](https://www.epicgardening.com/houseplants/)
+    * [Shrubs](https://www.epicgardening.com/gardening/ornamental/shrubs/)
+    * [Trees](https://www.epicgardening.com/gardening/ornamental/trees/)
+    * [Vines](https://www.epicgardening.com/gardening/ornamental/vines/)
+  * [Soil & Compost ](https://www.epicgardening.com/soil-building/)
+    * [Mulching](https://www.epicgardening.com/soil-building/mulch/)
+    * [Fertilizers](https://www.epicgardening.com/soil-building/fertilizer/)
+    * [Soil Improvement](https://www.epicgardening.com/soil-building/soil-improvement/)
+  * [Basics ](https://www.epicgardening.com/basics/)
+    * [Accessible Gardens](https://www.epicgardening.com/basics/accessible-gardens/)
+    * [Gardening Tips](https://www.epicgardening.com/basics/gardening-tips/)
+    * [Gardening Inspiration](https://www.epicgardening.com/basics/gardening-inspiration/)
+    * [Homesteading](https://www.epicgardening.com/homesteading/)
+    * [Hydroponics](https://www.epicgardening.com/basics/hydroponics/)
+    * [Raised Bed Gardening](https://www.epicgardening.com/basics/raised-bed-gardening/)
+    * [Projects](https://www.epicgardening.com/basics/projects/)
+    * [Propagation](https://www.epicgardening.com/basics/propagation/)
+    * [Seeds](https://www.epicgardening.com/basics/seeds/)
+  * [Plant Problems ](https://www.epicgardening.com/plant-problems/)
+    * [Garden Pests](https://www.epicgardening.com/plant-problems/garden-pests/)
+    * [Organic Treatments](https://www.epicgardening.com/plant-problems/organic-pest-control/)
+    * [Plant Diseases](https://www.epicgardening.com/plant-problems/plant-diseases/)
+    * [Weeds](https://www.epicgardening.com/plant-problems/weeds/)
+  * [Products ](https://shop.epicgardening.com/)
+    * [Bundles](https://shop.epicgardening.com/collections/shop-bundles)
+    * [Garden Beds](https://shop.epicgardening.com/collections/garden-beds-planters)
+    * [Live Plants](https://shop.epicgardening.com/collections/plants)
+    * [Seeds](https://shop.epicgardening.com/collections/seeds)
+    * [Soil](https://shop.epicgardening.com/collections/soil-amendments-fertilizers)
+
+
+  * [](https://gardenplanner.epicgardening.com/)
+  * [](https://shop.epicgardening.com/pages/store-finder)
+  * [](https://shop.epicgardening.com/pages/garden-setup-quiz)
+  * [](https://epicgardening.customerdesk.io)
+
+
+[Plant Diseases](https://www.epicgardening.com/plant-problems/plant-diseases/)
+#  How to Identify, Treat and Prevent Septoria Leaf Spot in Tomatoes 
+You might be wondering what those spots are on your tomato leaves. Join gardening expert Jenna Rich as she goes over how to spot Septoria Leaf Spot on tomatoes and what you can do to prevent it. 
+![Author avatar](https://www.epicgardening.com/wp-content/uploads/2023/05/Jenna-Rich-on-Farm-Profile-Picture-96x96.jpg)
+Written by [Jenna Rich](https://www.epicgardening.com/author/jenna-rich/ "Posts by Jenna Rich") Last updated: July 19, 2023 | 7 min read 
+![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)
+Contents 
+Hooray, it’s finally tomato season! Unfortunately, tomato pathogens are also in season and ready to attack weak plants. Septoria leaf spot is one of the most common tomato diseases. Here is how to identify, treat, and avoid it in the future.
+## What is Septoria Leaf Spot?
+![Close-up of tomato leaves affected by Septoria Leaf Spot. The plant has upright hairy stems with compound leaves. The leaves consist of bright green oval leaflets with slightly serrated edges. The leaves are covered with small round yellowish-brown spots with dark concentric rings or edges.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)This global fungal disease devastates tomato plants, affecting all growth stages.
+Septoria leaf spot, also called Septoria blight, is a fungal disease that occurs worldwide, most often in tomato plots. It has been known to take out 100% of affected areas during a nasty outbreak. Dangerously, it can affect tomatoes at any growth stage.
+### What Causes Septoria Leaf Spot?
+The fungus _Septoria lycopersici_ is the perpetrator and spreader of this disease. It can be highly detrimental to gardens and farms or any other location where tomatoes are grown. The fungus begins by attacking older leaves, so growers usually notice spots on the lower parts of the plant first.
+### Conditions and Crops
+_Septoria lycopersici_ thrives in extended wet, warm, and humid periods. The leaf spots often show up after heavy rain when there is still high humidity.
+This is considered a tomato disease but has been known to show up in other Solanaceous plants such as eggplant, potatoes, and petunias.
+## Identifying Septoria Leaf Spot in Tomatoes
+There are many types of leaf spot disease, including [Cercospora leaf spot](https://www.epicgardening.com/cercospora-leaf-spot/) and [Alternaria leaf spot](https://www.epicgardening.com/alternaria-leaf-spot/). Here’s how to differentiate Septoria from the others so you can properly deal with it.
+###  Symptoms
+![Close-up of a fox tomato infested with Septoria Leaf Spot. The leaf is oval, with deeply serrated margins. It is pale green in color with yellowish spots. Many irregular small brown-black spots are on the surface of the leaf.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)It starts as small spots on tomato leaves that can merge, and may cause leaf drop and fruit sunscald.
+The first sign of this disease is **small, perfectly round spots on the underside** of tomato leaves. These spots will have dark brown margins and may be tan or greyish in color, sometimes with small, black fruiting bodies on the underside of the leaf just below the spots. 
+As the disease progresses, the spots may become larger and appear to merge, but you can generally still see some dark brown margins in the spots. Symptoms typically only appear on the leaves of tomatoes, but spots can also occur on stems and petioles.
+If your plants have a particularly bad case of this fungal disease and spots are numerous, the leaves will likely turn yellow and fall off, affecting the oldest leaves first. 
+It can quickly move up the plant, especially if conditions are right. Due to the loss in leaf coverage, this can lead to [sunscald](https://www.epicgardening.com/sunscald/) of unprotected fruit.
+Fruit is rarely affected directly by the disease.
+### Septoria Leaf Spot vs. Early Blight
+![Combined two images with different tomato leaf diseases: Septoria Leaf Spot vs Early Blight. Leaves infected with Septoria Leaf Spot have small, irregular, dark brown spots. A leaf infected with Early Blight disease has one large brown spot with a yellowish halo.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Early blight has irregular circles with brown halos, whereas Septoria leaf spot has small, round spots.
+These two diseases can sometimes be confused due to the presence of spots and yellowing leaves. However, they have differences you should look for to make a correct diagnosis.
+[Early blight](https://www.epicgardening.com/early-blight-tomatoes/) has **irregularly shaped circles** , typically brown in color. Larger blight spots can sometimes have concentric rings inside larger spots with yellowing of the leaf tissues around the spot. In contrast, **Septoria Leaf Spot features petite, very round spots with a light center** that sometimes merge together as the disease progresses.
+The other tell-tale sign of Septoria is the presence of **tiny bumps inside the tan or grey centers** of the spots, often on the underside of leaves. These are called pycnidia and are the fruiting bodies of the fungus.
+## How to Dispose of Infected Plants
+![Close-up of the hands of a gardener in black gloves with scissors cutting off the affected leaves of a tomato, in the garden. The tomato plant has pale green stems covered with small hairs, compound dark green leaves. The leaves consist of oval leaflets with serrated edges.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Identify and remove infected leaves, clean tools, and change clothes to prevent spread.
+If you notice symptoms of this disease and have positively identified it, **immediately begin to remove infected leaves** and remove all debris from your garden. 
+Use clean tools and gloves, disinfect your tools between tasks, and change your clothes before moving to an uninfected area of your garden. Try doing this task when the leaves are dry as the fungal spores can easily spread via water.
+**Pro tip:** You can remove up to ⅓ of a plant’s leaves without damaging its growth. Just keep in mind you may open up some of your fruit to sunscald if you remove a leaf canopy above a ripening cluster.
+If the infection is severe, remove the entire plant and move it to your burn pile. Do not compost infected material as the spores can live on in the compost.
+## How to Prevent
+Tomato diseases tend to spread quickly, so prevention is key. Here’s how to keep this nasty pathogen out of your garden.
+### Remove Plant Debris in the Fall
+![Close-up of a gardener in white gloves cleaning up the debris of tomato plants in the garden. The tomato plant has pale green stems, complex dark green leaves. The leaves consist of oval leaflets with serrated edges. Leaves and stems are mostly dry, brown in color. Tomato fruits are small, oval-shaped, hard, green in color with brown rotten spots. The gardener is dressed in jeans, a blue T-shirt and a straw hat.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)To prevent reinfection, remove all tomato debris from the garden area, including clippings, suckers, and fallen fruits.
+_Septoria lycopersici_ will overwinter on any tomato debris, so all parts must be fully removed from your gardening area. This is a great fall task when you are cleaning up your beds at the end of the season. Plant and leaf debris left behind to overwinter in the soil is the **main source of the inoculum** of this fungal disease.
+This includes clippings, suckers, leaves, fallen fruits, and any other plant parts, so be sure to take all uninfected material to the compost pile at the end of the season to prevent its development or spread. If you know the disease is present, remove the infected material from your property completely or burn it.
+### Practice Crop Rotation
+![Planting tomato seedlings in the garden. Close-up of a gardener's hands in white gloves planting young tomato seedlings in a hole in the soil. The seedlings have upright stems of a pale green color covered with fine white hairs. The leaves are compound, composed of oval leaflets with serrated edges.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Crop rotation prevents recurring diseases and pests by shifting the location of plants so they don’t stay in the same place.
+Crop rotation is a good way to prevent the same diseases and pests from attacking your garden plot year after year. If possible, rotate tomato beds with non-Solanaceous crops. 
+This means you should avoid planting related nightshade crops (eggplants, peppers, petunias, etc.) in the same bed several seasons in a row. If possible, wait at least two years before planting tomatoes there again.
+### Invert the Soil
+![Close-up of a gardener with a shovel digging up the soil, in a sunny garden. The gardener is dressed in dark brown pants, brown sneakers, and a brown long-sleeved shirt. A shovel with a long wooden handle is completely filled with soil.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Deep soil inversion can reduce infection risk.
+If crop rotation is not possible or your plot is very small, a very deep inversion of the soil may help reduce the chances of an infection. Use a broadfork to dig into the bed and flip the soil upward. 
+This technique can bury any fungal spores that are on the soil’s surface, preventing them from being splashed up onto tomatoes. It also loosens up compacted soil, aerating it and making it easier for roots to penetrate.
+### Grow Grafted Tomatoes
+![Close-up of a seedling of a grafted tomato plant in a garden. The seedling has an upright pale green stem with large compound leaves that consist of oval green leaflets with serrated edges. A drip irrigation system has been laid on the soil.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Grafted tomatoes may show delayed susceptibility to some diseases.
+Some growers claim their grafted tomatoes were slower to succumb to disease, but this delays the inevitable. Grafting is when an heirloom or a coveted variety of tomatoes is spliced onto the rootstock of a resistant tomato. While the rootstock does convey some resistance to common garden diseases, that doesn’t mean it’s fully immune to them; a bad infection can still occur.
+If you are familiar with grafting or can buy grafted plants from a trusted source (like a local organic farmer), I recommend giving it a shot. This is doubly true if you grow in soil that may have fungal spores
+The downside to this plan is that no rootstock cultivars are known to be resistant to Septoria fungi. This does not mean you shouldn’t look for resistant cultivars, as new tomato varieties come out every year, but you may only be able to find varieties resistant to other diseases.
+### Avoid Overhead Watering
+![Close-up of watering a tomato seedling in the garden, on a blurred green background. The seedling consists of an upright stem covered with fine, fine white hairs. The plant produces compound leaves from green oval leaflets with serrated edges. Close-up of a hose with a black and yellow spray nozzle. Water is directed to the base of the plant.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Water plants at the base to prevent spore spread, avoiding wet foliage and splash-up.
+Wet foliage and droplets on leaves can assist in the spread of many harmful spores. The moist surface catches and anchors any wind-borne spores, allowing them to take hold on a leaf’s surface. It’s best to water at the base of your plants to avoid any water splash on the foliage.
+Water early in the day so plants can drink up and any lingering droplets have a chance to dry quickly once the sun comes out.
+### Create a Pest Management Plan
+![Close-up of spraying a tomato plant from a red and black sprayer. The plant produces complex light green leaves and large, round fruits that are green and yellowish in color. The fruits are firm, juicy, with a shiny thin skin.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Prevent disease spread by controlling pests that unintentionally carry spores on their bodies.
+Pests unknowingly spread diseases of all kinds, including this one. As they hop or fly around your garden, spores that have caught on hairs on their bodies are transported from crop to crop. Keep pests at bay to help avoid this method of spreading disease.
+### Mulch Your Plants
+![Mulching a tomato plant in the garden. Close-up of a gardener's hands in gray gloves adding a layer of straw mulch to a tomato bed. The plant produces upright, slightly hairy stems with compound, light green leaves. The leaves consist of oval leaflets with serrated edges.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)To prevent disease spread, mulch with well-composted materials to reduce water splashing and weed contamination.
+This disease often spreads by water splash and travels with plant debris or soil. Mulching your pathways and plant beds can help minimize any water splashing soil (and hidden spores) up onto the leaves, which can suppress the spread of disease. Be sure the mulch is well-composted. You can also try using landscape fabric or black compostable plastic mulch.
+Remember, nightshade and horsenettle weeds can become infected with this pathogen, so covering paths and surrounding areas should help keep weed pressure down.
+### Keep a Tidy Garden
+![Top view, close-up of starter seed trays filled with soil. Trays are plastic, black, with square deep cells filled with soil mixture.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Prevent fungal contamination by thoroughly cleaning seed-starting supplies each season.
+If you are starting seeds each year or growing crops in a greenhouse, clean all of your seed-starting supplies or greenhouse spaces each season to ensure there are no lingering spores present. This includes cell trays, 1020 trays, work benches, reusable tags, etc. A diluted bleach spray is the best way to sanitize.
+_Septoria lycopersici_ can also travel on clothing, shoes, or other gardening supplies, so take care when walking through tomato fields or high tunnel growing areas.
+### Prune for Airflow
+![Pruning tomatoes in the garden. Close-up of black pruners with green handles of a cutting plant. The plant has thin pale green stems covered with fine hairs. The plant has complex pinnate leaves, which consist of oval green leaflets with serrated edges. The fruits are small, rounded, with a shiny smooth green skin.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Allow plants space to breathe, ensure good airflow, and prune leaves regularly to prevent disease spread.
+The more space your plants have to spread out and breathe, the better. Good airflow also helps your plants dry out daily. Examine your plants every week or two with a clean pair of snips in hand, and prune unnecessary or damaged leaves from the bottom. 
+![YouTube video](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='480'%20height='360'%20viewBox='0%200%20480%20360'%3E%3C/svg%3E)
+Properly pruning your tomatoes can help limit disease.
+This is a great habit to avoid spreading disease, as spores can jump from plant to plant if leaves are touching. If you do discover disease symptoms, sanitize your tools between plants.
+## How to Treat
+![Spraying tomato plants with fungicides to prevent the spread of fungal diseases. Close-up of a gardener in protective white gloves with a sprayer in his right hand, spraying a plant. Sprayer of gentle blue color with a white nozzle. The tomato plant has lush, complex green leaves. The leaves consist of oval leaflets with serrated edges. The plant produces large and small round fruits. They are juicy, firm, with a shiny thin skin of red color.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='667'%20viewBox='0%200%201200%20667'%3E%3C/svg%3E)Early treatment with appropriate fungicides is crucial for preventing and managing this fungal disease.
+Prevention is really key, especially with this disease. If your garden is prone to this disease or you suspect it might attack, treat it immediately before symptoms are rampant. You have a few options:
+### Fungicides
+Fungicides containing sulfur or copper are best used very early in the disease cycle. Ensure the label specifies that the application is appropriate for vegetables; as always, read the full label before use. You may need to delay harvest after application to ensure the fungicide has broken down enough and fruits can safely be consumed. Many growers are applying these fungicides in early to mid-July when conditions tend to be best.
+### Foliar Treatments
+Foliar treatments with the **active ingredient potassium bicarbonate** have been shown to treat and prevent future infections of many fungal diseases, including some leaf spots, downy mildew, powdery mildew, anthracnose, and rust. Manufacturers of these treatments claim they give two weeks of protection and can be used in conjunction with other treatments and that it destabilizes fungi at a cell level while changing the pH to prevent future breakouts.
+### Read Labels and Use Caution
+Organic and chemical sprays can be sprayed every 7-10 days between flowering and fruit-setting growth stages. Consult with an expert and read all the labels before starting any treatment. **Follow any delayed harvest instructions** per the labels to ensure safe consumption; this step is important for your own health.
+Chemical treatments, including chlorothalonil and mancozeb, are safe for homeowner use.
+##  Frequently Asked Questions
+####  Can Septoria lycopersici survive in soil over the winter or in old plant matter? 
+Yes, _Septoria lycopersici_ , the fungus that causes Septoria leaf spot, can and does survive in soil over winter months. If there is infected plant debris present in the soil, there is also pycnidia, those fruiting bodies.
+The pycnidia begin to create spores when conditions are just right, which can then be spread to healthy plants by way of wind, water splash, hands and clothes of workers, equipment, during cultivation, and even by pests. The spores then begin to germinate on healthy plants, infecting the tissues. Symptoms will likely show up in about 5 days. This cycle will continue as spores spread and new infections begin.
+####  Are there Septoria Leaf Spot-resistant cultivars on the market? 
+Unfortunately at this time, there are no known Septoria leaf spot-resistant tomato cultivars. However, there are some cultivars that are resistant to other tomato diseases, and these can be beneficial.
+####  Where can I get more information on Septoria Leaf Spot? 
+Contacting your local cooperative extension office is a great starting point. Most extension offices have a diagnostic lab that will test samples for a small fee. Just check their website and follow the mail-in instructions. Many state extension offices also offer fungicide application and pesticide safety training courses and some states even offer certifications.
+You can also find a local gardening club, find a master gardener club, or join a Facebook gardening group and ask fellow members for advice. Gardeners love to share tips and advice!
+##  Final Thoughts
+The positive identification of common garden diseases is key to prevention and proper treatment. Knowledge is power! Have a plan of action in mind if the need arises, be confident in your actions, and know that your tomato plants are in good hands.
+######  Share This Post 
+[](https://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.epicgardening.com%2Fwp-content%2Fuploads%2F2023%2F07%2Fseptoria-leaf-spot-tomatoes-920x518.jpeg&media=&description=How+to+Identify%2C+Treat+and+Prevent+Septoria+Leaf+Spot+in+Tomatoes)[](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fwww.epicgardening.com%2Fseptoria-leaf-spot-tomatoes%2F)[](https://twitter.com/intent/tweet?=text=How+to+Identify%2C+Treat+and+Prevent+Septoria+Leaf+Spot+in+Tomatoes&url=https%3A%2F%2Fwww.epicgardening.com%2Fseptoria-leaf-spot-tomatoes%2F)[](https://www.linkedin.com/shareArticle?mini=true&url=https%3A%2F%2Fwww.epicgardening.com%2Fseptoria-leaf-spot-tomatoes%2F&title=How+to+Identify%2C+Treat+and+Prevent+Septoria+Leaf+Spot+in+Tomatoes&summary=You+might+be+wondering+what+those+spots+are+on+your+tomato+leaves.+Join+gardening+expert+Jenna+Rich+as+she+goes+over+how+to+spot+Septoria+Leaf+Spot+on+tomatoes+and+what+you+can+do+to+prevent+it.+)
+##  Related Posts 
+[ ![late blight tomatoes](https://www.epicgardening.com/wp-content/uploads/2023/06/late-blight-tomatoes-300x223.jpeg) ](https://www.epicgardening.com/late-blight-tomatoes/)
+###  [ How to Identify, Treat, and Prevent Late Blight in Tomatoes ](https://www.epicgardening.com/late-blight-tomatoes/)
+[ ![bacterial wilt in tomatoes](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='300'%20height='223'%20viewBox='0%200%20300%20223'%3E%3C/svg%3E) ](https://www.epicgardening.com/bacterial-wilt-tomatoes/)
+###  [ Bacterial Wilt in Tomatoes: Identification and Prevention ](https://www.epicgardening.com/bacterial-wilt-tomatoes/)
+[ ![Tomato black spot on leaves caused by anthracnose](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='300'%20height='223'%20viewBox='0%200%20300%20223'%3E%3C/svg%3E) ](https://www.epicgardening.com/tomato-black-spot/)
+###  [ Tomato Black Spot ID: What’s That Spot From? ](https://www.epicgardening.com/tomato-black-spot/)
+[ ![A shot of crops on a raised bed that shows growing tomatoes in raised beds](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='300'%20height='223'%20viewBox='0%200%20300%20223'%3E%3C/svg%3E) ](https://www.epicgardening.com/growing-tomatoes-in-raised-beds/)
+###  [ How to Grow Tomatoes In Raised Beds ](https://www.epicgardening.com/growing-tomatoes-in-raised-beds/)
+[ ![Tomato plant with yellow flowers blooming in the garden](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='300'%20height='223'%20viewBox='0%200%20300%20223'%3E%3C/svg%3E) ](https://www.epicgardening.com/tomatoes-not-flowering/)
+###  [ Why Isn’t My Tomato Plant Flowering This Season? ](https://www.epicgardening.com/tomatoes-not-flowering/)
+![Recommended read badge](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='0'%20height='0'%20viewBox='0%200%200%200'%3E%3C/svg%3E)
+[Vegetables](https://www.epicgardening.com/gardening/edible/vegetables/)
+##  [ Grafting Tomatoes: The Secret to Unlocking Amazing Tomatoes ](https://www.epicgardening.com/tomato-grafting/)
+Tomato grafting is a practice that many gardeners use to improve their tomato yields. This secret has been practiced for decades and is fairly easy to do. In this article, gardening expert Jenna Rich shares everything you need to know about grafting tomatoes this season. 
+[ ![tomato grafting](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='700'%20height='464'%20viewBox='0%200%20700%20464'%3E%3C/svg%3E)](https://www.epicgardening.com/tomato-grafting/)
+![Hand in gardening gloves holding a plant](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='960'%20height='455'%20viewBox='0%200%20960%20455'%3E%3C/svg%3E)
+##  Learn to grow. 
+Join our community for future updates. 
+[ ![late blight tomatoes](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='680'%20height='505'%20viewBox='0%200%20680%20505'%3E%3C/svg%3E) ](https://www.epicgardening.com/late-blight-tomatoes/)
+[Plant Diseases](https://www.epicgardening.com/plant-problems/plant-diseases/)
+###  [ How to Identify, Treat, and Prevent Late Blight in Tomatoes ](https://www.epicgardening.com/late-blight-tomatoes/)
+Are your tomatoes struggling with Late Blight this season? In this article, gardening expert Jenna Rich looks at all you need to know about how to identify, treat, and prevent this potentially deadly tomato disease from attacking your plants this season. 
+[ ![bacterial wilt in tomatoes](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='680'%20height='505'%20viewBox='0%200%20680%20505'%3E%3C/svg%3E) ](https://www.epicgardening.com/bacterial-wilt-tomatoes/)
+[Plant Diseases](https://www.epicgardening.com/plant-problems/plant-diseases/)
+###  [ Bacterial Wilt in Tomatoes: Identification and Prevention ](https://www.epicgardening.com/bacterial-wilt-tomatoes/)
+Bacterial Wilt can be a garden nuisance for tomato plants. So how do you know when your tomatoes have this disease? In this article, gardening expert Jenna Rich shares how to identify bacterial wilt, as well as how to prevent it from happening and treat your plants when it does. 
+[ ![Tomato black spot on leaves caused by anthracnose](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='680'%20height='505'%20viewBox='0%200%20680%20505'%3E%3C/svg%3E) ](https://www.epicgardening.com/tomato-black-spot/)
+[Plant Diseases](https://www.epicgardening.com/plant-problems/plant-diseases/)
+###  [ Tomato Black Spot ID: What’s That Spot From? ](https://www.epicgardening.com/tomato-black-spot/)
+What exactly causes tomato black spot and how do you fix it? We discuss a host of spotting-related issues that could be the culprit. 
+[ ![A shot of crops on a raised bed that shows growing tomatoes in raised beds](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='680'%20height='505'%20viewBox='0%200%20680%20505'%3E%3C/svg%3E) ](https://www.epicgardening.com/growing-tomatoes-in-raised-beds/)
+[Raised Bed Gardening](https://www.epicgardening.com/basics/raised-bed-gardening/)
+###  [ How to Grow Tomatoes In Raised Beds ](https://www.epicgardening.com/growing-tomatoes-in-raised-beds/)
+When growing tomatoes in raised beds, planning is key. We discuss what you should know to get tomato success from your raised garden! 
+[ ![Tomato plant with yellow flowers blooming in the garden](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='680'%20height='505'%20viewBox='0%200%20680%20505'%3E%3C/svg%3E) ](https://www.epicgardening.com/tomatoes-not-flowering/)
+[Plant Problems](https://www.epicgardening.com/plant-problems/)
+###  [ Why Isn’t My Tomato Plant Flowering This Season? ](https://www.epicgardening.com/tomatoes-not-flowering/)
+If your tomato plants aren't flowering, there are a number of reasons this can happen. Luckily, several of those reasons are fairly easy to fix. In this article, gardening expert and former organic farmer Logan Hailey shares her top tips for tomatoes that don't seem to want to flower. 
+[ ![A shot of a person in the process of spraying copper fungicide](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='680'%20height='505'%20viewBox='0%200%20680%20505'%3E%3C/svg%3E) ](https://www.epicgardening.com/copper-fungicide/)
+[Organic Treatments](https://www.epicgardening.com/plant-problems/organic-pest-control/)
+###  [ When and How to Use Copper Fungicide in the Garden ](https://www.epicgardening.com/copper-fungicide/)
+Copper fungicide is one of a select few fungicides meant for organic gardening use. Gardening expert Kaleigh Brillon explores copper fungicides and how they're used! 
+##  Learn to grow. 
+Join our community for future updates. 
+  * [](https://www.facebook.com/epicgardening)
+  * [](https://www.instagram.com/epicgardening/)
+  * [](https://www.youtube.com/c/EpicGardening)
+  * [](https://www.tiktok.com/@epicgardening)
+  * [](https://www.pinterest.com/epicgardening/)
+
+
+###  Shop 
+  * [Best Sellers](https://shop.epicgardening.com/collections/best-sellers)
+  * [New Arrivals](https://shop.epicgardening.com/collections/new-arrivals)
+  * [Seeds](https://shop.epicgardening.com/collections/seeds)
+  * [Container Gardening](https://shop.epicgardening.com/collections/container-gardening)
+  * [Seed Starting Supplies](https://shop.epicgardening.com/collections/seed-starting-propagation)
+  * [Gardening Supplies](https://shop.epicgardening.com/collections/tools-3)
+  * [Sale](https://shop.epicgardening.com/collections/sale)
+
+
+###  About 
+  * [About Us](https://shop.epicgardening.com/pages/about-us)
+  * [Editorial Team](https://www.epicgardening.com/about/)
+  * [Community Program](https://shop.epicgardening.com/pages/community)
+  * [Ambassador Program](https://shop.epicgardening.com/pages/creator-community-program)
+  * [Customer Gardens](https://shop.epicgardening.com/pages/customer-gardens)
+  * [Wholesale Inquiries](https://shop.epicgardening.com/pages/wholesale)
+  * [Shipping Policy](https://shop.epicgardening.com/pages/shipping-and-delivery)
+  * [Return & Refund Policy](https://shop.epicgardening.com/pages/return-and-refund-policy)
+  * [Privacy Policy](https://shop.epicgardening.com/pages/privacy-policy)
+  * [Terms and Conditions](https://shop.epicgardening.com/pages/terms-and-conditions)
+  * [Accessibility Statement](https://shop.epicgardening.com/pages/accessibility-statement)
+
+
+###  Community 
+  * [Blog](https://www.epicgardening.com/)
+  * [YouTube](https://www.youtube.com/c/EpicGardening)
+  * [Podcast](https://www.epicgardening.com/podcast/)
+  * [Instagram](https://www.instagram.com/epicgardening/)
+  * [TikTok](https://www.tiktok.com/@epicgardening)
+  * [Facebook](https://www.facebook.com/epicgardening)
+  * [Discord](https://discord.com/invite/epicgardening)
+  * [Text With Us](https://shop.epicgardening.com/pages/sms-newsletter-subscribe-page)
+
+
+###  Customer Service 
+[Track Your Order](https://shop.epicgardening.com/pages/tracking "Track Your Order")[  
+Ask a Question](https://epicgardening.customerdesk.io/ "https://epicgardening.customerdesk.io/")[  
+FAQs](https://epicgardening.customerdesk.io/ "https://epicgardening.customerdesk.io/")  
+[Returns](https://epic-gardening.loopreturns.com/#/ "https://epic-gardening.loopreturns.com/#/")
+Customer Service Hours  
+Mon-Fri 7-4 PST
+[Contact Us](https://epicgardening.customerdesk.io/ "https://epicgardening.customerdesk.io/")
+Reach Us By Phone-  
+619-759-5631
+© 2025, Epic Gardening 
+![Forest scene](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='0'%20height='0'%20viewBox='0%200%200%200'%3E%3C/svg%3E) [ ](https://www.epicgardening.com/septoria-leaf-spot-tomatoes/)
+![](https://pixel.rubiconproject.com/token?pid=49096&us_privacy=1YNY)
+✕
+Do not sell or share my personal information.
+You have chosen to opt-out of the sale or sharing of your information from this site and any of its affiliates. To opt back in please click the "Customize my ad experience" link.  
+  
+This site collects information through the use of cookies and other tracking tools. Cookies and these tools do not contain any information that personally identifies a user, but personal information that would be stored about you may be linked to the information stored in and obtained from them. This information would be used and shared for Analytics, Ad Serving, Interest Based Advertising, among other purposes.  
+  
+For more information please visit this site's Privacy Policy.
+CANCEL
+CONTINUE
+## Your Use of Our Content
+✕
+The content we make available on this website [and through our other channels] (the “Service”) was created, developed, compiled, prepared, revised, selected, and/or arranged by us, using our own methods and judgment, and through the expenditure of substantial time and effort. This Service and the content we make available are proprietary, and are protected by these Terms of Service (which is a contract between us and you), copyright laws, and other intellectual property laws and treaties. This Service is also protected as a collective work or compilation under U.S. copyright and other laws and treaties. We provide it for your personal, non-commercial use only.
+You may not use, and may not authorize any third party to use, this Service or any content we make available on this Service in any manner that (i) is a source of or substitute for the Service or the content; (ii) affects our ability to earn money in connection with the Service or the content; or (iii) competes with the Service we provide. These restrictions apply to any robot, spider, scraper, web crawler, or other automated means or any similar manual process, or any software used to access the Service. You further agree not to violate the restrictions in any robot exclusion headers of this Service, if any, or bypass or circumvent other measures employed to prevent or limit access to the Service by automated means.
+Information from your device can be used to personalize your ad experience.   
+  
+[Do not sell or share my personal information.](https://www.epicgardening.com/)
+Terms of Content Use
+
+
+================================================================================
+
+## Source 4: https://extension.illinois.edu/plant-problems/septoria-leaf-spot-tomato
+Match Score: 0.8181818181818182
+
+[Skip to main content](https://extension.illinois.edu/plant-problems/septoria-leaf-spot-tomato#main-content)
+[Illinois Extension](https://extension.illinois.edu/) [Plant Problems](https://extension.illinois.edu/plant-problems) Search
+  * [Give](https://extension.illinois.edu/giftpage)
+  * [Volunteer](https://extension.illinois.edu/global/volunteer)
+  * [Careers](https://extension.illinois.edu/global/careers)
+
+
+  * [Home](https://extension.illinois.edu/plant-problems)
+  * [Animal Damage](https://extension.illinois.edu/plant-problems/animal-damage)
+    * [Canada Goose](https://extension.illinois.edu/plant-problems/canada-goose)
+    * [Eastern Mole](https://extension.illinois.edu/plant-problems/eastern-mole)
+    * [Vole](https://extension.illinois.edu/plant-problems/vole)
+    * [Yellow Belly Sapsucker](https://extension.illinois.edu/plant-problems/yellow-belly-sapsucker)
+  * [Environmental Damage](https://extension.illinois.edu/plant-problems/environmental-damage)
+    * [Chlorosis](https://extension.illinois.edu/plant-problems/chlorosis)
+    * [Drought](https://extension.illinois.edu/plant-problems/drought)
+    * [Drowning and Edema](https://extension.illinois.edu/plant-problems/drowning-and-edema)
+    * [Winter Injury](https://extension.illinois.edu/plant-problems/winter-injury)
+  * [Diseases](https://extension.illinois.edu/plant-problems/diseases)
+    * [Bacterial Diseases](https://extension.illinois.edu/plant-problems/bacterial-diseases)
+      * [Angular Leaf Spot](https://extension.illinois.edu/plant-problems/angular-leaf-spot)
+      * [Bacterial Blight/Canker](https://extension.illinois.edu/plant-problems/bacterial-blightcanker)
+      * [Bacterial Diseases of Beans](https://extension.illinois.edu/plant-problems/bacterial-diseases-beans)
+      * [Bacterial Diseases of Solanaceous Crops](https://extension.illinois.edu/plant-problems/bacterial-diseases-solanaceous-crops)
+      * [Bacterial Wilt of Cucurbits](https://extension.illinois.edu/plant-problems/bacterial-wilt-cucurbits)
+      * [Black Rot of Cole Crops](https://extension.illinois.edu/plant-problems/black-rot-cole-crops)
+      * [Crown Gall](https://extension.illinois.edu/plant-problems/crown-gall)
+      * [Fire Blight](https://extension.illinois.edu/plant-problems/fire-blight)
+      * [Wetwood](https://extension.illinois.edu/plant-problems/wetwood)
+    * [Fungal Disease](https://extension.illinois.edu/plant-problems/fungal-disease)
+      * [Anthracnose Diseases](https://extension.illinois.edu/plant-problems/anthracnose-diseases)
+      * [Anthracnose in Flowers](https://extension.illinois.edu/plant-problems/anthracnose-flowers)
+      * [Anthracnose in Turfgrass](https://extension.illinois.edu/plant-problems/anthracnose-turfgrass)
+      * [Apple Scab](https://extension.illinois.edu/plant-problems/apple-scab)
+      * [Black Knot](https://extension.illinois.edu/plant-problems/black-knot)
+      * [Black Spot](https://extension.illinois.edu/plant-problems/black-spot)
+      * [Botryosphaeria Canker/Dieback](https://extension.illinois.edu/plant-problems/botryosphaeria-cankerdieback)
+      * [Brown Patch in Turfgrass](https://extension.illinois.edu/plant-problems/brown-patch-turfgrass)
+      * [Brown Spot](https://extension.illinois.edu/plant-problems/brown-spot)
+      * [Cankers on Roses](https://extension.illinois.edu/plant-problems/cankers-roses)
+      * [Cedar Apple Rust](https://extension.illinois.edu/plant-problems/cedar-apple-rust)
+      * [Cedar-Hawthorn Rust](https://extension.illinois.edu/plant-problems/cedar-hawthorn-rust)
+      * [Cedar-Quince Rust](https://extension.illinois.edu/plant-problems/cedar-quince-rust)
+      * [Cercospora Blight](https://extension.illinois.edu/plant-problems/cercospora-blight)
+      * [Cytospora Canker of Spruce](https://extension.illinois.edu/plant-problems/cytospora-canker-spruce)
+      * [Daylily Leaf Streak](https://extension.illinois.edu/plant-problems/daylily-leaf-streak)
+      * [Diplodia (Sphaeropsis) Blight](https://extension.illinois.edu/plant-problems/diplodia-sphaeropsis-blight)
+      * [Dogwood Anthracnose](https://extension.illinois.edu/plant-problems/dogwood-anthracnose)
+      * [Dollar Spot in Turfgrass](https://extension.illinois.edu/plant-problems/dollar-spot-turfgrass)
+      * [Downy Mildew](https://extension.illinois.edu/plant-problems/downy-mildew)
+      * [Dutch Elm Disease](https://extension.illinois.edu/plant-problems/dutch-elm-disease)
+      * [Early Blight or Alternaria Leaf Spot](https://extension.illinois.edu/plant-problems/early-blight-or-alternaria-leaf-spot)
+      * [Fairy Rings](https://extension.illinois.edu/plant-problems/fairy-rings)
+      * [Fusarium Wilt](https://extension.illinois.edu/plant-problems/fusarium-wilt)
+      * [Gray Leaf Spot](https://extension.illinois.edu/plant-problems/gray-leaf-spot)
+      * [Gray Mold (Botrytis)](https://extension.illinois.edu/plant-problems/gray-mold-botrytis)
+      * [Gray Mold on Annuals, Herbaceous Perennials](https://extension.illinois.edu/plant-problems/gray-mold-annuals-herbaceous-perennials)
+      * [Gray Snow Mold](https://extension.illinois.edu/plant-problems/gray-snow-mold)
+      * [Gummy Stem Blight or Black Rot of Cucurbits](https://extension.illinois.edu/plant-problems/gummy-stem-blight-or-black-rot-cucurbits)
+      * [Helminthosporium Leaf Blights of Sweet Corn](https://extension.illinois.edu/plant-problems/helminthosporium-leaf-blights-sweet-corn)
+      * [Helminthosporium Leaf, Crown, and Root Diseases](https://extension.illinois.edu/plant-problems/helminthosporium-leaf-crown-and-root-diseases)
+      * [Kabatina Tip Blight](https://extension.illinois.edu/plant-problems/kabatina-tip-blight)
+      * [Leaf Smuts](https://extension.illinois.edu/plant-problems/leaf-smuts)
+      * [Lophodermium Needle Cast](https://extension.illinois.edu/plant-problems/lophodermium-needle-cast)
+      * [Marssonia Leaf Spots and Blights](https://extension.illinois.edu/plant-problems/marssonia-leaf-spots-and-blights)
+      * [Mushrooms and Puffballs](https://extension.illinois.edu/plant-problems/mushrooms-and-puffballs)
+      * [Needle Cast of Spruce](https://extension.illinois.edu/plant-problems/needle-cast-spruce)
+      * [Oak Leaf Blister](https://extension.illinois.edu/plant-problems/oak-leaf-blister)
+      * [Oak Wilt](https://extension.illinois.edu/plant-problems/oak-wilt)
+      * [Peach Leaf Curl and Plum Pocket](https://extension.illinois.edu/plant-problems/peach-leaf-curl-and-plum-pocket)
+      * [Pestalotiopsis Blight](https://extension.illinois.edu/plant-problems/pestalotiopsis-blight)
+      * [Phomopsis Blight](https://extension.illinois.edu/plant-problems/phomopsis-blight)
+      * [Phomopsis Gall](https://extension.illinois.edu/plant-problems/phomopsis-gall)
+      * [Phytophthora Blight](https://extension.illinois.edu/plant-problems/phytophthora-blight)
+      * [Phytophthora Canker, Basal Rot, Root Rot](https://extension.illinois.edu/plant-problems/phytophthora-canker-basal-rot-root-rot)
+      * [Pine Cankers and Dieback](https://extension.illinois.edu/plant-problems/pine-cankers-and-dieback)
+      * [Pink Snow Mold](https://extension.illinois.edu/plant-problems/pink-snow-mold)
+      * [Powdery Mildew](https://extension.illinois.edu/plant-problems/powdery-mildew)
+      * [Powdery Mildew on Flowers](https://extension.illinois.edu/plant-problems/powdery-mildew-flowers)
+      * [Pythium Blight](https://extension.illinois.edu/plant-problems/pythium-blight)
+      * [Red Thread](https://extension.illinois.edu/plant-problems/red-thread)
+      * [Rhizosphaera Needle Cast](https://extension.illinois.edu/plant-problems/rhizosphaera-needle-cast)
+      * [Rust in Turf](https://extension.illinois.edu/plant-problems/rust-turf)
+      * [Rust in Vegetables](https://extension.illinois.edu/plant-problems/rust-vegetables)
+      * [Scab of Cucurbits](https://extension.illinois.edu/plant-problems/scab-cucurbits)
+      * [Septoria Leaf Spot of Tomato](https://extension.illinois.edu/plant-problems/septoria-leaf-spot-tomato)
+      * [Slime Molds](https://extension.illinois.edu/plant-problems/slime-molds)
+      * [Smooth Patch](https://extension.illinois.edu/plant-problems/smooth-patch)
+      * [Sooty Mold](https://extension.illinois.edu/plant-problems/sooty-mold)
+      * [Stigmina Needle Blight](https://extension.illinois.edu/plant-problems/stigmina-needle-blight)
+      * [Summer Patch and Necrotic Ring Spot](https://extension.illinois.edu/plant-problems/summer-patch-and-necrotic-ring-spot)
+      * [Verticillium Wilt in Small Fruits](https://extension.illinois.edu/plant-problems/verticillium-wilt-small-fruits)
+      * [Verticillium Wilt](https://extension.illinois.edu/plant-problems/verticillium-wilt)
+      * [Verticillium Wilt on Flowers](https://extension.illinois.edu/plant-problems/verticillium-wilt-flowers)
+      * [White Pine Blister Rust](https://extension.illinois.edu/plant-problems/white-pine-blister-rust)
+      * [White Rust](https://extension.illinois.edu/plant-problems/white-rust)
+      * [Wood Rots and Decays](https://extension.illinois.edu/plant-problems/wood-rots-and-decays)
+    * [Phytoplasma Disease](https://extension.illinois.edu/plant-problems/phytoplasma-disease)
+      * [Ash Yellows](https://extension.illinois.edu/plant-problems/ash-yellows)
+      * [Aster Yellow](https://extension.illinois.edu/plant-problems/aster-yellow)
+      * [Elm Yellows](https://extension.illinois.edu/plant-problems/elm-yellows)
+  * [Herbicide Injury](https://extension.illinois.edu/plant-problems/herbicide-injury)
+    * [Amino Acid Inhibitor Herbicide Injury](https://extension.illinois.edu/plant-problems/amino-acid-inhibitor-herbicide-injury)
+    * [Glyphosate Herbicide Injury](https://extension.illinois.edu/plant-problems/glyphosate-herbicide-injury)
+    * [Photosynthesis (PSI and PSII) Inhibitor Herbicide Injury](https://extension.illinois.edu/plant-problems/photosynthesis-psi-and-psii-inhibitor-herbicide-injury)
+    * [Pigment Inhibitor Herbicide Injury](https://extension.illinois.edu/plant-problems/pigment-inhibitor-herbicide-injury)
+    * [Plant Growth Regulator Herbicide Injury](https://extension.illinois.edu/plant-problems/plant-growth-regulator-herbicide-injury)
+  * [Insect Injury](https://extension.illinois.edu/plant-problems/insect-injury)
+    * [Ants](https://extension.illinois.edu/insects/ants)
+    * [Aphid](https://extension.illinois.edu/insects/aphid)
+    * [Apple Maggot](https://extension.illinois.edu/insects/apple-maggot)
+    * [Asparagus Beetle](https://extension.illinois.edu/insects/asparagus-beetle)
+    * [Bagworm](https://extension.illinois.edu/insects/bagworm)
+    * [Bark Beetle](https://extension.illinois.edu/insects/bark-beetle)
+    * [Bean Leaf Beetle](https://extension.illinois.edu/insects/bean-leaf-beetle)
+    * [Bronze Birch Borer](https://extension.illinois.edu/insects/bronze-birch-borer)
+    * [Brown Marmorated Stink Bug](https://extension.illinois.edu/insects/brown-marmorated-stink-bug)
+    * [Cabbage Looper](https://extension.illinois.edu/insects/cabbage-looper)
+    * [Cabbageworm](https://extension.illinois.edu/insects/cabbageworm)
+    * [Colorado Potato Beetle](https://extension.illinois.edu/insects/colorado-potato-beetle)
+    * [Corn Earworm](https://extension.illinois.edu/insects/corn-earworm)
+    * [Corn Rootworm](https://extension.illinois.edu/insects/corn-rootworm)
+    * [Cucumber Beetle](https://extension.illinois.edu/insects/cucumber-beetle)
+    * [Cutworm](https://extension.illinois.edu/insects/cutworm)
+    * [Diamondback Moth](https://extension.illinois.edu/insects/diamondback-moth)
+    * [Eastern Tent Caterpillar](https://extension.illinois.edu/insects/eastern-tent-caterpillar)
+    * [European Corn Borer](https://extension.illinois.edu/insects/european-corn-borer)
+    * [European Pine Shoot Moth | Nantucket Pine Tip Moth](https://extension.illinois.edu/insects/european-pine-shoot-moth-nantucket-pine-tip-moth)
+    * [Fall Armyworm](https://extension.illinois.edu/insects/fall-armyworm)
+    * [False Chinch Bug](https://extension.illinois.edu/insects/false-chinch-bug)
+    * [Flea Beetle](https://extension.illinois.edu/insects/flea-beetle)
+    * [Hornworm](https://extension.illinois.edu/insects/hornworm)
+    * [Japanese Beetle](https://extension.illinois.edu/insects/japanese-beetle)
+    * [Juniper Webworm](https://extension.illinois.edu/insects/juniper-webworm)
+    * [Leafhopper](https://extension.illinois.edu/insects/leafhopper)
+    * [Leafminer](https://extension.illinois.edu/insects/leafminer)
+    * [Lygus Bug](https://extension.illinois.edu/insects/lygus-bug)
+    * [Pales Weevil and Root Collar Weevil](https://extension.illinois.edu/insects/pales-weevil-and-root-collar-weevil)
+    * [Peach Tree Borer](https://extension.illinois.edu/insects/peach-tree-borer)
+    * [Picnic Beetle](https://extension.illinois.edu/insects/picnic-beetle)
+    * [Pine Bark Adelgids](https://extension.illinois.edu/insects/pine-bark-adelgids)
+    * [Pine Needle Scale](https://extension.illinois.edu/insects/pine-needle-scale)
+    * [Pine Sawfly](https://extension.illinois.edu/insects/pine-sawfly)
+    * [Pine Tortoise Scale](https://extension.illinois.edu/insects/pine-tortoise-scale)
+    * [Pitch Mass Borer](https://extension.illinois.edu/insects/pitch-mass-borer)
+    * [Root Maggot](https://extension.illinois.edu/insects/root-maggot)
+    * [Sawfly](https://extension.illinois.edu/insects/sawfly)
+    * [Slug](https://extension.illinois.edu/insects/slug)
+    * [Sod Webworm](https://extension.illinois.edu/insects/sod-webworm)
+    * [Spittlebug](https://extension.illinois.edu/insects/spittlebug)
+    * [Spongy Moth](https://extension.illinois.edu/insects/spongy-moth)
+    * [Spotted Lanternfly](https://extension.illinois.edu/insects/spotted-lanternfly)
+    * [Spruce Bud Scale](https://extension.illinois.edu/insects/spruce-bud-scale)
+    * [Spruce Gall Adelgids](https://extension.illinois.edu/insects/spruce-gall-adelgids)
+    * [Spruce Needle Miners](https://extension.illinois.edu/insects/spruce-needle-miners)
+    * [Spruce Spider Mite](https://extension.illinois.edu/insects/spruce-spider-mite)
+    * [Squash Bug](https://extension.illinois.edu/insects/squash-bug)
+    * [Squash Vine Borer](https://extension.illinois.edu/insects/squash-vine-borer)
+    * [Stink Bug](https://extension.illinois.edu/insects/stink-bug)
+    * [Tarnished Plant Bug](https://extension.illinois.edu/insects/tarnished-plant-bug)
+    * [Twospotted Spider Mite](https://extension.illinois.edu/insects/twospotted-spider-mite)
+    * [White Grub](https://extension.illinois.edu/insects/white-grub)
+    * [Whitefly](https://extension.illinois.edu/insects/whitefly)
+    * [Zimmerman Pine Moth](https://extension.illinois.edu/insects/zimmerman-pine-moth)
+  * [Nematodes](https://extension.illinois.edu/plant-problems/nematodes)
+    * [Pine Wilt](https://extension.illinois.edu/plant-problems/pine-wilt)
+
+
+## Breadcrumb
+  1. [Home](https://extension.illinois.edu/)
+  2. [Plant Problems](https://extension.illinois.edu/plant-problems)
+  3. Septoria Leaf Spot of Tomato 
+
+
+#  Septoria Leaf Spot of Tomato
+Body
+Septoria leaf spot is a fungal disease of tomato caused by  _Septoria lycopersici_. 
+## Symptoms
+While the disease can appear on tomato leaf petioles, stems, blossoms, and flower stalks, it most commonly is found on the lower leaves. Symptoms first appear as tiny, water-soaked areas but soon enlarge to form circular or angular lesions about 1/8 to 1/4 inch in diameter. Mature lesions have a dark margin with a grayish white center that contains tiny, black fruiting (spore-producing) bodies. Heavily diseased leaves turn yellow, wither, and drop in large numbers, starting at the base of the plant. 
+## Life Cycle
+The fungus survives in infected plant debris left on the soil surface or buried in the soil. Under favorable conditions in the spring, the fungus produces spores that are carried by wind and splashing rain. Secondary disease cycles can occur as long as the weather remains favorable. Infection and subsequent defoliation can be severe during prolonged periods of warm, wet weather. 
+## Management
+Crop rotation and clean tillage (for example, plowing) help reduce the risk of disease by reducing the amount of primary inoculum (spores) in the immediate area. Tomato varieties susceptible to wilt diseases may be more prone to leaf spots. Apply recommended fungicides when conditions favor disease.
+## 
+Need more help?
+[Contact the U of I Plant Clinic](https://extension.illinois.edu/plant-clinic)
+[College of Agricultural, Consumer & Environmental Sciences](https://aces.illinois.edu/) [Illinois Extension](https://extension.illinois.edu/)
+  * [Instagram](https://www.instagram.com/ilextension/)
+  * [Facebook](https://www.facebook.com/UIExtension)
+  * [YouTube](https://www.youtube.com/channel/UCUVXXZDcJox96nSvB0FotTw)
+  * [LinkedIn](https://www.linkedin.com/company/ilextension/)
+  * [Bluesky](https://bsky.app/profile/extension.illinois.edu)
+
+
+101 Mumford Hall (MC-710) 
+1301 W. Gregory Dr.
+Urbana, IL 61801 
+Email: extension@illinois.edu
+[EEO](https://extension.illinois.edu/global/eeo) [myExtension](https://my.extension.illinois.edu/) [Staff Login](https://extension.illinois.edu/user)
+## Dig Deeper
+  * [Take an Online Course](https://extension.illinois.edu/global/online-courses)
+  * [Read a Blog](https://extension.illinois.edu/global/blogs)
+  * [Read a Newsletter](https://extension.illinois.edu/global/newsletters)
+  * [Listen to a Podcast](https://extension.illinois.edu/global/podcasts)
+  * [Watch a Video](https://extension.illinois.edu/global/videos)
+  * [Buy a Publication](https://extension.illinois.edu/global/publications)
+
+
+## Extension Network
+  * [Eat.Move.Save.](https://eat-move-save.extension.illinois.edu/)
+  * [Illinois 4-H](https://4h.extension.illinois.edu/)
+  * [Illini Science Policy Program](https://extension.illinois.edu/ispp)
+  * [Illinois-Indiana Sea Grant](https://iiseagrant.org/)
+  * [Illinois Master Gardeners](https://extension.illinois.edu/mg)
+  * [Illinois Master Naturalists](https://extension.illinois.edu/mn)
+  * [Illinois Nutrition Education Programs](https://extension.illinois.edu/inep)
+  * [Pesticide Safety Education Program](https://extension.illinois.edu/psep)
+  * [Research Centers](https://extension.illinois.edu/global/research-and-education-centers)
+  * [Safe Electricity](https://safeelectricity.org/)
+  * [U of I Plant Clinic](https://extension.illinois.edu/plant-clinic)
+
+
+![](https://www.google.com/images/cleardot.gif)[Select Language![](https://www.google.com/images/cleardot.gif)​![](https://www.google.com/images/cleardot.gif)▼](https://extension.illinois.edu/plant-problems/septoria-leaf-spot-tomato)
+About Cookies
+Back to top
+![](https://fonts.gstatic.com/s/i/productlogos/translate/v14/24px.svg)
+Original text
+Rate this translation
+Your feedback will be used to help improve Google Translate
+![dot image pixel](https://sp.analytics.yahoo.com/sp.pl?a=10000&d=Fri%2C%2005%20Dec%202025%2015%3A16%3A12%20GMT&n=0&b=Septoria%20Leaf%20Spot%20of%20Tomato%20%7C%20Plant%20Problems%20%7C%20Illinois%20Extension%20%7C%20UIUC&.yp=10199344&f=https%3A%2F%2Fextension.illinois.edu%2Fplant-problems%2Fseptoria-leaf-spot-tomato&enc=UTF-8&yv=1.16.6&tagmgr=gtm)
+
+
+================================================================================
+
+## Source 5: https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/
+Match Score: 0.7391304347826086
+
+[Skip to content](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#content "Skip to content")
+[ ![Gardener's Path](https://gardenerspath.com/wp-content/uploads/2025/04/Gardeners-Path-Logo-Desktop-Low-Res.png) ](https://gardenerspath.com/)
+[ ](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/)
+Menu
+  * [HOME](https://gardenerspath.com)
+  * [PLANTS](https://gardenerspath.com/plants/)
+    * [Flowers](https://gardenerspath.com/flowers/)
+    * [Berries and Vine Fruits](https://gardenerspath.com/plants/fruit/)
+    * [Cacti and Succulents](https://gardenerspath.com/plants/succulents/)
+    * [Herbs](https://gardenerspath.com/herb-gardens/)
+    * [Houseplants](https://gardenerspath.com/houseplants/)
+    * [Foliage Plants](https://gardenerspath.com/plants/foliage/)
+    * [Fruit Trees](https://gardenerspath.com/plants/fruit-trees/)
+    * [Grasses, Rushes, and Sedges](https://gardenerspath.com/plants/grasses-rushes-sedges/)
+    * [Landscape Trees](https://gardenerspath.com/plants/landscape-trees/)
+    * [Nut Trees](https://gardenerspath.com/plants/nut-trees/)
+    * [Woody Shrubs](https://gardenerspath.com/plants/ornamentals/)
+    * [Vegetables](https://gardenerspath.com/vegetable-gardens/)
+    * [Vines and Climbers](https://gardenerspath.com/plants/vines/)
+  * [HOW TO](https://gardenerspath.com/horticulture-how-to/)
+    * [Wildlife and Gardens](https://gardenerspath.com/how-to/animals-and-wildlife/)
+    * [Beginner Gardening](https://gardenerspath.com/how-to/beginners/)
+    * [Build Your Soil](https://gardenerspath.com/how-to/composting/)
+    * [Container Gardening](https://gardenerspath.com/how-to/containers/)
+    * [Garden Design](https://gardenerspath.com/how-to/design/)
+    * [Diseases and Pests](https://gardenerspath.com/how-to/disease-and-pests/)
+    * [Greenhouses and Cold Frames](https://gardenerspath.com/how-to/greenhouses-and-coldframes/)
+    * [Indoor Gardening](https://gardenerspath.com/how-to/indoor-gardening/)
+    * [Lawns and Turf Grass](https://gardenerspath.com/how-to/lawns-and-grass/)
+    * [Organic Gardening](https://gardenerspath.com/how-to/organic/)
+    * [Propagation](https://gardenerspath.com/how-to/propagation/)
+    * [Pruning, Weeding, and Maintenance](https://gardenerspath.com/how-to/pruning/)
+    * [Shade Gardens](https://gardenerspath.com/shade-gardens/)
+  * [GEAR](https://gardenerspath.com/gear/)
+    * [Hand Tools](https://gardenerspath.com/gear/tools-and-supplies/)
+    * [Gardening Books](https://gardenerspath.com/gear/gardening-books/)
+    * [Outdoor Furniture](https://gardenerspath.com/gear/outdoor-furniture/)
+    * [Yard Art](https://gardenerspath.com/gear/yard-art/)
+  * [](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/)
+
+
+[ ![Gardener's Path](https://gardenerspath.com/wp-content/uploads/2025/02/Gardeners-Path-Logo-Mobile-3.png) ](https://gardenerspath.com/ "Gardener's Path")
+[ ](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/)
+Menu
+  * [HOME](https://gardenerspath.com)
+  * [PLANTS](https://gardenerspath.com/plants/)
+    * [Flowers](https://gardenerspath.com/flowers/)
+    * [Berries and Vine Fruits](https://gardenerspath.com/plants/fruit/)
+    * [Cacti and Succulents](https://gardenerspath.com/plants/succulents/)
+    * [Herbs](https://gardenerspath.com/herb-gardens/)
+    * [Houseplants](https://gardenerspath.com/houseplants/)
+    * [Foliage Plants](https://gardenerspath.com/plants/foliage/)
+    * [Fruit Trees](https://gardenerspath.com/plants/fruit-trees/)
+    * [Grasses, Rushes, and Sedges](https://gardenerspath.com/plants/grasses-rushes-sedges/)
+    * [Landscape Trees](https://gardenerspath.com/plants/landscape-trees/)
+    * [Nut Trees](https://gardenerspath.com/plants/nut-trees/)
+    * [Woody Shrubs](https://gardenerspath.com/plants/ornamentals/)
+    * [Vegetables](https://gardenerspath.com/vegetable-gardens/)
+    * [Vines and Climbers](https://gardenerspath.com/plants/vines/)
+  * [HOW TO](https://gardenerspath.com/horticulture-how-to/)
+    * [Wildlife and Gardens](https://gardenerspath.com/how-to/animals-and-wildlife/)
+    * [Beginner Gardening](https://gardenerspath.com/how-to/beginners/)
+    * [Build Your Soil](https://gardenerspath.com/how-to/composting/)
+    * [Container Gardening](https://gardenerspath.com/how-to/containers/)
+    * [Garden Design](https://gardenerspath.com/how-to/design/)
+    * [Diseases and Pests](https://gardenerspath.com/how-to/disease-and-pests/)
+    * [Greenhouses and Cold Frames](https://gardenerspath.com/how-to/greenhouses-and-coldframes/)
+    * [Indoor Gardening](https://gardenerspath.com/how-to/indoor-gardening/)
+    * [Lawns and Turf Grass](https://gardenerspath.com/how-to/lawns-and-grass/)
+    * [Organic Gardening](https://gardenerspath.com/how-to/organic/)
+    * [Propagation](https://gardenerspath.com/how-to/propagation/)
+    * [Pruning, Weeding, and Maintenance](https://gardenerspath.com/how-to/pruning/)
+    * [Shade Gardens](https://gardenerspath.com/shade-gardens/)
+  * [GEAR](https://gardenerspath.com/gear/)
+    * [Hand Tools](https://gardenerspath.com/gear/tools-and-supplies/)
+    * [Gardening Books](https://gardenerspath.com/gear/gardening-books/)
+    * [Outdoor Furniture](https://gardenerspath.com/gear/outdoor-furniture/)
+    * [Yard Art](https://gardenerspath.com/gear/yard-art/)
+  * [](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/)
+
+
+# How to Identify and Control Septoria Leaf Spot on Tomatoes
+April 29, 2025April 28, 2025 by [Helga George, PhD](https://gardenerspath.com/author/helgageorge/ "View all posts by Helga George, PhD")
+![A close up horizontal image of a hand from the bottom of the frame holding the foliage of a tomato plant suffering from Septoria leaf spot, a fungal disease.](https://gardenerspath.com/wp-content/uploads/2021/03/Septoria-Leaf-Spot-on-a-Tomato-Plant-Hero.jpg)
+![A close up of a hand from the bottom of the frame holding the foliage of a tomato plant suffering from Septoria leaf spot, a fungal disease.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='1200'%20viewBox='0%200%20800%201200'%3E%3C/svg%3E)
+![A close up vertical image of a leaf suffering from Septoria leaf spot showing dark circles surrounded by yellow tissue. To the center and bottom of the frame is green and white printed text.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='683'%20height='1024'%20viewBox='0%200%20683%201024'%3E%3C/svg%3E)
+## _Septoria lycopersici_
+Septoria leaf spot can cause serious losses in tomato plants. Learn how to identify the symptoms of this fungal disease and the cultural controls you can use to prevent or minimize infection, in this guide.
+![  A close up horizontal image of a hand from the bottom of the frame holding the foliage of a tomato plant suffering from Septoria leaf spot, a fungal disease.](https://gardenerspath.com/wp-content/uploads/2021/03/Septoria-Leaf-Spot-on-a-Tomato-Plant-Hero.jpg)
+_We link to vendors to help you find relevant products. If you buy from one of our links,_[_we may earn a commission_](https://gardenerspath.com/affiliate-disclosure/) _._
+As if there aren’t already enough diseases to worry about when you’re growing tomatoes, add Septoria leaf spot to the list.
+This can be one of the most destructive diseases of tomato plants, and it is a particular problem in areas prone to extended periods of wet, humid weather.
+Both Septoria leaf spot and early blight manifest as spots on the leaves, but it is easy to tell them apart if you know what to look for. We’ll help you to do this, so you can determine which plan of action to take.
+Neither your greenhouse seedlings nor your full-grown plants are safe from Septoria, and this fungus can strike at any stage of development.
+Here’s everything that you will find in this guide:
+## What You’ll Learn
+[Septoria Leaf Spot Symptoms](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#Septoria-Leaf-Spot-Symptoms)
+[How to Tell Septoria Leaf Blight from Early Blight](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#How-to-Tell-Septoria-Leaf-Blight-from-Early-Blight)
+[How the Disease Spreads](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#How-the-Disease-Spreads)
+[Cultural Control Options](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#Cultural-Control-Options)
+[Fungicide Treatments](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#Fungicide-Treatments)
+[Take Action Quickly If You See These Spots](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#Take-Action-Quickly-If-You-See-These-Spots)
+## Septoria Leaf Spot Symptoms
+Small spots on the lower leaves of your tomato plants will be the first indication that they are infected with this fungus.
+![A close up horizontal image of a plant suffering from a fungal disease pictured in bright sunshine.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='533'%20viewBox='0%200%20800%20533'%3E%3C/svg%3E)Photo by Paul Bachi, University of Kentucky Research and Education Center, Bugwood.org, via [CC BY-SA](https://creativecommons.org/licenses/by/3.0/deed.en).
+If infected, the undersides of the leaves will have many small, water-soaked spots that are about 1/16 to 1/8 of an inch in diameter.
+These spots will have a dark brown margin and gray or tan centers. The lesions may merge together into larger spots as they mature.
+Mature lesions will have a lot of dark brown structures in their centers that look like flecks of black pepper.
+These _pycnidia_ are the fruiting bodies of the fungi that produce the spores, and they are visible to the naked eye.
+This fungus rarely infects the fruit, which remain edible, although it can cause spots on the stems, blossoms, and calyxes.
+Leaves that are heavily infected will turn yellow before drying up and dropping off. Splashing water can cause the disease to spread upwards to the youngest leaves and infect them.
+Sometimes the number of leaves lost is so high that the fruit may be scalded by the sun.
+## How to Tell Septoria Leaf Blight from Early Blight
+Aside from the fact that early blight usually strikes early in the season, there are two key ways to determine whether or not an infection is caused by the fungus _Septoria lycopersici_.
+Early blight lesions will not have visible pycnidia in them, so if you see the black spots, it is likely that your tomato plants are infected with Septoria.
+The lesions caused by Septoria lack the classic bullseye that is found in early blight lesions.
+[**Learn more about early blight in this guide**](https://gardenerspath.com/how-to/disease-and-pests/early-blight-tomato/).
+## How the Disease Spreads
+In temperatures ranging from 59 to 80°F, the pycnidia exude numerous spores.
+Splashing water is a common way for these spores to spread, but tools, insects like beetles, and even your hands and clothes can spread them.
+![A close up horizontal image of a plant suffering from a disease caused by Septoria lycopersici.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='533'%20viewBox='0%200%20800%20533'%3E%3C/svg%3E)Photo by Dr Parthasarathy Seethapathy, Tamil Nadu Agricultural University, Bugwood.org, via [CC BY-SA](https://creativecommons.org/licenses/by/3.0/deed.en).
+If conditions are moist and favorable, your plants can be fully infected within two weeks.
+The spores can germinate within 48 hours, leaf spots can develop in as little as five days, and pycnidia appear within seven to 10 days. The fungus can produce more spores within 10 to 13 days.
+However, the spores cannot infect the plants unless free moisture is available, so infections are more likely on rainy days or in areas with long-lasting dew.
+A number of plants in the nightshade family are vulnerable to infection by this pathogen and serve as potential hosts. There, they are able to produce even more spores that can infect tomato plants.
+These include garden crops such as [**potatoes**](https://gardenerspath.com/plants/vegetables/gimme-those-potatoes-a-spud-growing-guide/) and [**eggplant**](https://gardenerspath.com/plants/vegetables/eggplant/) as well as common weeds like nightshade, jimsonweed, horse nettle, and smooth ground cherry.
+The pathogen cannot overwinter in the soil by itself – it requires plant debris to do so.
+Solanaceous weeds can often live through the winter as well, and harbor fungi that can infect your tomato plants as soon as conditions are favorable.
+## Cultural Control Options
+There are many different steps you can take to control this disease, and most of them involve getting rid of the initial sources of the spores.
+![A close up of the stems and foliage of a tomato plant suffering from a fungal disease.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='800'%20height='533'%20viewBox='0%200%20800%20533'%3E%3C/svg%3E)Photo by Paul Bachi, University of Kentucky Research and Education Center, Bugwood.org, via [CC BY-SA](https://creativecommons.org/licenses/by/3.0/deed.en).
+Unfortunately, no fully resistant cultivars are available currently, although [**‘Iron Lady’ is partially resistant**](https://cdn.sare.org/wp-content/uploads/20191202200335/Cornell-Disease-Resistant-Tomatoes-Gardener-Open-House-2019.pdf).
+### Remove Diseased Leaves
+If you catch an infection early, you may be able to stop it by removing the lower leaves that are infected and burning or destroying them.
+Do not put them in your compost pile!
+### Remove Susceptible Weeds
+Be vigilant about removing susceptible weeds that are growing in or near your garden or field.
+### Mulch Around the Base of Plants
+[**Mulching your plants**](https://gardenerspath.com/how-to/composting/mulching-low-maintenance-gardening/) will reduce the chances of having spores spread via splashing soil, which can contain a mixture of spores and plant debris.
+You should wait until after the soil has warmed to 70°F before adding mulch.
+### Do Not Water Overhead
+Using overhead irrigation will greatly increase the chances of infection. To avoid this fate, water early in the day, and use a [**soaker hose at the base of the plants**](https://gardenerspath.com/how-to/pruning/methods-home-gardens/).
+### Promote Good Airflow
+Promoting good airflow will enable the plants to dry more quickly after they get wet, lessening the chances that any spores that are present will be able to germinate.
+Staking your plants will lift them off the ground and allow air to blow through.
+Pruning and removing the lowest leaves can also help to thin the plants, enabling the remaining leaves to dry more quickly after they get wet.
+### Remove Plants at the End of the Season
+If you have a garden, you should remove the plants and dispose of them at the end of the season. If you grow your plants in containers, you should sterilize all pots before using them again.
+If you are growing your tomatoes in a field, plow the plants deeply under, so the tissue cannot serve as a source of spores. The plant tissue must decay completely, or it will carry the fungal spores over to the next season.
+### Rotate Crops
+It is always a good idea to rotate where you grow your tomato plants, because so many disease pathogens can persist in the soil.
+If you battled Septoria leaf blight, you should wait two to three years before growing any solanaceous plant in that location again.
+### Disinfect Stakes and Cages
+This fungus can even survive the winter on your stakes and cages in warmer climates, so be sure to disinfect them if you will be reusing them.
+To do this, you can spray them with 70 percent rubbing alcohol. Dipping them in 10 percent bleach is another option, but be careful to rinse them off thoroughly, because bleach can damage your plants.
+## Fungicide Treatments
+If your plants are severely afflicted, you have the option to use fungicides. They will not cure leaves that are infected, but they can stop the infection from spreading further.
+Most of the fungicides that are commonly used on tomatoes will work against Septoria leaf spot.
+[ ![](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='500'%20height='500'%20viewBox='0%200%20500%20500'%3E%3C/svg%3E)[](https://pinterest.com/pin/create/bookmarklet/?media=https%3A%2F%2Fm.media-amazon.com%2Fimages%2FI%2F41XinSjWoZL._SL500_.jpg&url=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F&is_video=false&description=Septoria%20leaf%20spot%20can%20cause%20serious%20losses%20in%20tomato%20plants.%20While%20there%20are%20cultural%20controls%20you%20can%20use%20to%20prevent%20or%20minimize%20infection%2C%20you%20may%20need%20to%20use%20fungicides%20to%20keep%20it%20at%20bay.%20Learn%20how%20to%20identify%20and%20control%20this%20fungal%20infection%20now%20on%20Gardener's%20Path.%20%23septorialeafspot%20%23tomato%20%23gardenerspath "Save") ](https://www.amazon.com/dp/B000A0YHGS?tag=prettyac-20&linkCode=ogi&th=1&psc=1)
+**[Bonide Fung-onil Concentrate](https://www.amazon.com/dp/B000A0YHGS?tag=prettyac-20)**
+One recommended and commonly available product is Bonide Fung-onil Concentrate, **[which you can find at Amazon](https://www.amazon.com/dp/B000A0YHGS?tag=prettyac-20)**.
+If you are looking for an organic fungicide, the classic Bordeaux mixture is always an option.
+This is a mix of copper and sulfur that has been used to control fungi since the 1800s.
+[![A close up vertical image of a plastic bottle of Bonide Copper Fungicide isolated on a white background.](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='180'%20height='500'%20viewBox='0%200%20180%20500'%3E%3C/svg%3E)](https://www.arbico-organics.com/product/bonide-copper-fungicide-dust/plant-fungal-disease?a=2017)
+[**Bonide Copper Fungicide Dust**](https://www.arbico-organics.com/product/bonide-copper-fungicide-dust/plant-fungal-disease?a=2017)
+[**Arbico Organics offers**](https://www.arbico-organics.com/product/bonide-copper-fungicide-dust/plant-fungal-disease?a=2017) Bonide Copper Fungicide Dust – an updated formulation of Bordeaux mix.
+Starting at the first sign of infection, apply these chemicals at seven- to ten-day intervals throughout the season.
+Check the leaves regularly to make sure there are no visible spots. This will let you know that the fungicide is working.
+Fungi frequently develop resistance, and you may need to [**switch to a different class of fungicide**](https://gardenerspath.com/how-to/disease-and-pests/fungicide-rotation/).
+## Take Action Quickly If You See These Spots
+While it is possible to nip this infection in the bud, Septoria leaf spot can be a serious problem if you grow tomato plants.
+The fungus does not usually infect the fruit, but an infection may result in poorly developed tomatoes, and it can ruin your crop.
+Applying a number of cultural controls can help to prevent infection. However, if this disease strikes your plants despite your best efforts, you may need to use fungicides to keep it under control.
+![Close up of tomato leaves showing signs of septoria leaf spot  with back dots appearing on the foliage. ](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='1200'%20height='800'%20viewBox='0%200%201200%20800'%3E%3C/svg%3E)
+Have you encountered this disease? Were you able to save your plants? Let us know in the comments section below.
+And for more information about pests and disease that can affect your [**tomato plants**](https://gardenerspath.com/tomato-solanum-lycopersicum/), check out these guides next:
+  * [**How to Identify, Prevent, and Treat Common Diseases of Tomatoes**](https://gardenerspath.com/plants/vegetables/common-tomato-diseases/)
+  * [**How to Identify and Prevent Catfacing of Tomatoes**](https://gardenerspath.com/plants/vegetables/tomato-catfacing/)
+  * [**How to Prevent, Identify, and Treat Blight on Tomatoes**](https://gardenerspath.com/how-to/disease-and-pests/tomato-blight/)
+
+
+  * [ Facebook100](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F&t=How%20to%20Identify%20and%20Control%20Septoria%20Leaf%20Spot%20on%20Tomatoes "Share on Facebook")
+  * [ X](https://x.com/intent/tweet?text=How%20to%20Identify%20and%20Control%20Septoria%20Leaf%20Spot%20on%20Tomatoes&url=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F "Share on X")
+  * Pinterest88
+  * [ Flipboard](https://share.flipboard.com/bookmarklet/popout?v=2&url=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F&title=How%20to%20Identify%20and%20Control%20Septoria%20Leaf%20Spot%20on%20Tomatoes "Share on Flipboard")
+
+
+_© Ask the Experts, LLC. ALL RIGHTS RESERVED.[See our TOS](https://gardenerspath.com/1086-2/#intellectual) for more details. Originally published March 14th, 2021. Last updated April 28th, 2025. Product photos via Arbico Organics, Amazon, and Bonide. Uncredited photos: Shutterstock. With additional writing and editing by Allison Sidhu._
+![Photo of author](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='100'%20height='100'%20viewBox='0%200%20100%20100'%3E%3C/svg%3E)
+About
+[Helga George, PhD](https://gardenerspath.com/author/helgageorge/)
+One of Helga George’s greatest childhood joys was reading about rare and greenhouse plants that would not grow in Delaware. Now that she lives near Santa Barbara, California, she is delighted that many of these grow right outside! Fascinated by the childhood discovery that plants make chemicals to defend themselves, Helga embarked on further academic study and obtained two degrees, studying plant diseases as a plant pathology major. She holds a BS in agriculture from Cornell University, and an MS from the University of Massachusetts Amherst. Helga then returned to Cornell to obtain a PhD, studying one of the model systems of plant defense. She transitioned to full-time writing in 2009.
+[More Posts](https://gardenerspath.com/author/helgageorge/)
+Categories [Diseases and Pests](https://gardenerspath.com/how-to/disease-and-pests/) Tags [Nightshade Family (Solanaceae)](https://gardenerspath.com/nightshade-solanaceae/), [Solanum](https://gardenerspath.com/solanum/), [Tomatoes](https://gardenerspath.com/tomato-solanum-lycopersicum/)
+[How to Propagate Bay Laurel From Cuttings](https://gardenerspath.com/plants/herbs/bay-laurel-cuttings/)
+[5 Ways to Propagate Your Own Forsythia](https://gardenerspath.com/plants/ornamentals/propagate-forsythia/)
+Subscribe
+Notify of 
+new follow-up comments new replies to my comments
+![guest](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='56'%20height='56'%20viewBox='0%200%2056%2056'%3E%3C/svg%3E)
+Label
+  
+
+[](about:blank)
+{} [+]
+Name*
+Email*
+Δ
+![guest](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='56'%20height='56'%20viewBox='0%200%2056%2056'%3E%3C/svg%3E)
+Label
+{} [+]
+Name*
+Email*
+Δ
+9 Comments 
+Oldest
+Newest Most Voted
+View all comments
+![Susan M Wadman](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)
+Susan M Wadman (@guest_13744)
+#13744
+Will copper fungicide kill my bees?
+1
+Reply
+![Chuck in Florida](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)
+Chuck in Florida (@guest_15607)
+#15607
+Thank you for the info. Septoria seems to be the best match for what is happening to the tomatoes in the local community garden where I have a plot. I’ve removed the infected lower leaves, only to find the spots further up the plants soon thereafter. Plants have been mulched for about 2 weeks. Will stop overhead watering and, if that’s not enough, will try one of the recommended organic fungicides.
+[![septoria - 1.jpeg](https://gardenerspath.com/wp-content/uploads/2022/01/septoria-1-1641435656.0686-300x199.jpeg)](https://gardenerspath.com/wp-content/uploads/2022/01/septoria-1-1641435656.0686.jpeg)
+3
+Reply
+![Junaid](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)
+Junaid (@guest_16948)
+#16948
+I started planting tomatoes for the first time and the gruit started to rot even before they ripened.  
+Thereafter the stems discolered and the leaves started to dry out.  
+I was told to crush egg shells and use as fertilser but it seemed to only speed up the problem.  
+Any suggestions will be appreciated.
+1
+Reply
+[![Kristine Lofgren](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)](https://gardenerspath.com/author/kristinelofgren/)
+[Kristine Lofgren](https://gardenerspath.com/author/kristinelofgren/)(@kristinelofgren)
+Gardening Writer
+#17079
+[ Junaid ](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#comment-16948)
+This sounds like some sort of fungal disease, likely early/late blight or fusarium wilt. Try starting new plants in a different area or in a container and spray them with copper fungicide once every four weeks as a preventative.
+2
+Reply
+![Menolly](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)
+Menolly (@guest_29119)
+#29119
+Hi! I am getting ready to plant my tomatoes in containers again. However, I need to disinfect both the plastic 15 gallon containers and the cages. 
+I was wondering if I could rinse the dirt off the containers with a garden hose, let them dry, and spray them with rubbing alcohol like the cages to disinfect them, since I am allergic to bleach.
+Thank you for replying!
+1
+Reply
+[![Allison Sidhu](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)](https://gardenerspath.com/author/allison-sidhu/)
+[Allison Sidhu](https://gardenerspath.com/author/allison-sidhu/)(@allison-sidhu)
+#29131
+[ Menolly ](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#comment-29119)
+Yes, you can disinfect with rubbing alcohol instead of bleach. See our [guide to growing tomatoes in containers](https://gardenerspath.com/plants/vegetables/grow-tomatoes-containers/) for more tips!
+1
+Reply
+![Menolly](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)
+Menolly (@guest_29139)
+#29139
+[ Allison Sidhu ](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#comment-29131)
+Thank you so very much! I will be rinsing, drying, and disinfecting all of my containers, cages, and supports spraying them with rubbing alcohol. This way, I’m sure any powdery mildew or potential blight spores will be gone before I replant. I’m so relieved! The only other method I had seen involved those horrible chemical copper Fungicide sprays, which, after reading the label, I would be afraid to touch with a hazmat suit on. ????
+1
+Reply
+[![Allison Sidhu](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)](https://gardenerspath.com/author/allison-sidhu/)
+[Allison Sidhu](https://gardenerspath.com/author/allison-sidhu/)(@allison-sidhu)
+#29168
+[ Menolly ](https://gardenerspath.com/how-to/disease-and-pests/septoria-leaf-spot-tomatoes/#comment-29139)
+You’re welcome! Copper can be a useful organic fungicide used in small amounts in the garden. But it’s even better when we’re able to avoid disease treatment with suitable prevention tactics! Wishing you a wonderful tomato harvest this season. If you need it, our guide to [homemade and organic remedies for powdery mildew](https://gardenerspath.com/how-to/disease-and-pests/powdery-mildew-remedies/) may come in handy as well.
+2
+Reply
+![Jyoti](data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20width='64'%20height='64'%20viewBox='0%200%2064%2064'%3E%3C/svg%3E)
+Jyoti (@guest_29917)
+#29917
+I started tomatoes plant’s nursery last year and I’m facing a problem. After sowing seed , when the shoot rise after 20-21 days they’re turning yellow with a black spot. Please tell me how to cure it and why is this happening.
+1
+Reply
+## Don’t forget to visit our sister sites!
+**[Foodal: Recipes, Cooking Tips& More!](https://foodal.com/)**
+  * [Plant Growing Guides](https://gardenerspath.com/plants/)
+  * [Enclosures & Containers](https://gardenerspath.com/gear/enclosures/)
+  * [Gardening Books](https://gardenerspath.com/gear/gardening-books/)
+  * [Hand Tools](https://gardenerspath.com/gear/tools-and-supplies/)
+  * [Outdoor Furniture](https://gardenerspath.com/gear/outdoor-furniture/)
+
+
+Search for:
+_We occasionally link to goods offered by vendors to help the reader find relevant products. Some of these links may be affiliate in nature, meaning we earn small commissions if items are purchased. Here is[more about what we do](https://gardenerspath.com/affiliate-disclosure/)._
+  * [About Us](https://gardenerspath.com/about-us/)
+  * [Our Editorial Team](https://gardenerspath.com/our-editorial-team/)
+  * [Garden Writers](https://gardenerspath.com/garden-writers/)
+  * [Contact Us](https://gardenerspath.com/contact-us/)
+
+
+  * [Terms of Use](https://gardenerspath.com/1086-2/)
+  * [Privacy](https://gardenerspath.com/privacy/)
+  * [Affiliate Disclosure](https://gardenerspath.com/affiliate-disclosure/)
+  * [Push Notifications](https://documentation.onesignal.com/docs/unsubscribe-from-notifications)
+
+
+COPYRIGHT © 2025 ASK THE EXPERTS LLC. GARDENER'S PATH® IS A REGISTERED TRADEMARK OF ASK THE EXPERTS LLC. 
+  * [HOME](https://gardenerspath.com)
+  * [PLANTS](https://gardenerspath.com/plants/)
+    * [Flowers](https://gardenerspath.com/flowers/)
+    * [Berries and Vine Fruits](https://gardenerspath.com/plants/fruit/)
+    * [Cacti and Succulents](https://gardenerspath.com/plants/succulents/)
+    * [Herbs](https://gardenerspath.com/herb-gardens/)
+    * [Houseplants](https://gardenerspath.com/houseplants/)
+    * [Foliage Plants](https://gardenerspath.com/plants/foliage/)
+    * [Fruit Trees](https://gardenerspath.com/plants/fruit-trees/)
+    * [Grasses, Rushes, and Sedges](https://gardenerspath.com/plants/grasses-rushes-sedges/)
+    * [Landscape Trees](https://gardenerspath.com/plants/landscape-trees/)
+    * [Nut Trees](https://gardenerspath.com/plants/nut-trees/)
+    * [Woody Shrubs](https://gardenerspath.com/plants/ornamentals/)
+    * [Vegetables](https://gardenerspath.com/vegetable-gardens/)
+    * [Vines and Climbers](https://gardenerspath.com/plants/vines/)
+  * [HOW TO](https://gardenerspath.com/horticulture-how-to/)
+    * [Wildlife and Gardens](https://gardenerspath.com/how-to/animals-and-wildlife/)
+    * [Beginner Gardening](https://gardenerspath.com/how-to/beginners/)
+    * [Build Your Soil](https://gardenerspath.com/how-to/composting/)
+    * [Container Gardening](https://gardenerspath.com/how-to/containers/)
+    * [Garden Design](https://gardenerspath.com/how-to/design/)
+    * [Diseases and Pests](https://gardenerspath.com/how-to/disease-and-pests/)
+    * [Greenhouses and Cold Frames](https://gardenerspath.com/how-to/greenhouses-and-coldframes/)
+    * [Indoor Gardening](https://gardenerspath.com/how-to/indoor-gardening/)
+    * [Lawns and Turf Grass](https://gardenerspath.com/how-to/lawns-and-grass/)
+    * [Organic Gardening](https://gardenerspath.com/how-to/organic/)
+    * [Propagation](https://gardenerspath.com/how-to/propagation/)
+    * [Pruning, Weeding, and Maintenance](https://gardenerspath.com/how-to/pruning/)
+    * [Shade Gardens](https://gardenerspath.com/shade-gardens/)
+  * [GEAR](https://gardenerspath.com/gear/)
+    * [Hand Tools](https://gardenerspath.com/gear/tools-and-supplies/)
+    * [Gardening Books](https://gardenerspath.com/gear/gardening-books/)
+    * [Outdoor Furniture](https://gardenerspath.com/gear/outdoor-furniture/)
+    * [Yard Art](https://gardenerspath.com/gear/yard-art/)
+
+
+Close
+  * [ ](https://www.facebook.com/sharer/sharer.php?u=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F&t=How%20to%20Identify%20and%20Control%20Septoria%20Leaf%20Spot%20on%20Tomatoes "Share on Facebook")Facebook
+  * [ ](https://x.com/intent/tweet?text=How%20to%20Identify%20and%20Control%20Septoria%20Leaf%20Spot%20on%20Tomatoes&url=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F "Share on X")X
+  * Pinterest
+  * [ ](https://share.flipboard.com/bookmarklet/popout?v=2&url=https%3A%2F%2Fgardenerspath.com%2Fhow-to%2Fdisease-and-pests%2Fseptoria-leaf-spot-tomatoes%2F&title=How%20to%20Identify%20and%20Control%20Septoria%20Leaf%20Spot%20on%20Tomatoes "Share on Flipboard")Flipboard
+
+wpDiscuz
+Insert
+You are going to send email to   
+
+Send
+Move Comment  
+
+Move
+
+
+================================================================================
+

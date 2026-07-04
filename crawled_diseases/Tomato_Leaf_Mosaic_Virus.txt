@@ -1,0 +1,1072 @@
+# Tomato Leaf Mosaic Virus
+
+Crawled: 2025-12-05 15:17:35
+Sources: 5
+
+================================================================================
+
+## Source 1: https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv
+Match Score: 0.7727272727272727
+
+[ ![NCCE Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](http://ces.ncsu.edu)
+NC State Extension Publications 
+[](https://content.ces.ncsu.edu) Toggle navigation
+[](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv)
+Search
+Search
+[Log In](https://content.ces.ncsu.edu/Shibboleth.sso/Login?target=https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv?x=51330)
+[](https://content.ces.ncsu.edu/series/116/rss/ "Subscribe to Vegetable Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+[ ![NC State Extension Logo](https://brand.ces.ncsu.edu/images/logos/ncce-red-wide-ext-transparent.svg) ](https://www.ces.ncsu.edu)
+#  Tobamoviruses that affect tomato (TMV, ToMV, ToBRFV) [Vegetable Pathology Factsheets](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+## General Information
+[Skip to General Information](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18300)
+The discovery of tobacco mosaic virus (TMV), the first virus ever identified, marked the beginning of the field of virology. After a major disease outbreak devastated tobacco crops in the mid-1800s in Europe, plant pathologists endeavored to identify the causal agent. In 1898, Martinus W. Beijerinck discovered that the pathogen was neither a fungus nor a bacterium but a different kind of pathogen altogether that could only replicate within the living cells of host organisms, which he called a “virus.” The discovery of the virus was groundbreaking in the field of plant pathology and the medical sciences and greatly advanced our understanding of plant disease.
+In the early 1900s, Tobacco mosaic virus (TMV) and Tomato mosaic virus (ToMV) were major threats to the tobacco and tomato industries. Fortunately, today, resistant cultivars and an understanding of the importance of clean seed have minimized the spread of these viruses. It is still vital, however, to understand how to identify, prevent, and manage these viruses, as these highly infectious and persistent pathogens can lead to a major loss in crop yield and quality for growers. This article will discuss TMV and ToMV together because they are genetically similar, and their attributes, such as hosts, symptoms, and management strategies, vary slightly.
+Tomato brown rugose fruit virus (ToBRFV) is a recently emerging tobamovirus similar to TMV and ToMV. It was first discovered in Israel in 2014 and has since spread to Mexico, the US, and several countries in Europe and Asia, however, it is not yet widely distributed in the US but has been introduced to operations via contaminated seed.
+## Pathogen
+[Skip to Pathogen](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18301)
+All three viruses are members of the genus _Tobamovirus_. ToMV is a specific strain of TMV that primarily infects tomato plants. Virus particles, called virions, are rod-shaped and measure 18 x 300 nm. Each rod contains a single strand of RNA enclosed by a coat of protein. The viruses infect the plant by entering microscopic wounds in the plant cells. TMV and ToMV can survive in infected plant debris such as leaves and roots and are able to remain dormant for up to two years, depending on the temperature and moisture level of the soil. ToBRFV is closely related and can also survive in soil and plant debris for long periods of time.
+## Host Plants
+[Skip to Host Plants](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18302)
+TMV commolnly infects tobacco while ToMV commonly infects tomato;, however, both viruses have a wide host range of over 200 species of herbaceous plants. Other common hosts include plants in the _Solanaceae_ (pepper, eggplant, potato) and _Cucurbitaceae_ (squash, pumpkin, cucumber) families, as well as ornamentals like begonia, verbena, geranium, and petunia. Due to the availability of resistant crop varieties, only 1% of tobacco crops and about 20% of tomato crops are affected each year. ToBRFV also has a wide host range of over 40 species in the _Amaranthaceae_ , _Apocynaceae_ , _Asteraceae_ , and _Solanaceae_ families. However, the only two major crops ToBRFV is known to affect are tomatoes and peppers.
+## Favorable Environmental Conditions
+[Skip to Favorable Environmental Conditions](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18303)
+Temperatures around 24°C (75°F) favor the development of TMV and ToMV. Symptoms tend to be milder at higher temperatures. Specific environmental conditions that promote the development of ToBRFV are mostly unknown, but all tobamoviruses are known to spread most rapidly in areas where plants are grown at a high density, such as in greenhouses.
+## Symptoms and Signs
+[Skip to Symptoms and Signs](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18304)
+TMV, ToMV, and ToBRFV rarely cause the entire host plant to die, but the viruses can greatly reduce fruit quality and yield. Symptoms of these viruses vary depending on stage of infection, host plant, strain of virus, and environmental conditions. The most distinct symptoms are mottled leaves ([Figure 1](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#img_dialog_15293)), which have blotchy light and dark spots (mosaic pattern). New growth and host plants infected at a young age may be stunted and chlorotic. Leaves of infected tomato plants tend to develop yellow streaks or spots, and may be malformed ([Figure 2](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#img_dialog_15295)). Tomato fruit may ripen unevenly, resulting in deformation with rugose or wrinkled appearance (especially so with ToBRFV), and have brown spots and/or ringspots ([Figure 3](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#img_dialog_15296)) causing the fruit to be unmarketable.
+[ ![Mottled tomato leaves with blotchy light and dark spots \(mosaic pattern\)](https://content.ces.ncsu.edu/media/images/1_xsV4R5h.jpeg) ](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#img_dialog_15293)
+Figure 1: Mosaic pattern of ToMV on tomato leaf
+Inga Meadows, Extension Vegetable Pathology, NC State University 
+×
+##### Figure 1: Mosaic pattern of ToMV on tomato leaf
+![Mottled tomato leaves with blotchy light and dark spots \(mosaic pattern\)](https://content.ces.ncsu.edu/media/images/1_xsV4R5h.jpeg)
+Inga Meadows, Extension Vegetable Pathology, NC State University 
+[Print Image](https://content.ces.ncsu.edu/print_image/15293)
+[ ![Diseased tomato plant with malformed leaves](https://content.ces.ncsu.edu/media/images/2_JeQ36JD.jpeg) ](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#img_dialog_15295)
+Figure 2: Symptoms of ToMV on tomato plant
+Mary Ann Hansen, Virginia Polytechnic Institute and State University, Bugwood.org 
+×
+##### Figure 2: Symptoms of ToMV on tomato plant
+![Diseased tomato plant with malformed leaves](https://content.ces.ncsu.edu/media/images/2_JeQ36JD.jpeg)
+Mary Ann Hansen, Virginia Polytechnic Institute and State University, Bugwood.org 
+[Print Image](https://content.ces.ncsu.edu/print_image/15295)
+[ ![Tomato fruit ripened unevenly, deformed with rugose or wrinkled appearance and brown spots or ringspots](https://content.ces.ncsu.edu/media/images/3_P1737Eh.jpeg) ](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#img_dialog_15296)
+Figure 3: Symptoms of ToBRFV on tomato fruit
+Luria et al. 2017. A New Israeli Tobamovirus Isolate Infects Tomato Plants Harboring Tm-22 Resistance Genes 
+×
+##### Figure 3: Symptoms of ToBRFV on tomato fruit
+![Tomato fruit ripened unevenly, deformed with rugose or wrinkled appearance and brown spots or ringspots](https://content.ces.ncsu.edu/media/images/3_P1737Eh.jpeg)
+Luria et al. 2017. A New Israeli Tobamovirus Isolate Infects Tomato Plants Harboring Tm-22 Resistance Genes 
+[Print Image](https://content.ces.ncsu.edu/print_image/15296)
+## Disease Cycle and Epidemiology
+[Skip to Disease Cycle and Epidemiology](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18305)
+All three viruses are highly infectious and can be easily transmitted from contaminated transplants, seeds, tools, grafts, sap, and most commonly, the hands of workers. Though the viruses are not typically transmitted by insects, they could potentially spread through insects that have fed on infected plants. These particularly hardy viruses can remain dormant in plant debris and soil for long periods of time and can infect other host plants well after the initial host plant has died. Environmental conditions dramatically affect the ability of the viruses to remain dormant and infectious. For example, ToMV can survive in leaf debris in dry soil for up to two years, whereas in moist soil the virus remains infectious for only up to one month.
+## General Disease Control
+[Skip to General Disease Control](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18306)
+There is no cure for plants infected with viruses and there are currently no chemical treatments. Preventive and cultural management practices are therefore necessary to reduce the spread of TMV, ToBRFV and ToMV. Tomato growers should practice the following control measures.
+  * [**Sanitize**](https://plantpathology.ces.ncsu.edu/wp-content/uploads/2013/05/sanitizers.pdf?fwd=no)
+  * **Discard all infected plants** , contaminated soil, and dead leaves as TMV can remain dormant and infectious in plant and soil debris.
+  * **Rotate crops** susceptible to TMV, ToBRFV and ToMV with crops resistant to the viruses, or non-host plants.
+  * **Use resistant tomato varieties**. Tomato cultivars resistant to TMV and ToMV currently available contain the Tm-1, Tm-2, and Tm-2² resistance genes (Table 1). Efforts are underway to identify cultivars resistant to ToBRFV, but there are currently no resistant varieties currently commercially available.
+
+
+**Reduce weeds** in and around the field or greenhouse as they may harbor the viruses.
+**Fruit Type** |  **ToMV Resistant Variety** |  **TMV Resistant Variety**  
+---|---|---  
+Slicer | Applegate F1 | BHN-589 F1  
+Arbason F1 | BHN-871 F1 (yellow/orange)  
+Beorange F1 | BHN-964  
+BHN-589 F1 | Big Beef F1  
+BHN-871 F1 (yellow/orange) | Big Beed Plus F1  
+Big Beef F1 | Big Bunch F1  
+Bigdena F1 | Bigdena F1  
+Bolseno F1 | Braveheart F1  
+Bolzano F1 | Brillante F1  
+Botero | Bush Early Girl II F1  
+Buffalo Steak F1 | Caiman F1  
+Carina F1 | Celebration  
+Celebrity F1 | Celebrity F1  
+Chef’s Choice (Red) | Celebrity Plus F1  
+Chef’s Choice (Yellow) | Celebrity Supreme F1  
+Climatar F1 | Cencara F1 (Saladette)  
+Cobra F1 | Champion II F1  
+Enroza F1 | Chef’s Choice F1 (Pink)  
+Fenda F1 | Chef’s Choice F1 (Green)  
+Frederik F1 | Climstar F1  
+GinFiz F1 | Cobra F1  
+Kakao F1 | Country Taste F1  
+Katana F1 | Cubalibre  
+Komeett F1 | Early Girl F1  
+Laguna Red F1 | Early Goliath  
+Lemon Boy Plus F1 | Empire F1  
+Loki | Enroza F1  
+Lola F1 | Estiva F1  
+Lorenzo F1 | Geronimo F1  
+Maitai F1 | Goliath F1  
+Marmont F1 | Grandeur  
+Marnouar F1 | Gurney Gir’s Hybrid  
+Marsalato F1 | Heatmaster F1  
+Momotaro F1 | Hy-Beed 9904 F1  
+Mountain Gem | Italian Goliath F1  
+Orangaro F1 | Jetsetter F1  
+Park’s Season Starter F1 | Joker F1  
+Pink Cupcake F1 | Lola F1  
+Pink Wonder F1 | Marvori F1  
+Primo Red F1 | Old Fashioned Goliath F1  
+Purple Zebra | Pamella  
+Rally F1 | Park’s Beefy Boy  
+Red Boar F1 | Park’s Whopper Improved F1  
+Red Bounty F1 | Pick-A-Licious F1  
+Red Deuce F1 | Polbig F1  
+Red Morning F1 | Primo Red F1  
+Red Mountain F1 | Quali-T 23 F1  
+RuBee Dawn | Rebelski F1  
+RuBee Goddess | Red Deuce F1  
+RuBee Plus | Red Eclipse F1  
+RuBee Prize | Red Hero F1  
+STM8135 | Red Lizard F1  
+Think Pink | Red Morning F1  
+Tomimaru Muchoo | Roni F1  
+Torero F1 | Rugged Boy F1  
+| Shady Lady F1  
+| Sophya F1  
+| Tough Boy F1  
+| Trust F1  
+| Ultra Sweet F1  
+| Ultrasonic F1  
+| Umamin F1  
+Plum/Roma | Agro | Apero F1  
+Barbarian (saladette) | Bellatrix  
+BHN-783 (Roma Yellow) | Corleone F1  
+Cedro | Golden Rave F1 (Roma)  
+Davinci (saladette) | Granadero F1  
+E1 Cid F1 | Gumboe F1  
+Finger Lakes Round Paste | Health Kick F1 (Roma)  
+Golden Rave F1 (Roma) | Lizziebelle F1  
+Granadero F1 | Mochomo  
+Hybrid 46 | Palomo F1 (saladette)  
+Invincible | Pasta F1  
+Katya | Patty F1  
+Latino | Pony Express F1 (Roma)  
+Pegaso F1 | Ravello  
+Pomodoro Squisito | Rugby  
+Pony Express F1 (Roma) |   
+Pozzano F1 |   
+Premio F1 |   
+Red Anjou F1 |   
+Red Head F1 (Saladette) |   
+Red Scorpion F1 |   
+Ribelle F1 |   
+Roble |   
+Samurai F1 |   
+San Marzano 2 |   
+Serengheti F1 (Roma) |   
+Sunoma F1 (Saladette) |   
+Tiren F1 |   
+Valerio |   
+Grape/Cherry | Amai | Amarillo F1  
+Bellastar | Apero F1  
+Carina | Apple Yellow F1  
+Carmesin | Artemis F1  
+Chocostar | Bartelly F1  
+Conde | BHN-968 F1  
+Crimson Star | Camelia F1  
+Dolce Vita F1 | Chocolate Sprinkles  
+Golden Rave | Edox F1  
+Lemonstar | Esterina F1 (yellow)  
+Matthew F1 | Favorita F1  
+Mighty Sweet F1 | Fire Fly  
+Mistral | Goldencherry  
+Moni | Nature’s Bites F1  
+Montesino F1 | Orange Paruche F1  
+Nugget F1 (gold/orange) | Orange Zinger F1  
+Oribustar | Piccola Canaria F1  
+Pareso F1 | Red Racer F1  
+Rozestar | Sakura F1  
+Ruby Crush F1 | Sugar Rush F1  
+Santorange F1 | Suncherry X Sweet F1  
+Scarlet Star | Sunchocola F1  
+Sweet Elite F1 | Sun Gold F1 (orange)  
+Sweet Hearts F1 | Sungreen F1  
+Uva Orange F1 | Sunlemon F1  
+Uva Rpja F1 | SunSugar F1 (orange)  
+Apple Yellow F1 | Super Sweet 100 F1  
+Artemis F1 | Sweet Baby Girl F1  
+Braveheart F1 | Sweet Gold F1 (orange/gold)  
+Chocolate Sprinkles | Sweet Million F1  
+Ella Bella | Sweet Orange F1  
+Fonzi’s Pinky | Sweet Treats F1  
+Goldi F1 (golden yellow) | Tomatoberry Garden F1  
+Orange Paruche F1 | Toronjinja F1 (orange)  
+Piccola Rouge F1 | Yellow Mini F1  
+Rossini | GoldSpark F1  
+Sunchocola F1 | Marzito  
+Sun Gold F1 (orange) | Mini Charm F1  
+Sungreen F1 | Montesino F1  
+Sunpeach F1 | Red Grape F1  
+Sweet Gold F1 (orange/gold) | Sun Bliss (yellow)  
+Sweet Million F1 | Sun sugar (yellow)  
+Sweet Treats F1 |   
+###  **_Disease Control_** _**for Homeowners**_
+Home gardeners should follow the control measures mentioned above. Another simple method for preventing TMV and ToMV infections at home is to spray transplants with milk and/or dip hands in milk before planting, since milk has been shown to reduce TMV infection rates. Avoid touching the hose or watering can to plants since the viruses spread through direct contact. Remove and discard all weeds as they may harbor one of the viruses.
+###  **_Disease Control_** _**for Commercial Growers**_
+Commercial growers should follow the protocols recommended above. Additional measures include:
+  * Treat seeds with a 10% solution of trisodium phosphate for 15 minutes and/or heat dry seeds at 70°C (158 °F) for 2-4 days. These methods have been shown to eliminate viruses in the seed without inhibiting germination.
+
+
+**If you are a commercial grower and suspect that your tomatoes are infected with ToBRFV it is imperative that you get an accurate diagnosis through the NCSU Plant Disease and Insect Clinic, your local Extension personnel, or your local state plant health regulatory official.**
+## Resources
+[Skip to Resources](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18307)
+The [2023 North Carolina Agricultural Chemicals Manual](https://content.ces.ncsu.edu/north-carolina-agricultural-chemicals-manual) provides information on the
+selection, application, and safe use of chemicals.
+The [NC State University Extension Plant Pathology Portal](https://plantpathology.ces.ncsu.edu/) provides information on crop disease
+Management.
+The [Southeastern US Vegetable Crop Handbook](https://content.ces.ncsu.edu/southeastern-us-vegetable-crop-handbook) provides information regarding control products used for commercially grown vegetables. 
+The [NC State University Plant Disease and Insect Clinic (PDIC)](https://pdic.ces.ncsu.edu/) provides diagnostics and control
+recommendations.
+USDA Animal and Plant Health Inspection Service has [more information on **ToBRFV**](http://www.aphis.usda.gov/aphis/ourfocus/planthealth/import-information/federal-import-orders/tobrfv/tomato-brown-rugose-fruit-virus)
+## Sources
+[Skip to Sources](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv#section_heading_18308)
+Agrios, G. N. 1988. Plant Pathology. 3rd edition. Academic Press Inc.
+Jones, J. B., Zitter, T. A., Momol, T. M., Miller, S. A. Compendium of Tomato Diseases and Pests. 2nd Edition. APS press.
+Lueloff, S., Hudelson, B. 2021. [Tobacco Mosaic](http://pddc.wisc.edu/2021/02/19/tobacco-mosaic/). University of Wisconsin-Madison Extension.
+Moorman, G.W. 2015. [Tobacco Mosaic Virus (TMV)](https://extension.psu.edu/tobacco-mosaic-virus-tmv). PennState Extension.
+Scholthof, K-B.G. 2000. Tobacco mosaic virus. The Plant Health Instructor. DOI: 10.1094/PHI-I-2000-1010-01.
+Scholthof, K-B. G. 2008. [Tobacco Mosaic Virus: The Beginning of Plant Pathology](https://www.apsnet.org/edcenter/apsnetfeatures/Pages/TMV.aspx). Online. APSnet Features. doi: 10.1094/APSnetFeatures-2008-0408.
+[Tomato brown rugose fruit virus](https://www.ippc.int/en/countries/united-kingdom/pestreports/2023/01/tomato-brown-rugose-fruit-virus-2/#:~:text=Since%20then%2C%20the%20virus%20has,UK%2C%20the%20USA%20and%20Uzbekistan). 2023. International Plant Protection Convention (IPPC). Food and Agriculture Organization of the United Nations.
+[Tomato Mosaic](http://u.osu.edu/vegetablediseasefacts/tomato-diseases/high-tunnel-diseases/tomato-mosaic/advanced/). Department of Plant Pathology. Ohio State University.
+Wollaeger, H. 2014. [Common questions and answers about tobacco mosaic virus](https://www.canr.msu.edu/news/common_question_and_answers_about_tobacco_mosaic_virus). Michigan State University Extension.
+Zhang, S., Griffiths, J., Marchand, G., Bernards, M., Wang, A. 2022. Tomato brown rugose fruit virus: An emerging and rapidly spreading plant RNA virus that threatens tomato production worldwide. https://doi-org.prox.lib.ncsu.edu/10.1111%2Fmpp.13229
+# Authors 
+
+Lucy White 
+     Research Technician   
+Entomology & Plant Pathology  
+
+Andy Cooper 
+     Research Technician   
+Entomology & Plant Pathology  
+
+Inga Meadows 
+     Extension Associate, Vegetable and Herbaceous Ornamental Pathology   
+Entomology & Plant Pathology 
+  * Keywords:
+  * [Tomato](https://content.ces.ncsu.edu/catalog?keywords=tomato)
+  * [Virus](https://content.ces.ncsu.edu/catalog?keywords=virus)
+  * [Tomato Disease](https://content.ces.ncsu.edu/catalog?keywords=tomato-disease)
+
+
+Find more information at the following NC State Extension websites:
+[Extension Plant Pathology](https://plantpathology.ces.ncsu.edu)
+Publication date: Jan. 10, 2024   
+
+[](https://content.ces.ncsu.edu/series/116/rss/ "Subscribe to Vegetable Pathology Factsheets")
+## Related Publications
+[](https://content.ces.ncsu.edu/catalog/series/116/ "Browse Vegetable Pathology Factsheets publications")
+N.C. Cooperative Extension prohibits discrimination and harassment regardless of age, color, disability, family and marital status, gender identity, national origin, political beliefs, race, religion, sex (including pregnancy), sexual orientation and veteran status.
+This publication printed on: Dec. 05, 2025 
+[URL of this page](http://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv)
+![](https://content.ces.ncsu.edu/tobamoviruses-that-affect-tomato-tmv-tomv-tobrfv)
+[](https://ncextension.activehosted.com/f/65)
+##  [NC State Extension](http://www.ces.ncsu.edu)
+### Where Next?
+  * [College of Agriculture & Life Sciences](https://cals.ncsu.edu/)
+  * [CALS News](https://cals.ncsu.edu/news/)
+  * [Extension at NC A&T](http://www.ncat.edu/academics/schools-colleges1/saes/cooperative-extension/index.html)
+  * [Jobs](http://www.ces.ncsu.edu/jobs/)
+  * [Give Now](https://cals.ncsu.edu/alumni-giving/)
+  * [County Centers](http://www.ces.ncsu.edu/local-county-center/)
+  * [Contact Us](http://www.ces.ncsu.edu/contact-us/)
+
+
+> N.C. Cooperative Extension is based at North Carolina's two land-grant institutions, [NC State University](http://www.ncsu.edu) and [NC A&T State University](http://www.ncat.edu), in all 100 counties and with the Eastern Band of Cherokee Indians. — Read Our [Commitment to Nondiscrimination.](http://www.ces.ncsu.edu/nondiscrimination)
+Read our [Privacy Statement](http://www.ncsu.edu/privacy)
+
+
+================================================================================
+
+## Source 2: https://extension.umn.edu/disease-management/tomato-viruses
+Match Score: 0.7027027027027027
+
+[ Skip to navigation ](https://extension.umn.edu/disease-management/tomato-viruses#top-menu) [ Skip to main content ](https://extension.umn.edu/disease-management/tomato-viruses#main-content) [ Skip to footer ](https://extension.umn.edu/disease-management/tomato-viruses#page-footer)
+Select Language English Spanish
+[ ![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/ext-logo.svg)](https://extension.umn.edu/)
+![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/EXT-maroon-logo.svg)
+**University of Minnesota Extension**  
+extension.umn.edu
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+Toggle navigation Menu
+  * [ Learn About ](https://extension.umn.edu/node/21)
+    * [Animals and livestock](https://extension.umn.edu/animals-and-livestock)
+    * [Community development](https://extension.umn.edu/community-development)
+    * [Crop production](https://extension.umn.edu/crop-production)
+    * [Food, health and nutrition](https://extension.umn.edu/food-health-and-nutrition)
+    * [Fruit and vegetable farming](https://extension.umn.edu/fruit-and-vegetable-farming)
+    * [Home and financial management](https://extension.umn.edu/home-and-financial-management)
+    * [Insects](https://extension.umn.edu/insects)
+    * [Managing a farm](https://extension.umn.edu/managing-farm)
+    * [Natural resources](https://extension.umn.edu/natural-resources)
+    * [Parenting and caregiving](https://extension.umn.edu/parenting-and-caregiving)
+    * [Water](https://extension.umn.edu/water)
+    * [Working with youth](https://extension.umn.edu/working-youth)
+    * [Yard and garden](https://extension.umn.edu/yard-and-garden)
+  * [Courses and events](https://extension.umn.edu/courses-and-events)
+  * [ Connect ](https://extension.umn.edu/node/36)
+    * [Community consultation](https://extension.umn.edu/community-consultation)
+    * [Customized education](https://extension.umn.edu/customized-education)
+    * [Give](https://extension.umn.edu/connect/give)
+    * [Regional Partnerships](https://extension.umn.edu/regional-partnerships)
+    * [Rural stress initiative](https://extension.umn.edu/stress-and-change/rural-stress)
+    * [Volunteer](https://extension.umn.edu/volunteer)
+  * [4-H](https://extension.umn.edu/minnesota-4-h)
+  * [ About ](https://extension.umn.edu/node/17996)
+    * [About Extension](https://extension.umn.edu/about-extension)
+    * [Global initiatives](https://extension.umn.edu/about-extension/global-initiatives)
+    * [Local offices](https://extension.umn.edu/local)
+    * [News and highlights](https://extension.umn.edu/news)
+    * [Careers](https://extension.umn.edu/about-extension/careers)
+    * [Contact us](https://extension.umn.edu/about-extension/contact-us)
+
+
+#  Tomato viruses
+  1. [Home](https://extension.umn.edu/)
+  2. [Fruit and vegetable farming](https://extension.umn.edu/fruit-and-vegetable-farming)
+  3. [Vegetables](https://extension.umn.edu/commercial-fruit-and-vegetable-growers#vegetables)
+  4. [Disease management](https://extension.umn.edu/vegetables/disease-management)
+  5. Tomato viruses 
+
+
+## Quick facts
+  * There are more than a dozen viruses that can infect tomatoes.
+  * The most common viruses in Minnesota are tomato mosaic virus (ToMV) and tobacco mosaic virus (TMV).
+  * Viruses can cause foliar and fruit symptoms.
+  * Plant viruses can only be identified by lab testing.
+  * There is no cure for plant viruses, management actions should be focused on preventing virus spread.
+
+
+## How to tell viruses apart from other tomato issues
+[![Three tomatoes with lumpy surfaces and irregular, wavy patterns of discoloration.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_medium/public/tomato-spotted-wilt-fruit.jpg?itok=L1sUQp09) ](https://extension.umn.edu/sites/extension.umn.edu/files/tomato-spotted-wilt-fruit.jpg "Tomato spotted wilt virus on fruit. Photo: Whitney Cranshaw, Colorado State University, Bugwood.org")
+Distorted, discolored fruit infected by tomato spotted wilt virus
+Many viruses produce similar symptoms.
+  * If plants are infected early, they may appear yellow and stunted overall.
+  * Mottled light and dark green on leaves.
+  * Leaves may be curled, malformed, or reduced in size.
+  * Spots of dead leaf tissue may become apparent with certain varieties at warm temperatures.
+  * Fruits may ripen unevenly.
+  * Reduced fruit number and size.
+  * Fruit with raised or depressed off-color circles on fruit.
+  * Fruits may show internal browning just under the skin (brownwall).
+
+
+Viruses can be very hard to tell apart from each other, the naked eye can only diagnose that an issue is potentially caused by a virus. Getting a firm diagnosis can only be accomplished by submitting a sample to a lab such as the [University of Minnesota Plant DiseaseClinic Link is external](http://pdc.umn.edu/).
+## Biology 
+[![Shrunken, thinning tomato leaves.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_medium/public/leaf-viral-disease.jpg?itok=3peoL0Mx) ](https://extension.umn.edu/sites/extension.umn.edu/files/leaf-viral-disease.jpg)
+Tobacco mosaic virus symptoms on a tomato seedling
+There are many viruses that can infect tomatoes. They are often capable of infecting many other species of plants as well. For example, tomato mosaic virus most often infects tomatoes, but can also infect pepper, potato, apple, pear, cherry and numerous weeds, including pigweed and lamb's quarters.
+Tobacco mosaic virus can infect ornamentals and weeds including cucumber, lettuce, beet, pepper, tomato, petunia, jimson weed and horsenettle. The symptoms for each virus on each host appear differently, though there are some commonalities.
+Each species of virus has its own specific biology. 
+  * The source of the virus can be other plants, plant debris, seeds and insects.
+  * Thrips and aphids spread some viruses, especially in transplant production settings.
+  * Hands, tools and clothes can spread viruses when doing normal activities like plant tying, removing suckers and harvesting.
+
+
+## Managing tomato viruses in the home garden
+[![Shrunken, discolored, and distorted tomato leaves.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/cucumber-mosaic-virus-tomato-leaves.jpg?itok=BnVzz4Sl) ](https://extension.umn.edu/sites/extension.umn.edu/files/cucumber-mosaic-virus-tomato-leaves.jpg)
+Distorted leaves produced by cucumber mosaic virus
+### Monitor your garden for tomato viruses
+  * Many viruses cause similar symptoms, but it is impossible to confirm without a diagnosis from a plant pathology lab.
+  * Herbicide damage from products used on lawns can often be mistaken for viruses in home gardens. For information on this, see [Herbicide injury on garden plants](https://extension.umn.edu/node/40266#and-dicamba-injury-2731810).
+  * You also can send plants to the [University of Minnesota Plant DiseaseClinic Link is external](https://pdc.umn.edu/) for diagnosis.
+
+
+### Resistant varieties
+  * There are resistant varieties available for some tomato viruses.
+  * Look for abbreviations like ToMV and TMV in your seed catalog, as well as specific catalog codes for disease resistance.
+  * No variety can completely protect plants from all tomato viruses.
+
+
+### Physical controls
+Remove plants that you suspect may be infected with a virus so they do not spread the virus in the garden. Do not compost them.
+## Managing tomato viruses on farms
+[![Discolored and distorted tomato leaves surrounding tomato fruit with splotchy coloration and dark, pocked spots.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_small/public/tomato-spotted-wilt-virus-fruit.jpg?itok=A0pkm4Ee) ](https://extension.umn.edu/sites/extension.umn.edu/files/tomato-spotted-wilt-virus-fruit.jpg)
+Tomato spotted wilt virus symptoms on fruit and foliage
+### Monitor for tomato viruses
+Scout plants regularly. If plants displaying symptoms of viruses are found, remove the entire plant (including roots), bag the plant, and send it to the [University of Minnesota Plant DiseaseClinic Link is external](https://pdc.umn.edu/) for diagnosis.
+### Resistant varieties
+  * There are numerous tomato varieties that are resistant to one or the other of the viruses. These are usually denoted in seed catalogs, often with the code ToMV after the variety name if resistant to tomato mosaic virus and TMV if resistant to tobacco mosaic virus.
+  * There are only a few varieties that are resistant to both viruses.
+  * Several popular rootstocks for grafted tomatoes can also confer resistance to varieties that may not normally be resistant.
+  * An extensive list of resistant tomato varieties can be found on the [Cornell University Vegetablewebsite Link is external](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/disease-resistant-vegetable-varieties/disease-resistant-tomato-varieties/).
+
+
+### Cultural practices
+#### Start the season with un-infected transplants
+  * Use certified disease-free seed or treat your own seed. 
+    * Soak seeds in a 10% solution of trisodium phosphate (Na3PO4) for at least 15 minutes.
+    * Heat dry seeds to 158 °F and hold them at that temperature for two to four days.
+    * Hot water treatment is not adequate for some tomato viruses. 
+  * Purchase transplants only from reputable sources. Ask about the sanitation procedures they use to prevent disease.
+  * Inspect transplants prior to purchase. Choose only transplants showing no clear symptoms.
+  * Avoid producing transplants in greenhouses that also contain perennial ornamentals, as they can be a reservoir of viruses.
+
+
+#### Rotation
+  * Avoid planting in fields where tomato root debris is present, as the virus can survive long-term in roots.
+
+
+#### Prevent and slow the spread of viruses
+  * Wash hands with soap and water before and during the handling of plants to reduce potential spread between plants.
+
+
+#### Good sanitation
+  * Disinfect tools regularly — ideally between working on each plant, as plants can be infected before showing obvious symptoms. 
+    * Soaking tools for 1 minute in a 1:9 dilution of germicidal bleach is highly effective.
+    * A 1-minute soak in a 20% weight/volume solution of nonfat dry milk and water is effective for some viruses.
+    * When pruning plants, have two pruners and alternate between them to allow proper soaking time between plants.
+  * Avoid using tobacco products around tomato plants, and wash hands after using tobacco products and before working with the plants. Tobacco in cigarettes and other tobacco products may be infected with either ToMV or TMV, both of which could spread to the tomato plants.
+  * If a virus is confirmed, employ stringent sanitation procedures to reduce spread to other plants, fields, tunnels and greenhouses. 
+    * Completely pull up and burn infected plants. Do not compost infected plant material.
+    * After working with diseased plants, thoroughly disinfect all tools and hands as outlined above.
+    * For added security against spread, keep separate tools for working in the diseased area and avoid working with healthy plants after working in an area with diseased plants.
+    * At the end of the season, burn all plants from diseased areas, even healthy-appearing ones, or bury them away from vegetable production areas.
+    * Disinfect stakes, ties, wires or any other equipment between growing seasons using the methods noted above.
+
+
+### Using pesticides
+There are currently no chemical options that are effective against either virus. Management of aphids and thrips during transplant production can help reduce the spread of plant viruses.
+Authors: Marissa Schuh, horticultural IPM Extension educator, Anna Johnson, Michelle Grabowski and Angela Orshinsky
+Reviewed by Natalie Hoidal, Extension educator
+Reviewed in 2021 
+[Fruit and vegetable farming](https://extension.umn.edu/fruit-and-vegetable-farming)
+##  [Pest management](https://extension.umn.edu/fruit-and-vegetable-farming#pest)
+  * [Diagnose plantproblems Link is external](https://apps.extension.umn.edu/garden/diagnose/)
+  * [Disease management for vegetable crops](https://extension.umn.edu/vegetables/disease-management)
+  * [Fruit and vegetable insects](https://extension.umn.edu/yard-and-garden-insects/fruit-and-vegetable-insects)
+  * [FruitEdge Link is external](https://www.fruitedge.umn.edu/)
+  * [Pesticide safety licensing, certification and resources](https://extension.umn.edu/pesticide-safety-and-environmental-education/pesticide-safety-and-certification)
+  * [VegEdge Link is external](https://www.vegedge.umn.edu/)
+
+
+[Print](https://extension.umn.edu/#print)[Facebook](https://extension.umn.edu/#facebook)[Twitter](https://extension.umn.edu/#twitter)[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fextension.umn.edu%2Fdisease-management%2Ftomato-viruses&title=Tomato%20viruses)
+Page survey
+## 
+Connect with Extension
+[Contact](https://extension.umn.edu/about-extension/contact-us) | 612-624-1222 | mnext@umn.edu
+[ Link is external](https://www.facebook.com/UofMNExt) [ Link is external](https://twitter.com/UMNExt) [ Link is external](https://www.youtube.com/UofMNExt) [ Link is external](https://www.instagram.com/umnextension) [ Link is external](https://www.linkedin.com/company/uofmextension)
+## Accessibility
+At Extension, we strive to make our website accessible to all. The [ W3C Web Content Accessibility Guidelines2.1 Link is external](http://www.w3.org/TR/WCAG), level AA, serve as the Web accessibility standards for the University of Minnesota. 
+This website is available in English and Spanish. 
+Select Language English Spanish
+© 2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer. This work is supported by the U.S. Department of Agriculture’s National Institute of Food and Agriculture. 
+[Report Web Accessibility Issues Link is external](https://z.umn.edu/report-accessibility-issue?ref_url=https://extension.umn.edu/disease-management/tomato-viruses) | [Privacy Statement Link is external](http://privacy.umn.edu) | [Staff intranet Link is external](https://myextension.umn.edu)
+  
+
+©2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer.
+  
+![A QR code linking to the current webpage.](https://api.qrserver.com/v1/create-qr-code/?size=100x100&data==https://extension.umn.edu/disease-management/tomato-viruses)  
+
+Please scan the above QR code to visit the live webpage for links.
+https://extension.umn.edu/disease-management/tomato-viruses
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://extension.umn.edu/disease-management/tomato-viruses#addtoany "Show all")
+Back to top |   
+---|---
+
+
+================================================================================
+
+## Source 3: https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/
+Match Score: 0.7027027027027027
+
+[Skip Navigation or Skip to Content](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/#article-text)
+[![UF/IFAS logo](https://blogs.ifas.ufl.edu/stlucieco/wp-content/themes/cornerstone-main/css/IFAS-White-orange-line-logo.svg)![UF/IFAS Logo](https://blogs.ifas.ufl.edu/stlucieco/wp-content/themes/cornerstone-main/css/uf-ifas-black.png)](http://ifas.ufl.edu/)
+# **[Blogs](https://blogs.ifas.ufl.edu/global)**
+  * [](https://blogs.ifas.ufl.edu/global/search-results/)
+  * [About](https://blogs.ifas.ufl.edu/about/)
+  * [Home](https://blogs.ifas.ufl.edu/global)
+  * [Blog Directory](https://blogs.ifas.ufl.edu/ufifas-blog-directory/)
+  * [Subscribe](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)
+
+
+  * [Agriculture](https://blogs.ifas.ufl.edu/global/category/agriculture/)
+    * [Agribusiness](https://blogs.ifas.ufl.edu/global/category/agriculture/agribusiness/)
+    * [Crops](https://blogs.ifas.ufl.edu/global/category/agriculture/crops/)
+    * [Farm Management](https://blogs.ifas.ufl.edu/global/category/agriculture/farm-management/)
+    * [Horticulture](https://blogs.ifas.ufl.edu/global/category/agriculture/horticulture/)
+    * [Livestock](https://blogs.ifas.ufl.edu/global/category/agriculture/livestock/)
+    * [Pests & Disease](https://blogs.ifas.ufl.edu/global/category/agriculture/pests-and-disease/)
+    * [Turf](https://blogs.ifas.ufl.edu/global/category/agriculture/turf/)
+  * [Natural Resources](https://blogs.ifas.ufl.edu/global/category/natural-resources/)
+    * [Coasts & Marine](https://blogs.ifas.ufl.edu/global/category/natural-resources/coasts-and-marine/)
+    * [Conservation](https://blogs.ifas.ufl.edu/global/category/natural-resources/conservation/)
+    * [Forests](https://blogs.ifas.ufl.edu/global/category/natural-resources/forests/)
+    * [Invasive Species](https://blogs.ifas.ufl.edu/global/category/natural-resources/invasivespecies/)
+    * [Recreation](https://blogs.ifas.ufl.edu/global/category/natural-resources/recreation/)
+    * [Water](https://blogs.ifas.ufl.edu/global/category/natural-resources/water/)
+    * [Wildlife](https://blogs.ifas.ufl.edu/global/category/natural-resources/wildlife/)
+  * [Home Landscapes](https://blogs.ifas.ufl.edu/global/category/home-landscapes/)
+    * [Fruits & Vegetables](https://blogs.ifas.ufl.edu/global/category/home-landscapes/fruits-and-vegetables/)
+    * [Florida-Friendly Landscaping](https://blogs.ifas.ufl.edu/global/category/home-landscapes/florida-friendly-landscaping/)
+    * [Lawn](https://blogs.ifas.ufl.edu/global/category/home-landscapes/lawn/)
+    * [Pests & Disease ](https://blogs.ifas.ufl.edu/global/category/home-landscapes/pests-and-disease-home-landscapes/)
+  * [Work & Life](https://blogs.ifas.ufl.edu/global/category/work-and-life/)
+    * [Disaster Preparation](https://blogs.ifas.ufl.edu/global/category/work-and-life/disaster-preparation/)
+    * [Food Safety](https://blogs.ifas.ufl.edu/global/category/work-and-life/food-safety/)
+    * [Health & Nutrition](https://blogs.ifas.ufl.edu/global/category/work-and-life/health-and-nutrition/)
+    * [Home Management](https://blogs.ifas.ufl.edu/global/category/work-and-life/home-management/)
+    * [Money Matters](https://blogs.ifas.ufl.edu/global/category/work-and-life/money-matters/)
+    * [Relationships & Family](https://blogs.ifas.ufl.edu/global/category/work-and-life/relationships-and-family/)
+    * [Community Volunteers](https://blogs.ifas.ufl.edu/global/category/work-and-life/community-volunteers/)
+  * [4-H & Youth](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/)
+    * [Camp](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/camp/)
+    * [Curriculum](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/curriculum/)
+    * [Clubs & Volunteers](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/clubs-and-volunteers/)
+  * [What's New](https://blogs.ifas.ufl.edu/global/whats-new/)
+
+
+  * [Agriculture](https://blogs.ifas.ufl.edu/global/category/agriculture/)
+    * [Agriculture](https://blogs.ifas.ufl.edu/global/category/agriculture/)
+    * [Agribusiness](https://blogs.ifas.ufl.edu/global/category/agriculture/agribusiness/)
+    * [Crops](https://blogs.ifas.ufl.edu/global/category/agriculture/crops/)
+    * [Farm Management](https://blogs.ifas.ufl.edu/global/category/agriculture/farm-management/)
+    * [Horticulture](https://blogs.ifas.ufl.edu/global/category/agriculture/horticulture/)
+    * [Livestock](https://blogs.ifas.ufl.edu/global/category/agriculture/livestock/)
+    * [Pests & Disease](https://blogs.ifas.ufl.edu/global/category/agriculture/pests-and-disease/)
+    * [Turf](https://blogs.ifas.ufl.edu/global/category/agriculture/turf/)
+  * [Natural Resources](https://blogs.ifas.ufl.edu/global/category/natural-resources/)
+    * [Natural Resources](https://blogs.ifas.ufl.edu/global/category/natural-resources/)
+    * [Coasts & Marine](https://blogs.ifas.ufl.edu/global/category/natural-resources/coasts-and-marine/)
+    * [Conservation](https://blogs.ifas.ufl.edu/global/category/natural-resources/conservation/)
+    * [Forests](https://blogs.ifas.ufl.edu/global/category/natural-resources/forests/)
+    * [Invasive Species](https://blogs.ifas.ufl.edu/global/category/natural-resources/invasivespecies/)
+    * [Recreation](https://blogs.ifas.ufl.edu/global/category/natural-resources/recreation/)
+    * [Water](https://blogs.ifas.ufl.edu/global/category/natural-resources/water/)
+    * [Wildlife](https://blogs.ifas.ufl.edu/global/category/natural-resources/wildlife/)
+  * [Home Landscapes](https://blogs.ifas.ufl.edu/global/category/home-landscapes/)
+    * [Home Landscapes](https://blogs.ifas.ufl.edu/global/category/home-landscapes/)
+    * [Fruits & Vegetables](https://blogs.ifas.ufl.edu/global/category/home-landscapes/fruits-and-vegetables/)
+    * [Florida-Friendly Landscaping](https://blogs.ifas.ufl.edu/global/category/home-landscapes/florida-friendly-landscaping/)
+    * [Lawn](https://blogs.ifas.ufl.edu/global/category/home-landscapes/lawn/)
+    * [Pests & Disease](https://blogs.ifas.ufl.edu/global/category/home-landscapes/pests-and-disease-home-landscapes/)
+  * [Work & Life](https://blogs.ifas.ufl.edu/global/category/work-and-life/)
+    * [Work & Life](https://blogs.ifas.ufl.edu/global/category/work-and-life/)
+    * [Disaster Preparation](https://blogs.ifas.ufl.edu/global/category/work-and-life/disaster-preparation/)
+    * [Food Safety](https://blogs.ifas.ufl.edu/global/category/work-and-life/food-safety/)
+    * [Health & Nutrition](https://blogs.ifas.ufl.edu/global/category/work-and-life/health-and-nutrition/)
+    * [Home Management](https://blogs.ifas.ufl.edu/global/category/work-and-life/home-management/)
+    * [Money Matters](https://blogs.ifas.ufl.edu/global/category/work-and-life/money-matters/)
+    * [Relationships & Family](https://blogs.ifas.ufl.edu/global/category/work-and-life/relationships-and-family/)
+    * [Community Volunteers](https://blogs.ifas.ufl.edu/global/category/work-and-life/community-volunteers/)
+  * [4-H & Youth](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/)
+    * [4-H & Youth](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/)
+    * [Camp](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/camp/)
+    * [Curriculum](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/curriculum/)
+    * [Clubs & Volunteers](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/clubs-and-volunteers/)
+[Subscribe](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)
+  * [More](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)
+    * [What's New](https://blogs.ifas.ufl.edu/global/whats-new/)
+    * [About](https://blogs.ifas.ufl.edu//about/)
+    * [Home](https://blogs.ifas.ufl.edu/)
+    * [Blog Directory](https://blogs.ifas.ufl.edu//ufifas-blog-directory/)
+
+
+  * [Home](http://blogs.ifas.ufl.edu/stlucieco)
+  * [Home](https://blogs.ifas.ufl.edu/stlucieco)
+  * [Blog Directory](http://blogs.ifas.ufl.edu/ufifas-blog-directory/)
+  * [Blog Directory](https://blogs.ifas.ufl.edu/ufifas-blog-directory/)
+  * [Blogs.IFAS](http://blogs.ifas.ufl.edu)
+  * [Blogs.IFAS](https://blogs.ifas.ufl.edu)
+
+
+[Home](https://blogs.ifas.ufl.edu/) » [UF/IFAS Extension St. Lucie County](https://blogs.ifas.ufl.edu/stlucieco) » Tomato Mosaic Virus (ToMV) And Its Management 
+## Tomato Mosaic Virus (ToMV) and its Management
+Email2[Facebook3](https://www.facebook.com/sharer/sharer.php?u=https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/ "Facebook")[Twitter0](https://twitter.com/intent/tweet?url=https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/&text=Tomato%20Mosaic%20Virus%20\(ToMV\)%20and%20its%20Management "Twitter")[Reddit0](http://www.reddit.com/submit?title=Tomato%20Mosaic%20Virus%20\(ToMV\)%20and%20its%20Management&url=https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/ "Reddit")
+X[Linkedin0](https://www.linkedin.com/shareArticle?url=https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/&title=Tomato%20Mosaic%20Virus%20\(ToMV\)%20and%20its%20Management&summary=&source=)[Stumbleupon0](http://www.stumbleupon.com/submit?url=https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/&title=Tomato%20Mosaic%20Virus%20\(ToMV\)%20and%20its%20Management)
+**Notes**
+  * More than a dozen viruses have been found to infect tomatoes. Viruses might be difficult to distinguish from one another. The human eye is only capable of determining that a virus is likely to be the source of a problem. Only by sending a sample to a lab can a definitive diagnosis be made.
+  * Tomato mosaic virus (ToMV) is the most prominent virus in Florida.
+  * Viruses can induce symptoms on leaves and in fruit.
+  * Only laboratory tests can identify plant viruses.
+  * Plant viruses cannot be cured, hence management efforts should be directed toward reducing virus spread.
+  * The virus can be spread from plant to plant or by infected seeds or insects.
+  * Thrips and aphids are major vectors for some viruses.
+  * Normal plant care tasks, such as tying, removing suckers, and harvesting, can spread viruses via hands, equipment, and clothing.
+
+
+**General ToMV symptoms**
+  * Early infection may cause plants to look yellow and generally stunted.
+  * Dark and light green leaves mottling.
+  * There may be twisted, deformed, or diminished leaves.
+  * At warm temperatures, certain cultivars may show signs of dead leaf tissue.
+  * Possible uneven ripening of fruits.
+  * Decreased total fruit yield and average fruit size.
+  * Fruit with irregular, off-color spots that can be either elevated or depressed.
+  * Fruits may exhibit browning just beneath the skin (brownwall).
+
+
+[![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/1-29.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/1-141.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/2-25.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/2-94.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/3-20.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/3-80.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/4-22.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/5-60.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/6-53.png) [![](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)](https://blogs.ifas.ufl.edu/stlucieco/files/2023/03/7-45.png)
+Photo credit: [U-scout program of the University of Florida](https://plantpath.ifas.ufl.edu/u-scout/tomato/tobacco-mosaic.html)
+**Management**
+  * For several tomato viruses, there are cultivars that are resistant.
+  * Seek out disease-resistant seed varieties marked with catalog codes and abbreviations like ToMV and TMV. The resistant tomato varieties can be found here: <https://www.vegetables.cornell.edu/pest-management/disease-factsheets/disease-resistant-vegetable-varieties/disease-resistant-tomato-varieties/>
+  * If you have any plants in your garden that you suspect may be infected, remove them immediately to prevent the spread of the virus. Don’t throw them in the compost. Infected plants should be uprooted entirely and burned.
+  * Always go through reliable retailers while purchasing transplants.
+  * Make sure to inspect transplants before buying them. Be sure there are no obvious symptoms before selecting a transplant.
+  * Infected plants often exhibit no visible signs of illness, therefore it’s important to frequently disinfect tools, ideally between each plant.
+  * There are currently no effective chemical solutions against any other virus. The control of aphids and thrips during the production of transplants can aid in preventing the spread of plant viruses.
+
+
+More information: [Common Tomato High-Tunnel Production Diseases in Florida](https://edis.ifas.ufl.edu/publication/PP368)
+![unfilled heart](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/) ![filled heart](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/) 2
+by **Amir Rezazadeh** ![Avatar photo](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)  
+Posted: March 3, 2023
+* * *
+Category: [Agriculture](https://blogs.ifas.ufl.edu/stlucieco/category/agriculture/), [HOME LANDSCAPES](https://blogs.ifas.ufl.edu/stlucieco/category/home-landscapes/), [NATURAL RESOURCES](https://blogs.ifas.ufl.edu/stlucieco/category/natural-resources/)   
+Tags: [Mosaic Virus](https://blogs.ifas.ufl.edu/stlucieco/tag/mosaic-virus/), [Tomato](https://blogs.ifas.ufl.edu/stlucieco/tag/tomato/), [Tomato Disease](https://blogs.ifas.ufl.edu/stlucieco/tag/tomato-disease/), [Tomato Virus](https://blogs.ifas.ufl.edu/stlucieco/tag/tomato-virus/), [Virus](https://blogs.ifas.ufl.edu/stlucieco/tag/virus/)   
+
+* * *
+### More From Blogs.IFAS
+  * [](https://blogs.ifas.ufl.edu/stlucieco/2021/08/27/papaya-disease-anthracnose/)[**Papaya Disease: Anthracnose**](https://blogs.ifas.ufl.edu/stlucieco/2021/08/27/papaya-disease-anthracnose/)
+  * [](https://blogs.ifas.ufl.edu/stlucieco/2021/08/12/how-to-apply-for-pesticide-license-examination/)[**How to Apply for the Pesticide License Examination**](https://blogs.ifas.ufl.edu/stlucieco/2021/08/12/how-to-apply-for-pesticide-license-examination/)
+  * [](https://blogs.ifas.ufl.edu/stlucieco/2021/09/13/how-many-avocado-varieties-do-you-know-which-one-is-best-for-guacamole/)[**How Many Avocado Varieties do you know? Which one is best for Guacamole?**](https://blogs.ifas.ufl.edu/stlucieco/2021/09/13/how-many-avocado-varieties-do-you-know-which-one-is-best-for-guacamole/)
+  * [](https://blogs.ifas.ufl.edu/stlucieco/2024/05/06/downtown-fort-pierce-waterfront-birding-bioblitz/)[**Downtown Fort Pierce Waterfront Birding Bioblitz**](https://blogs.ifas.ufl.edu/stlucieco/2024/05/06/downtown-fort-pierce-waterfront-birding-bioblitz/)
+
+
+* * *
+##### Author Profile
+###### **[Amir Rezazadeh](https://blogs.ifas.ufl.edu/stlucieco/author/amir2558)**
+![Avatar photo](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/)
+Amir Rezazadeh serves as the Multi-County Fruit and Field Crops Extension Agent in St. Lucie and Indian River Counties. Amir focuses on commercial fruit crops production, and he provides comprehensive need-based educational programs for local growers. ...
+##### Links
+  * [Blogs.IFAS](http://blogs.ifas.ufl.edu)
+  * [Solutions for Your Life](http://sfyl.ifas.ufl.edu)
+  * [UF/IFAS](http://ifas.ufl.edu)
+
+
+### Search By Date
+Select Month December 2025 (1) October 2025 (7) September 2025 (5) August 2025 (8) July 2025 (6) June 2025 (4) May 2025 (2) April 2025 (7) March 2025 (7) February 2025 (5) January 2025 (2) December 2024 (3) November 2024 (1) October 2024 (3) September 2024 (3) August 2024 (3) July 2024 (4) June 2024 (7) May 2024 (3) April 2024 (5) March 2024 (1) February 2024 (3) January 2024 (2) October 2023 (2) September 2023 (4) August 2023 (7) July 2023 (1) June 2023 (7) May 2023 (4) April 2023 (3) March 2023 (6) February 2023 (4) January 2023 (5) October 2022 (2) September 2022 (3) August 2022 (1) July 2022 (3) June 2022 (9) May 2022 (4) April 2022 (3) March 2022 (5) February 2022 (5) January 2022 (11) December 2021 (2) November 2021 (4) October 2021 (4) September 2021 (5) August 2021 (11) July 2021 (9) June 2021 (13) May 2021 (10) April 2021 (3) March 2021 (3) February 2021 (4) January 2021 (6) November 2020 (2) October 2020 (5) September 2020 (5) August 2020 (10) July 2020 (7) June 2020 (12) May 2020 (13) April 2020 (10) March 2020 (5) January 2020 (4) October 2019 (1) September 2019 (1) August 2019 (3) July 2019 (1) June 2019 (4) May 2019 (3) April 2019 (1) March 2019 (2) February 2019 (2) December 2018 (2) November 2018 (1) October 2018 (1) September 2018 (1) August 2018 (3) July 2018 (3) June 2018 (6) May 2018 (1) March 2018 (2) February 2018 (4) January 2018 (7) December 2017 (3) November 2017 (2) October 2017 (6) September 2017 (2) August 2017 (15) July 2017 (5) June 2017 (2) March 2017 (1) January 2017 (1) August 2015 (1) July 2014 (1) May 2014 (1) July 2008 (1)
+### Explore by Category
+Select Category Change Category (100) Agriculture (187) 4-H & Youth (54) Camp (5) Clubs & Volunteers (11) Curriculum (5) UF/IFAS Teaching (4) Agribusiness (8) Crops (12) Farm Management (9) Horticulture (52) Livestock (10) Pests & Disease (33) Turf (19) NATURAL RESOURCES (177) Coasts & Marine (37) Conservation (54) Forests (10) Recreation (22) Water (41) Wildlife (76) HOME LANDSCAPES (156) Fruits & Vegetables (18) Florida-Friendly Landscaping (62) Lawn (26) Pests & Disease (35) Work & Life (77) Disaster Preparation (12) Food Safety (15) Health & Nutrition (18) Home Management (12) Money Matters (61) Relationships & Family (9) Community Volunteers (15) Events (19) UF/IFAS (10) Invasive Species (43) Welcome (1) UF/IFAS Research (9) Professional Development (8) UF/IFAS Extension (112) UF/IFAS (6) SFYL Hot Topic (8) Uncategorized (9)
+##### Subscribe
+Get a daily or weekly email digest.
+  * [](https://www.facebook.com/UFIFASNews)
+  * [](https://twitter.com/UF_IFAS)
+  * [](https://www.pinterest.com/ufifassolutions/)
+  * [](https://www.youtube.com/user/IFASVideo)
+  *   * [](https://www.instagram.com/ufifas_solutions/)
+
+
+##### Categories
+  * [Agriculture](https://blogs.ifas.ufl.edu/global/category/agriculture/)
+  * [Natural Resources](https://blogs.ifas.ufl.edu/global/category/natural-resources/)
+  * [Home Landscapes](https://blogs.ifas.ufl.edu/global/category/home-landscapes/)
+  * [Work & Life](https://blogs.ifas.ufl.edu/global/category/work-and-life/)
+  * [4-H & Youth](https://blogs.ifas.ufl.edu/global/category/4-h-and-youth/)
+
+
+##### Community
+  * [About](https://blogs.ifas.ufl.edu/about/)
+  * [Feedback](https://blogs.ifas.ufl.edu/contact/)
+  * [Blogging Directory](https://blogs.ifas.ufl.edu/ufifas-blog-directory/)
+  * [Guidelines](https://blogs.ifas.ufl.edu/community-guidelines/)
+  * [What's New](https://blogs.ifas.ufl.edu/global/whats-new/)
+  * [Login](https://blogs.ifas.ufl.edu/stlucieco/wp-admin/)
+
+
+##### Policy
+  * [UF Privacy](https://privacy.ufl.edu/privacy-policies-and-procedures/onlineinternet-privacy-statement/)
+  * [SSN Privacy](https://privacy.ufl.edu/guidance/social-security-numbers--/)
+  * [Google Privacy](https://policies.google.com/privacy?hl=en-US)
+  * [IFAS Web Policy](https://imm.ifas.ufl.edu/6_150/6150-5.htm)
+  * [EEO Statement](https://ics.ifas.ufl.edu/uf-ifas-legal-statements/)
+
+
+Copyright © 2025
+[GO TO TOP](https://blogs.ifas.ufl.edu/stlucieco/2023/03/03/tomato-mosaic-virus-tomv-and-its-management/#top)
+[University of Florida](https://www.ufl.edu/) [IFAS](https://ifas.ufl.edu/)
+×
+## **Subscribe For More Great Content**
+Email Address *
+First Name 
+Last Name 
+**IFAS Blogs Categories**  
+  
+
+  * Agriculture
+  * Natural Resources
+  * Home Landscapes
+  * Work & Life
+  * 4-H & Youth
+  * All Categories
+  * En Espanol
+
+
+
+
+================================================================================
+
+## Source 4: https://ipm.cahnr.uconn.edu/mosaic-diseases-of-tomatoes/
+Match Score: 0.7727272727272727
+
+Our websites may use cookies to personalize and enhance your experience. By continuing without changing your cookie settings, you agree to this collection. For more information, please see our [University Websites Privacy Notice](https://privacy.uconn.edu/university-website-notice/).
+OK More Information
+[Skip to Navigation](https://ipm.cahnr.uconn.edu/mosaic-diseases-of-tomatoes/#nav-wrapper) [Skip to UConn Search](https://ipm.cahnr.uconn.edu/mosaic-diseases-of-tomatoes/#uconn-search) [Skip to Content](https://ipm.cahnr.uconn.edu/mosaic-diseases-of-tomatoes/#content)
+# UConn Cookie Information
+What are Cookies? Authentication Cookies Analytics Cookies Opt Out
+**Web cookies** (also called **HTTP cookies** , **browser cookies** , or simply **cookies**) are small pieces of data that websites store on your device (computer, phone, etc.) through your web browser. They are used to remember information about you and your interactions with the site.
+### Purpose of Cookies:
+  1. **Session Management** :
+     * Keeping you logged in
+     * Remembering items in a shopping cart
+     * Saving language or theme preferences
+  2. **Personalization** :
+     * Tailoring content or ads based on your previous activity
+  3. **Tracking & Analytics**:
+     * Monitoring browsing behavior for analytics or marketing purposes
+
+
+* * *
+### Types of Cookies:
+  1. **Session Cookies** :
+     * Temporary; deleted when you close your browser
+     * Used for things like keeping you logged in during a single session
+  2. **Persistent Cookies** :
+     * Stored on your device until they expire or are manually deleted
+     * Used for remembering login credentials, settings, etc.
+  3. **First-Party Cookies** :
+     * Set by the website you're visiting directly
+  4. **Third-Party Cookies** :
+     * Set by other domains (usually advertisers) embedded in the website
+     * Commonly used for tracking across multiple sites
+
+
+**Authentication cookies** are a special type of web cookie used to **identify and verify** a user after they log in to a website or web application.
+* * *
+### What They Do:
+Once you log in to a site, the server creates an authentication cookie and sends it to your browser. This cookie:
+  * Proves to the website that you're logged in
+  * Prevents you from having to log in again on every page you visit
+  * Can persist across sessions if you select "Remember me"
+
+
+* * *
+### What's Inside an Authentication Cookie?
+Typically, it contains:
+  * A **unique session ID** (not your actual password)
+  * Optional metadata (e.g., expiration time, security flags)
+
+
+**Analytics cookies** are cookies used to **collect data about how visitors interact with a website**. Their primary purpose is to help website owners understand and improve user experience by analyzing things like:
+  * How users navigate the site
+  * Which pages are most/least visited
+  * How long users stay on each page
+  * What device, browser, or location the user is from
+
+
+* * *
+### What They Track:
+Some examples of data analytics cookies may collect:
+  * Page views and time spent on pages
+  * Click paths (how users move from page to page)
+  * Bounce rate (users who leave without interacting)
+  * User demographics (location, language, device)
+  * Referring websites (how users arrived at the site)
+
+
+Here’s how you can disable cookies in common browsers:
+### 1. Google Chrome
+  * Open Chrome and click the three vertical dots in the top-right corner.
+  * Go to **Settings** > **Privacy and security** > **Cookies and other site data**.
+  * Choose your preferred option:
+    * **Block all cookies** (not recommended, can break most websites).
+    * **Block third-party cookies** (can block ads and tracking cookies).
+
+
+### 2. Mozilla Firefox
+  * Open Firefox and click the three horizontal lines in the top-right corner.
+  * Go to **Settings** > **Privacy & Security**.
+  * Under the **Enhanced Tracking Protection** section, choose **Strict** to block most cookies or **Custom** to manually choose which cookies to block.
+
+
+### 3. Safari
+  * Open Safari and click **Safari** in the top-left corner of the screen.
+  * Go to **Preferences** > **Privacy**.
+  * Check **Block all cookies** to stop all cookies, or select options to block third-party cookies.
+
+
+### 4. Microsoft Edge
+  * Open Edge and click the three horizontal dots in the top-right corner.
+  * Go to **Settings** > **Privacy, search, and services** > **Cookies and site permissions**.
+  * Select your cookie settings from there, including blocking all cookies or blocking third-party cookies.
+
+
+### 5. On Mobile (iOS/Android)
+  * For Safari on iOS: Go to **Settings** > **Safari** > **Privacy & Security** > **Block All Cookies**.
+  * For Chrome on Android: Open the app, tap the three dots, go to **Settings** > **Privacy and security** > **Cookies**.
+
+
+### Be Aware:
+Disabling cookies can make your online experience more difficult. Some websites may not load properly, or you may be logged out frequently. Also, certain features may not work as expected.
+Close
+[ UConn ](https://uconn.edu/) [ University of Connecticut  ](https://uconn.edu/)
+[ Search University of Connecticut Search UConn ](https://uconn.edu/search)
+A to Z Index UConn A to Z Index
+[ Site A-Z ](https://ipm.cahnr.uconn.edu/a-z-index)
+* * *
+[](https://uconn.edu/az)
+[College of Agriculture, Health and Natural Resources](https://cahnr.uconn.edu/)
+# [Integrated Pest Management](https://ipm.cahnr.uconn.edu/)
+Search this Site Search in https://ipm.cahnr.uconn.edu/>Search
+Toggle navigation Menu [Integrated Pest Management](https://ipm.cahnr.uconn.edu/)
+[Skip to content](https://ipm.cahnr.uconn.edu/mosaic-diseases-of-tomatoes/#content)
+  * [Home](https://ipm.cahnr.uconn.edu)
+  * [Manejo Integrado de Plagas](https://ipm.cahnr.uconn.edu/manejo-integrado-de-plagas/)
+  * [Program Areas](https://ipm.cahnr.uconn.edu/program-areas/)
+    * [Cut Flowers](https://ipm.cahnr.uconn.edu/cut-flowers/)
+    * [Fruit](https://ipm.cahnr.uconn.edu/fruit/)
+    * [Greenhouse](https://ipm.cahnr.uconn.edu/greenhouse/)
+    * [Invasive Species](https://ipm.cahnr.uconn.edu/invasive-species/)
+    * [Nursery](https://ipm.cahnr.uconn.edu/nursery/)
+    * [Pesticide Safety Education Program](https://ipm.cahnr.uconn.edu/pesticide/)
+    * [Plant Diagnostic Laboratory](https://plant.lab.uconn.edu/)
+    * [Pollinators](https://ipm.cahnr.uconn.edu/pollinators/)
+    * [School IPM](https://ipm.cahnr.uconn.edu/school-ipm/)
+    * [Turf & Landscape](https://ipm.cahnr.uconn.edu/turf-landscape/)
+    * [Vegetable IPM](https://ipm.cahnr.uconn.edu/vegetables/)
+  * [Publications](https://ipm.cahnr.uconn.edu/publications-2/)
+    * [Annual Reports](https://ipm.cahnr.uconn.edu/annual-reports/)
+    * [Crop Talk](https://ipm.cahnr.uconn.edu/crop-talk/)
+    * [Factsheets](https://ipm.cahnr.uconn.edu/factsheets/)
+    * [Pest Messages](https://ipm.cahnr.uconn.edu/pest-messages/)
+    * [Publicaciones en Español](https://ipm.cahnr.uconn.edu/spanish-resources/)
+  * [Videos](https://ipm.cahnr.uconn.edu/videos/)
+    * [Fruits & Vegetables](https://ipm.cahnr.uconn.edu/fruits-vegetables/)
+    * [Greenhouse](https://ipm.cahnr.uconn.edu/greenhouse-videos/)
+    * [Outreach](https://ipm.cahnr.uconn.edu/plant-science/)
+    * [Turfgrass](https://ipm.cahnr.uconn.edu/turfgrass/)
+    * [Webinars](https://ipm.cahnr.uconn.edu/webinars/)
+  * [Events](https://ipm.cahnr.uconn.edu/events/)
+  * [About](https://ipm.cahnr.uconn.edu/about/)
+    * [News](https://ipm.cahnr.uconn.edu/blog/)
+    * [Our Team](https://ipm.cahnr.uconn.edu/our-team/)
+    * [Contact Us](https://ipm.cahnr.uconn.edu/contact/)
+    * [Resources](https://ipm.cahnr.uconn.edu/resources/)
+
+
+Search this Site Search in https://ipm.cahnr.uconn.edu/>Search
+# Mosaic Diseases of Tomatoes
+**Common Mosaic and Cucumber Mosaic**
+**Pathogens.** Tobacco mosaic virus (TMV) and the closely related tomato mosaic virus (ToMV) cause common mosaic; cucumber mosaic virus (CMV) causes cucumber mosaic. Both diseases cause stunting of the plants and a lowering of yield. For both diseases, symptoms can vary widely, depending on the age of the plant, the variety of tomato, the strain of the virus causing the disease, and the environmental conditions.
+TMV is a worldwide pathogen and one of the first plant viruses that scientists described. It has been important in Europe since the mid-1800s. In the United States, it was first reported in Connecticut on tobacco in 1899 and on tomato in 1909. It has a very wide range of hosts, including tomato and the related plants of eggplant, nightshade weeds, pepper, potato, and tobacco. TMV is seen on apple, beet, sugar beet, buckwheat, currant, grape, pear, spinach, and turnip, as well. In addition, ornamentals, foxglove, phlox, snapdragon, zinnia, and weeds of the amaranth and goosefoot families are affected.
+CMV is another widespread virus. It was first reported in the 1900’s in several places in North America. It is now considered to be worldwide. It has a very wide host range, which includes tomato, carrot, celery, cucurbits, legumes, lettuce, spinach, pepper, dahlia, delphinium, columbine, geranium, petunia, phlox, zinnia, viola, and many weeds, such as chickweed, pokeweed, and milkweed.
+**Symptoms.** Common mosaic (TMV/ToMV) often causes leaves to be stunted or elongated, in a condition called “fernleaf.” This name is due to the strong resemblance of these leaves to leaves of many kinds of ferns. The youngest leaves may be curled. Leaves may be mottled yellow and dark green. This is the symptom which gives the disease the name “mosaic.” The dark green areas may be raised. Mottling usually occurs most severely on plants grown under low light and low temperature, conditions which may exist in a greenhouse during the winter. Leaf stunting and distortion are usually worse under these conditions, as well.
+Stem streaking occasionally occurs with dark streaks that are either sparse and short or prevalent and long. Such stems are easily broken and have brown areas inside. Fruit is rarely affected. It may be mottled or a brownish bronze color inside, which can be seen through the thin skin of the fruit. Fruit may show uneven ripening or yellow rings, as well.
+Severe strains of TMV/ToMV cause the lower leaves to turn downward at the petiole, become rough and crinkled or corrugated, and possibly cause the leaflets to curl downward at the edges. Younger leaves may have extensive yellow to white areas with dark green blisters.
+When some tomato varieties are infected with TMV/ToMV and kept at high temperature conditions (80o to 85o F) for a prolonged time, they develop dead areas on leaves, stems and roots.
+Cucumber mosaic virus (CMV) causes plants to become yellow, bushy and very stunted. Leaves may be extremely distorted and malformed. Leaflets are often very narrow – this is called “shoestring”. Often the leaves on one portion of the plant (e.g., the top or the bottom) show severe symptoms, while those higher or lower in the plant are less affected. Other leaf symptoms include a yellow and green mottling similar to tobacco mosaic symptoms. Severely affected plants produce few fruit.
+**Identification of the Diseases.** It is difficult to diagnose which virus is present without the assistance of an experienced diagnostician. The fernleaf and the shoestring symptoms are very similar, and the mosaic symptoms are indistinguishable. Control and prevention measures are very different for the two diseases, so accurate diagnosis is important.
+**Prevention.** TMV is spread readily by touch. The virus can survive on clothing in bits of plant debris for about two years, and can easily enter a new plant from a brief contact with a worker’s contaminated hands or clothing. Tobacco products can carry the virus, and it can survive on the hands for hours after touching the tobacco product. Ensure that workers do not carry or use tobacco products near the plants, and wash well (with soap to kill the virus) after using tobacco products. Ensure that workers wear clothing not contaminated with tomato, tobacco or other host-plant material. Exclude non-essential people from greenhouses and growing areas.
+Choose resistant varieties. Use disease-free seed and transplants, preferably certified ones. Avoid the use of freshly harvested seed (2 years old is best if non-certified seed is used). Seed treatment with heat (2 to 4 days at 158o F using dry seed) or trisodium phosphate (10% solution for 15 minutes) has been shown to kill the virus on the outside of the seed and, often, most of the virus inside the seed as well. Care must be taken to not kill the seeds, though. Use a two-year rotation away from susceptible species. In greenhouses, it is best to use fresh soil, as steaming soil is not 100% effective in killing the virus. If soil is to be steamed, remove all parts of the plant from the soil, including roots. Carefully clean all plant growing equipment and all greenhouse structures that come into contact with plants.
+When working with plants, especially when picking out seedlings or transplanting, spray larger plants with a skim milk solution or a solution made of reconstituted powdered or condensed milk. Frequently dip hands, but not seedlings, into the milk. Wash hands frequently with soap while working with plants, using special care to clean out under nails. Rinse well after washing. Tools should be washed thoroughly, soaked for 30 minutes in 3% trisodium phosphate and not rinsed.
+Another method for control of this disease is to artificially inoculate plants with a weak strain of the virus. This will not cause symptoms on the plants but protect them against disease-causing strains of the virus. This is used commonly in Europe, but strains of the virus are not yet available in the United States due to concerns about the possibility of the weak virus strains causing disease on the plants.
+Cucumber mosaic is spread in a nonpersistant manner by aphids. It is not spread by seed. Control weeds, many of which are host species. Surrounding tomato fields with a taller, non-susceptible plant, such as corn, may help shield the plants from aphids blowing in from other areas. See current recommendations for control of aphids, although it is generally considered that insecticides will not control this disease. The aphids pick the virus up from the plants in about a minute and are able to spread it immediately. Insecticides take longer than this to kill the aphids. Mineral oil sprays can be used to prevent the virus from being transmitted.
+At this time there are no tomato varieties resistant to CMV.
+References.
+  * Sherf, A.F. and A. A. MacNab. 1986._Vegetable Diseases and Their Control_. John Wiley and Sons, New York.
+  * Zitter, T.A. 1991. Cucumber Mosaic in _Compendium of Tomato Diseases._
+  * Zitter, T.A. 1991. Tomato Mosaic and Tobacco Mosaic in
+
+
+By: Pamela S. Mercure, IPM Program Assistant, University of Connecticut, 1998
+Reviewed by: T. Jude Boucher, IPM, University of Connecticut. 2012
+The information in this document is for educational purposes only. The recommendations contained are based on the best available knowledge at the time of publication. Any reference to commercial products, trade or brand names is for information only, and no endorsement or approval is intended. The Cooperative Extension System does not guarantee or warrant the standard of any product referenced or imply approval of the product to the exclusion of others which also may be available. The University of Connecticut, Cooperative Extension System, College of Agriculture and Natural Resources is an equal opportunity program provider and employer.
+![CAHNR wordmark](https://ipm-cahnr.media.uconn.edu/wp-content/uploads/sites/3216/2021/05/top_FFF.png)
+  * [Facebook](https://www.facebook.com/uconnextension/)
+  * [Instagram](https://www.instagram.com/uconnextension/)
+  * [LinkedIn](https://www.linkedin.com/company/uconn-extension/)
+  * [Twitter](https://twitter.com/UConnExtension)
+  * [YouTube](https://www.youtube.com/user/uconnextension)
+
+
+This work is supported by the Crop Protection and Pest Management Program [grant no. 2021-70006-35582] from the USDA National Institute of Food and Agriculture. Any opinions, findings, conclusions, or recommendations expressed in this publication are those of the author(s) and do not necessarily reflect the view of the U.S. Department of Agriculture.
+  * © [University of Connecticut](http://uconn.edu)
+  * [Disclaimers, Privacy & Copyright](http://uconn.edu/disclaimers-privacy-copyright/)
+  * [Accessibility](https://accessibility.uconn.edu/)
+  * [Webmaster Login](https://ipm.cahnr.uconn.edu/wp-admin/)
+  * [A-Z Index](https://ipm.cahnr.uconn.edu/a-z-index/)
+
+
+![](https://prod.ally.ac//static/shared/img/icons/iconAllyDownload-IC-White.9750b42d5d7fe4baf2432a3dc743a1a3.svg) ![](https://prod.ally.ac//static/shared/img/icons/iconAllyDownload-IC-Black.edde979ad5266d2085fee7571f1af90f.svg) Download alternative formats ...
+
+
+================================================================================
+
+## Source 5: https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants
+Match Score: 0.7027027027027027
+
+[Skip to content](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#content "Skip to content")
+[ ![The Scientific Gardener](https://thescientificgardener.com/wp-content/uploads/2022/01/cropped-SG-logo-1.png) ](https://thescientificgardener.com/)
+[ ![The Scientific Gardener](https://thescientificgardener.com/wp-content/uploads/2022/01/cropped-SG-logo-1.png) ](https://thescientificgardener.com/ "The Scientific Gardener")
+[ ](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants)
+Menu
+  * [Home](https://thescientificgardener.com)
+  * [About us](https://thescientificgardener.com/about-us)
+  * [Growing Tomatoes](https://thescientificgardener.com/tomato-home)
+  * [A to Z of Composting](https://thescientificgardener.com/composting-home)
+  * [](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants)
+
+
+[ ](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants)
+Menu
+  * [Home](https://thescientificgardener.com)
+  * [About us](https://thescientificgardener.com/about-us)
+  * [Growing Tomatoes](https://thescientificgardener.com/tomato-home)
+  * [A to Z of Composting](https://thescientificgardener.com/composting-home)
+  * [](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants)
+
+
+# Detailed Guide To Identify, Control & Prevent Tomato Mosaic Virus?
+Researched by ![](https://thescientificgardener.com/wp-content/uploads/2020/09/s_carter.jpg) Susan Carter
+```
+Our experienced writers spend hours deep researching, considering both scientific and experimental info to bring the insights you can trust.  
+```
+
+This comprehensive guide provides valuable and practical tips to help you identify, control, and prevent tomato mosaic virus on tomato plants.
+Contents
+  * [What Is Tomato Mosaic Virus And How Does It Harms Tomato Plants?](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#What_Is_Tomato_Mosaic_Virus_And_How_Does_It_Harms_Tomato_Plants)
+  * [How To Confirm That Tomato Mosaic Virus Is Troubling Your Tomato Plants?](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#How_To_Confirm_That_Tomato_Mosaic_Virus_Is_Troubling_Your_Tomato_Plants)
+  * [Natural Ways To Control Tomato Mosaic Virus On Tomato Plants](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Natural_Ways_To_Control_Tomato_Mosaic_Virus_On_Tomato_Plants)
+    * [Method 1- Sprinkle Diatomaceous Earth Powder](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Method_1-_Sprinkle_Diatomaceous_Earth_Powder)
+    * [Method 2- Spray Neem Oil](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Method_2-_Spray_Neem_Oil)
+  * [Physical Ways To Control Tomato Mosaic Virus On Tomato Plants](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Physical_Ways_To_Control_Tomato_Mosaic_Virus_On_Tomato_Plants)
+    * [1. Prune The Affected Parts](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#1_Prune_The_Affected_Parts)
+  * [ ](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#nbsp)
+  * [Chemical Ways To Control Tomato Mosaic Virus On Tomato Plants](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Chemical_Ways_To_Control_Tomato_Mosaic_Virus_On_Tomato_Plants)
+  * [How To Prevent Tomato Mosaic Virus In Tomato Plants?](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#How_To_Prevent_Tomato_Mosaic_Virus_In_Tomato_Plants)
+    * [1. Practice Sanitation](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#1_Practice_Sanitation)
+    * [2. Follow Crop Rotation](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#2_Follow_Crop_Rotation)
+    * [3. Use Row Covers](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#3_Use_Row_Covers)
+    * [4. row Resistant Varieties](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#4_row_Resistant_Varieties)
+  * [What Causes Tomato Mosaic Virus Attacks In Tomato Plants?](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#What_Causes_Tomato_Mosaic_Virus_Attacks_In_Tomato_Plants)
+  * [Frequently Asked Questions](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Frequently_Asked_Questions)
+    * [Summary](https://thescientificgardener.com/how-to-identify-tomato-mosaic-virus-and-control-tomato-plants#Summary)
+
+
+## What Is Tomato Mosaic Virus And How Does It Harms Tomato Plants?
+**Tomato mosaic virus (ToMV) is one of the oldest plant pathogenic viruses that is contagious. It is seed-borne and overwinters in seed coats, plant debris, and soil.**
+It may affect the tomato at any stage of growth. 
+All parts of the plant, including stems, leaves, and fruit will be affected.
+## How To Confirm That Tomato Mosaic Virus Is Troubling Your Tomato Plants?
+**Inspect the leaves of tomato plants. A typical characteristic of ToMV is a pale green or yellowish leaf mottling effect on mature leaves. The leaflets may be fern-like in appearance, wrinkled, and reduced in size.**
+You may notice reductions in fruit size and internal brown lesions in the fruit. 
+Overall, growth will be stunted. It is recommended to get a firm diagnosis from a lab.
+## Natural Ways To Control Tomato Mosaic Virus On Tomato Plants
+**ToMV is highly contagious and is difficult to save the plant after severe viral infections. As it is spread by several insects, you may try sprinkling diatomaceous earth and neem oil to deter these insects around tomato plants.**
+### Method 1- Sprinkle Diatomaceous Earth Powder
+Diatomaceous earth is a natural, mined product that contains the fossilized remains of diatoms. It is a fine powder that is harmless to larger animals. 
+It kills the pests, including aphids, whiteflies, and mites, by dehydrating them.
+  * **Sprinkle DE powder** – Wear gloves and a mask while handling DE powder. Sprinkle food-grade DE powder around the base of the plant. You may also dust them on the leaves.
+  * **Repeat application** – Repeat the application as required or after rain. It helps in deterring pests that carry ToMV infection.
+
+
+Check out this useful video on using DE powder: 
+### Method 2- Spray Neem Oil
+**Neem oil is a natural measure that has been used to control many pests and diseases. It interferes with feeding, molting, mating, and egg-laying. It can be sprayed on tomato plants to deter the pests that carry ToMV.**
+  * **Prepare the neem oil** – Add one teaspoon of dish detergent to a gallon of warm water. Mix thoroughly and add a tablespoon of neem oil. Shake well.
+  * **Spray the solution** – Spray the plant surfaces until completely wet. Avoid applying in the bright sun as it may burn the foliage.
+
+
+Check out this video on using neem oil to control insects: 
+## Physical Ways To Control Tomato Mosaic Virus On Tomato Plants
+**The most effective way of controlling the spread of ToMV is pruning and removal of infected parts of the plants. It helps in preventing the spread of the virus to the rest of the garden.**
+### 1. Prune The Affected Parts
+**Remove the parts of the plant that you suspect may be infected with a virus. Destroy or burn them to prevent the spread of the virus.**
+  * **Prune the affected parts** – Remove the infected parts using sanitized tools. Destroy the affected parts and do not throw them in the compost pile.
+  * **Disinfect the gardening tools** -Disinfect the gardening tools after every use in 1:9 dilution of germicidal bleach or an antiviral disinfectant. Also, wash your hands with soap and hot water. 
+  * **Monitor the rest of the plants** – Monitor the other parts of the plant for infection.
+
+
+## Chemical Ways To Control Tomato Mosaic Virus On Tomato Plants
+**Currently, there are no chemical measures available to treat or manage TomV. Most chemicals used to reduce pest transmission are not feasible for home gardens.** You may practice good sanitation practices to prevent the spread of infection to the rest of the garden.
+## How To Prevent Tomato Mosaic Virus In Tomato Plants?
+**Prevention is key to the control of the tomato mosaic virus. You may clear the infected debris, start the season with un-infected transplants or disease-resistant varieties, and practice crop rotation. Wash the hands and disinfect tools between working on the plant.**
+### 1. Practice Sanitation
+**Remove the infected plant debris and seedlings that appear stunted or distorted. Sanitize the tools by boiling them for five minutes and washing them with a strong detergent.** Take care to remove weeds around the tomatoes.
+### 2. Follow Crop Rotation
+**Practice crop rotation to prevent the ToMV infection**. Do not plant tomatoes that are susceptible to ToMV in the same area again as these viruses may be overwintering in the soil.
+### 3. Use Row Covers
+**As insects spread tomato mosaic viruses, you may cover the tomato plants with a floating row cover to prevent the insects from attacking your plants.**
+### 4. row Resistant Varieties
+**There are some resistant tomato varieties for ToMV and you may grow them, especially if your area has susceptibility to ToMV.** You may check for resistance in a seed catalog.
+Also, use the certified disease-free seeds or treat your seeds to get un-infected transplants.
+## What Causes Tomato Mosaic Virus Attacks In Tomato Plants?
+**The transmission of ToMV to healthy tomato plants is through contact and seeds. Also, it is spread via different insects, including[aphids](https://thescientificgardener.com/remove-aphids-from-tomato-plants), leafhoppers, [whiteflies](https://thescientificgardener.com/identify-whiteflies-control-prevent-tomato), and cucumber beetles.**
+Leftover plant debris and weeds are important causes of disease spread.
+Also, mechanical injury and divisions from infected plants may cause the virus attacks in tomato plants.
+## Frequently Asked Questions
+**What are the host plants of the tomato mosaic virus?**
+The main susceptible crop that ToMV affects is the tomato. Also, it affects a wide range of other crops, including snapdragon, delphinium, marigold, pepper, and petunia. It may spread the infection to the plants grown in seedbeds.
+**How do you treat your seeds to prevent the tomato mosaic virus?**
+You may soak the seeds using a 10% solution of trisodium phosphate for 15 minutes. Or, you may heat dry them at 158oF for two to four days. Some gardeners suggest hot water treatment for seeds but it may not be sufficient for a few tomato viruses.
+**Tomato mosaic virus Vs. Tobacco mosaic virus?**
+Both ToMV and TMV are closely related and are difficult to distinguish from each other. They form a similar mottling effect on the leaves. But, they differ in their hosts of choice. ToMV affects tomatoes, apples, pears, and cherries whereas TMV infects lettuce, cucumbers, beets, and tobacco.
+### Summary
+I hope this guide has helped you understand the necessity for the early detection and given you valuable tips to prevent and control of the tomato mosaic virus.
+Please share your suggestions for handling this virus using organic and chemical measures.
+Do pass on the guide to other gardening friends if you find it helpful!
+  
+
+[https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/tomato-mosaic-virus  
+](https://www.sciencedirect.com/topics/agricultural-and-biological-sciences/tomato-mosaic-virus%0A)[https://pubmed.ncbi.nlm.nih.gov/30291968/  
+](https://pubmed.ncbi.nlm.nih.gov/30291968/%0A)[https://extension.usu.edu/pests/ipm/notes_ag/veg-TMV-ToMV  
+](https://extension.usu.edu/pests/ipm/notes_ag/veg-TMV-ToMV%0A)[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC224966/  
+](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC224966/%0A)[https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8706096/  
+](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8706096/%0A)[https://www.ncbi.nlm.nih.gov/mesh?Db=mesh&Cmd=DetailsSearch&Term=%22Diatomaceous+Earth%22%5BMeSH+Terms%5D  
+](https://www.ncbi.nlm.nih.gov/mesh?Db=mesh&Cmd=DetailsSearch&Term=%22Diatomaceous+Earth%22%5BMeSH+Terms%5D%0A)[https://pubmed.ncbi.nlm.nih.gov/18247318/  
+](https://pubmed.ncbi.nlm.nih.gov/18247318/%0A)[https://www.ncbi.nlm.nih.gov/books/NBK234642/  
+](https://www.ncbi.nlm.nih.gov/books/NBK234642/%0A)[https://extension.umn.edu/disease-management/tomato-viruses  
+](https://extension.umn.edu/disease-management/tomato-viruses%0A)[https://www.rhs.org.uk/disease/tomato-viruses  
+](https://extension.umn.edu/disease-management/tomato-viruses%0Ahttps://www.rhs.org.uk/disease/tomato-viruses%0A)[https://pubmed.ncbi.nlm.nih.gov/24974946/  
+](https://pubmed.ncbi.nlm.nih.gov/24974946/%0A)[https://en.wikipedia.org/wiki/Tomato_mosaic_virus  
+](https://en.wikipedia.org/wiki/Tomato_mosaic_virus%0A)
+  
+
+[When to Plant Tomatoes in Kansas?](https://thescientificgardener.com/when-to-plant-tomatoes-in-kansas)
+[Best Mulch For Tomato Plants – How To Choose & Use ?](https://thescientificgardener.com/best-mulch-tomato-plants-when-how)
+[Should You Use Coffee Grounds For Tomato Plants? (What Research Says)](https://thescientificgardener.com/coffee-grounds-tomato-plants)
+[5 Ways to Effectively add Calcium to Tomato Plants](https://thescientificgardener.com/how-add-calcium-tomato-plants)
+[A To Z Guide On Growing Tomatoes In Raised Beds](https://thescientificgardener.com/guide-growing-tomatoes-raised-beds)
+**Related Posts**
+#### [When to Plant Tomatoes in Alabama?](https://thescientificgardener.com/when-to-plant-tomatoes-in-alabama)
+#### [When to Plant Tomatoes in Pennsylvania?](https://thescientificgardener.com/when-to-plant-tomatoes-in-pennsylvania)
+#### [Should You Use Coffee Grounds For Tomato Plants? (What Research Says)](https://thescientificgardener.com/coffee-grounds-tomato-plants)
+#### [Ideal Soil Conditions For Growing Tomato Plants & How To Achieve It?](https://thescientificgardener.com/soil-conditions-growing-tomato-plants)
+#### [When to Plant Tomatoes in Louisiana?](https://thescientificgardener.com/when-to-plant-tomatoes-in-louisiana)
+Search
+**Our Mission**
+Our mission is to provide **evidence based** **reliable** information on gardening related topics to our readers. Drop us a line at contact [@] thescientificgardener.com
+Quick Links
+  * [Careers](https://thescientificgardener.com/careers)
+  * [Terms of Service](https://thescientificgardener.com/terms-of-service)
+  * [Privacy Policy](https://thescientificgardener.com/privacy-policy)
+
+
+**Contact us**
+Please feel free to write to us at - contact (at) thescientificgardener.com
+The Scientific Gardener .Com © 2025 
+## Privacy Preferences
+We and our partners share information on your use of this website to help improve your experience. For more information, or to opt out click the Do Not Sell My Information button below.
+Consent Do Not Sell My Information
+
+
+================================================================================
+

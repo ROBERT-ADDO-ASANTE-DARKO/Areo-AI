@@ -41,11 +41,698 @@ from dotenv import load_dotenv
 
 from groq import Groq
 
+# Crawl4AI imports
+from crawl4ai import AsyncWebCrawler
+from crawl4ai.extraction_strategy import LLMExtractionStrategy
+from crawl4ai.chunking_strategy import RegexChunking
+from crawl4ai.async_configs import BrowserConfig, CrawlerRunConfig, LLMConfig
+import json
+import hashlib
+from urllib.parse import urljoin, urlparse
+import re
+
+from ddgs import DDGS
+
 # Load environment variables from .env file
 load_dotenv()
 
 # Initialize Groq client
 groq_client = Groq(api_key=os.environ['GROQ_API_KEY'])
+
+from qdrant_client import QdrantClient
+from qdrant_client.http.models import Distance, VectorParams
+
+# Initialize Qdrant client (local instance)
+client = QdrantClient(
+    url="https://f8a5b65d-191d-4a67-8536-ffd96c2f49c6.us-east4-0.gcp.cloud.qdrant.io:6333", 
+    api_key=os.environ['QDRANT_API_KEY']
+)
+
+# Collection name
+#collection_name = "crop_disease_embeddings"
+collection_name = "disease_docs"
+
+# Check if the collection already exists
+existing_collections = client.get_collections()
+collection_names = [col.name for col in existing_collections.collections]
+
+if collection_name not in collection_names:
+    # Create the collection if it doesn't exist
+    client.recreate_collection(
+        collection_name=collection_name,
+        vectors_config=VectorParams(size=384, distance=Distance.COSINE)
+        #vectors_config=VectorParams(size=768, distance=Distance.COSINE)
+    )
+    st.write(f"Created new collection: {collection_name}")
+else:
+    st.write(f"Collection {collection_name} already exists. Skipping creation.")
+
+# Load a pre-trained model (e.g., 'all-MiniLM-L6-v2')
+embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
+
+# Check if the collection already exists and has content
+existing_collections = client.get_collections()
+collection_names = [col.name for col in existing_collections.collections]
+
+if collection_name not in collection_names:
+    # Create the collection if it doesn't exist
+    client.recreate_collection(
+        collection_name=collection_name,
+        vectors_config=VectorParams(size=384, distance=Distance.COSINE)
+    )
+    st.write(f"Created new collection: {collection_name}")
+    
+    # Only load the manual file if the collection was just created (empty)
+    with open("./docs/disease_docs.txt", "r") as file:
+        text = file.read()
+    
+    sentences = re.split(r'(?<=[.!?]) +', text)
+    documents = []
+    for idx, chunk in enumerate(sentences):
+        documents.append({
+            "id": idx + 1,
+            "text": chunk.strip(),
+            "metadata": {
+                "source": "docs/disease_docs.txt",
+                "chunk_number": idx + 1
+            }
+        })
+    
+    # Generate embeddings and index them
+    for doc in documents:
+        embedding = embedding_model.encode(doc["text"])
+        client.upsert(
+            collection_name=collection_name,
+            points=[
+                {
+                    "id": doc["id"],
+                    "vector": embedding.tolist(),
+                    "payload": {
+                        "text": doc["text"],
+                        "source": doc["metadata"]["source"],
+                        "chunk_number": doc["metadata"]["chunk_number"]
+                    }
+                }
+            ]
+        )
+else:
+    # Collection already exists, likely with crawled content
+    st.write(f"Collection {collection_name} already exists with content.")
+    
+    # Check if we have minimal content and need to add the manual file as fallback
+    collection_info = client.get_collection(collection_name)
+    if collection_info.points_count < 10:  # Arbitrary threshold
+        st.write("Adding fallback knowledge from disease_docs.txt")
+        # Load and index the manual file as fallback
+        with open("./docs/disease_docs.txt", "r") as file:
+            text = file.read()
+        
+        sentences = re.split(r'(?<=[.!?]) +', text)
+        # Start IDs from current max point count to avoid conflicts
+        start_id = collection_info.points_count + 1
+        
+        for idx, chunk in enumerate(sentences):
+            doc_id = start_id + idx
+            embedding = embedding_model.encode(chunk.strip())
+            client.upsert(
+                collection_name=collection_name,
+                points=[
+                    {
+                        "id": doc_id,
+                        "vector": embedding.tolist(),
+                        "payload": {
+                            "text": chunk.strip(),
+                            "source": "docs/disease_docs.txt",
+                            "chunk_number": doc_id
+                        }
+                    }
+                ]
+            )
+
+class CropDiseaseKnowledgeExpander:
+    def __init__(self, qdrant_client, collection_name, embedding_model):
+        self.client = qdrant_client
+        self.collection_name = collection_name
+        self.embedding_model = embedding_model
+        self.crawled_data_dir = "crawled_data"
+        
+        # Add error handling for database setup
+        try:
+            self.setup_storage()
+        except Exception as e:
+            st.error(f"Failed to setup storage: {e}")
+            raise
+        
+    def setup_storage(self):
+        """Set up storage directories and database for crawled data"""
+        try:
+            os.makedirs(self.crawled_data_dir, exist_ok=True)
+            
+            # Create database for tracking crawled URLs and content
+            self.conn = sqlite3.connect('crawled_knowledge.db', check_same_thread=False)
+            self.cursor = self.conn.cursor()
+            
+            # Create tables with better error handling
+            self.cursor.execute('''
+                CREATE TABLE IF NOT EXISTS crawled_urls (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    url TEXT UNIQUE,
+                    title TEXT,
+                    content_hash TEXT,
+                    crawl_timestamp DATETIME,
+                    source_category TEXT,
+                    status TEXT
+                )
+            ''')
+            
+            self.cursor.execute('''
+                CREATE TABLE IF NOT EXISTS disease_content (
+                    id INTEGER PRIMARY KEY AUTOINCREMENT,
+                    disease_name TEXT,
+                    content_type TEXT,
+                    content TEXT,
+                    source_url TEXT,
+                    confidence_score FLOAT,
+                    extraction_timestamp DATETIME
+                )
+            ''')
+            
+            self.conn.commit()
+        except Exception as e:
+            st.error(f"Database setup failed: {e}")
+            raise
+
+    def get_target_urls(self, disease_name: str, max_results: int = 10) -> list[str]:
+        """
+        Dynamically fetch relevant URLs for a given disease using DuckDuckGo search.
+        
+        Args:
+            disease_name (str): The name of the disease to search for.
+            max_results (int): The maximum number of URLs to return.
+
+        Returns:
+            list[str]: A list of relevant URLs.
+        """
+        # Clean the disease name BEFORE searching
+        disease_name = clean_disease_name(disease_name)
+        
+        # Refine the search query to get more specific results
+        query = f"{disease_name} crop disease symptoms treatment prevention"
+        
+        urls = []
+        try:
+            with DDGS() as ddgs:
+                # Use the refined query for the search
+                results = list(ddgs.text(query, max_results=max_results))
+                urls = [r["href"] for r in results if "href" in r]
+        except Exception as e:
+            # Log the error in case the search fails
+            st.warning(f"⚠️ DuckDuckGo search failed for '{query}': {e}")
+            return []
+
+        # Display URLs for debugging or user feedback within a Streamlit app
+        if urls:
+            st.info(f"🔎 DuckDuckGo found {len(urls)} URLs for **{disease_name}**.")
+            for u in urls:
+                st.write(u)
+        else:
+            st.warning(f"⚠️ No URLs found for '{query}'.")
+
+        return urls
+
+    async def crawl_disease_information(self, target_diseases=None, progress_callback=None):
+        """Crawl comprehensive disease information from multiple sources"""
+
+        if target_diseases is None:
+            target_diseases = self.get_existing_diseases()
+
+        else:
+            target_diseases = [clean_disease_name(d) for d in target_diseases]
+
+        extraction_strategy = LLMExtractionStrategy(
+            llm_config=LLMConfig(
+                provider="groq",
+                api_token=os.environ['GROQ_API_KEY']
+            ),
+            schema={
+                "type": "object",
+                "properties": {
+                    "disease_name": {"type": "string"},
+                    "pathogen": {"type": "string"},
+                    "symptoms": {"type": "string"},
+                    "causes": {"type": "string"},
+                    "treatment": {"type": "string"},
+                    "prevention": {"type": "string"},
+                    "affected_crops": {"type": "array", "items": {"type": "string"}},
+                    "economic_impact": {"type": "string"},
+                    "environmental_conditions": {"type": "string"},
+                    "geographical_distribution": {"type": "string"}
+                },
+                "required": ["disease_name", "symptoms", "treatment"]
+            },
+            extraction_type="schema",
+            instruction=f"""Extract comprehensive information about crop diseases mentioned in this content. 
+            Focus on: {', '.join(target_diseases) if target_diseases else 'any crop diseases'}.
+            Provide detailed, scientific information suitable for agricultural professionals."""
+        )
+
+        async with AsyncWebCrawler(
+            headless=True,
+            browser_type="chromium",
+            verbose=True
+        ) as crawler:
+            
+            all_urls = []
+            for disease in target_diseases:
+                urls = self.get_target_urls(disease)
+                all_urls.extend([(url, disease) for url in urls])
+
+            crawled_count = 0
+            total_content = []
+            total_urls = len(all_urls)
+
+            for idx, (url, disease) in enumerate(all_urls):
+                try:
+                    if progress_callback:
+                        progress_callback(f"Crawling for {disease}: {url}", idx / max(total_urls, 1))
+
+                    result = await crawler.arun(
+                        url=url,
+                        extraction_strategy=extraction_strategy,
+                        chunking_strategy=RegexChunking(patterns=[r'\n\n', r'\. ']),
+                        bypass_cache=False,
+                        css_selector="main, article, .content, .disease-info",
+                        word_count_threshold=50
+                    )
+
+                    if result.success:
+                        content_hash = hashlib.md5(result.markdown.encode()).hexdigest()
+
+                        # Avoid duplicates
+                        self.cursor.execute(
+                            "SELECT id FROM crawled_urls WHERE content_hash = ?", 
+                            (content_hash,)
+                        )
+                        if not self.cursor.fetchone():
+                            # Store crawl record
+                            self.cursor.execute('''
+                                INSERT INTO crawled_urls 
+                                (url, title, content_hash, crawl_timestamp, source_category, status)
+                                VALUES (?, ?, ?, ?, ?, ?)
+                            ''', (
+                                url, result.metadata.get('title', ''), 
+                                content_hash, datetime.now(), "web_search", 'success'
+                            ))
+
+                            # Process structured extraction
+                            if result.extracted_content:
+                                try:
+                                    extracted_diseases = json.loads(result.extracted_content)
+                                    if isinstance(extracted_diseases, list):
+                                        for disease_info in extracted_diseases:
+                                            await self.process_disease_info(disease_info, url)
+                                    else:
+                                        await self.process_disease_info(extracted_diseases, url)
+                                except json.JSONDecodeError:
+                                    pass
+
+                            # Chunk content for embeddings
+                            chunks = result.markdown.split('\n\n') if result.markdown else []
+                            for chunk in chunks:
+                                if len(chunk.strip()) > 100:
+                                    total_content.append({
+                                        "text": chunk.strip(),
+                                        "source_url": url,
+                                        "source_category": "web_search",
+                                        "timestamp": datetime.now().isoformat()
+                                    })
+
+                            crawled_count += 1
+                            self.conn.commit()
+
+                    time.sleep(2)  # basic rate limit
+
+                except Exception as e:
+                    if progress_callback:
+                        progress_callback(f"Error crawling {url}: {e}", idx / max(total_urls, 1))
+                    continue
+
+            return total_content
+
+    async def process_disease_info(self, disease_info, source_url):
+        """Process and store structured disease information"""
+        try:
+            disease_name = disease_info.get('disease_name', 'Unknown')
+            
+            content_types = {
+                'symptoms': disease_info.get('symptoms', ''),
+                'treatment': disease_info.get('treatment', ''),
+                'causes': disease_info.get('causes', ''),
+                'prevention': disease_info.get('prevention', ''),
+                'economic_impact': disease_info.get('economic_impact', ''),
+                'environmental_conditions': disease_info.get('environmental_conditions', '')
+            }
+            
+            for content_type, content in content_types.items():
+                if content and len(content.strip()) > 20:
+                    self.cursor.execute('''
+                        INSERT INTO disease_content 
+                        (disease_name, content_type, content, source_url, confidence_score, extraction_timestamp)
+                        VALUES (?, ?, ?, ?, ?, ?)
+                    ''', (
+                        disease_name, content_type, content, source_url, 
+                        0.8, datetime.now()
+                    ))
+                    
+        except Exception as e:
+            pass
+
+    def get_existing_diseases(self):
+        """Get disease names from your existing database - CLEANED"""
+        try:
+            conn = sqlite3.connect('./db/disease_knowledge_base.db')
+            c = conn.cursor()
+            c.execute("SELECT DISTINCT name FROM diseases")
+            # Get raw disease names from database
+            raw_diseases = [row[0] for row in c.fetchall()]
+            conn.close()
+            
+            # Clean all disease names
+            cleaned_diseases = [clean_disease_name(disease) for disease in raw_diseases]
+            
+            # Remove duplicates and sort
+            unique_diseases = sorted(list(set(cleaned_diseases)))
+            
+            # Debug: Print what we're getting (remove this after fixing)
+            print(f"Raw diseases: {raw_diseases[:5]}")
+            print(f"Cleaned diseases: {unique_diseases[:5]}")
+            
+            return unique_diseases
+        except Exception as e:
+            print(f"Error getting diseases from database: {e}")
+            return [
+                "Apple Scab", "Corn Leaf Blight", "Tomato Late Blight", 
+                "Potato Early Blight", "Wheat Rust", "Rice Blast",
+                "Powdery Mildew", "Bacterial Spot", "Mosaic Virus"
+            ]
+
+    async def expand_vector_database(self, crawled_content, progress_callback=None):
+        """Add crawled content to your existing vector database"""
+        
+        if progress_callback:
+            progress_callback(f"Adding {len(crawled_content)} chunks to vector database...", 0)
+        
+        # Get current max ID to avoid conflicts
+        try:
+            current_points = self.client.scroll(self.collection_name, limit=1)[0]
+            max_id = max([point.id for point in current_points]) if current_points else 0
+        except:
+            max_id = 1000
+        
+        points_to_upsert = []
+        
+        for idx, content_item in enumerate(crawled_content):
+            try:
+                # Generate embedding
+                embedding = self.embedding_model.encode(content_item["text"])
+                
+                point = {
+                    "id": max_id + idx + 1,
+                    "vector": embedding.tolist(),
+                    "payload": {
+                        "text": content_item["text"],
+                        "source": "crawled_web_content",
+                        "source_url": content_item["source_url"],
+                        "source_category": content_item["source_category"],
+                        "crawl_timestamp": content_item["timestamp"],
+                        "chunk_number": idx + 1
+                    }
+                }
+                points_to_upsert.append(point)
+                
+                # Batch upsert for efficiency
+                if len(points_to_upsert) >= 100:
+                    self.client.upsert(
+                        collection_name=self.collection_name,
+                        points=points_to_upsert
+                    )
+                    points_to_upsert = []
+                    
+                    if progress_callback:
+                        progress_callback(f"Processing chunk {idx + 1}/{len(crawled_content)}", idx / len(crawled_content))
+                    
+            except Exception as e:
+                continue
+        
+        # Upsert remaining points
+        if points_to_upsert:
+            self.client.upsert(
+                collection_name=self.collection_name,
+                points=points_to_upsert
+            )
+        
+        if progress_callback:
+            progress_callback(f"Successfully added {len(crawled_content)} chunks to vector database", 1.0)
+
+    def get_knowledge_base_stats(self):
+        """Get statistics about your expanded knowledge base"""
+        stats = {
+            "total_chunks": 0,
+            "crawled_urls": 0,
+            "diseases_covered": 0,
+            "source_breakdown": {}
+        }
+        
+        try:
+            # Vector database stats
+            collection_info = self.client.get_collection(self.collection_name)
+            stats["total_chunks"] = collection_info.points_count
+        except Exception as e:
+            st.warning(f"Could not get vector database stats: {e}")
+        
+        try:
+            # Crawled content stats
+            self.cursor.execute("SELECT COUNT(*) FROM crawled_urls WHERE status = 'success'")
+            result = self.cursor.fetchone()
+            if result:
+                stats["crawled_urls"] = result[0]
+            
+            self.cursor.execute("SELECT COUNT(DISTINCT disease_name) FROM disease_content")
+            result = self.cursor.fetchone()
+            if result:
+                stats["diseases_covered"] = result[0]
+            
+            self.cursor.execute("SELECT source_category, COUNT(*) FROM crawled_urls GROUP BY source_category")
+            stats["source_breakdown"] = dict(self.cursor.fetchall())
+            
+        except Exception as e:
+            st.warning(f"Could not get database stats: {e}")
+        
+        return stats
+
+# Initialize the knowledge expander in session state
+def initialize_knowledge_expander():
+    """Initialize the knowledge expander in session state"""
+    if 'knowledge_expander' not in st.session_state:
+        st.session_state.knowledge_expander = CropDiseaseKnowledgeExpander(
+            client, collection_name, embedding_model
+        )
+
+# Add knowledge expansion section to sidebar
+def add_knowledge_expansion_sidebar():
+    """Add knowledge expansion controls to sidebar"""
+    # Initialize knowledge expander with proper error handling
+    if 'knowledge_expander' not in st.session_state:
+        try:
+            st.session_state.knowledge_expander = CropDiseaseKnowledgeExpander(
+                client, collection_name, embedding_model
+            )
+        except Exception as e:
+            st.sidebar.error(f"Failed to initialize knowledge expander: {e}")
+            return
+    
+    st.sidebar.markdown("---")
+    st.sidebar.header("🌐 Knowledge Base Expansion")
+    
+    expander = st.session_state.knowledge_expander
+    
+    # Show current stats with error handling
+    if st.sidebar.button("📊 Show KB Stats"):
+        try:
+            stats = expander.get_knowledge_base_stats()
+            st.sidebar.metric("Total Chunks", stats['total_chunks'])
+            st.sidebar.metric("Crawled URLs", stats['crawled_urls'])
+            st.sidebar.metric("Diseases Covered", stats['diseases_covered'])
+            
+            if stats['source_breakdown']:
+                st.sidebar.write("**Sources:**")
+                for source, count in stats['source_breakdown'].items():
+                    st.sidebar.write(f"- {source}: {count}")
+        except Exception as e:
+            st.sidebar.error(f"Error getting stats: {e}")
+    
+    # Crawl new content
+    if st.sidebar.button("🕷️ Expand Knowledge Base"):
+        st.session_state['show_expansion_page'] = True
+
+def render_knowledge_expansion_page():
+    if 'knowledge_expander' not in st.session_state:
+        try:
+            st.session_state.knowledge_expander = CropDiseaseKnowledgeExpander(
+                client, collection_name, embedding_model
+            )
+        except Exception as e:
+            st.sidebar.error(f"Failed to initialize knowledge expander: {e}")
+            return
+    
+    # Get the knowledge expander
+    expander = st.session_state.knowledge_expander
+    
+    # Get cleaned disease list
+    all_diseases = expander.get_existing_diseases()  # Already returns cleaned names
+    
+    col1, col2 = st.columns(2)
+    with col1:
+        target_diseases = st.multiselect(
+            "Select diseases to focus on (optional):",
+            options=all_diseases,  # Now using cleaned disease names
+            default=[],
+            help="Leave empty to crawl information about all diseases"
+        )
+    
+    with col2:
+        max_sources = st.number_input(
+            "Max sources to crawl", 
+            min_value=3, 
+            max_value=20, 
+            value=10,
+            help="More sources = more comprehensive data but longer processing time"
+        )
+    
+    # Warning about crawling
+    st.warning("""
+    ⚠️ **Important Notes:**
+    - Web crawling can take 5-15 minutes depending on the number of sources
+    - This process requires a stable internet connection
+    - Some sources may be temporarily unavailable
+    - The system will skip duplicate content automatically
+    """)
+    
+    if st.button("🚀 Start Knowledge Expansion", type="primary"):
+        # Create progress containers
+        progress_bar = st.progress(0)
+        status_text = st.empty()
+        results_container = st.empty()
+        
+        try:
+            # Progress callback function
+            def update_progress(message, progress):
+                status_text.text(message)
+                progress_bar.progress(min(progress, 1.0))
+            
+            # Start crawling
+            update_progress("Starting web crawler...", 0.1)
+            
+            # Run the crawling process
+            crawled_content = asyncio.run(
+                expander.crawl_disease_information(
+                    target_diseases if target_diseases else None,
+                    progress_callback=update_progress
+                )
+            )
+            
+            update_progress("Processing crawled content...", 0.7)
+            
+            if crawled_content:
+                # Expand vector database
+                asyncio.run(expander.expand_vector_database(
+                    crawled_content, 
+                    progress_callback=update_progress
+                ))
+                
+                progress_bar.progress(1.0)
+                status_text.text("Knowledge base expansion completed!")
+                
+                # Show results
+                with results_container.container():
+                    st.success(f"✅ Successfully expanded knowledge base!")
+
+                    # --- Summary metrics ---
+                    updated_stats = expander.get_knowledge_base_stats()
+                    col1, col2, col3 = st.columns(3)
+                    col1.metric("New Chunks Added", len(crawled_content))
+                    col2.metric("Total Chunks", updated_stats['total_chunks'])
+                    col3.metric("Diseases Covered", updated_stats['diseases_covered'])
+
+                    # --- Sources breakdown chart ---
+                    if updated_stats['source_breakdown']:
+                        st.subheader("📊 Sources Breakdown")
+                        src_df = pd.DataFrame(
+                            list(updated_stats['source_breakdown'].items()),
+                            columns=['Source Category', 'URLs Crawled']
+                        )
+                        st.bar_chart(src_df.set_index("Source Category"))
+
+                    # --- Crawled content preview ---
+                    # --- Crawled content preview ---
+                    st.subheader("📝 Preview of Crawled Chunks")
+                    preview_df = pd.DataFrame(crawled_content)
+                    st.dataframe(preview_df[["text", "source_url", "timestamp"]], use_container_width=True)
+
+                    # --- Search & filter ---
+                    st.subheader("🔍 Search Inside Crawled Content")
+                    search_term = st.text_input("Enter keyword to filter crawled chunks:")
+                    if search_term:
+                        filtered_content = [c for c in crawled_content if search_term.lower() in c["text"].lower()]
+                        st.info(f"Found {len(filtered_content)} matching chunks")
+                    else:
+                        filtered_content = crawled_content
+
+                    # --- Expanders for detailed view ---
+                    st.subheader("📂 Detailed Crawled Content")
+                    for entry in filtered_content[:20]:  # limit to 20 to avoid huge UI
+                        with st.expander(f"📄 {entry['source_url']}"):
+                            st.write(entry["text"])
+                            st.caption(f"Source: {entry['source_url']} | Time: {entry['timestamp']}")
+
+                    # --- Disease explorer ---
+                    st.subheader("🔎 Explore Disease Knowledge Base")
+                    conn = sqlite3.connect('crawled_knowledge.db')
+                    c = conn.cursor()
+                    c.execute("SELECT DISTINCT disease_name FROM disease_content")
+                    diseases = [row[0] for row in c.fetchall()]
+                    conn.close()
+
+                    if diseases:
+                        selected = st.selectbox("Select a disease:", diseases)
+                        if selected:
+                            conn = sqlite3.connect('crawled_knowledge.db')
+                            c = conn.cursor()
+                            c.execute("""
+                                SELECT content_type, content, source_url
+                                FROM disease_content
+                                WHERE disease_name = ?
+                            """, (selected,))
+                            rows = c.fetchall()
+                            conn.close()
+
+                            for content_type, content, source_url in rows:
+                                with st.expander(content_type.capitalize()):
+                                    st.write(content)
+                                    st.caption(f"Source: {source_url}")
+
+            else:
+                st.warning("No new content was found to add to the knowledge base.")
+                
+        except Exception as e:
+            st.error(f"❌ Error during knowledge expansion: {str(e)}")
+            st.exception(e)
+        
+        finally:
+            # Option to return to main app
+            if st.button("← Back to Main App"):
+                st.session_state['show_expansion_page'] = False
+                st.rerun()
 
 class SentenceTransformerEmbeddings(BaseRagasEmbeddings):
     """
@@ -119,109 +806,384 @@ class RAGSystemVariants:
         response = await generate_groq_response(f"Context: {context}\n\nQuestion: {query}")
         return response, context
 
-def create_test_dataset(limit=20):
-    """Create a test dataset for RAGAS evaluation"""
-    test_cases = []
-    
+import re
+
+def clean_disease_name(name: str) -> str:
+    """
+    Cleans disease names by removing leading numbering or punctuation.
+    Handles formats like:
+      '3. Tomato Leaf Curl'
+      '12) Rice Blast'
+      '(7) Pepper Blight'
+      '8 - Squash Powdery Mildew'
+    """
+    if not name:
+        return name
+    cleaned = re.sub(r"^[\s\(\[]*\d+[\.\)\]\-:]*\s*", "", name)
+    return cleaned.strip()
+
+import random
+
+def create_test_dataset(limit=100, difficulty="normal"):
+    """
+    Create test dataset with optional harder paraphrased queries.
+    difficulty: "normal" | "hard"
+    """
+    base_questions = []
+    hard_questions = []
+
+    with open("./docs/disease_docs.txt", "r", encoding="utf-8") as f:
+        lines = f.readlines()
+
+    current_disease, buffer = None, []
+    for line in lines:
+        stripped = line.strip()
+
+        # Detect new disease section (e.g., **3. Tomato Leaf Curl**)
+        if stripped.startswith("**") and stripped.endswith("**"):
+            # Save previous entry if exists
+            if current_disease and buffer:
+                entry_text = " ".join(buffer).strip()
+                cleaned_disease = clean_disease_name(current_disease)
+
+                base_questions.extend([
+                    {"question": f"What causes {cleaned_disease}?", "ground_truth": entry_text},
+                    {"question": f"What are the symptoms of {cleaned_disease}?", "ground_truth": entry_text},
+                    {"question": f"How can {cleaned_disease} be treated or prevented?", "ground_truth": entry_text},
+                    {"question": f"What are the best practices to manage {cleaned_disease}?", "ground_truth": entry_text}
+                ])
+
+                # Harder paraphrased variants (semantic variations)
+                clean_first_word = cleaned_disease.split()[0].lower()
+                hard_questions.extend([
+                    {"question": f"Why do {clean_first_word} leaves show lesions during wet seasons?", "ground_truth": entry_text},
+                    {"question": f"Which organism is responsible for {cleaned_disease.lower()} infection?", "ground_truth": entry_text},
+                    {"question": f"How can farmers stop {cleaned_disease.lower()} from spreading?", "ground_truth": entry_text}
+                ])
+
+            # Start new disease section
+            current_disease = stripped.strip("*").strip()
+            buffer = []
+        else:
+            if stripped:
+                buffer.append(stripped)
+
+    # Handle last disease in file (if not followed by another ** section)
+    if current_disease and buffer:
+        entry_text = " ".join(buffer).strip()
+        cleaned_disease = clean_disease_name(current_disease)
+        base_questions.extend([
+            {"question": f"What causes {cleaned_disease}?", "ground_truth": entry_text},
+            {"question": f"What are the symptoms of {cleaned_disease}?", "ground_truth": entry_text},
+            {"question": f"How can {cleaned_disease} be treated or prevented?", "ground_truth": entry_text},
+            {"question": f"What are the best practices to manage {cleaned_disease}?", "ground_truth": entry_text}
+        ])
+        clean_first_word = cleaned_disease.split()[0].lower()
+        hard_questions.extend([
+            {"question": f"Why do {clean_first_word} leaves show lesions during wet seasons?", "ground_truth": entry_text},
+            {"question": f"Which organism is responsible for {cleaned_disease.lower()} infection?", "ground_truth": entry_text},
+            {"question": f"How can farmers stop {cleaned_disease.lower()} from spreading?", "ground_truth": entry_text}
+        ])
+
+    # Select dataset based on difficulty
+    all_questions = base_questions if difficulty == "normal" else base_questions + hard_questions
+
+    random.shuffle(all_questions)
+    return all_questions[:limit]
+
+def clean_collection_name(model_name: str) -> str:
+    """Convert model name into a Qdrant-safe suffix"""
+    return re.sub(r"[^a-zA-Z0-9_-]", "_", model_name)
+
+def load_embedding_model(model_name: str):
+    """Load a SentenceTransformer model and get embedding dim"""
+    model = SentenceTransformer(model_name)
     try:
-        conn = sqlite3.connect('./db/disease_knowledge_base.db')
-        c = conn.cursor()
-        c.execute("SELECT name, cause, symptoms, treatment FROM diseases LIMIT ?", (limit,))
-        diseases = c.fetchall()
-        conn.close()
-        
-        for disease_name, cause, symptoms, treatment in diseases:
-            questions_and_answers = [
-                (f"What causes {disease_name}?", cause),
-                (f"What are the symptoms of {disease_name}?", symptoms),
-                (f"How do I treat {disease_name}?", treatment),
-                (f"Tell me about {disease_name}", f"Cause: {cause}\nSymptoms: {symptoms}\nTreatment: {treatment}"),
-            ]
-            
-            for question, ground_truth in questions_and_answers:
-                test_cases.append({
-                    "question": question,
-                    "ground_truth": ground_truth,
-                    "disease": disease_name
+        dim = model.get_sentence_embedding_dimension()
+    except:
+        dim = len(model.encode("test"))
+    return model, dim
+
+def recreate_qdrant_collection(qdrant_client, collection_name: str, vector_size: int):
+    """Recreate collection for a specific model"""
+    qdrant_client.recreate_collection(
+        collection_name=collection_name,
+        vectors_config=VectorParams(size=vector_size, distance=Distance.COSINE)
+    )
+
+def upsert_documents_to_qdrant(qdrant_client, collection_name: str, docs: list, embedding_model, batch_size=128, start_id: int = 0):
+    """Insert embeddings into Qdrant"""
+    points = []
+    next_id = start_id
+    for i in range(0, len(docs), batch_size):
+        batch = docs[i:i+batch_size]
+        texts = [d['text'] for d in batch]
+        embeddings = embedding_model.encode(texts, show_progress_bar=False)
+        for j, emb in enumerate(embeddings):
+            doc = batch[j]
+            next_id += 1
+            payload = doc.get('metadata', {})
+            payload['text'] = doc['text']
+            points.append({
+                "id": next_id,
+                "vector": emb.tolist() if hasattr(emb, "tolist") else list(emb),
+                "payload": payload
+            })
+        qdrant_client.upsert(collection_name=collection_name, points=points)
+        points = []
+    return next_id
+
+async def evaluate_embedding_models(
+    qdrant_client,
+    base_collection: str,
+    models_to_test: list,
+    documents: list,
+    test_cases: list,
+    output_dir: str = "embedding_ablation_results",
+    difficulty: str = "normal"
+):
+    """
+    For each embedding model:
+      - Recreate a Qdrant collection
+      - Index documents
+      - Run retrieval-only experiments
+      - Export CSV with raw per-question results
+    """
+    os.makedirs(output_dir, exist_ok=True)
+    results = []
+
+    for model_name in models_to_test:
+        print(f"\n🚀 Testing embedding model: {model_name}")
+        model, dim = load_embedding_model(model_name)
+        coll = f"{base_collection}__{clean_collection_name(model_name)}"
+
+        # 1) recreate & reindex
+        recreate_qdrant_collection(qdrant_client, coll, dim)
+        upsert_documents_to_qdrant(qdrant_client, coll, documents, model, batch_size=128)
+
+        # 2) set retriever to use this collection
+        rag_variants = RAGSystemVariants()
+
+        retrieval_experiments = {
+            "Full_RAG_k3": lambda q: rag_variants.baseline_rag(q, top_k=3),
+            "RAG_k1": lambda q: rag_variants.different_top_k(q, top_k=1),
+            "RAG_k5": lambda q: rag_variants.different_top_k(q, top_k=5),
+            "Random_Retrieval": lambda q: rag_variants.random_retrieval(q, top_k=3),
+            "No_Retrieval": lambda q: rag_variants.no_retrieval(q),
+        }
+
+        evaluator = LocalMetricsEvaluator()
+        retrieval_results = []
+
+        # 3) run retrieval experiments
+        for exp_name, exp_func in retrieval_experiments.items():
+            for test_case in test_cases:
+                answer, context = await exp_func(test_case["question"])
+                retrieval_results.append({
+                    "embedding_model": model_name,
+                    "experiment": exp_name,
+                    "question": test_case["question"],
+                    "context_precision": evaluator.evaluate_context_precision(test_case["question"], context),
+                    "context_recall": evaluator.evaluate_context_recall(test_case["question"], context, test_case["ground_truth"]),
+                    "ground_truth": test_case["ground_truth"],
+                    "context": context
                 })
-        
-        return test_cases[:limit]
-        
-    except Exception as e:
-        st.error(f"Error creating test dataset: {e}")
-        return []
+
+        df = pd.DataFrame(retrieval_results)
+        out_path = os.path.join(
+            output_dir,
+            f"retrieval_ablation_{clean_collection_name(model_name)}_{difficulty}.csv"  # <--- difficulty in filename
+        )
+        df.to_csv(out_path, index=False)
+        print(f"✅ Saved results to {out_path}")
+
+        results.append((model_name, df))
+
+    return results
+
+import tempfile
+import zipfile
+
+def render_embedding_ablation_section(qdrant_client, documents):
+    st.subheader("🔬 Embedding Model Ablation Study")
+
+    default_models = [
+        "recobo/agri-sentence-transformer",
+        #"asanwari/agriculture-sentence-transformer",
+        "sentence-transformers/all-MiniLM-L6-v2",
+        "sentence-transformers/all-mpnet-base-v2",
+        "sentence-transformers/msmarco-MiniLM-L6-cos-v5",
+        "intfloat/e5-small"
+    ]
+
+    models_to_test = st.multiselect(
+        "Select embedding models to evaluate:",
+        default_models,
+        default=default_models[:2]
+    )
+
+    difficulty = st.radio(
+        "Select dataset difficulty:",
+        ["normal", "hard"],
+        horizontal=True,
+        help="Normal = direct factual questions. Hard = paraphrased and contextually varied."
+    )
+
+    num_questions = st.slider(
+        "Number of test questions",
+        min_value=10,
+        max_value=100,
+        value=30,
+        step=10
+    )
+
+    output_dir = "embedding_ablation_results"
+    os.makedirs(output_dir, exist_ok=True)
+
+    if st.button("Run Embedding Ablation Study"):
+        progress_bar = st.progress(0)
+        status_text = st.empty()
+
+        # Generate dataset dynamically
+        test_cases = create_test_dataset(limit=num_questions, difficulty=difficulty)
+        st.info(f"Generated {len(test_cases)} {difficulty}-difficulty questions.")
+
+        async def run_eval():
+            results = []
+            total = len(models_to_test)
+            for idx, model_name in enumerate(models_to_test, start=1):
+                status_text.text(f"Evaluating: {model_name} ({idx}/{total})")
+                res = await evaluate_embedding_models(
+                    qdrant_client=qdrant_client,
+                    base_collection="crop_disease_embeddings",
+                    models_to_test=[model_name],
+                    documents=documents,
+                    test_cases=test_cases,
+                    output_dir=output_dir,
+                    difficulty=difficulty
+                )
+                results.extend(res)
+                progress_bar.progress(idx / total)
+            return results
+
+        results = asyncio.run(run_eval())
+        status_text.text("✅ Embedding ablation completed!")
+
+        for model_name, df in results:
+            st.markdown(f"### Results for `{model_name}` ({difficulty.capitalize()} Dataset)")
+            summary = df.groupby("experiment")[["context_precision", "context_recall"]].mean().round(3)
+            st.dataframe(summary, use_container_width=True)
+
+            # Try to locate the correct file (with difficulty tag)
+            base_name = f"retrieval_ablation_{clean_collection_name(model_name)}"
+            csv_path = os.path.join(output_dir, f"{base_name}_{difficulty}.csv")
+
+            # Fallback if file without difficulty tag exists
+            if not os.path.exists(csv_path):
+                csv_path = os.path.join(output_dir, f"{base_name}.csv")
+
+            # Safe check before opening
+            if os.path.exists(csv_path):
+                with open(csv_path, "rb") as f:
+                    st.download_button(
+                        label=f"Download results CSV for {model_name} ({difficulty})",
+                        data=f,
+                        file_name=os.path.basename(csv_path),
+                        mime="text/csv"
+                    )
+            else:
+                st.warning(f"No results file found for {model_name} ({difficulty}). Run the ablation first.")
+
+    st.markdown("---")
+    st.subheader("📊 Compare Performance for Selected Difficulty")
+
+    if st.button("Show Embedding Robustness Charts"):
+        # Pass the currently selected difficulty (from the UI) to the visualizer
+        visualize_embedding_robustness(output_dir=output_dir, difficulty=difficulty)
 
 async def run_ablation_study(progress_bar, status_text, max_questions=20):
-    """Run comprehensive ablation study with progress tracking"""
-    
+    """Run ablation study separated into retrieval and generation components"""
+
     status_text.text("Creating test dataset...")
-    test_cases = create_test_dataset(limit=max_questions)
-    
+    test_cases = create_test_dataset(limit=max_questions, difficulty="hard")
     if not test_cases:
         st.error("No test cases created. Check your database connection.")
-        return None
+        return None, None
 
     rag_variants = RAGSystemVariants()
-    
-    experiments = {
+    retrieval_results, generation_results = [], []
+    evaluator = LocalMetricsEvaluator()
+
+    # ---------------------------
+    # Retrieval-focused experiments
+    # ---------------------------
+    retrieval_experiments = {
         "Full_RAG_k3": lambda q: rag_variants.baseline_rag(q, top_k=3),
-        "No_Retrieval": lambda q: rag_variants.no_retrieval(q),
-        "Random_Retrieval": lambda q: rag_variants.random_retrieval(q, top_k=3),
         "RAG_k1": lambda q: rag_variants.different_top_k(q, top_k=1),
         "RAG_k5": lambda q: rag_variants.different_top_k(q, top_k=5),
         "RAG_k10": lambda q: rag_variants.different_top_k(q, top_k=10),
+        "Random_Retrieval": lambda q: rag_variants.random_retrieval(q, top_k=3),
+        "No_Retrieval": lambda q: rag_variants.no_retrieval(q),
     }
-    
-    all_results = []
-    total_experiments = len(experiments) * len(test_cases)
-    current_progress = 0
-    
-    for exp_name, exp_func in experiments.items():
-        status_text.text(f"Running experiment: {exp_name}")
-        
-        questions = []
-        answers = []
-        contexts = []
-        ground_truths = []
-        
+
+    for exp_name, exp_func in retrieval_experiments.items():
+        status_text.text(f"Running retrieval experiment: {exp_name}")
         for test_case in test_cases:
-            try:
-                answer, context = await exp_func(test_case["question"])
-                
-                questions.append(test_case["question"])
-                answers.append(answer)
-                contexts.append([context] if context else [""])
-                ground_truths.append(test_case["ground_truth"])
-                
-                current_progress += 1
-                progress_bar.progress(current_progress / total_experiments)
-                
-            except Exception as e:
-                st.error(f"Error in {exp_name}: {e}")
-                continue
-        
-        exp_results = []
-        evaluator = LocalMetricsEvaluator()
-        
-        for q, a, c, gt in zip(questions, answers, contexts, ground_truths):
-            context_str = c[0] if c and c[0] else ""
-            metrics = {
-                "question": q,
-                "answer": a,
-                "context": context_str,
-                "ground_truth": gt,
+            answer, context = await exp_func(test_case["question"])
+            retrieval_results.append({
+                "question": test_case["question"],
                 "experiment": exp_name,
-                "answer_relevancy": evaluator.evaluate_answer_relevancy(q, a),
-                "faithfulness": evaluator.evaluate_faithfulness(a, context_str) if context_str else 1.0,
-                "answer_correctness": evaluator.evaluate_answer_correctness(a, gt),
-                "context_precision": evaluator.evaluate_context_precision(q, context_str) if context_str else 0.0,
-                "context_recall": evaluator.evaluate_context_recall(q, context_str, gt) if context_str else 0.0
+                "context_precision": evaluator.evaluate_context_precision(test_case["question"], context),
+                "context_recall": evaluator.evaluate_context_recall(test_case["question"], context, test_case["ground_truth"]),
+                # keep ground_truth and context for debugging
+                "ground_truth": test_case["ground_truth"],
+                "context": context
+            })
+
+    # ---------------------------
+    # Generation-focused experiments
+    # ---------------------------
+    generation_experiments = {
+        model: (lambda q, ctx, m=model: generate_groq_response(
+            f"Context: {ctx}\n\nQuestion: {q}",
+            model_name=SUPPORTED_MODELS[m]["name"]
+        ))
+        for model in SUPPORTED_MODELS.keys()
+    }
+
+    for model_name, gen_func in generation_experiments.items():
+        status_text.text(f"Running generation experiment: {model_name}")
+        for test_case in test_cases:
+            _, context = await rag_variants.baseline_rag(test_case["question"], top_k=3)
+            answer = await gen_func(test_case["question"], context)
+            generation_results.append({
+                "question": test_case["question"],
+                "experiment": model_name,
+                "answer": answer,
+                "ground_truth": test_case["ground_truth"],
+                "context": context,
+                "answer_relevancy": evaluator.evaluate_answer_relevancy(test_case["question"], answer),
+                "faithfulness": evaluator.evaluate_faithfulness(answer, context),
+                "answer_correctness": evaluator.evaluate_answer_correctness(answer, test_case["ground_truth"])
+            })
+
+    return pd.DataFrame(retrieval_results), pd.DataFrame(generation_results)
+
+def load_documents():
+    with open("./docs/disease_docs.txt", "r") as file:
+        text = file.read()
+    sentences = re.split(r'(?<=[.!?]) +', text)
+    docs = []
+    for idx, chunk in enumerate(sentences):
+        docs.append({
+            "id": idx + 1,
+            "text": chunk.strip(),
+            "metadata": {
+                "source": "docs/disease_docs.txt",
+                "chunk_number": idx + 1
             }
-            exp_results.append(metrics)
-        
-        all_results.extend(exp_results)
-    
-    return pd.DataFrame(all_results)
+        })
+    return docs
 
 def visualize_ablation_results(results_df):
     """Create interactive visualizations for ablation study results"""
@@ -286,6 +1248,206 @@ def visualize_ablation_results(results_df):
     
     return fig_radar, fig_bar, summary_stats
 
+import plotly.express as px
+
+def visualize_retrieval_results(retrieval_df):
+    """Charts for retrieval-focused metrics only (with boxplots)"""
+    summary_stats = retrieval_df.groupby("experiment").agg({
+        "context_precision": "mean",
+        "context_recall": "mean"
+    }).round(3).reset_index()
+
+    metrics = ["context_precision", "context_recall"]
+
+    # Radar chart (mean values)
+    fig_radar = go.Figure()
+    for _, row in summary_stats.iterrows():
+        fig_radar.add_trace(go.Scatterpolar(
+            r=[row[m] for m in metrics],
+            theta=["Context Precision", "Context Recall"],
+            fill="toself",
+            name=row["experiment"]
+        ))
+    fig_radar.update_layout(
+        polar=dict(radialaxis=dict(visible=True, range=[0, 1])),
+        title="Retrieval Component Metrics (Mean)"
+    )
+
+    # Bar charts (mean values)
+    fig_bar = make_subplots(rows=1, cols=2, subplot_titles=["Context Precision", "Context Recall"])
+    for i, metric in enumerate(metrics):
+        fig_bar.add_trace(
+            go.Bar(x=summary_stats["experiment"], y=summary_stats[metric], showlegend=False),
+            row=1, col=i+1
+        )
+    fig_bar.update_layout(height=500, title="Retrieval Metrics Comparison (Mean)")
+
+    # Boxplots (distribution across questions)
+    fig_box_cp = px.box(retrieval_df, x="experiment", y="context_precision", points="all",
+                        title="Context Precision Distribution")
+    fig_box_cr = px.box(retrieval_df, x="experiment", y="context_recall", points="all",
+                        title="Context Recall Distribution")
+
+    return fig_radar, fig_bar, [fig_box_cp, fig_box_cr], summary_stats
+
+
+def visualize_generation_results(generation_df):
+    """Charts for generation-focused metrics (with boxplots)"""
+    summary_stats = generation_df.groupby("experiment").agg({
+        "answer_relevancy": "mean",
+        "faithfulness": "mean",
+        "answer_correctness": "mean"
+    }).round(3).reset_index()
+
+    metrics = ["answer_relevancy", "faithfulness", "answer_correctness"]
+
+    # Radar chart (mean values)
+    fig_radar = go.Figure()
+    for _, row in summary_stats.iterrows():
+        fig_radar.add_trace(go.Scatterpolar(
+            r=[row[m] for m in metrics],
+            theta=["Answer Relevancy", "Faithfulness", "Answer Correctness"],
+            fill="toself",
+            name=row["experiment"]
+        ))
+    fig_radar.update_layout(
+        polar=dict(radialaxis=dict(visible=True, range=[0, 1])),
+        title="Generation Component Metrics (Mean)"
+    )
+
+    # Bar charts (mean values)
+    fig_bar = make_subplots(rows=1, cols=3, subplot_titles=["Answer Relevancy", "Faithfulness", "Answer Correctness"])
+    for i, metric in enumerate(metrics):
+        fig_bar.add_trace(
+            go.Bar(x=summary_stats["experiment"], y=summary_stats[metric], showlegend=False),
+            row=1, col=i+1
+        )
+    fig_bar.update_layout(height=500, title="Generation Metrics Comparison (Mean)")
+
+    # Boxplots (distribution across questions)
+    fig_box_rel = px.box(generation_df, x="experiment", y="answer_relevancy", points="all",
+                         title="Answer Relevancy Distribution")
+    fig_box_faith = px.box(generation_df, x="experiment", y="faithfulness", points="all",
+                           title="Faithfulness Distribution")
+    fig_box_corr = px.box(generation_df, x="experiment", y="answer_correctness", points="all",
+                          title="Answer Correctness Distribution")
+
+    return fig_radar, fig_bar, [fig_box_rel, fig_box_faith, fig_box_corr], summary_stats
+
+def show_per_question_results(df, component="retrieval"):
+    """Display raw per-question results with filtering options"""
+    st.markdown(f"### 🔍 Detailed {component.capitalize()} Results (Per Question)")
+
+    # Filtering options
+    experiments = df["experiment"].unique().tolist()
+    selected_exps = st.multiselect("Select experiments:", experiments, default=experiments)
+
+    filtered_df = df[df["experiment"].isin(selected_exps)]
+
+    if component == "retrieval":
+        cols = ["question", "experiment", "context_precision", "context_recall", "context", "ground_truth"]
+    else:
+        cols = ["question", "experiment", "answer_relevancy", "faithfulness", "answer_correctness", "answer", "context", "ground_truth"]
+
+    st.dataframe(filtered_df[cols], use_container_width=True)
+
+    return filtered_df
+
+def visualize_embedding_robustness(output_dir="embedding_ablation_results", difficulty="normal"):
+    """
+    Compare embedding model performance for a single difficulty level
+    (uses CSVs generated by evaluate_embedding_models which include the difficulty tag).
+    """
+    # Look for files matching the chosen difficulty first
+    all_files = [f for f in os.listdir(output_dir) if f.endswith(".csv")]
+    if not all_files:
+        st.warning("No CSV results found. Run the embedding ablation study first.")
+        return
+
+    # Prefer files that include the difficulty suffix: ..._{difficulty}.csv
+    matched_files = [f for f in all_files if f.endswith(f"_{difficulty}.csv")]
+
+    # If no difficulty-tagged files found, fall back to any CSVs but warn
+    if not matched_files:
+        st.warning(f"No CSVs with difficulty='{difficulty}' found. Trying non-tagged CSVs as fallback.")
+        matched_files = all_files  # fallback; may include other difficulties
+
+    dfs = []
+    for file in matched_files:
+        path = os.path.join(output_dir, file)
+        if not os.path.exists(path):
+            continue
+        try:
+            df = pd.read_csv(path)
+        except Exception as e:
+            st.warning(f"Skipping {file} due to read error: {e}")
+            continue
+
+        # If the CSV contains difficulty column, ensure it matches the selected one (or mark)
+        if "difficulty" not in df.columns:
+            # try to infer difficulty from filename if present, else mark as selected difficulty
+            inferred = "unknown"
+            if f"_{difficulty}.csv" in file:
+                inferred = difficulty
+            df["difficulty"] = inferred
+
+        # Ensure embedding_model column exists (derive from filename if necessary)
+        if "embedding_model" not in df.columns:
+            model_name = file.replace("retrieval_ablation_", "").replace(f"_{difficulty}.csv", "").replace(".csv", "")
+            df["embedding_model"] = model_name
+
+        dfs.append(df)
+
+    if not dfs:
+        st.warning("No valid CSVs could be loaded for the selected difficulty.")
+        return
+
+    combined = pd.concat(dfs, ignore_index=True)
+
+    # Filter by difficulty if the CSVs had difficulty tags
+    if "difficulty" in combined.columns:
+        combined_filtered = combined[combined["difficulty"] == difficulty]
+        if combined_filtered.empty:
+            # If none matches exactly, fall back to combined (already warned above)
+            combined_filtered = combined
+    else:
+        combined_filtered = combined
+
+    summary = (
+        combined_filtered.groupby(["embedding_model", "difficulty"])
+        [["context_precision", "context_recall"]]
+        .mean()
+        .reset_index()
+    )
+
+    if summary.empty:
+        st.warning("No summary data available for the selected difficulty.")
+        return
+
+    for metric in ["context_precision", "context_recall"]:
+        fig = go.Figure()
+        for model in summary["embedding_model"].unique():
+            subset = summary[summary["embedding_model"] == model]
+            if subset.empty:
+                continue
+            fig.add_trace(go.Bar(
+                x=subset["difficulty"],
+                y=subset[metric],
+                name=model,
+                text=subset[metric].round(3),
+                textposition="auto"
+            ))
+
+        fig.update_layout(
+            title=f"Embedding Model Performance ({difficulty.capitalize()}): {metric.replace('_', ' ').title()}",
+            barmode="group",
+            xaxis_title="Difficulty",
+            yaxis_title="Score",
+            yaxis=dict(range=[0, 1]),
+            legend_title="Model"
+        )
+        st.plotly_chart(fig, use_container_width=True)
+
 def render_research_page():
     """Render the research/ablation study page"""
     
@@ -319,67 +1481,46 @@ def render_research_page():
             
             with st.spinner("Running ablation study..."):
                 try:
-                    results_df = asyncio.run(run_ablation_study(progress_bar, status_text, max_questions))
-                    
-                    if results_df is not None:
-                        st.session_state['ablation_results'] = results_df
+                    retrieval_df, generation_df = asyncio.run(run_ablation_study(progress_bar, status_text, max_questions))
+
+                    if retrieval_df is not None and generation_df is not None:
+                        st.success("✅ Ablation study completed!")
+
+                        # Retrieval results
+                        fig_radar_r, fig_bar_r, fig_boxes_r, stats_r = visualize_retrieval_results(retrieval_df)
+                        st.subheader("📊 Retrieval Component Results")
+                        r_tab1, r_tab2, r_tab3 = st.tabs(["Radar Chart", "Bar Charts", "Boxplots"])
+                        with r_tab1:
+                            st.plotly_chart(fig_radar_r, use_container_width=True)
+                        with r_tab2:
+                            st.plotly_chart(fig_bar_r, use_container_width=True)
+                        with r_tab3:
+                            for fig in fig_boxes_r:
+                                st.plotly_chart(fig, use_container_width=True)
+                        st.dataframe(stats_r, use_container_width=True)
+
+                        # Generation results
+                        fig_radar_g, fig_bar_g, fig_boxes_g, stats_g = visualize_generation_results(generation_df)
+                        st.subheader("📊 Generation Component Results")
+                        g_tab1, g_tab2, g_tab3 = st.tabs(["Radar Chart", "Bar Charts", "Boxplots"])
+                        with g_tab1:
+                            st.plotly_chart(fig_radar_g, use_container_width=True)
+                        with g_tab2:
+                            st.plotly_chart(fig_bar_g, use_container_width=True)
+                        with g_tab3:
+                            for fig in fig_boxes_g:
+                                st.plotly_chart(fig, use_container_width=True)
+                        st.dataframe(stats_g, use_container_width=True)
                         
                         st.success("✅ Ablation study completed!")
-                        
-                        # Show summary statistics
-                        st.subheader("📊 Summary Statistics")
-                        summary_stats = results_df.groupby('experiment').agg({
-                            'answer_relevancy': 'mean',
-                            'faithfulness': 'mean', 
-                            'answer_correctness': 'mean',
-                            'context_precision': 'mean',
-                            'context_recall': 'mean'
-                        }).round(3)
-                        st.dataframe(summary_stats, use_container_width=True)
-                        
-                        # Key insights
-                        best_overall = summary_stats.mean(axis=1).idxmax()
-                        st.success(f"🏆 **Best Overall Configuration:** {best_overall}")
-                        
-                        col1, col2, col3 = st.columns(3)
-                        with col1:
-                            best_relevancy = summary_stats['answer_relevancy'].idxmax()
-                            st.metric("Best Answer Relevancy", best_relevancy, 
-                                     f"{summary_stats.loc[best_relevancy, 'answer_relevancy']:.3f}")
-                        with col2:
-                            best_faithfulness = summary_stats['faithfulness'].idxmax()
-                            st.metric("Best Faithfulness", best_faithfulness,
-                                     f"{summary_stats.loc[best_faithfulness, 'faithfulness']:.3f}")
-                        with col3:
-                            best_correctness = summary_stats['answer_correctness'].idxmax()
-                            st.metric("Best Correctness", best_correctness,
-                                     f"{summary_stats.loc[best_correctness, 'answer_correctness']:.3f}")
-                        
-                        # Create and display visualizations
-                        fig_radar, fig_bar, summary_stats_detailed = visualize_ablation_results(results_df)
-                        
-                        st.subheader("📈 Results Visualization")
-                        viz_tab1, viz_tab2, viz_tab3 = st.tabs(["Radar Chart", "Detailed Comparison", "Raw Data"])
-                        
-                        with viz_tab1:
-                            st.plotly_chart(fig_radar, use_container_width=True)
-                            st.markdown("**Interpretation:** The radar chart shows the relative performance of each experiment across all RAGAS metrics. Larger areas indicate better overall performance.")
-                        
-                        with viz_tab2:
-                            st.plotly_chart(fig_bar, use_container_width=True)
-                            st.markdown("**Interpretation:** The bar charts show detailed performance with error bars indicating standard deviation across test cases.")
-                        
-                        with viz_tab3:
-                            st.dataframe(results_df, use_container_width=True)
-                            
-                            # Download options
-                            csv = results_df.to_csv(index=False)
-                            st.download_button(
-                                label="📥 Download Raw Results (CSV)",
-                                data=csv,
-                                file_name=f"ablation_study_results_{datetime.now().strftime('%Y%m%d_%H%M%S')}.csv",
-                                mime="text/csv"
-                            )
+
+                        # Retrieval raw results
+                        st.subheader("📋 Retrieval Per-Question Results")
+                        show_per_question_results(retrieval_df, component="retrieval")
+
+                        # Generation raw results
+                        st.subheader("📋 Generation Per-Question Results")
+                        show_per_question_results(generation_df, component="generation")
                     
                 except Exception as e:
                     st.error(f"❌ Error running ablation study: {str(e)}")
@@ -405,7 +1546,7 @@ def render_research_page():
             
             with st.spinner("Comparing models..."):
                 # Create a simplified comparison focusing on generation quality
-                test_cases = create_test_dataset(limit=num_questions_comp)
+                test_cases = create_test_dataset(limit=num_questions_comp, difficulty="hard")
                 
                 comparison_results = []
                 total_comparisons = len(selected_models) * len(test_cases)
@@ -542,6 +1683,9 @@ Based on the ablation study results, we recommend...
                 )
         else:
             st.info("No results available for export. Run an ablation study first.")
+
+    render_embedding_ablation_section(qdrant_client=client, documents=load_documents())#, test_cases=create_test_dataset(limit=20, difficulty="normal"))
+
 
 # Database setup
 conn = sqlite3.connect('users.db')
@@ -1391,76 +2535,6 @@ def display_feedback_buttons(file_id, index, question, response):
                 st.session_state[f"feedback_{file_id}_{index}"]["submitted"] = True
                 return
 
-from qdrant_client import QdrantClient
-from qdrant_client.http.models import Distance, VectorParams
-
-# Initialize Qdrant client (local instance)
-client = QdrantClient(
-    url="https://f8a5b65d-191d-4a67-8536-ffd96c2f49c6.us-east4-0.gcp.cloud.qdrant.io:6333", 
-    api_key=os.environ['QDRANT_API_KEY']
-)
-
-# Collection name
-collection_name = "crop_disease_embeddings"
-
-# Check if the collection already exists
-existing_collections = client.get_collections()
-collection_names = [col.name for col in existing_collections.collections]
-
-if collection_name not in collection_names:
-    # Create the collection if it doesn't exist
-    client.recreate_collection(
-        collection_name=collection_name,
-        vectors_config=VectorParams(size=384, distance=Distance.COSINE)
-    )
-    st.write(f"Created new collection: {collection_name}")
-else:
-    st.write(f"Collection {collection_name} already exists. Skipping creation.")
-
-# Load a pre-trained model (e.g., 'all-MiniLM-L6-v2')
-embedding_model = SentenceTransformer('all-MiniLM-L6-v2')
-
-# Read the text file
-with open("./docs/disease_docs.txt", "r") as file:
-    text = file.read()
-
-# Split the text into paragraphs (assuming paragraphs are separated by double newlines)
-#paragraphs = text.split("\n\n")
-
-# Alternatively, split into sentences (using a simple approach)
-import re
-sentences = re.split(r'(?<=[.!?]) +', text)
-
-# Create documents from paragraphs or sentences
-documents = []
-for idx, chunk in enumerate(sentences):  # or sentences
-    documents.append({
-        "id": idx + 1,  # Unique ID for each chunk
-        "text": chunk.strip(),  # Remove leading/trailing whitespace
-        "metadata": {
-            "source": "docs/disease_docs.txt",  # Add any relevant metadata
-            "chunk_number": idx + 1
-        }
-    })
-
-# Generate embeddings and index them
-for doc in documents:
-    embedding = embedding_model.encode(doc["text"])
-    client.upsert(
-        collection_name=collection_name,
-        points=[
-            {
-                "id": doc["id"],
-                "vector": embedding.tolist(),
-                "payload": {
-                    "text": doc["text"],  # Include the text in the payload
-                    "source": doc["metadata"]["source"],
-                    "chunk_number": doc["metadata"]["chunk_number"]
-                }
-            }
-        ]
-    )
-
 def retrieve_relevant_documents(query, detected_diseases, top_k=3):
     """
     Retrieve relevant documents based on the user's query and detected diseases.
@@ -1471,19 +2545,30 @@ def retrieve_relevant_documents(query, detected_diseases, top_k=3):
     # Generate embeddings for the combined query
     query_embedding = embedding_model.encode(combined_query)
     
-    # Search the Qdrant database
+    # Search the Qdrant database - get more results than needed
     search_result = client.search(
         collection_name=collection_name,
         query_vector=query_embedding.tolist(),
-        limit=top_k
+        limit=top_k * 3  # Get more results to filter
     )
     
-    # Log the retrieved chunks
-    #st.write("Retrieved relevant chunks:")
-    #for chunk in search_result:
-    #    st.write(f"- {chunk.payload['text']}")
+    # Prioritize crawled content over manual content
+    crawled_content = []
+    manual_content = []
     
-    return [hit.payload for hit in search_result]
+    for hit in search_result:
+        if "crawled_web_content" in hit.payload.get("source", ""):
+            crawled_content.append(hit.payload)
+        else:
+            manual_content.append(hit.payload)
+
+    # Return crawled content first, then manual content as fallback
+    if len(crawled_content) >= top_k:
+        return crawled_content[:top_k]
+    elif crawled_content:
+        return crawled_content + manual_content[:top_k - len(crawled_content)]
+    else:
+        return manual_content[:top_k]
 
 def get_reference_answer(disease_name):
     """
@@ -1491,6 +2576,8 @@ def get_reference_answer(disease_name):
     """
     conn = sqlite3.connect('./db/disease_knowledge_base.db')  # Replace with your database path
     c = conn.cursor()
+
+    disease_name = clean_disease_name(disease_name)
     
     # Query the database for cause, symptoms, and treatment
     c.execute("SELECT cause, symptoms, treatment FROM diseases WHERE name = ?", (disease_name,))
@@ -1509,6 +2596,49 @@ def get_reference_answer(disease_name):
         return reference_answer  # Return the formatted reference answer
     else:
         return None  # Return None if no matching disease is found
+
+def get_reference_answer_from_crawled(disease_name):
+    """
+    Retrieve the reference answer from CRAWLED content for a specific disease.
+    """
+    try:
+        conn = sqlite3.connect('crawled_knowledge.db')  # Use crawled database
+        c = conn.cursor()
+        
+        # Query the crawled content database
+        c.execute("""
+            SELECT content_type, content 
+            FROM disease_content 
+            WHERE disease_name = ? 
+            ORDER BY confidence_score DESC
+        """, (disease_name,))
+        
+        results = c.fetchall()
+        conn.close()
+        
+        if results:
+            # Organize by content type
+            content_by_type = {}
+            for content_type, content in results:
+                if content_type not in content_by_type:
+                    content_by_type[content_type] = []
+                content_by_type[content_type].append(content)
+            
+            # Format the reference answer
+            reference_parts = []
+            for content_type in ['symptoms', 'causes', 'treatment', 'prevention']:
+                if content_type in content_by_type:
+                    content_list = content_by_type[content_type]
+                    # Use the highest confidence content for each type
+                    reference_parts.append(f"{content_type.capitalize()}: {content_list[0]}")
+            
+            return "\n\n".join(reference_parts) if reference_parts else None
+        else:
+            return None
+            
+    except Exception as e:
+        st.error(f"Error retrieving crawled reference: {e}")
+        return None
 
 def filter_relevant_chunks(chunks, detected_diseases):
     """
@@ -1598,6 +2728,8 @@ def evaluate_generation_only(query, reference_answer=None):
     if reference_answer:
         answer_correctness = evaluator.evaluate_answer_correctness(response, reference_answer)
     
+    print("Answer Relevancy:", answer_relevancy)
+
     return {
         "answer_relevancy": answer_relevancy,
         "faithfulness": faithfulness,
@@ -1695,26 +2827,21 @@ def format_evaluation_results(metrics: Dict[str, float]) -> str:
 
 # Model configuration
 SUPPORTED_MODELS = {
-    "deepseek-r1-distill-llama-70b": {
-        "name": "deepseek-r1-distill-llama-70b",
-        "system_prompt": "You are a helpful plant pathology expert assistant.",
-        "supports_vision": False
-    },
-    "mistral-saba-24b": {
-        "name": "mixtral-8x7b-32768",
-        "system_prompt": "You are a helpful plant pathology expert assistant.",
-        "supports_vision": False
-    },
+    #"deepseek-r1-distill-llama-70b": {
+    #    "name": "deepseek-r1-distill-llama-70b",
+    #    "system_prompt": "You are a helpful plant pathology expert assistant.",
+    #    "supports_vision": False
+    #},
     "qwen/qwen3-32b": {
         "name": "qwen/qwen3-32b",
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     },
-    "gemma2-9b-it": {
-        "name": "gemma2-9b-it",
-        "system_prompt": "You are a helpful plant pathology expert assistant.",
-        "supports_vision": False
-    },
+    #"gemma2-9b-it": {
+    #    "name": "gemma2-9b-it",
+    #    "system_prompt": "You are a helpful plant pathology expert assistant.",
+    #    "supports_vision": False
+    #},
     "llama-3.1-8b-instant": {
         "name": "llama-3.1-8b-instant",
         "system_prompt": "You are a helpful plant pathology expert assistant.",
@@ -1725,8 +2852,13 @@ SUPPORTED_MODELS = {
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     },
-    "llama3-70b-8192": {
-        "name": "llama3-70b-8192",
+    "meta-llama/llama-4-maverick-17b-128e-instruct": {
+        "name": "meta-llama/llama-4-maverick-17b-128e-instruct",
+        "system_prompt": "You are a helpful plant pathology expert assistant.",
+        "supports_vision": False
+    },
+    "openai/gpt-oss-20b": {
+        "name": "openai/gpt-oss-20b",
         "system_prompt": "You are a helpful plant pathology expert assistant.",
         "supports_vision": False
     }
@@ -1737,7 +2869,7 @@ if 'conversation_history' not in st.session_state:
     st.session_state.conversation_history = {}
 
 # Load YOLOv8 model
-yolo_model = YOLO("/teamspace/studios/this_studio/Areo-AI/model/plantdoc_model_yolov8.pt")
+yolo_model = YOLO("./model/plantdoc_model_yolov8.pt")
 
 def preprocess_image(image, target_size=(224, 224)):
     """
@@ -1945,19 +3077,29 @@ def inference(image):
     return infer, names_infer, classes, confidence_scores, bounding_boxes
 
 # Streamlit application
-st.sidebar.markdown("---")
-st.sidebar.header("🔬 Research Tools")
+if 'authenticated' in st.session_state and st.session_state['authenticated']:
+    # Check if we should show the knowledge expansion page
+    if st.session_state.get('show_expansion_page', False):
+        render_knowledge_expansion_page()
+        st.stop()  # Prevent the rest of the app from rendering
+    
+    # Check which page to show
+    st.sidebar.markdown("---")
+    st.sidebar.header("🔬 Research Tools")
+    
+    page_selection = st.sidebar.radio(
+        "Navigate to:",
+        ["🏠 Main App", "🔬 Research Dashboard", "🌐 Knowledge Expansion"],
+        index=0
+    )
+    
+    if page_selection == "🔬 Research Dashboard":
+        render_research_page()
+        st.stop()
+    elif page_selection == "🌐 Knowledge Expansion":
+        render_knowledge_expansion_page()
+        st.stop()
 
-# Page selection
-page_selection = st.sidebar.radio(
-    "Navigate to:",
-    ["🏠 Main App", "🔬 Research Dashboard"],
-    index=0
-)
-
-if page_selection == "🔬 Research Dashboard":
-    render_research_page()
-else:
     # Your existing main app code
     st.title("Interactive Crop Disease Detection and Analysis🌾🌿🥬☘️")
     st.write(f"Welcome, {st.session_state['username']}!😊")
@@ -1980,6 +3122,9 @@ with st.sidebar:
     
     if SUPPORTED_MODELS[selected_model]["supports_vision"]:
         st.info("This model supports vision capabilities and can analyze images directly.")
+
+    # Add knowledge expansion controls
+    add_knowledge_expansion_sidebar()
     
     confidence_threshold = st.slider("Detection Confidence Threshold", 0.0, 1.0, 0.4)
     show_confidence = st.checkbox("Show Confidence Scores", value=True)
@@ -2070,6 +3215,35 @@ with tab1:
                 for cls, conf in zip(classes_in_image, confidences):
                     st.write(f"- {classes_in_dataset[cls]}: {conf:.2%} confidence")
 
+            # Extract detected disease names
+            detected_classes = [classes_in_dataset[cls] for cls in classes_in_image]
+            
+            if detected_classes:
+                # Display clear disease information with emphasis
+                st.success(f"🎯 **Detected Diseases:** {', '.join(detected_classes)}")
+                
+                # Add quick action buttons for common questions
+                st.subheader("💡 Quick Questions About Detected Diseases")
+                
+                col1, col2, col3, col4 = st.columns(4)
+                with col1:
+                    if st.button("🩺 Treatment Options", key=f"treatment_{file_id}", help="Get treatment recommendations"):
+                        st.session_state[f"question_{file_id}"] = "What treatments are recommended for these diseases?"
+                with col2:
+                    if st.button("🔍 Symptoms Info", key=f"symptoms_{file_id}", help="Learn about symptoms"):
+                        st.session_state[f"question_{file_id}"] = "What symptoms should I look for with these diseases?"
+                with col3:
+                    if st.button("🛡️ Prevention", key=f"prevention_{file_id}", help="Prevention strategies"):
+                        st.session_state[f"question_{file_id}"] = "How can I prevent these diseases from spreading?"
+                with col4:
+                    if st.button("🔬 Causes", key=f"causes_{file_id}", help="Understand disease causes"):
+                        st.session_state[f"question_{file_id}"] = "What causes these diseases and what conditions favor them?"
+
+                # Add disease-specific context to the question input
+                st.info(f"💡 Your questions will automatically focus on: {', '.join(detected_classes)}")
+            else:
+                st.warning("No diseases detected in this image. Try another image or adjust the confidence threshold.")
+
             # Display conversation history for this image
             if st.session_state.conversation_history[file_id]:
                 st.subheader("Conversation History")
@@ -2098,30 +3272,37 @@ with tab1:
                 key=f"question_{file_id}"
             )
             
+            # In your image analysis section, replace the question processing:
             if st.button("Get Analysis", key=f"analyze_{file_id}"):
                 with st.spinner(f"Generating analysis using {selected_model}..."):
-                    # Translate user input
-                    translated_input = asyncio.run(translator.translate(user_text, dest='en')).text
-                    st.write(f"Translated Input (to English): {translated_input}")
-
                     # Extract detected disease names
                     detected_classes = [classes_in_dataset[cls] for cls in classes_in_image]
                     
-                    # Fetch reference answers for detected diseases
+                    # AUTO-APPEND DETECTED DISEASES TO THE QUERY
+                    if user_text and detected_classes:
+                        # Enhance the query with disease context
+                        enhanced_query = f"{user_text} regarding {', '.join(detected_classes)}"
+                        st.info(f"Enhanced query: {enhanced_query}")
+                    else:
+                        enhanced_query = user_text
+                    
+                    # Translate enhanced query
+                    translated_input = asyncio.run(translator.translate(enhanced_query, dest='en')).text
+                    st.write(f"Translated Input (to English): {translated_input}")
+
+                    # Rest of your processing remains the same...
                     reference_answers = []
                     for disease_name in detected_classes:
                         reference_answer = get_reference_answer(disease_name)
                         if reference_answer:
                             reference_answers.append(reference_answer)
                     
-                    # Combine reference answers into a single string
                     reference_answer = "\n".join(reference_answers) if reference_answers else None
 
-                    # Generate response with RAG
                     response, relevant_chunks, ragas_result = asyncio.run(generate_rag_response(
-                        translated_input,
+                        translated_input,  # Now includes disease context
                         st.session_state.conversation_history[file_id],
-                        reference_answer  # Pass the reference answer for evaluation
+                        reference_answer
                     ))
                     print("Response:", response)
 
@@ -2145,6 +3326,21 @@ with tab1:
                     #st.markdown("### Relevant Information")
                     #for chunk in relevant_chunks:
                     #    st.write(f"- **Chunk {chunk['chunk_number']}**: {chunk['text']}")
+                    # Display the response and evaluation metrics
+                    st.markdown("### Relevant Information from Knowledge Base")
+                    for i, chunk in enumerate(relevant_chunks):
+                        source_type = "🌐 Web Source" if chunk.get("source") == "crawled_web_content" else "📄 Manual Source"
+                        st.write(f"**{source_type} {i+1}:** {chunk['text']}")
+                        
+                        # Show source URL if available
+                        if "source_url" in chunk and chunk["source_url"]:
+                            st.caption(f"Source: {chunk['source_url']}")
+                        
+                        # Show when it was crawled if available
+                        if "crawl_timestamp" in chunk and chunk["crawl_timestamp"]:
+                            st.caption(f"Crawled: {chunk['crawl_timestamp']}")
+                        
+                        st.markdown("---")
 
                     st.markdown(response)
                     
@@ -2175,7 +3371,7 @@ with tab2:
             conn = sqlite3.connect('./db/disease_knowledge_base.db')
             c = conn.cursor()
             c.execute("SELECT DISTINCT name FROM diseases ORDER BY name")
-            available_diseases = [row[0] for row in c.fetchall()]
+            available_diseases = [clean_disease_name(row[0]) for row in c.fetchall()]
             conn.close()
         except:
             available_diseases = ["Corn Leaf Blight", "Apple Scab", "Tomato Late Blight", "Wheat Rust"]
@@ -2224,12 +3420,39 @@ with tab2:
     
     # Provide example questions
     example_questions = [
-        "What are the most common fungal diseases in tomatoes?",
-        "How can I prevent wheat rust in my field?",
-        "What's the difference between bacterial and viral plant diseases?",
-        "Which organic treatments work best for aphid control?",
-        "What are the early signs of nutrient deficiency in corn?",
-        "How do weather conditions affect plant disease development?",
+        # Apple
+        "What are the symptoms of apple scab on leaves and fruit?",
+        "How can I prevent apple rust in orchards with nearby juniper trees?",
+
+        # Bell Pepper
+        "What does bell pepper bacterial leaf spot look like?",
+        "Which cultural practices help manage leaf spot in bell pepper crops?",
+
+        # Corn
+        "What are the first signs of gray leaf spot on corn leaves?",
+        "How can farmers manage corn leaf blight effectively?",
+        "Which fungicides are most effective against corn rust disease?",
+
+        # Potato
+        "How can I differentiate potato early blight from late blight symptoms?",
+        "What resistant potato varieties help reduce late blight infections?",
+
+        # Squash
+        "What are the typical symptoms of powdery mildew on squash leaves?",
+        "How can farmers reduce powdery mildew risk in squash fields?",
+
+        # Tomato
+        "What are the early symptoms of tomato early blight?",
+        "How does tomato septoria leaf spot differ from bacterial spot?",
+        "What practices help prevent late blight in tomato crops?",
+        "What does tomato mosaic virus infection look like on leaves?",
+        "Which insect management methods reduce tomato yellow leaf curl virus?",
+        "How can I recognize tomato leaf mold in the field?",
+        "What are the best ways to control two-spotted spider mites on tomato plants?",
+
+        # Grape
+        "What do black rot lesions look like on grape leaves and fruit?",
+        "Which vineyard practices help control grape black rot effectively?",
     ]
     
     with st.expander("💡 Example Questions", expanded=False):

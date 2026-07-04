@@ -1,0 +1,404 @@
+# Corn Gray Leaf Spot
+
+Crawled: 2025-12-05 15:13:27
+Sources: 4
+
+================================================================================
+
+## Source 1: https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn
+Match Score: 0.8484848484848485
+
+[ Skip to navigation ](https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn#top-menu) [ Skip to main content ](https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn#main-content) [ Skip to footer ](https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn#page-footer)
+Select Language English Spanish
+[ ![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/ext-logo.svg)](https://extension.umn.edu/)
+![Extension Logo](https://extension.umn.edu/sites/extension.umn.edu/themes/custom/coffey/images/EXT-maroon-logo.svg)
+**University of Minnesota Extension**  
+extension.umn.edu
+|  | [×](javascript:void\(0\) "Clear search box")  
+---|---  
+search |   
+Toggle navigation Menu
+  * [ Learn About ](https://extension.umn.edu/node/21)
+    * [Animals and livestock](https://extension.umn.edu/animals-and-livestock)
+    * [Community development](https://extension.umn.edu/community-development)
+    * [Crop production](https://extension.umn.edu/crop-production)
+    * [Food, health and nutrition](https://extension.umn.edu/food-health-and-nutrition)
+    * [Fruit and vegetable farming](https://extension.umn.edu/fruit-and-vegetable-farming)
+    * [Home and financial management](https://extension.umn.edu/home-and-financial-management)
+    * [Insects](https://extension.umn.edu/insects)
+    * [Managing a farm](https://extension.umn.edu/managing-farm)
+    * [Natural resources](https://extension.umn.edu/natural-resources)
+    * [Parenting and caregiving](https://extension.umn.edu/parenting-and-caregiving)
+    * [Water](https://extension.umn.edu/water)
+    * [Working with youth](https://extension.umn.edu/working-youth)
+    * [Yard and garden](https://extension.umn.edu/yard-and-garden)
+  * [Courses and events](https://extension.umn.edu/courses-and-events)
+  * [ Connect ](https://extension.umn.edu/node/36)
+    * [Community consultation](https://extension.umn.edu/community-consultation)
+    * [Customized education](https://extension.umn.edu/customized-education)
+    * [Give](https://extension.umn.edu/connect/give)
+    * [Regional Partnerships](https://extension.umn.edu/regional-partnerships)
+    * [Rural stress initiative](https://extension.umn.edu/stress-and-change/rural-stress)
+    * [Volunteer](https://extension.umn.edu/volunteer)
+  * [4-H](https://extension.umn.edu/minnesota-4-h)
+  * [ About ](https://extension.umn.edu/node/17996)
+    * [About Extension](https://extension.umn.edu/about-extension)
+    * [Global initiatives](https://extension.umn.edu/about-extension/global-initiatives)
+    * [Local offices](https://extension.umn.edu/local)
+    * [News and highlights](https://extension.umn.edu/news)
+    * [Careers](https://extension.umn.edu/about-extension/careers)
+    * [Contact us](https://extension.umn.edu/about-extension/contact-us)
+
+
+#  Gray leaf spot on corn
+  1. [Home](https://extension.umn.edu/)
+  2. [Crop production](https://extension.umn.edu/crop-production)
+  3. [Corn](https://extension.umn.edu/crop-production#corn)
+  4. [Corn pest management](https://extension.umn.edu/corn/corn-pest-management)
+  5. Gray leaf spot on corn 
+
+
+Gray leaf spot is typically the most serious foliar disease of corn in the U.S. corn belt, although other diseases can be more important in areas and years where weather conditions do not favor gray leaf spot. Gray leaf spot requires extended periods of high humidity and warm conditions. It can be confused with other foliar diseases of corn.
+## Symptoms
+The disease first appears in the form of small, necrotic spots with halos. These usually expand to become rectangular lesions, about 1/8 inch wide by up to 2 inches to 3 inches long and gray to brown in appearance. Mature lesions usually have distinct parallel edges and appear opaque when put up to the light, but the lesions hybrids vary widely in shape and color. Symptoms can sometimes be confused with northern corn leaf spot, although gray leaf spot lesions are usually limited on the sides by veins.
+[![corn leaf with tan rectangular lesions.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_large/public/grayleafspot_600px.jpg?itok=BjXblOjx) ](https://extension.umn.edu/sites/extension.umn.edu/files/grayleafspot_600px.jpg "gray leaf spot 1")
+[![corn leaf with tan lesions that appear to be brittle, dry and opaque.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_large/public/grayleafspot3_600px.jpg?itok=tX7lSC8T) ](https://extension.umn.edu/sites/extension.umn.edu/files/grayleafspot3_600px.jpg "gray leaf spot 3")
+## Conditions and timing that favor disease
+Conditions that favor infection include moderate to warm temperatures during extended periods (greater than 24 hr) of high humidity (greater than 95 percent) or wet weather. Gray leaf spot is a problem in areas with minimum tillage and corn on corn rotations. In susceptible hybrids, the disease typically develops from silking to maturity.
+## Causal pathogen
+The pathogen is a fungus called Cercospora zeae-maydis. It's only known host is corn and it overwinters in debris on the soil surface.
+[![corn leaf with opaque tan lesions.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_large/public/grayleafspot4_600px.jpg?itok=toP2bFXq) ](https://extension.umn.edu/sites/extension.umn.edu/files/grayleafspot4_600px.jpg "gray leaf spot 4")
+[![corn leaf with brown lesions and yellow halos.](https://extension.umn.edu/sites/extension.umn.edu/files/styles/caption_large/public/grayleafspot2_600px.jpg?itok=BCXk7t7V) ](https://extension.umn.edu/sites/extension.umn.edu/files/grayleafspot2_600px.jpg "gray leaf spot 2")
+## Disease management
+Disease management tactics include using resistant corn hybrids, conventional tillage where appropriate, and crop rotation. Foliar fungicides can be effective if economically warranted. Typically they are only profitable on susceptible inbreds or susceptible hybrids under a combination of high risk conditions with high yield potential, prolonged humid conditions, and evidence of disease development.
+Dean Malvick, Extension pathologist 
+Reviewed in 2018 
+[Crop production](https://extension.umn.edu/crop-production)
+##  [Corn](https://extension.umn.edu/crop-production#corn)
+  * [Corn hybrid selection](https://extension.umn.edu/corn/corn-hybrid-selection)
+  * [Corn cropping systems](https://extension.umn.edu/corn/corn-cropping-systems)
+  * [Corn planting](https://extension.umn.edu/corn/corn-planting)
+  * [Growing corn](https://extension.umn.edu/corn/growing-corn)
+  * [Corn pest management](https://extension.umn.edu/corn/corn-pest-management)
+  * [Corn harvest](https://extension.umn.edu/corn/corn-harvest)
+
+
+[Print](https://extension.umn.edu/#print)[Facebook](https://extension.umn.edu/#facebook)[Twitter](https://extension.umn.edu/#twitter)[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fextension.umn.edu%2Fcorn-pest-management%2Fgray-leaf-spot-corn&title=Gray%20leaf%20spot%20on%20corn)
+Page survey
+## 
+Connect with Extension
+[Contact](https://extension.umn.edu/about-extension/contact-us) | 612-624-1222 | mnext@umn.edu
+[ Link is external](https://www.facebook.com/UofMNExt) [ Link is external](https://twitter.com/UMNExt) [ Link is external](https://www.youtube.com/UofMNExt) [ Link is external](https://www.instagram.com/umnextension) [ Link is external](https://www.linkedin.com/company/uofmextension)
+## Accessibility
+At Extension, we strive to make our website accessible to all. The [ W3C Web Content Accessibility Guidelines2.1 Link is external](http://www.w3.org/TR/WCAG), level AA, serve as the Web accessibility standards for the University of Minnesota. 
+This website is available in English and Spanish. 
+Select Language English Spanish
+© 2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer. This work is supported by the U.S. Department of Agriculture’s National Institute of Food and Agriculture. 
+[Report Web Accessibility Issues Link is external](https://z.umn.edu/report-accessibility-issue?ref_url=https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn) | [Privacy Statement Link is external](http://privacy.umn.edu) | [Staff intranet Link is external](https://myextension.umn.edu)
+  
+
+©2025 Regents of the University of Minnesota. All rights reserved. The University of Minnesota is an equal opportunity educator and employer.
+  
+![A QR code linking to the current webpage.](https://api.qrserver.com/v1/create-qr-code/?size=100x100&data==https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn)  
+
+Please scan the above QR code to visit the live webpage for links.
+https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://extension.umn.edu/corn-pest-management/gray-leaf-spot-corn#addtoany "Show all")
+Back to top |   
+---|---
+
+
+================================================================================
+
+## Source 2: https://extensionpubs.unl.edu/publication/g1902/na/html/view
+Match Score: 0.8484848484848485
+
+## G1902
+# Gray Leaf Spot of Corn
+**All corn hybrids and inbreds are susceptible to gray leaf spot in varying degrees. This NebGuide discusses the symptoms, impacts and management of this disease.**
+* * *
+_Jennifer M. Rees, Extension Educator  
+Tamra A. Jackson, Extension Plant Pathologist_
+* * *
+  * [Introduction](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target)
+  * [Yield Impacts](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target2)
+  * [Disease Symptoms](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target3)
+  * [Infection Cycle](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target4)
+  * [Residue Management](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target5)
+  * [Hybrid Tolerance](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target6)
+  * [Acknowledgment](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target7)
+  * [Web Sites](https://extensionpubs.unl.edu/publication/g1902/na/html/view#target8)
+
+
+**Glossary**  
+---  
+**Chlorotic:** | Yellowing of green leaf tissue which reduces photosynthetic activity.  
+**Inoculum:** | Amount of fungal spores capable of infecting a host the next season.   
+**Lesion:** | Area of the plant which is diseased.   
+**Stomata:** | Pores placed at the plant surface that allow gas exchange with the atmosphere.   
+**Stromata:** | Fungal over-wintering structures of _C. zeae-maydis_ found in diseased leaf tissue which produce conidia the following growing season.   
+![Figure 1. Gray leaf spot \(GLS\).](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-1.jpg)  
+---  
+**Figure 1. Gray leaf spot (GLS).**  
+###  Introduction
+Gray leaf spot (GLS) _(Figure 1)_ caused by _Cercospora zeae-maydis_ is considered the world’s most yield-limiting disease on corn. All corn hybrids, regardless of type, have some susceptibility to this disease. 
+First reported in the U.S. in Illinois in 1924, it has been a problem in Mid-Atlantic States and the eastern region of the Corn Belt for decades. GLS was first discovered in Nebraska near Henderson in 1990, but no yield loss was noted. Since 1994, yield losses of 5 percent to 50 percent have occurred over a wide area of the state. In the 1990s, unique weather patterns such as cooler temperatures and prolonged periods of overcast days, coupled with increased acreage of reduced tillage systems, may have favored GLS epidemics. More recently, an increase in the production of continuous corn, in response to greater demand, may further increase GLS pressure. 
+###  Yield Impacts
+Factors such as hybrid susceptibility and favorable weather for pathogen infection and spread will highly influence how much impact gray leaf spot will have on corn production. Yield loss is primarily incurred when the top eight to nine leaves above the ear become diseased. These leaves contribute at least 75 percent of the carbohydrate content of the ear. 
+Because gray leaf spot reduces an ear’s photosynthetic area, the number of kernels per ear also are reduced, resulting in yield loss. In addition, the reduction in photosynthetic leaf area results in the transfer of carbohydrates from stalks to the developing ear, indirectly predisposing the plant to stalk rot and lodging caused by other pathogens. 
+In Nebraska, stalk rot pathogens usually include _Fusarium, Stenocarpella_ (formerly known as _Diplodia_), and _Colletotrichum_ (anthracnose). Extremely early season disease pressure can result in premature plant death, but this is rare in Nebraska. 
+**Table I. Predicted yield loss due to Gray Leaf Spot. (Source: Pat Lipps, The Ohio State University)**  
+---  
+_Percentage ear leaf area affected by early dent stage_ | _Approximate yield  
+loss expected _  
+5% or less  
+6%-25 %  
+25%-75%  
+75%-dead leaf | 0-2% loss  
+2-10% loss  
+5-20% loss  
+15-50% loss  
+###  Disease Symptoms
+**Early Symptom Recognition**
+Early GLS symptoms include brown or tan spots 0.2 inches wide by 0.4-0.8 inches long, which span the region between the leaf veins. These lesions become irregularly-shaped to rectangular-shaped with yellow margins (more visible upon backlighting). 
+Early gray leaf spot lesions _(Figure 2)_ can be confused with other fungal diseases of corn such as anthracnose caused by _Colletotrichum graminicola_ , eyespot caused by _Kabatiella zeae_ , and early common rust pustules caused by _Puccinia sorghi (Figure 3)_. 
+![Figure 2. Early gray leaf spot lesions.](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-2a.jpg) |  | ![Figure 3. Magnified common rust lesion which looks like a gray leaf spot lesion in shape and color.](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-3.jpg)  
+---|---|---  
+**Figure 2. Early gray leaf spot lesions. These lesions can be easily confused with those of other fungal diseases.** |  | **Figure 3. Magnified common rust lesion which looks like a gray leaf spot lesion in shape and color. Under magnification, the rust pustules are visible. Breaking them open results in spores.**  
+However, mature lesions are quite distinct being tan or gray, vein-limited, rectangular-shaped (0.2 inches wide and up to 2.8 inches long), with blunt-ends _(Figure 4)_. The release of gray fungal spores in mature lesions gives the disease its name. Lesions run parallel to the leaf surface and, with increased severity, may coalesce, leading to blighting of entire leaves _(Figure 5)_. 
+![Figure 4. Mature gray leaf spot lesions are brown, rectangular-shaped, and vein-limited. ](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-3a.jpg) |  | ![Figure 4. Mature gray leaf spot lesions are brown, rectangular-shaped, and vein-limited. ](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-3b.jpg)  
+---|---|---  
+**Figure 4. Mature gray leaf spot lesions are brown, rectangular-shaped, and vein-limited.**  
+![Figure 5. Blighting of leaves and entire plants due to severe gray leaf spot pressure. ](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-4.jpg) |  |  | ![Figure 6. Stromata of C. Zeae-maydis survive winter in stomata of corn leaf residue.](https://extensionpubs.unl.edu/publication/g1902/na/html/graphics/g1902-5.jpg)  
+---  
+**Figure 6. Stromata of _C. Zeae-maydis_ survive winter in stomata of corn leaf residue.**  
+**Figure 5. Blighting of leaves and entire plants due to severe gray leaf spot pressure.** |  |   
+Symptoms typically occur two to four weeks prior to pollination under favorable environmental conditions. Stalk infections have been reported and can result in lodging, if severe. Lesions on sheath or husk tissues may be oval in shape and are not usually diagnostic. On a field scale, plants in severely affected areas appear to undergo early senescence (dry-down). 
+**Survival**
+_C. zeae-maydis_ survives Nebraska winters as stromata in corn residue _(Figure 6)_. The pathogen doesn’t compete well in the soil environment and rarely survives if residue is buried below the soil. However, if debris is located anywhere on or above the soil surface by April, it can be a potential inoculum source. 
+###  Infection Cycle
+The infection cycle (infection, penetration and production of conidia) varies, depending upon hybrid genetics. On a susceptible hybrid, the infection cycle may require 14-21 days, or 21-28 days on a more tolerant hybrid. Potential benefits of lengthened infection cycles include fewer cycles per season and/or a delay in reaching the economic threshold for that hybrid. Under optimal environmental conditions in the greenhouse, the infection cycle was reduced to as little as seven to ten days. 
+Infections can occur in two ways: 1) from wind-blown spores from neighboring fields; or 2) from previous years’ corn residue infested with _C. zeae-maydis_. Seed transmission of the pathogen is not believed to be important to disease development. 
+Stromata surviving the winter in corn debris give rise to conidia (asexual fungal spores) in the spring and summer during periods of moist, humid conditions. These conidia are wind-blown or rain-splashed onto the lower leaves of the new crop. Conidia germinate and penetrate the leaves through stomata and other natural plant openings in four to seven days. 
+Chlorotic symptoms can develop in about nine days after infection, progressing into “typical” GLS lesions or necrotic, dead tissue. Fungal stromata produced within necrotic lesions can repeatedly produce secondary conidia 14 to 21 days after inoculation. 
+A typical gray leaf spot lesion can produce up to 5,000 conidia per square millimeter of leaf tissue. Consequently, the more leaf area affected and the larger the lesions, the greater the number of conidia produced. Fifty percent to 80 percent of the conidia produced are capable of germination. Diseased leaves and stalk debris that stay on the ground after harvest, where the stromata survive the winter, complete the cycle. 
+**Weather**
+Infection cycles are regulated by prevailing weather conditions, primarily temperature and humidity. For example, conidia may stay on the leaf surface for several days before germinating and/or infection cycles may be lengthened if environmental conditions aren’t favorable. Also, changes in weather can slow or stop an epidemic. 
+Because it is endemic, GLS will appear annually in Nebraska, but its timing depends on environmental conditions. To infect, the pathogen requires at least 12 hours of free moisture and relative humidity greater than or equal to 90 percent with moderate temperatures (70-90°F/25-32°C). Leaf wetness can result from dew, rain, or irrigation. Relative humidity in Nebraska averages about 70 percent throughout the state with higher relative humidity within the corn canopy. 
+**Management**
+Implementing several strategies will help producers mitigate disease effects, although some strategies, while beneficial, may not fit into a producer’s cropping system. The best management strategy for gray leaf spot either delays the epidemic’s onset and/or slows the rate of disease development. 
+**Assessing Risk**
+The best management plan depends on the level of risk in the field. According to Paul Vincelli at University of Kentucky Extension, there are at least eight factors that contribute to higher risk potential for development of gray leaf spot. Management practices depend on which and how many risk factors apply. 
+High risk factors for gray leaf spot in corn: 
+  1. Susceptible hybrid 
+  2. Continuous corn 
+  3. Late planting date 
+  4. Minimum tillage systems 
+  5. Field history of severe disease 
+  6. Early disease activity (before tasseling) 
+  7. Irrigation 
+  8. Favorable weather forecast for disease 
+
+
+At present, gray leaf spot management has three major components: residue management, hybrid tolerance, and fungicide applications. 
+###  Residue Management
+_C. zeae-maydis_ cannot successfully survive in debris buried under soil. Generally, if residue covers 30 percent or more of a field that had gray leaf spot the previous season, damaging levels of the disease are likely with favorable weather conditions. However, as little as 10 percent residue coverage can lead to significant yield loss, depending on the hybrid’s tolerance to gray leaf spot and the disease pressure that year. 
+Although crop rotations can help minimize _C. zeae-maydis_ inoculum levels, infected leaf and stalk/husk debris can still remain after one or two years respectively, particularly in minimum tillage systems. In Iowa, the number of fields in reduced tillage (greater than 15 percent surface residue) increased from 55.1 percent to 77.9 percent from 1983 to 1997. At the same time, gray leaf spot severity increased from 10 percent to 95 percent. Thus, where minimum tillage is implemented, hybrid tolerance and fungicide use, when necessary, may better combat this pathogen. 
+###  Hybrid Tolerance
+Because it takes several genes to confer resistance to gray leaf spot, there are no truly resistant or immune hybrids available. However, selecting more tolerant hybrids is a good disease management tool. Hybrids vary widely in susceptibility to the gray leaf spot pathogen. More tolerant hybrids develop chlorotic and/or fleck type lesions upon infection whereas susceptible hybrids typically produce elongated necrotic lesions. Hybrids with high levels of tolerance to the disease have performed well in Nebraska over the last few years, even where disease levels are high. Currently, more than 50 percent of the companies selling seed in Nebraska provide hybrid disease ratings for gray leaf spot. However, when selecting hybrids, pay particular attention to company rating scales; some companies use reversed scales. 
+**Fungicides**
+Accurately determining economic thresholds for plant diseases is very difficult. Constraints include: lack of a reliable relationship between yield reduction and disease severity at a particular time or growth stage; and the likelihood of multiple stresses in a given field contributing to yield loss. 
+Because it wasn’t typically economical to apply fungicides when dent corn was valued at less than $2/bushel, the only economic disease thresholds were established at the tassel stage, where the producer could experience the highest return for dollars spent. When corn prices reached higher values ($3.50/bushel or more), the economics changed, but well-researched thresholds have not been established past the tassel stage. 
+Thresholds for the tassel stage were developed in the 1990s. Because gray leaf spot is highly dependent on optimal weather conditions for disease development, it’s hard to determine whether producers can expect an economic return from a fungicide application at tassel. Look for lesions on the ear leaf and one leaf above and below that add up to the size of a quarter at tassel, with favorable weather conditions for disease development forecasted, as one threshold. Another threshold considers fungicide application when 50 percent of the plants have GLS lesions 3/8 inches or longer on the third leaf below the ear by tasseling. 
+Consider many factors when deciding on a fungicide treatment, including the risk factors for gray leaf spot development, such as susceptibility of the hybrid, history of disease, and favorable weather conditions. In addition, a fungicide application is more likely to produce a yield response that will pay for itself if the crop yield potential and value is high. The probability of yield increase with a fungicide application is higher when more high-risk factors for gray leaf spot development are applicable, especially with an expected yield greater than 200 bushels and a high corn price. 
+Several fungicides are commercially available for use on corn for the control of gray leaf spot _(Table II)_. Careful product selections and timely applications will provide the most effective disease control. Fungicides vary in their characteristics making it important for the applicator to **read and follow all label directions** for best disease control, resistance management, environmental stewardship, and your safety. 
+Overall, the best integrated pest management of gray leaf spot is one that incorporates a combination of residue management, hybrid tolerance, and fungicides. 
+**Table II. Fungicides labeled for corn. 1 **  
+---  
+_Systemic Products_ | _Active Ingredient_ | _Mode of Action_ | _Rate/A_ | _Pre-Harvest Interval (days)_  
+Headline® (BASF) | pyraclostrobin | Preventive2 | 6-9 oz | 7  
+Quadris® Flowable (Syngenta) | azoxystrobin | Preventive | 6-9 oz | 7  
+Tilt® (Syngenta) | propiconazole | Curative3 | 4 oz | 30  
+PropiMax® EC (Dow AgroSciences)  | propiconazole | Curative | 4 oz  | 30  
+Folicur® 3.6F (Bayer CropScience) | Tebuconazole | Curative | 4-6 oz | 36  
+Quilt®4 (Syngenta) | azoxystrobin + propiconazole | Both4 | 10.5-14.0 oz  | 30  
+Stratego® (Bayer CropScience) | trifloxystrobin + propiconazole | Both | 7-10 oz | 30  
+Contact (Preventive) Products Containing Chlorothalonil  
+Bravo Ultrex® (Syngenta Crop Protection)  | 0.7-1.8 lb  | 14  
+Echo® 720 Agricultural Fungicides (Sipcam Agro USA, Inc.) | 1 ¼-1 5/8 lb | 14  
+Echo® 90DF Agricultural Fungicides (Sipcam Agro USA, Inc.) | 1.5-2.0 pints | 14   
+Contact (Preventive) Products Containing Mancozeb  
+Dithane™ DF, Dithane DF Rainshield™, Dithane™ M45 (Dow AgroSciences) | 1.5 lb | 40  
+Dithane™ F-45 (Dow AgroSciences) | 1.2 qt | 40  
+DuPont™ Manzate® Pro-Stick™ | 1.5 lb | 40  
+Manzate® 75DF (Griffin L.L.C.) | 1.2 qt  | 40  
+Manzate® Flowable (Griffin L.L.C.) | 1.5 lb | 40  
+Penncozeb® 4FL (Cerexagri-Nisso L.L.C.)  
+Penncozeb® 75DF (Cerexagri-Nisso L.L.C.)  
+Penncozeb® 80WP (Cerexagri-Nisso L.L.C.) | 0.8-1.2 qt  
+1.0-1.5 lb  
+1.0-1.5 lb | 40  
+1Fungicides listed represent the best information available.  
+2Preventive fungicides provide plant protection prior to fungal infection.  
+3Curative fungicides kill fungi infecting the plant.  
+4A product providing both preventive and curative fungicide properties.   
+###  Acknowledgment
+The authors would like to thank Jim Stack, Kansas State University, the original author of this guide. 
+###  Web Sites
+Web sites providing additional information about and symptoms of gray leaf spot of corn include: 
+**Gray leaf spot information:  
+**[_http://pdc.unl.edu/agriculturecrops/corn/grayleafspot_](http://pdc.unl.edu/agriculturecrops/corn/grayleafspot)  
+[_http://ohioline.osu.edu/ac-fact/0038.html_](http://ohioline.osu.edu/ac-fact/0038.html)  
+[_http://www.apsnet.org/online/feature/grayleaf/top.html_](http://www.apsnet.org/online/feature/grayleaf/top.html)
+**Gray leaf spot images:  
+**[_http://www.ent.iastate.edu/imagegal/plantpath/corn/grayleafspot/_](http://www.ent.iastate.edu/imagegal/plantpath/corn/grayleafspot/)
+**Corn disease images:**  
+[_http://www.ent.iastate.edu/imagegal/plantpath/corn/_](http://www.ent.iastate.edu/imagegal/plantpath/corn/)
+**This publication has been peer reviewed.**
+**Disclaimer** Reference to commercial products or trade names is made with the understanding that no discrimination is intended of those not mentioned and no endorsement by University of Nebraska–Lincoln Extension is implied for those mentioned.   
+---  
+* * *
+**Visit the University of Nebraska–Lincoln[Extension Publications](http://extension.unl.edu/publications) Web site for more publications.   
+Index: Plant Diseases   
+Field Crops   
+Issued December 2008 **
+
+
+================================================================================
+
+## Source 3: https://corn.ipmpipe.org/gray-leaf-spot/
+Match Score: 0.8484848484848485
+
+[Skip to content](https://corn.ipmpipe.org/gray-leaf-spot/#content)
+[ ![](https://corn.ipmpipe.org/wp-content/uploads/2022/03/logo_notext.png) ](https://corn.ipmpipe.org)
+  * [Home](https://corn.ipmpipe.org/)
+  * [Report](https://corn.ipmpipe.org/report/)
+  * [Diseases](https://corn.ipmpipe.org/diseases/)
+  * [Insects](https://corn.ipmpipe.org/insects/)
+
+
+  * [Home](https://corn.ipmpipe.org/)
+  * [Report](https://corn.ipmpipe.org/report/)
+  * [Diseases](https://corn.ipmpipe.org/diseases/)
+  * [Insects](https://corn.ipmpipe.org/insects/)
+
+
+Search
+[ ![](https://corn.ipmpipe.org/wp-content/uploads/2022/03/logo_notext.png) ](https://corn.ipmpipe.org)
+  * [Home](https://corn.ipmpipe.org/)
+  * [Report](https://corn.ipmpipe.org/report/)
+  * [Diseases](https://corn.ipmpipe.org/diseases/)
+  * [Insects](https://corn.ipmpipe.org/insects/)
+
+
+  * [Home](https://corn.ipmpipe.org/)
+  * [Report](https://corn.ipmpipe.org/report/)
+  * [Diseases](https://corn.ipmpipe.org/diseases/)
+  * [Insects](https://corn.ipmpipe.org/insects/)
+
+
+Search
+[Home](https://corn.ipmpipe.org) » Gray Leaf Spot
+# Gray Leaf Spot
+## 2025 Gray Leaf Spot
+## Description
+Gray Leaf Spot is a fungus found in corn nearly every growing season.
+> _“Spores are dispersed by wind and splashing water. Infection of corn leaves and disease development are favored by warm (80s°F), humid ( >90% for 12+ hours) weather.”_
+Because Gray Leaf Spot (or  _Cercospora zeae-maydis_) survives on corn residue, corn planted after the initial corn harvested can experience more severe damage. Crop rotation and tillage, as well as fungicides and resistant hybrid and inbreds can help to reduce the survival.
+The fungus damages leaves by creating narrow, rectangular, light tan-colored leaf lesions up to 2 inches long. As lesions age they will turn gray. Although the lesions are typically apart from each other, they can connect killing entire leaves.
+To see more on Gray Leaf Spot, [visit here](https://cropprotectionnetwork.org/resources/articles/diseases/gray-leaf-spot-of-corn)
+## Past Maps of Gray Leaf Spot
+  * [2024 End of Year Static Map ](https://corn.ipmpipe.org/gray-leaf-spot-2024/)
+  * [2023 End of Year Static Map](https://corn.ipmpipe.org/gray-leaf-spot-2023/)
+  * [2022 End of Year Static Map](https://corn.ipmpipe.org/gray-leaf-spot-2022/)
+  * [2021 End of Year Static Map](https://corn.ipmpipe.org/gray-leaf-spot-2021/)
+  * [2020 End of Year Static and Playable Maps](https://corn.ipmpipe.org/gray-leaf-spot-2020/)
+
+
+**IPM RESOURCES**
+[What is IPM?](https://www.ipmcenters.org/about/what-is-ipm/)
+[IPM Glossary](https://pecan.agpestmonitor.org/glossary/)
+[NAL Thesaurus/Glossary](https://agclass.nal.usda.gov/)
+[Agricola Search](https://agricola.nal.usda.gov/)
+```
+© Corn ipmPIPE 2024
+```
+
+![](https://pixel.wp.com/g.gif?v=ext&blog=236079280&post=633&tz=0&srv=corn.ipmpipe.org&hp=atomic&ac=3&amp=0&j=1%3A15.2-beta&host=corn.ipmpipe.org&ref=&fcp=500&rand=0.5932249078072217)
+
+
+================================================================================
+
+## Source 4: http://extension.cropsciences.illinois.edu/fieldcrops/corn/gray_leaf_spot/
+Match Score: 0.8484848484848485
+
+  * [Illinois](http://illinois.edu)
+  * [Illinois Logo](http://illinois.edu)
+  * [College Of Aces](http://aces.illinois.edu)
+  *     *     * [ACES A-Z](http://aces.illinois.edu/atoz)
+    *     * 
+
+[Department of Crop Sciences](http://cropsci.illinois.edu)
+[Extension and Outreach](http://extension.cropsci.illinois.edu)
+  * [Field Crops](http://extension.cropsciences.illinois.edu/fieldcrops)
+  * [Fruit & Vegetable](http://extension.cropsciences.illinois.edu/fruitveg)
+  * [Turfgrass](http://extension.cropsciences.illinois.edu/turf)
+  * [Ornamentals](http://extension.cropsciences.illinois.edu/ornamental)
+  * [Biofuels](http://extension.cropsciences.illinois.edu/biofuels)
+
+
+##  Gray Leaf Spot
+![Gray Leaf Spot](http://extension.cropsciences.illinois.edu/factsheets/images/gray_leaf_spot/disease_corn_gray_leaf_spot.jpg)
+![Gray Leaf Spot](http://extension.cropsciences.illinois.edu/factsheets/images/gray_leaf_spot/disease_corn_gray_leaf_spot2.jpg)
+**Symptoms:**
+  * Lesions first appear as small, necrotic spots with halos
+  * The lesions become rectangular, 2-4 mm to1-6 mm in size and have a gray appearance
+  * Mature lesions have distinct parallel edges and appear opaque when put up to the light
+
+
+**Pathogen Involved:**
+  * Cercospora zeae-maydis (a fungus)
+  * Corn is the only known host of this pathogen
+  * Overwinter in corn debris on the soil surface
+
+
+**Time of Occurrence:**
+  * This disease will occurs from silking to maturity
+
+
+**Conditions Favoring Disease:**
+  * Susceptible hybrids or inbreds
+  * Corn on corn rotation
+  * Moderate to warm temperatures
+  * Extended periods of high humidity or wet weather
+  * Minimum tillage
+
+
+**Disease Management:**
+  * Use resistant corn hybrids
+  * Conventional tillage where appropriate
+  * Crop rotation
+  * Foliar fungicides if economically warranted. Typically only used with susceptible inbreds; or a combination of susceptible hybrids, high yield potential, prolonged humid conditions, and evidence of disease development.
+
+
+[Crop Science Extension & Outreach](http://extension.cropsci.illinois.edu)   
+  
+AW-101 Turner Hall   
+1102 South Goodwin Avenue   
+Urbana IL, 61801   
+Phone: (217) 333-3420   
+
+[Contact Us](http://aces.illinois.edu/contact) | [ACES A-Z List](http://aces.illinois.edu/atoz)   
+  
+[College of Agricultural, Consumer, and Environmental Sciences](http://aces.illinois.edu)   
+[University of Illinois at Urbana Champaign](http://illinois.edu)   
+© Board of Trustees 
+
+
+================================================================================
+

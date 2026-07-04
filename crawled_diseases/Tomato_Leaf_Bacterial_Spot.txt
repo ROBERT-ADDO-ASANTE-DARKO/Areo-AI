@@ -1,0 +1,875 @@
+# Tomato Leaf Bacterial Spot
+
+Crawled: 2025-12-05 15:16:45
+Sources: 5
+
+================================================================================
+
+## Source 1: https://extension.umd.edu/resource/bacterial-diseases-tomato
+Match Score: 0.7
+
+[University of Maryland](https://umd.edu)
+[ Skip to main content ](https://extension.umd.edu/resource/bacterial-diseases-tomato/#main-content)
+[ ![University of Maryland Extension logo](https://extension.umd.edu/themes/ume/logo.svg) ](https://extension.umd.edu/ "University of Maryland Extension logo")
+Search Submit Search
+[ English](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ العربية](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Български](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 简体中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 繁體中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hrvatski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Čeština‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Dansk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Nederlands](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Suomi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Français](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Deutsch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ελληνικά](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ हिन्दी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Italiano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 日本語](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 한국어](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Norsk bokmål](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Polski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Português](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Română](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Русский](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Español](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Svenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Català](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Filipino](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ עִבְרִית](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Indonesia](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latviešu valoda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lietuvių kalba](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Српски језик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenčina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenščina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Українська](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Tiếng Việt](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shqip](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Eesti](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Galego](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Magyar](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Maltese](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ไทย](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Türkçe](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ فارسی](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afrikaans](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Melayu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kiswahili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gaeilge](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cymraeg](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Беларуская мова](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Íslenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Македонски јазик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ יידיש](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Հայերեն](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Azərbaycan dili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Euskara](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ქართული](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kreyol ayisyen](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ اردو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ বাংলা](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bosanski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cebuano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Esperanto](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ગુજરાતી](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Harshen Hausa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hmong](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Igbo](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Jawa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ພາສາລາວ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latin](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Te Reo Māori](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ मराठी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Монгол](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ नेपाली](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afsoomaali](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ தமிழ்](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ తెలుగు](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Yorùbá](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Zulu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ဗမာစာ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Chichewa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Қазақ тілі](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Malagasy](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ മലയാളം](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ සිංහල](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Sesotho](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Sunda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Тоҷикӣ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ O‘zbekcha](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ አማርኛ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Corsu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ كوردی‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Кыргызча](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lëtzebuergesch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ پښتو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Samoan](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gàidhlig](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shona](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ سنڌي](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Frysk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ isiXhosa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+[ English](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ العربية](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Български](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 简体中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 繁體中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hrvatski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Čeština‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Dansk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Nederlands](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Suomi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Français](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Deutsch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ελληνικά](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ हिन्दी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Italiano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 日本語](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 한국어](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Norsk bokmål](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Polski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Português](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Română](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Русский](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Español](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Svenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Català](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Filipino](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ עִבְרִית](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Indonesia](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latviešu valoda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lietuvių kalba](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Српски језик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenčina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenščina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Українська](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Tiếng Việt](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shqip](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Eesti](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Galego](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Magyar](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Maltese](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ไทย](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Türkçe](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ فارسی](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afrikaans](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Melayu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kiswahili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gaeilge](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cymraeg](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Беларуская мова](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Íslenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Македонски јазик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ יידיש](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Հայերեն](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Azərbaycan dili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Euskara](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ქართული](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kreyol ayisyen](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ اردو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ বাংলা](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bosanski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cebuano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Esperanto](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ગુજરાતી](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Harshen Hausa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hmong](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Igbo](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Jawa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ພາສາລາວ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latin](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Te Reo Māori](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ मराठी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Монгол](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ नेपाली](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afsoomaali](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ தமிழ்](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ తెలుగు](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Yorùbá](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Zulu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ဗမာစာ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Chichewa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Қазақ тілі](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Malagasy](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ മലയാളം](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ සිංහල](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Sesotho](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Sunda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Тоҷикӣ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ O‘zbekcha](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ አማርኛ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Corsu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ كوردی‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Кыргызча](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lëtzebuergesch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ پښتو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Samoan](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gàidhlig](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shona](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ سنڌي](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Frysk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ isiXhosa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+Menu
+  * [Get Involved](https://extension.umd.edu/get-involved)
+  * [Give](https://extension.umd.edu/give-extension)
+  * [Contact](https://extension.umd.edu/contact)
+  * [Ask Extension](https://extension.umd.edu/ask-extension)
+
+
+Search Submit Search
+[ English](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ العربية](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Български](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 简体中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 繁體中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hrvatski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Čeština‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Dansk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Nederlands](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Suomi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Français](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Deutsch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ελληνικά](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ हिन्दी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Italiano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 日本語](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 한국어](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Norsk bokmål](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Polski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Português](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Română](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Русский](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Español](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Svenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Català](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Filipino](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ עִבְרִית](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Indonesia](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latviešu valoda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lietuvių kalba](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Српски језик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenčina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenščina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Українська](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Tiếng Việt](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shqip](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Eesti](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Galego](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Magyar](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Maltese](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ไทย](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Türkçe](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ فارسی](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afrikaans](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Melayu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kiswahili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gaeilge](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cymraeg](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Беларуская мова](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Íslenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Македонски јазик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ יידיש](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Հայերեն](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Azərbaycan dili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Euskara](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ქართული](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kreyol ayisyen](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ اردو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ বাংলা](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bosanski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cebuano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Esperanto](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ગુજરાતી](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Harshen Hausa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hmong](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Igbo](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Jawa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ພາສາລາວ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latin](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Te Reo Māori](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ मराठी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Монгол](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ नेपाली](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afsoomaali](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ தமிழ்](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ తెలుగు](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Yorùbá](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Zulu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ဗမာစာ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Chichewa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Қазақ тілі](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Malagasy](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ മലയാളം](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ සිංහල](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Sesotho](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Sunda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Тоҷикӣ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ O‘zbekcha](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ አማርኛ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Corsu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ كوردی‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Кыргызча](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lëtzebuergesch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ پښتو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Samoan](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gàidhlig](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shona](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ سنڌي](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Frysk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ isiXhosa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+[ English](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ العربية](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Български](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 简体中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 繁體中文](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hrvatski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Čeština‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Dansk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Nederlands](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Suomi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Français](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Deutsch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ελληνικά](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ हिन्दी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Italiano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 日本語](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ 한국어](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Norsk bokmål](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Polski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Português](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Română](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Русский](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Español](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Svenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Català](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Filipino](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ עִבְרִית](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Indonesia](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latviešu valoda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lietuvių kalba](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Српски језик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenčina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Slovenščina](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Українська](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Tiếng Việt](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shqip](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Eesti](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Galego](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Magyar](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Maltese](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ไทย](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Türkçe](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ فارسی](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afrikaans](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bahasa Melayu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kiswahili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gaeilge](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cymraeg](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Беларуская мова](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Íslenska](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Македонски јазик](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ יידיש](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Հայերեն](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Azərbaycan dili](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Euskara](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ქართული](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Kreyol ayisyen](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ اردو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ বাংলা](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Bosanski](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Cebuano](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Esperanto](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ગુજરાતી](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Harshen Hausa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Hmong](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Igbo](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Jawa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ಕನ್ನಡ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ភាសាខ្មែរ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ພາສາລາວ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Latin](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Te Reo Māori](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ मराठी](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Монгол](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ नेपाली](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ਪੰਜਾਬੀ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Afsoomaali](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ தமிழ்](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ తెలుగు](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Yorùbá](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Zulu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ ဗမာစာ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Chichewa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Қазақ тілі](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Malagasy](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ മലയാളം](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ සිංහල](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Sesotho](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Basa Sunda](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Тоҷикӣ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ O‘zbekcha](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ አማርኛ](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Corsu](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Ōlelo Hawaiʻi](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ كوردی‎](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Кыргызча](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Lëtzebuergesch](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ پښتو](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Samoan](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Gàidhlig](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Shona](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ سنڌي](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ Frysk](https://extension.umd.edu/resource/bacterial-diseases-tomato/)[ isiXhosa](https://extension.umd.edu/resource/bacterial-diseases-tomato/)
+![en](https://cdn.gtranslate.net/flags/svg/en-us.svg) en
+  * About
+    * [Leadership](https://extension.umd.edu/about/leadership)
+    * [UMD Extension Impact](https://extension.umd.edu/about/extension-impact "Impact and outreach of University of Maryland Extension programs")
+    * [Careers](https://agnr.umd.edu/careers)
+    * [Directory](https://agnr.umd.edu/about/directory)
+    * [Civil Rights Compliance](https://agnr.umd.edu/about/agnr-compliance/)
+    * [Extension Advisory Council and Committees](https://extension.umd.edu/about/extension-advisory-council-and-committees)
+    * [Program and Organizational Development](https://extension.umd.edu/about/program-and-organizational-development)
+    * [About UMD Extension](https://extension.umd.edu/about)
+  * Resources
+    * [Animal Agriculture](https://extension.umd.edu/resources#!/category/1)
+    * [Plant Agriculture](https://extension.umd.edu/resources#!/category/2)
+    * [Yard & Garden](https://extension.umd.edu/resources#!/category/3)
+    * [Pests](https://extension.umd.edu/resources#!/category/4)
+    * [Natural Resources](https://extension.umd.edu/resources#!/category/5)
+    * [Environment & Energy](https://extension.umd.edu/resources#!/category/6)
+    * [Agribusiness Management](https://extension.umd.edu/resources#!/category/7)
+    * [Food & Nutrition](https://extension.umd.edu/resources#!/category/8)
+    * [Health & Well-Being](https://extension.umd.edu/resources#!/category/9)
+    * [4-H & Youth Education](https://extension.umd.edu/resources#!/category/10)
+    * [View All Resources](https://extension.umd.edu/resources)
+  * Programs
+    * [4-H Youth Development](https://extension.umd.edu/programs/4-h-youth-development)
+    * [Family & Consumer Sciences](https://extension.umd.edu/programs/family-consumer-sciences)
+    * [Agriculture & Food Systems](https://extension.umd.edu/programs/agriculture-food-systems)
+    * [Environment & Natural Resources](https://extension.umd.edu/programs/environment-natural-resources)
+    * [Home & Garden Information Center](https://extension.umd.edu/programs/environment-natural-resources/program-areas/home-and-garden-information-center)
+    * [View All Programs](https://extension.umd.edu/programs)
+  * [Locations](https://extension.umd.edu/locations)
+  * [Publications](https://extension.umd.edu/publications)
+  * News & Events
+    * [All News](https://extension.umd.edu/news-events/news)
+    * [Events](https://extension.umd.edu/news-events/events)
+    * [View All News & Events](https://extension.umd.edu/news-events)
+
+
+#  Bacterial Diseases of Tomato
+[Back to Resources](https://extension.umd.edu/resources)
+Found In
+  * [Vegetable Diseases](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-diseases)
+  * [Tomatoes](https://extension.umd.edu/resources/yard-garden/vegetables/tomatoes)
+
+
+Related Programs
+  * [Home and Garden Information Center](https://extension.umd.edu/programs/environment-natural-resources/program-areas/home-and-garden-information-center)
+
+
+![bacterial spot on a tomato leaf](https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2021-05/hgic_veg_bacterial%20spot_tomato_1234099_1200.jpg?itok=gmTel1Ve)
+Bacterial Spot symptoms on a tomato leaf. Photo: Clemson University - USDA Cooperative Extension Slide Series, Bugwood.org
+Updated: February 20, 2023
+[Share](https://www.addtoany.com/share#url=https%3A%2F%2Fextension.umd.edu%2Fresource%2Fbacterial-diseases-tomato%2F&title=Bacterial%20Diseases%20of%20Tomato%20%7C%20University%20of%20Maryland%20Extension) [Facebook](https://extension.umd.edu/#facebook) [Twitter](https://extension.umd.edu/#twitter) [Pinterest](https://extension.umd.edu/#pinterest) [Email](https://extension.umd.edu/#email) [PrintFriendly](https://extension.umd.edu/#printfriendly)
+Two types of bacterial diseases occasionally damage the foliage and/or fruits of tomato plants: Bacterial Spot and Bacterial Speck.
+## Bacterial Spot
+  * Symptoms: small, dark spots (⅛ inch or less), sometimes water-soaked or wet-looking spots; leaf yellowing and leaf loss; fruits develop small, dark raised blisters that can enlarge and become scab-like.
+  * Cause: Four types of  _Xanthomonas sp_. bacteria. These pathogens can be transmitted by seeds and transplants.
+
+
+![yellow and tan irregular spots on a tomato leaf](https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2022-11/HGIC-vegetables-bacterial-leaf-spot-tomato-leaf-600.jpg?itok=hvadhCuE) Bacterial Spot (_Xanthomonas_  _vesicatoria_) on a garden tomato leaf. Photo: Florida Division of Plant Industry, Florida Department of Agriculture and Consumer Services, Bugwood.org 
+![brown spots on a tomato ](https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2022-11/HGIC-vegetables-bacterial-spot-tomato-fruit-5333058.jpg?itok=l0iZdOZo) Bacterial Spot symptoms on a tomato. Photo: Mary Ann Hansen, Virginia Polytechnic Institute and State University, Bugwood.org
+## Bacterial Speck
+![bacterial speck lesions](https://extension.umd.edu/sites/extension.umd.edu/files/styles/optimized/public/2021-05/hgic_veg_bacterial%20speck_1577155_600.jpg?itok=BJ1yLxze) Symptoms of Bacterial Speck on tomato leaf. Photo: Gerald Holmes, Strawberry Center, Cal Poly San Luis Obispo, Bugwood.org
+  * Symptoms: small black spots (⅛ inch or less), more prominent on leaf undersides, older spots may develop yellow rings; tiny spots or specks on the surface of tomato fruit, may be raised or sunken.
+  * Cause: Bacterium, _Pseudomonas syringae pv. Tomato_
+
+
+### For both diseases
+  * Spots coalesce during warm, wet, and humid weather and turn brown.
+  * Leaves will drop with severe infections, resulting in sunscald.
+  * The bacteria overwinter on crop residue and are seed-borne.
+  * The disease is spread by splashing rain and working with wet, infected plants. Hot, dry weather will slow the spread of this disease.
+
+
+## Management
+Select [disease-resistant tomato cultivars](https://www.vegetables.cornell.edu/pest-management/disease-factsheets/disease-resistant-vegetable-varieties/disease-resistant-tomato-varieties/). Buy clean, disease-free seeds from a reputable supplier. If the seeds have not been chemically or heat-treated, soak the seeds for five minutes in one pint of water and add two ounces of bleach. Rinse seeds thoroughly with clean, cool water and dry thoroughly.
+Cover the soil around plants with mulch and do not crowd plants together. Avoid overhead watering and working with plants when the foliage is wet. [Fertilize](https://extension.umd.edu/resource/fertilizing-vegetables) plants to support new growth. Spray with a labeled copper fungicide when symptoms are first observed. Remove infected plants and dispose of all infected crop residue. 
+## Related information 
+[Vegetable Problems Caused by Nonliving Factors](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-problems-caused-nonliving-factors)
+[Vegetable Problems Caused by Insects](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-problems-caused-insects)
+[Vegetable Problems Caused by Wildlife](https://extension.umd.edu/resources/yard-garden/vegetables/vegetable-problems-caused-wildlife)
+_Author: Jon Traunfeld, Extension Specialist, Vegetables/Fruits, University of Maryland Extension. Revised 11/2022_
+**Still have a question? Contact us at[Ask Extension](https://extension.umd.edu/node/1155).**
+[![University of Maryland Extension logo](https://extension.umd.edu/themes/ume/logo.svg)](https://extension.umd.edu/ "University of Maryland Extension logo")
+  * [Faculty & Staff Affairs](https://extension.umd.edu/faculty-and-staff-affairs-0)
+  * [Find an Extension Office](https://agnr.umd.edu/about/directory)
+  * [Browse Directory](https://agnr.umd.edu/about/directory)
+
+
+  * [_University of Maryland Extension on Facebook_](https://www.facebook.com/UMDExtension/)
+  * [_University of Maryland Extension on Instagram_](https://www.instagram.com/UMDExtension/)
+  * [_University of Maryland Extension on Twitter_](https://twitter.com/#!/UMdExtension)
+  * [_University of Maryland Extension on Youtube_](https://www.youtube.com/channel/UCO6WnuI2jsIhv7Gth4ANv6Q)
+
+
+  * [Login](https://extension.umd.edu/caslogin?returnto=/resource/bacterial-diseases-tomato)
+
+
+© 2018-2025 College of Agriculture and Natural Resources   
+[Web Accessibility](https://umd.edu/web-accessibility) | [Privacy Policy](https://umd.edu/privacy-notice)   
+  
+University programs, activities, and facilities are available to all without regard to race, color, sex, gender identity or expression, sexual orientation, marital status, age, national origin, political affiliation, physical or mental disability, religion, protected veteran status, genetic information, personal appearance, or any other legally protected class.
+Copy link
+✓
+Thanks for sharing!
+Find any service
+[](https://www.addtoany.com "Share Buttons")
+[More…](https://extension.umd.edu/resource/bacterial-diseases-tomato/#addtoany "Show all")
+
+
+================================================================================
+
+## Source 2: https://dishcuss.com/explore/tomato-bacterial-leaf-spot
+Match Score: 0.7272727272727273
+
+[ ![Dishcuss.com](https://dishcuss.com/dishcussimg/images/dishcussimg-logo-small.png) ](https://dishcuss.com)
+Search
+Open menu
+  * [Home](https://dishcuss.com)
+  * [About](https://dishcuss.com/explore/tomato-bacterial-leaf-spot)
+
+
+Search
+Search
+# Tomato Bacterial Leaf Spot
+[ ![Bacterial Leaf Spot of Tomato | Vegetable Disease Facts](https://u.osu.edu/vegetablediseasefacts/files/2014/06/bacterialLeafSpot07-2jqdlmz.jpg) ](https://dishcuss.com/post/1C434FA59F96C5A022F7DC110AC88F4723632DB0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fu.osu.edu%2Fvegetablediseasefacts%2Ffiles%2F2014%2F06%2FbacterialLeafSpot07-2jqdlmz.jpg)
+Bacterial Leaf Spot of Tomato | Vegetable Disease Facts
+[ ![Tomato | Bacterial spot of Septoria leaf spot?](https://s3.amazonaws.com/plantvillage-production-new/images/pics/000/102/454/large/tomato_bacterial_spot2_color.jpg?1522058698) ](https://dishcuss.com/post/29C73AD03FC1E252C2760E9654DBE9E048C8E8DC/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fs3.amazonaws.com%2Fplantvillage-production-new%2Fimages%2Fpics%2F000%2F102%2F454%2Flarge%2Ftomato_bacterial_spot2_color.jpg%3F1522058698)
+Tomato | Bacterial spot of Septoria leaf spot?
+[ ![Bacterial Leaf Spot Or Tomato Leaf Spot](https://www.gardenanswers.com/wp-content/uploads/2016/03/5454635393351680.jpeg) ](https://dishcuss.com/post/AC321CED70C101EFF3677E50CDC95B54A5B6A947/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.gardenanswers.com%2Fwp-content%2Fuploads%2F2016%2F03%2F5454635393351680.jpeg)
+Bacterial Leaf Spot Or Tomato Leaf Spot
+[ ![Symptoms of bacterial leaf spot of tomato \(A, C, E\) and chilli \(B, D ...](https://www.researchgate.net/publication/353876086/figure/fig1/AS:1056218248409089@1628833462589/Symptoms-of-bacterial-leaf-spot-of-tomato-A-C-E-and-chilli-B-D-F-at-21-days-post.png) ](https://dishcuss.com/post/ED0D1E0C5A49C55BF92612E441BE712768B4A4E0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F353876086%2Ffigure%2Ffig1%2FAS%3A1056218248409089%401628833462589%2FSymptoms-of-bacterial-leaf-spot-of-tomato-A-C-E-and-chilli-B-D-F-at-21-days-post.png)
+Symptoms of bacterial leaf spot of tomato (A, C, E) and chilli (B, D ...
+[ ![Symptoms of bacterial leaf spot of tomato \(A, C, E\) and chilli \(B, D ...](https://www.researchgate.net/profile/Sujin-Patarapuwadol/publication/353876086/figure/fig1/AS:1056218248409089@1628833462589/Symptoms-of-bacterial-leaf-spot-of-tomato-A-C-E-and-chilli-B-D-F-at-21-days-post_Q640.jpg) ](https://dishcuss.com/post/A4200B89FB84EC4D2D6612E441BE712768B4A4E0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FSujin-Patarapuwadol%2Fpublication%2F353876086%2Ffigure%2Ffig1%2FAS%3A1056218248409089%401628833462589%2FSymptoms-of-bacterial-leaf-spot-of-tomato-A-C-E-and-chilli-B-D-F-at-21-days-post_Q640.jpg)
+Symptoms of bacterial leaf spot of tomato (A, C, E) and chilli (B, D ...
+[ ![Bacterial Leaf Spot of Tomato | Vegetable Disease Facts](https://u.osu.edu/vegetablediseasefacts/files/2014/06/bacterialLeafSpot01-1pprt5r.jpg) ](https://dishcuss.com/post/408F6B867784F60AC637DC110AC88F4723632DB0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fu.osu.edu%2Fvegetablediseasefacts%2Ffiles%2F2014%2F06%2FbacterialLeafSpot01-1pprt5r.jpg)
+Bacterial Leaf Spot of Tomato | Vegetable Disease Facts
+[ ![Examples of tomato leaf diseases: healthy, Tomato bacterial spot \(TBS ...](https://www.researchgate.net/publication/355297342/figure/fig1/AS:11431281093102134@1667093348842/Examples-of-tomato-leaf-diseases-healthy-Tomato-bacterial-spot-TBS-Tomato-early_Q640.jpg) ](https://dishcuss.com/post/0C475ECD268A0CF763A88BD4038117B850BDF7F5/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F355297342%2Ffigure%2Ffig1%2FAS%3A11431281093102134%401667093348842%2FExamples-of-tomato-leaf-diseases-healthy-Tomato-bacterial-spot-TBS-Tomato-early_Q640.jpg)
+Examples of tomato leaf diseases: healthy, Tomato bacterial spot (TBS ...
+[ ![Bacterial Leaf Spot of Tomato | Vegetable Disease Facts](https://u.osu.edu/vegetablediseasefacts/files/2014/06/bacterialLeafSpot05-ussp5i.jpg) ](https://dishcuss.com/post/13F1E82D262D6C516A50DC110AC88F4723632DB0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fu.osu.edu%2Fvegetablediseasefacts%2Ffiles%2F2014%2F06%2FbacterialLeafSpot05-ussp5i.jpg)
+Bacterial Leaf Spot of Tomato | Vegetable Disease Facts
+[ ![1. Severity of symptoms of bacterial leaf spot in tomato using a 0 to 5 ...](https://www.researchgate.net/publication/283269899/figure/fig2/AS:669429398511617@1536615814022/Severity-of-symptoms-of-bacterial-leaf-spot-in-tomato-using-a-0-to-5-rating-scale-as.png) ](https://dishcuss.com/post/ACF05C6593C6DCB500AE1AF63799E28F87D09BD9/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F283269899%2Ffigure%2Ffig2%2FAS%3A669429398511617%401536615814022%2FSeverity-of-symptoms-of-bacterial-leaf-spot-in-tomato-using-a-0-to-5-rating-scale-as.png)
+1. Severity of symptoms of bacterial leaf spot in tomato using a 0 to 5 ...
+[ ![Bacterial Leaf Spot Or Tomato Leaf Spot](https://www.gardenanswers.com/wp-content/uploads/2016/03/5114949114265600.jpeg) ](https://dishcuss.com/post/1E1C5DE627B07B2C5D22C6FFDBE29DFA1F6E51A3/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.gardenanswers.com%2Fwp-content%2Fuploads%2F2016%2F03%2F5114949114265600.jpeg)
+Bacterial Leaf Spot Or Tomato Leaf Spot
+[ ![Bacterial Leaf Spot of Tomato | Vegetable Disease Facts](https://u.osu.edu/vegetablediseasefacts/files/2014/06/bacterialLeafSpot02-1y5yjwd.jpg) ](https://dishcuss.com/post/E8D36BF229CC237BD207F945A98DEFB2214BB694/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fu.osu.edu%2Fvegetablediseasefacts%2Ffiles%2F2014%2F06%2FbacterialLeafSpot02-1y5yjwd.jpg)
+Bacterial Leaf Spot of Tomato | Vegetable Disease Facts
+[ ![Images of diseased and pest infested tomato leaf: a Bacterial Leaf Spot ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/AD14EF05A5B302011C581A914A18184E9FA6FDE9/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F362563250%2Ffigure%2Ffig1%2FAS%3A11431281095896451%401668051853896%2FImages-of-diseased-and-pest-infested-tomato-leaf-a-Bacterial-Leaf-Spot-b-Early-Blight_Q640.jpg)
+Images of diseased and pest infested tomato leaf: a Bacterial Leaf Spot ...
+[ ![Bacterial Leaf Spot of Tomato | Vegetable Disease Facts](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/8406C4B24481C67B8913DC110AC88F4723632DB0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fu.osu.edu%2Fvegetablediseasefacts%2Ffiles%2F2014%2F06%2FbacterialLeafSpot03-1say9pr.jpg)
+Bacterial Leaf Spot of Tomato | Vegetable Disease Facts
+[ ![Tomato leaf shows typical symptoms of bacterial spot | Download ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/13A115FA16A917C7B14EDCAE9371228C2EB9190E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FFarah-Teia%2Fpublication%2F344427120%2Ffigure%2Ffig2%2FAS%3A941363138924545%401601449870580%2FTomato-leaf-shows-typical-symptoms-of-bacterial-spot_Q320.jpg)
+Tomato leaf shows typical symptoms of bacterial spot | Download ...
+[ ![Topics in Agriculture: Bacterial Leaf Spot of Tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/57CD5F2652E7D6002FE5DC86F059F4A70C57209A/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2F4.bp.blogspot.com%2F_holZ9_bqByU%2FTCaj_MmfiKI%2FAAAAAAAACDw%2FBk0INOfwKWw%2Fs1600%2Fphoto-764060.JPG)
+Topics in Agriculture: Bacterial Leaf Spot of Tomato
+[ ![bacterial leaf spot on tomato - Rutgers - Vegetable Growers News](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/44C2232482CE0267B16DCEC53F3531F9CA47AD85/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fvegetablegrowersnews.com%2Fwp-content%2Fuploads%2F2022%2F04%2Fbacterial-leaf-spot-on-tomato-Rutgers-300x150.jpg)
+bacterial leaf spot on tomato - Rutgers - Vegetable Growers News
+[ ![Tomato Leaves Spotty and Yellowing? Could Be Bacterial Leaf Spot ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/FF6D0C9A5B003D238E6BC33CA3A8C20563833979/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fnwdistrict.ifas.ufl.edu%2Fhort%2Ffiles%2F2020%2F05%2FBLS5-scaled.jpg)
+Tomato Leaves Spotty and Yellowing? Could Be Bacterial Leaf Spot ...
+[ ![Tomato leaf shows typical symptoms of bacterial spot | Download ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/6547EC87619DDF44B96ADCAE9371228C2EB9190E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FFarah-Teia%2Fpublication%2F344427120%2Ffigure%2Ffig2%2FAS%3A941363138924545%401601449870580%2FTomato-leaf-shows-typical-symptoms-of-bacterial-spot.jpg)
+Tomato leaf shows typical symptoms of bacterial spot | Download ...
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/CE8C57924DB1793FFD5093BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-9.jpg)
+bacterial spot tomato
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/725FC30D5ECFBB5E273793BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-1.jpg)
+bacterial spot tomato
+[ ![Tomato bacterial spot \(081\)](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/6B26B5AB75933831E49E2C0AFFD007E0C8C05DFF/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fapps.lucidcentral.org%2Fpppw_v10%2Fimages%2Fentities%2Ftomato_bacterial_spot_081%2Ffs81_bacterial_spot_page_1_image_0001.jpg)
+Tomato bacterial spot (081)
+[ ![A New Bacterial Spot Strain Is a Headache for Tomato Growers - Growing ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/7C3C2187BA4442D4A999AF1B5369E2BCC53E2314/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fd3qz1qhhp9wxfa.cloudfront.net%2Fgrowingproduce%2Fwp-content%2Fuploads%2F2023%2F06%2Fbacterial-spot_tomatoes_featured.jpg)
+A New Bacterial Spot Strain Is a Headache for Tomato Growers - Growing ...
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/1AB339E520407C78B30593BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-2.jpg)
+bacterial spot tomato
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/27C356D9DA0081813BBA93BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-6.jpg)
+bacterial spot tomato
+[ ![Integrated Management of Tomato Bacterial Spot Using Bio-control Agents ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/AEF00D50D7ACC72482F43D969E44E5701850AC50/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fnwdistrict.ifas.ufl.edu%2Fphag%2Ffiles%2F2016%2F11%2FParet-Fig-1-tomato-bacterial-leaf-spot.jpg)
+Integrated Management of Tomato Bacterial Spot Using Bio-control Agents ...
+[ ![Tomato Bacterial Spot](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/A9A328B3E6E34DBA2E8532E653B916FD77876754/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.lsuagcenter.com%2F%7E%2Fmedia%2Fsystem%2Fe%2Fd%2F5%2Ff%2Fed5f2bf2949a12ff123c460961e32e9a%2Fbacterialspottomatoxant4.jpg%3Fbc%3Dwhite%26as%3D0%26mh%3D400%26mw%3D1110%26sc%3D25%26thn%3D0)
+Tomato Bacterial Spot
+[ ![Fact sheet - Tomato bacterial spot \(081\)](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/7568E3134E3CA085BC627605EFB45A5FAC7A4F6C/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fapps.lucidcentral.org%2Fppp_v9%2Fimages%2Fentities%2Ftomato_bacterial_spot_081%2Ffs81_bacterial_spot_page_1_image_0002.jpg)
+Fact sheet - Tomato bacterial spot (081)
+[ ![Controlling Bacterial Spot on Tomato and Pepper | Land-Grant Press](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/DCD1CF6B6F4D4C3E0CC1575C366AAE772A4D667E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Flgpress.clemson.edu%2Fwp-content%2Fuploads%2Fsites%2F3%2F2019%2F08%2FPicture1-new-e1648423441292.jpg)
+Controlling Bacterial Spot on Tomato and Pepper | Land-Grant Press
+[ ![Bacterial Spot & Bacterial Speck on Tomato | Kentucky Pest News](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/7F411910FAF24F936D152258396BFEAC7B001608/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fkentuckypestnews.files.wordpress.com%2F2023%2F07%2Fbacterial-spot-and-speck-on-tomato_figure-1.jpg%3Fw%3D605)
+Bacterial Spot & Bacterial Speck on Tomato | Kentucky Pest News
+[ ![Bacterial Spot of Pepper and Tomato | NC State Extension Publications](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/8689B7F5F796C8BED0FDE87EE353B3A98A7C359F/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fcontent.ces.ncsu.edu%2Fmedia%2Fimages%2FK_Johnson_7082.JPG)
+Bacterial Spot of Pepper and Tomato | NC State Extension Publications
+[ ![Bacterial Spot of Tomato | Plant Disease Diagnostics Clinic](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D58AB2760DB85FC7782D7C59D940B8582AA383EF/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fdtk9tvco613fv.cloudfront.net%2Fwp-content%2Fuploads%2Fsites%2F39%2F2017%2F02%2FBacterial-Spot-of-Tomato-Img-2.jpg)
+Bacterial Spot of Tomato | Plant Disease Diagnostics Clinic
+[ ![Fact sheet - Tomato bacterial spot \(081\)](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/E30C31F499575644ACAF7605EFB45A5FAC7A4F6C/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fapps.lucidcentral.org%2Fppp_v9%2Fimages%2Fentities%2Ftomato_bacterial_spot_081%2Fbacterialspot.jpg)
+Fact sheet - Tomato bacterial spot (081)
+[ ![Bacterial Spot of Tomato – Wisconsin Horticulture](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/B026216B061F0A1073F20A268DA7D8AB05904BF1/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fhort.extension.wisc.edu%2Ffiles%2F2017%2F03%2FBacterial-spot-on-tomato-leaves.jpg)
+Bacterial Spot of Tomato – Wisconsin Horticulture
+[ ![Tomato Bacterial Spot](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/1CA65D7EED7055DE446F32E653B916FD77876754/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.lsuagcenter.com%2F%7E%2Fmedia%2Fsystem%2Fe%2Fd%2F5%2Ff%2Fed5f2bf2949a12ff123c460961e32e9a%2Fbacterialspotontomatoxant.jpg%3Fbc%3Dwhite%26as%3D0%26mh%3D400%26mw%3D1110%26sc%3D25%26thn%3D0)
+Tomato Bacterial Spot
+[ ![Bacterial blight Xanthomonas campestris infection on a tomato leaf ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/6A24706EA3D4D5E77A833B17209C777CE29F2D40/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fc8.alamy.com%2Fcomp%2FB4XP3M%2Fbacterial-blight-xanthomonas-campestris-infection-on-a-tomato-leaf-B4XP3M.jpg)
+Bacterial blight Xanthomonas campestris infection on a tomato leaf ...
+[ ![Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/8F75AA97FD86204145416F940F7F4ECF8C2DFBA1/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fvegcropshotline.org%2Fwp-content%2Fuploads%2F2022%2F06%2FIMG_3387-450x600.jpg)
+Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline
+[ ![Bacterial Spot of Pepper and Tomato | NC State Extension Publications](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/893EBC6C606CFA453369E87EE353B3A98A7C359F/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fcontent.ces.ncsu.edu%2Fmedia%2Fimages%2FIMG_0036_XL2NBYs.JPG)
+Bacterial Spot of Pepper and Tomato | NC State Extension Publications
+[ ![Bacterial Leaf Spot On Peppers](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/433CA77125768D2DD1F0C09995ABB89BA1378D2B/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.umn.edu%2Fsites%2Fextension.umn.edu%2Ffiles%2Fbacterial-symptoms-pepper.jpg)
+Bacterial Leaf Spot On Peppers
+[ ![The symptoms of bacterial spot of tomato Xanthomonas spp. Water-soaked ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/148E72D4B66B17DF50D63DD4AF9DDC1BED2B4D51/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F362476613%2Ffigure%2Ffig3%2FAS%3A11431281118575623%401675797620687%2FThe-symptoms-of-bacterial-spot-of-tomato-Xanthomonas-spp-Water-soaked-lesions-of-the.png)
+The symptoms of bacterial spot of tomato Xanthomonas spp. Water-soaked ...
+[ ![Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/AC7F8495FF78E70315CD6F940F7F4ECF8C2DFBA1/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fvegcropshotline.org%2Fwp-content%2Fuploads%2F2022%2F06%2FIMG_5931.jpg)
+Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/7329CB71A3705FCA7AE793BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-6-original.jpg)
+bacterial spot tomato
+[ ![Bacterial Spot of Pepper and Tomato | NC State Extension Publications](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/24FB9E8D195BE47CC424E87EE353B3A98A7C359F/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fcontent.ces.ncsu.edu%2Fmedia%2Fimages%2FTrt18.JPG)
+Bacterial Spot of Pepper and Tomato | NC State Extension Publications
+[ ![Bacterial Spot \(Xanthomonas vesicatoria\) symptoms on tomato leaves ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/11275EBC36CCBEA7B2A8126E66534F24070B6EC1/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fi.pinimg.com%2F736x%2F87%2F18%2F5c%2F87185cdfba83eb53209931285347ae0c.jpg)
+Bacterial Spot (Xanthomonas vesicatoria) symptoms on tomato leaves ...
+[ ![Bacterial Spot of Tomato – Wisconsin Horticulture](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/BF1F4AA16C98B3F89F75522260B6A8BEE79500E5/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Ffyi.uwex.edu%2Fhort%2Ffiles%2F2017%2F03%2FBacterial-spot-tomato.jpg)
+Bacterial Spot of Tomato – Wisconsin Horticulture
+[ ![Controlling Bacterial Spot on Tomato and Pepper | Land-Grant Press](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/40682DEE9E918B34CF05575C366AAE772A4D667E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Flgpress.clemson.edu%2Fwp-content%2Fuploads%2Fsites%2F3%2F2019%2F08%2Fword-image-2.jpeg)
+Controlling Bacterial Spot on Tomato and Pepper | Land-Grant Press
+[ ![Bacterial Spot & Bacterial Speck on Tomato | Kentucky Pest News](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/82A8A1A5FC73D30F2E482258396BFEAC7B001608/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fkentuckypestnews.files.wordpress.com%2F2023%2F07%2Fbacterial-spot-and-speck-on-tomato_figure-2.jpg)
+Bacterial Spot & Bacterial Speck on Tomato | Kentucky Pest News
+[ ![Yellowed tomato leaves with dark spots? TOMATO MD: Bacterial Spot and ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D87389A4C62CB4F0BE96C6DF06A7FDC893C77955/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fi.pinimg.com%2Foriginals%2F70%2F13%2F27%2F701327b06bcfa0ed3035f46ae4b01dcc.jpg)
+Yellowed tomato leaves with dark spots? TOMATO MD: Bacterial Spot and ...
+[ ![Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/794230D598E7643743B128BF5BDB078C368F9477/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fvegcropshotline.org%2Fwp-content%2Fuploads%2F2018%2F07%2FX_perforans.jpg)
+Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline
+[ ![Bacterial Spot of Pepper and Tomato | NC State Extension Publications](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/5A3E7EAA37EAD08A1691E87EE353B3A98A7C359F/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fcontent.ces.ncsu.edu%2Fmedia%2Fimages%2FTrt12_vMfiDxw.JPG)
+Bacterial Spot of Pepper and Tomato | NC State Extension Publications
+[ ![Close Bacterial Leaf Spot Disease On Stock Photo 2025150893 | Shutterstock](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/026FA94A836D725B5A9654F9F14D0ABDD3EBC7E8/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fimage.shutterstock.com%2Fimage-photo%2Fclose-bacterial-leaf-spot-disease-260nw-2025150893.jpg)
+Close Bacterial Leaf Spot Disease On Stock Photo 2025150893 | Shutterstock
+[ ![tomatoes solanum lycopersicum bacterial leaf spot - Nexles](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/16B0EA7EC22F4874C791A9C890E93D024D7B8507/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.nexles.com%2Farticles%2Fwp-content%2Fuploads%2F2018%2F03%2Ftomatoes-solanum-lycopersicum-bacterial-leaf-spot.jpg)
+tomatoes solanum lycopersicum bacterial leaf spot - Nexles
+[ ![Tomato leaf images infected with: \(a\) Bacterial Spot, \(b\) Early Blight ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/B7347B5B5FD46E487E1EEA20DD9160EF828D0393/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F348051072%2Ffigure%2Ffig4%2FAS%3A975770348445698%401609653188998%2FTomato-leaf-images-infected-with-a-Bacterial-Spot-b-Early-Blight-c-Late-Blight.jpg)
+Tomato leaf images infected with: (a) Bacterial Spot, (b) Early Blight ...
+[ ![Tomato leaves and fruits infected by bacterial spot \(A\) Brown circular ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/3954358E4D15D85D068BADB3B6D4D5745BBBF27A/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F370532221%2Ffigure%2Ffig1%2FAS%3A11431281155949691%401683295616934%2FTomato-leaves-and-fruits-infected-by-bacterial-spot-A-Brown-circular-spots-are-observed.png)
+Tomato leaves and fruits infected by bacterial spot (A) Brown circular ...
+[ ![Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/E829DF72F781893BCCC728BF5BDB078C368F9477/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fvegcropshotline.org%2Fwp-content%2Fuploads%2F2018%2F07%2F5-BS-tomato-fig-2.jpg)
+Bacterial Spot of Tomato | Purdue University Vegetable Crops Hotline
+[ ![Bacterial Spot and Speck of Tomato | Pests & Diseases](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/CF73395FE100715C450AFD1C88BA109094342342/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fcontent.peat-cloud.com%2Fw400%2Fbacterial-spot-and-speck-of-tomato-tomato-1584010249.jpg)
+Bacterial Spot and Speck of Tomato | Pests & Diseases
+[ ![Bacterial spot \(a\), Early blight \(b\), Leaf mold \(c\), Septoria leaf spot ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/33AB5993E65E3248CA435BB79166B7572AB75CF2/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FDilara-Gerdan-Koc%2Fpublication%2F369283761%2Ffigure%2Ffig1%2FAS%3A11431281131332037%401680082301317%2FBacterial-spot-a-Early-blight-b-Leaf-mold-c-Septoria-leaf-spot-d-Target-spot.png)
+Bacterial spot (a), Early blight (b), Leaf mold (c), Septoria leaf spot ...
+[ ![Tomato leaf having bacterial spots | Download Scientific Diagram](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/333957812640223189B658A31F4E27E17142BE8F/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fprofile%2FJagadeesh-Basavaiah%2Fpublication%2F342248958%2Ffigure%2Ffig1%2FAS%3A928823512145922%401598460190952%2FTomato-leaf-having-bacterial-spots.png)
+Tomato leaf having bacterial spots | Download Scientific Diagram
+[ ![Tomato Diseases: How To Fight Bacterial Spot - Gardening Channel](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/70B1A0D00D36A8950D5283D3DBD38D082087DC6A/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fi0.wp.com%2Fwww.gardeningchannel.com%2Fwp-content%2Fuploads%2F2020%2F01%2Fbacterial-leaf-spot-tomato-disease.jpg%3Fw%3D720%26ssl%3D1)
+Tomato Diseases: How To Fight Bacterial Spot - Gardening Channel
+[ ![Bacterial leaf spot | Infonet Biovision Home.](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/25506E16476F654DDD673ED9C6560DCF2DB7A58F/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Finfonet-biovision.org%2Fsites%2Fdefault%2Ffiles%2Fplant_health%2Fcropsfruitsvegetables%2FPseudomonas%2520syringae%2520pv%2520tomato%2520%28Laing%2520MD%252C%2520EcoPort%29.jpg)
+Bacterial leaf spot | Infonet Biovision Home.
+[ ![Reasons Revealed Why Bacterial Spot of Tomato Spreads So Easily ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/10C4817F86046CFBA17B85F237F4D7B3B5CDB1B4/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.growingproduce.com%2Fwp-content%2Fuploads%2F2025%2F05%2FBacterial-spot_tomato_featured.jpg)
+Reasons Revealed Why Bacterial Spot of Tomato Spreads So Easily ...
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/BC1C9D421D49BE0E525093BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-10.jpg)
+bacterial spot tomato
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/4F2FAC31A48F46A7AF8893BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-5.jpg)
+bacterial spot tomato
+[ ![Bacterial Spot of Tomato – Wisconsin Horticulture](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D0FE5D8F9A9F63B7375E0A268DA7D8AB05904BF1/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fhort.extension.wisc.edu%2Ffiles%2F2017%2F03%2FBacterial-spot-tomato-248x300.jpg)
+Bacterial Spot of Tomato – Wisconsin Horticulture
+[ ![Controlling Bacterial Spot on Tomato and Pepper | Land-Grant Press](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/8269F4E8E0B709C13EFC575C366AAE772A4D667E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Flgpress.clemson.edu%2Fwp-content%2Fuploads%2Fsites%2F3%2F2019%2F08%2Fword-image-2-250-1.jpg)
+Controlling Bacterial Spot on Tomato and Pepper | Land-Grant Press
+[ ![Bacterial Spot \(Xanthomonas vesicatoria\) symptoms on tomato leaves ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/4AB50E9719E44CFD518411D96E3F3A52688D6E95/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fi.pinimg.com%2Foriginals%2Fb6%2Ff0%2Fff%2Fb6f0fff41453027b253127701201d046.jpg)
+Bacterial Spot (Xanthomonas vesicatoria) symptoms on tomato leaves ...
+[ ![Bacterial spot of tomato and pepper | UMN Extension](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/1029A61DD884795E8546835072263B7B0C723342/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.umn.edu%2Fsites%2Fextension.umn.edu%2Ffiles%2Fbacterial%2520spot%2520cheryl%2520truman.jpg)
+Bacterial spot of tomato and pepper | UMN Extension
+[ ![bacterial spot tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/8FF659E05890D9EB86EC93BB84424BDDEE8B7424/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fag.purdue.edu%2Fdepartment%2Farge%2Fswpap%2F_media%2Fbacterial-spot-of-tomato-3.jpg)
+bacterial spot tomato
+[ ![Tomato Bacterial Spot](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/637CD293076F04023D5B32E653B916FD77876754/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.lsuagcenter.com%2F%7E%2Fmedia%2Fsystem%2Fe%2Fd%2F5%2Ff%2Fed5f2bf2949a12ff123c460961e32e9a%2Fbacterialspotbylandesanstaltf%25C3%25BCrpflanzenbauundpflan.jpg%3Fbc%3Dwhite%26as%3D0%26mh%3D400%26mw%3D1110%26sc%3D25%26thn%3D0)
+Tomato Bacterial Spot
+[ ![Bacterial Leaf Spot Early Blight Or Other Fungal Issues Tomatoes](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D43A484B75FA5DC40E5BB30B8133D0C0C25C6E90/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.gardenanswers.com%2Fwp-content%2Fuploads%2F2015%2F11%2F5775225744523264.jpeg)
+Bacterial Leaf Spot Early Blight Or Other Fungal Issues Tomatoes
+[ ![Bacterial Leaf Spot Early Blight Or Other Fungal Issues Tomatoes ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/2023756FCF8727B29930A0040AA1D11858AA3148/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.gardenanswers.com%2Fwp-content%2Fuploads%2F2015%2F11%2F5775225744523264-600x272.jpeg)
+Bacterial Leaf Spot Early Blight Or Other Fungal Issues Tomatoes ...
+[ ![Bacterial Diseases of Tomato | University of Maryland Extension](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/99771D9BAA847799084F9DE7192BC3E17BA676EB/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.umd.edu%2Fsites%2Fextension.umd.edu%2Ffiles%2Fstyles%2Foptimized%2Fpublic%2F2021-05%2Fhgic_veg_bacterial%2520spot_tomato_1234099_1200.jpg%3Fitok%3DTv53UBvm)
+Bacterial Diseases of Tomato | University of Maryland Extension
+[ ![Bacterial Spot Management in Tomato: Disease Symptoms, Treatment ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/2B02267C1F93D4CE1E7550E3598DDA950FF47B08/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fpestsdiseases.com%2Fwp-content%2Fuploads%2FBacterial-Spot-Management-in-Tomato-1.jpg)
+Bacterial Spot Management in Tomato: Disease Symptoms, Treatment ...
+[ ![Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D43E2B842709C4AF992D8CDCBA96A1C4CA02274E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.msstate.edu%2Fsites%2Fdefault%2Ffiles%2Fpublication-images%2FP3361%2FFigure_1.jpg)
+Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...
+[ ![Managing Bacterial Spot in Tomatoes! | DS&A Inc.](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/C685120AE8A505297C50D688C785CEEB5F1F796B/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fdsagrow.com%2Fwp-content%2Fuploads%2F2020%2F04%2Fbacterial_spot_tomato-1.jpg)
+Managing Bacterial Spot in Tomatoes! | DS&A Inc.
+[ ![Bacterial spot – Pestoscope](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0AC1668A46EDF4E05943D925C56CB9D485E90380/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fpestoscope.com%2Fwp-content%2Fuploads%2F2020%2F05%2FTomato_bacterial_spot03.jpg)
+Bacterial spot – Pestoscope
+[ ![Bacterial Diseases of Tomato | University of Maryland Extension](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/9131EF41937514E2B822A0B7B828DDD2169936C7/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.extension.umd.edu%2Fsites%2Fextension.umd.edu%2Ffiles%2Fstyles%2Foptimized%2Fpublic%2F2022-11%2FHGIC-vegetables-bacterial-leaf-spot-tomato-leaf-600.jpg%3Fitok%3Dw9-vjyvw)
+Bacterial Diseases of Tomato | University of Maryland Extension
+[ ![Conditions are Favorable for Bacterial Spot in Fall Tomatoes ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/B0F5105CE290AA80244F2815BB9365C454711E01/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fnwdistrict.ifas.ufl.edu%2Fphag%2Ffiles%2F2015%2F09%2FLyraEDISServlet.jpg)
+Conditions are Favorable for Bacterial Spot in Fall Tomatoes ...
+[ ![Bacterial speck of tomato | Vegetable Pathology – Long Island ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/E8086ED28A6ACD2A789822AFFB21861E69736332/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fblogs.cornell.edu%2Flivegpath%2Ffiles%2F2019%2F06%2Fbacterial-speck-tomato1x2400.jpg)
+Bacterial speck of tomato | Vegetable Pathology – Long Island ...
+[ ![Bacterial spot – Pestoscope](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/4B6A63F5B66CB7E7D670D925C56CB9D485E90380/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fpestoscope.com%2Fwp-content%2Fuploads%2F2020%2F05%2FTomato_bacterial_spot02-scaled-1-768x510.jpg)
+Bacterial spot – Pestoscope
+[ ![A Comprehensive Guide: Controlling Bacterial Spot on Tomatoes](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/F3E13FED61C21C33FF8EED69896DADC594788069/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fgogardenhacks.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fbacterial-spot-on-tomatoes.jpg)
+A Comprehensive Guide: Controlling Bacterial Spot on Tomatoes
+[ ![Bacterial speck of tomato | Vegetable Pathology – Long Island ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/B35C2F649A36FB101A3522AFFB21861E69736332/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fblogs.cornell.edu%2Flivegpath%2Ffiles%2F2019%2F06%2Fbacterial-speck-tomato2x2400.jpg)
+Bacterial speck of tomato | Vegetable Pathology – Long Island ...
+[ ![Bacterial Speck of Tomato | Plant Disease Diagnostics Clinic](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/57B8749FABE89047357038FD720F592FEEB46425/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fpddc.webhosting.cals.wisc.edu%2Fwp-content%2Fuploads%2Fsites%2F39%2F2017%2F02%2FBacterial-Speck-of-Tomato-Img-2.jpg)
+Bacterial Speck of Tomato | Plant Disease Diagnostics Clinic
+[ ![Bacterial Spot Disease Worsening for Florida Tomatoes - Specialty Crop ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0EBA2FAAB0FE096F3B8DC3B82F0D25C136E0733D/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fspecialtycropgrower.com%2Fwp-content%2Fuploads%2F2021%2F09%2Fleaf-spots.jpg)
+Bacterial Spot Disease Worsening for Florida Tomatoes - Specialty Crop ...
+[ ![Bacterial Leaf Spot: How to Identify and Control This Deadly Plant Disease](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/7D2EEA39733C955E4A795A1E466427111B402953/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fmorningchores.com%2Fwp-content%2Fuploads%2F2021%2F03%2Fleaf-disease.jpg)
+Bacterial Leaf Spot: How to Identify and Control This Deadly Plant Disease
+[ ![Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/661F0CBD5F5E386ED870DC21CF9C9DE10292ECDB/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.msstate.edu%2Fsites%2Fdefault%2Ffiles%2Fpublication-images%2FP3361%2FFigure_6.jpg)
+Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...
+[ ![Bacterial Spot in Tomatoes and Peppers](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/3C9BCF69586A2770F735C64B2D061F8DF6AC54F7/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fmicrobenotes.com%2Fwp-content%2Fuploads%2F2025%2F01%2FBacterial-spot-of-tomato-and-peppers-768x402.jpeg)
+Bacterial Spot in Tomatoes and Peppers
+[ ![Bacterial speck of tomato](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/8A9FEFF99A02E90634A16494E9BEEC59D58922C7/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fblogs.cornell.edu%2Flivegpath%2Ffiles%2F2019%2F06%2Fbacterial-speck-tomato3x2400.jpg)
+Bacterial speck of tomato
+[ ![Managing Bacterial Spot of Tomato: Do Chemical Controls Pay Off?](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/19F8E3043785F4D90E192FBBA63DA89395853FAF/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.mdpi.com%2Fagronomy%2Fagronomy-13-00972%2Farticle_deploy%2Fhtml%2Fimages%2Fagronomy-13-00972-g001-550.jpg)
+Managing Bacterial Spot of Tomato: Do Chemical Controls Pay Off?
+[ ![Bacterial speck of tomato | Vegetable Pathology – Long Island ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/5FB8116CBB8B54B80B5222AFFB21861E69736332/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fblogs.cornell.edu%2Flivegpath%2Ffiles%2F2015%2F03%2Fbacterial-speck4x1200-1opgi1t.jpg)
+Bacterial speck of tomato | Vegetable Pathology – Long Island ...
+[ ![Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/CE2A0384DDCE60046526DC21CF9C9DE10292ECDB/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.msstate.edu%2Fsites%2Fdefault%2Ffiles%2Fpublication-images%2FP3361%2FFigure_3.jpg)
+Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...
+[ ![A Comprehensive Guide: Controlling Bacterial Spot on Tomatoes](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0E9EB657CFE38F32F9AFED69896DADC594788069/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fgogardenhacks.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fbacterial-spot-on-tomatoes-2-682x1024.webp)
+A Comprehensive Guide: Controlling Bacterial Spot on Tomatoes
+[ ![Bacterial spot – Pestoscope](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/F768FC6740B29655F898D925C56CB9D485E90380/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fpestoscope.com%2Fwp-content%2Fuploads%2F2020%2F05%2FTomato_bacterial_spot01.jpg)
+Bacterial spot – Pestoscope
+[ ![bacterial spot \(Xanthomonas vesicatoria \(ex Doidge 1920\) Vauterin et al ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0259AB97B7A3BECA12CD17F3FEE2E051EDBE2E6C/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fbugwoodcloud.org%2Fimages%2F1536x1024%2F1568044.jpg)
+bacterial spot (Xanthomonas vesicatoria (ex Doidge 1920) Vauterin et al ...
+[ ![Leaf spot symptom. Dark spots and yellow surrounding region. Septoria ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/86B7A0985E9AB83677945E46487D2CA3CE948B14/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fas1.ftcdn.net%2Fv2%2Fjpg%2F06%2F02%2F07%2F00%2F1000_F_602070030_XXgf1algNUwuohTk4g9kyfWsrzFdEg9S.jpg)
+Leaf spot symptom. Dark spots and yellow surrounding region. Septoria ...
+[ ![bacterial speck of tomato \(Pseudomonas syringae pv. tomato\)](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D6CB8B8599562ADC0DD3BC9051B3FDB546286945/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fbugwoodcloud.org%2Fimages%2F1536x1024%2F5606053.jpg)
+bacterial speck of tomato (Pseudomonas syringae pv. tomato)
+[ ![A Comprehensive Guide: Controlling Bacterial Spot on Tomatoes](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/F9052727EB45902FAF94ED69896DADC594788069/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fgogardenhacks.com%2Fwp-content%2Fuploads%2F2024%2F06%2Fbacterial-spot-on-tomatoes-1-682x1024.webp)
+A Comprehensive Guide: Controlling Bacterial Spot on Tomatoes
+[ ![Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/9BB6965059015ADB79ABDC21CF9C9DE10292ECDB/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.msstate.edu%2Fsites%2Fdefault%2Ffiles%2Fpublication-images%2FP3361%2FFigure_4.jpg)
+Bacterial Speck and Bacterial Spot in Tomatoes | Mississippi State ...
+[ ![Bacterial diseases of tomato: bacterial spot, bacterial speck and ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/DA11381BF838DF3D2F7380A5CC447837E1F8F7E3/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.ontario.ca%2Ffiles%2F2022-01%2Fomafra-bacterial-diseases-of-tomato-figure-12-en-4032x2688-2021-12-09-v1.jpg)
+Bacterial diseases of tomato: bacterial spot, bacterial speck and ...
+[ ![Bacterial diseases of tomato: bacterial spot, bacterial speck and ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/D1A1F65475E89D11AEE580A5CC447837E1F8F7E3/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.ontario.ca%2Ffiles%2F2022-01%2Fomafra-bacterial-diseases-of-tomato-figure-1-en-840x1136-2021-12-09-v1.jpg)
+Bacterial diseases of tomato: bacterial spot, bacterial speck and ...
+[ ![Tomato Diseases | Piedmont Master Gardeners](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/B9DF87EE02900C700E7BE2B1104002150AC6006C/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fpiedmontmastergardeners.org%2Fwp-content%2Fuploads%2F2015%2F06%2FTomato-Bacterial-Leaf-spot.jpg)
+Tomato Diseases | Piedmont Master Gardeners
+[ ![Bacterial diseases of tomato: bacterial spot, bacterial speck and ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/16E35CF7BE114F76A5EF80A5CC447837E1F8F7E3/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.ontario.ca%2Ffiles%2F2022-01%2Fomafra-bacterial-diseases-of-tomato-figure-11-en-4032x2688-2021-12-09-v1.jpg)
+Bacterial diseases of tomato: bacterial spot, bacterial speck and ...
+[ ![Bacterial spots, blights, and rots](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/1D8C4B2470659F3403C32424EAA237363DB26497/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.missouribotanicalgarden.org%2FPortals%2F0%2FGardening%2FGardening%2520Help%2Fimages%2FPests%2FBacterial_spots1467.jpg)
+Bacterial spots, blights, and rots
+[ ![How to Identify and Treat Common Tomato Diseases | Gardener’s Path](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0248954FE6D2088E7D0826EADE964F87DC345687/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fgardenerspath.com%2Fwp-content%2Fuploads%2F2020%2F09%2FBacterial-Spot-on-Tomato-Plant.jpg)
+How to Identify and Treat Common Tomato Diseases | Gardener’s Path
+[ ![Bacterial Spot's Long Impact on Southeast Tomatoes - Specialty Crop Grower](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/1D35EF1088CC722DECEFD9146A1F1F31D8AE5084/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fspecialtycropgrower.com%2Fwp-content%2Fuploads%2F2025%2F05%2FBacterial-spot_tomato-photo_042825-768x1024-1.jpg)
+Bacterial Spot's Long Impact on Southeast Tomatoes - Specialty Crop Grower
+[ ![Bacterial Speck \(Spot\) on Tomatoes | Oklahoma State University](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/451590148C20F12B9A941C9E5748DFE8C3ED87AD/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.okstate.edu%2Fprograms%2Fdigital-diagnostics%2Fplant-diseases%2Fsite-files%2Fbacterial-speck-spot-on-tomatoes%2Fbacterialspottomato2.jpg)
+Bacterial Speck (Spot) on Tomatoes | Oklahoma State University
+[ ![Tomato Foliar Diseases - UF/IFAS Extension Santa Rosa County](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/B200491E65DA247135DA1EB25FA1AB1399EFC4E9/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextadmin.ifas.ufl.edu%2Fnwdistrictmedia%2Fph-gardening%2F2015%2F04%2FdroppedImage_3.jpg)
+Tomato Foliar Diseases - UF/IFAS Extension Santa Rosa County
+[ ![Some sample images from tomato diseases and healthy leaves \(a ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/A275ADE231D11EAB2D656BE8E479ED126BA0FCBF/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.researchgate.net%2Fpublication%2F373108906%2Ffigure%2Ffig1%2FAS%3A11431281181454432%401692015370864%2FSome-sample-images-from-tomato-diseases-and-healthy-leaves-a-Bacterial-Spot-b-Early.png)
+Some sample images from tomato diseases and healthy leaves (a ...
+[ ![Bacterial diseases of tomato: bacterial spot, bacterial speck and ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/30D7E3A61E50420D862B80A5CC447837E1F8F7E3/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.ontario.ca%2Ffiles%2F2022-01%2Fomafra-bacterial-diseases-of-tomato-figure-4-en-1024x768-2021-12-09-v1.jpg)
+Bacterial diseases of tomato: bacterial spot, bacterial speck and ...
+[ ![Bacterial spots, blights, and rots](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/61862A6A9F04C219F0C02424EAA237363DB26497/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.missouribotanicalgarden.org%2FPortals%2F0%2FGardening%2FGardening%2520Help%2Fimages%2FPests%2FBacterial_spots1469.jpg)
+Bacterial spots, blights, and rots
+[ ![12 Tomato Plant Diseases: Identify, Prevent & Treat - Tomato Bible](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/F2EF8EAF8899DFC27031D32FB78267C403207AD0/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.tomatobible.com%2Fwp-content%2Fuploads%2F2022%2F08%2Fbacterial-spot-scaled.jpg)
+12 Tomato Plant Diseases: Identify, Prevent & Treat - Tomato Bible
+[ ![Bacterial diseases of tomato: bacterial spot, bacterial speck and ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/F04FDB6AE2E8C122AFF480A5CC447837E1F8F7E3/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.ontario.ca%2Ffiles%2F2022-01%2Fomafra-bacterial-diseases-of-tomato-figure-2-en-1024x768-2021-12-09-v1.jpg)
+Bacterial diseases of tomato: bacterial spot, bacterial speck and ...
+[ ![Bacterial Wilt in Tomatoes: Identification and Prevention](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0E57615AABD24DCE515014B0A3BC20B56CE9350E/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.epicgardening.com%2Fwp-content%2Fuploads%2F2023%2F05%2FBacterial-Wilt-tomato.jpeg)
+Bacterial Wilt in Tomatoes: Identification and Prevention
+[ ![Common Diseases of Tomatoes- Part II: Diseases Caused by Bacteria ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/0C9A3C07EEBF4222708CDBEF4A2AEB6B04EA9F5D/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.okstate.edu%2Ffact-sheets%2Fimages%2Fcommon-diseases-of-tomatoes-part-ii-diseases-caused-by-bacteria-viruses-and-nematodes%2Ffigure-1-6.jpg)
+Common Diseases of Tomatoes- Part II: Diseases Caused by Bacteria ...
+[ ![Fungal spots, blights, and blotches](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/177B3BC20676EA7FB67EB9FE5B150751FF4979FA/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fwww.missouribotanicalgarden.org%2Fportals%2F0%2FGardening%2FGardening%2520Help%2Fimages%2FPests%2FSeptoria_Leaf_Spot_of_Tomato186.jpg)
+Fungal spots, blights, and blotches
+[ ![Common Diseases of Tomatoes | Mississippi State University Extension ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/A91DC10CD5A2B640425257445DE10F375E64B620/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.msstate.edu%2Fsites%2Fdefault%2Ffiles%2Fpublication-images%2FP3175%2FFig.%25203_opt.jpg)
+Common Diseases of Tomatoes | Mississippi State University Extension ...
+[ ![Common Diseases of Tomatoes- Part II: Diseases Caused by Bacteria ...](https://dishcuss.com/explore/tomato-bacterial-leaf-spot) ](https://dishcuss.com/post/95F7D3FC79D0BCA1E948C2C8321099339FEFD566/Tomato-Bacterial-Leaf-Spot)[](https://www.pinterest.com/pin/create/button/?url=https%3A%2F%2Fdishcuss.com%2Fexplore%2Ftomato-bacterial-leaf-spot%23&media=https%3A%2F%2Fextension.okstate.edu%2Ffact-sheets%2Fimages%2Fcommon-diseases-of-tomatoes-part-ii-diseases-caused-by-bacteria-viruses-and-nematodes%2Ffigure-2-7.jpg)
+Common Diseases of Tomatoes- Part II: Diseases Caused by Bacteria ...
+
+
+================================================================================
+
+## Source 3: https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/
+Match Score: 0.7619047619047619
+
+[ ![Garden Answers Logo](https://www.gardenanswers.com/wp-content/uploads/2020/02/logo_GAns-155-1.png) ![Garden Answers Retina Logo](https://www.gardenanswers.com/wp-content/uploads/2020/02/logo_GAns.png) ](https://www.gardenanswers.com/)
+  * [Home](https://www.gardenanswers.com/)
+  * [Overview](https://www.gardenanswers.com/#intro)
+  * [Features](https://www.gardenanswers.com/#features)
+  * [Reviews](https://www.gardenanswers.com/#reviews)
+  * [FAQ](https://www.gardenanswers.com/faq/)
+  * [About Us](https://www.gardenanswers.com/about-us/)
+  * [Contact](https://www.gardenanswers.com/contact/)
+  * [Garden Shop](https://gardenanswersapp.com/)
+  * Garden Advice
+    * [Annuals](https://www.gardenanswers.com/annuals/)
+    * [Beneficials](https://www.gardenanswers.com/beneficials/)
+    * [Bulb Plants](https://www.gardenanswers.com/bulb-plants/)
+    * [Fruit Plants & Trees](https://www.gardenanswers.com/fruit-plants-trees/)
+    * [Grasses](https://www.gardenanswers.com/grasses/)
+    * [Ground Cover Plants](https://www.gardenanswers.com/ground-cover-plants/)
+    * [Herbs](https://www.gardenanswers.com/herbs/)
+    * [House Plants](https://www.gardenanswers.com/house-plants/)
+    * [Mosses](https://www.gardenanswers.com/mosses/)
+    * [Perennials](https://www.gardenanswers.com/perennials/)
+    * [Plant Diseases](https://www.gardenanswers.com/plant-diseases/)
+    * [Plant Insects & Pests](https://www.gardenanswers.com/plant-pests/)
+    * [Shrubs](https://www.gardenanswers.com/shrubs/)
+    * [Succulents](https://www.gardenanswers.com/succulents/)
+    * [Trees](https://www.gardenanswers.com/trees/)
+    * [Tropical Plants](https://www.gardenanswers.com/tropical-plants/)
+    * [Vegetable Plants](https://www.gardenanswers.com/vegetable-plants/)
+    * [Vine Plants](https://www.gardenanswers.com/vine-plants/)
+    * [Weeds](https://www.gardenanswers.com/weeds/)
+  * 
+
+[](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/)
+  * [Home](https://www.gardenanswers.com/)
+  * [Overview](https://www.gardenanswers.com/#intro)
+  * [Features](https://www.gardenanswers.com/#features)
+  * [Reviews](https://www.gardenanswers.com/#reviews)
+  * [FAQ](https://www.gardenanswers.com/faq/)
+  * [About Us](https://www.gardenanswers.com/about-us/)
+  * [Contact](https://www.gardenanswers.com/contact/)
+  * [Garden Shop](https://gardenanswersapp.com/)
+  * Garden Advice
+    * [Annuals](https://www.gardenanswers.com/annuals/)
+    * [Beneficials](https://www.gardenanswers.com/beneficials/)
+    * [Bulb Plants](https://www.gardenanswers.com/bulb-plants/)
+    * [Fruit Plants & Trees](https://www.gardenanswers.com/fruit-plants-trees/)
+    * [Grasses](https://www.gardenanswers.com/grasses/)
+    * [Ground Cover Plants](https://www.gardenanswers.com/ground-cover-plants/)
+    * [Herbs](https://www.gardenanswers.com/herbs/)
+    * [House Plants](https://www.gardenanswers.com/house-plants/)
+    * [Mosses](https://www.gardenanswers.com/mosses/)
+    * [Perennials](https://www.gardenanswers.com/perennials/)
+    * [Plant Diseases](https://www.gardenanswers.com/plant-diseases/)
+    * [Plant Insects & Pests](https://www.gardenanswers.com/plant-pests/)
+    * [Shrubs](https://www.gardenanswers.com/shrubs/)
+    * [Succulents](https://www.gardenanswers.com/succulents/)
+    * [Trees](https://www.gardenanswers.com/trees/)
+    * [Tropical Plants](https://www.gardenanswers.com/tropical-plants/)
+    * [Vegetable Plants](https://www.gardenanswers.com/vegetable-plants/)
+    * [Vine Plants](https://www.gardenanswers.com/vine-plants/)
+    * [Weeds](https://www.gardenanswers.com/weeds/)
+
+
+# Bacterial Leaf Spot Or Tomato Leaf Spot
+[Home](https://www.gardenanswers.com)/[Plant Diseases](https://www.gardenanswers.com/plant-diseases/)/Bacterial Leaf Spot Or Tomato Leaf Spot
+[Previous](https://www.gardenanswers.com/house-plants/boston-fern-problem-2/) [Next](https://www.gardenanswers.com/shrubs/scale-insects-on-camellia-5/)
+Bacterial Leaf Spot Or Tomato Leaf Spot
+  * [ View Larger Image ![Bacterial Leaf Spot Or Tomato Leaf Spot](https://www.gardenanswers.com/wp-content/uploads/2016/03/5454635393351680.jpeg) ](https://www.gardenanswers.com/wp-content/uploads/2016/03/5454635393351680.jpeg)
+
+
+  * [](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/)
+  * [](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/)
+
+
+This looks like its probably a leaf spot disease, either Bacterial or fungal Septoria leaf spot; both of them are spread by splashing water on leaves. We’ve included some web links about them for your reference, but the only way to ID plant disease for certain is to have a pathologist test the tissue. You can take samples of all affected plant parts (sealed in a bag) to your local Dept of Agriculture office and they will reply to you by mail. Provide them with as much info about the plant environment as possible. In the meantime, you may choose to remove the most affected leaves, and we recommend you review the info provided in the weblink about caring for tomato plants.  
+http://www.ipm.ucdavis.edu/PMG/GARDEN/VEGES/tomato.html
+By [Garden Answers](https://www.gardenanswers.com/author/x3ms8390st1/ "Posts by Garden Answers")| 2016-04-04T22:58:16-07:00  April 4th, 2016|[Plant Diseases](https://www.gardenanswers.com/plant-diseases/)|[0 Comments](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/#respond)
+#### Share This Story, Choose Your Platform!
+[Facebook](http://www.facebook.com/sharer.php?m2w&s=100&p\[url\]=https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/&p\[images\]\[0\]=https://www.gardenanswers.com/wp-content/uploads/2016/03/5454635393351680.jpeg&p\[title\]=Bacterial%20Leaf%20Spot%20Or%20Tomato%20Leaf%20Spot)[Twitter](https://twitter.com/share?text=Bacterial%20Leaf%20Spot%20Or%20Tomato%20Leaf%20Spot&url=https%3A%2F%2Fwww.gardenanswers.com%2Fplant-diseases%2Fbacterial-leaf-spot-or-tomato-leaf-spot-2%2F)[Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/&title=Bacterial%20Leaf%20Spot%20Or%20Tomato%20Leaf%20Spot&summary=This%20looks%20like%20its%20probably%20a%20leaf%20spot%20disease%2C%20either%20Bacterial%20or%20fungal%20Septoria%20leaf%20spot%3B%20both%20of%20them%20are%20spread%20by%20splashing%20water%20on%20leaves.%20%20We%27ve%20included%20some%20web%20links%20about%20them%20for%20your%20reference%2C%20but%20the%20only%20way%20to%20ID%20plant%20disease%20for%20ce)[Reddit](http://reddit.com/submit?url=https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/&title=Bacterial%20Leaf%20Spot%20Or%20Tomato%20Leaf%20Spot)[Tumblr](http://www.tumblr.com/share/link?url=https%3A%2F%2Fwww.gardenanswers.com%2Fplant-diseases%2Fbacterial-leaf-spot-or-tomato-leaf-spot-2%2F&name=Bacterial%20Leaf%20Spot%20Or%20Tomato%20Leaf%20Spot&description=This%20looks%20like%20its%20probably%20a%20leaf%20spot%20disease%2C%20either%20Bacterial%20or%20fungal%20Septoria%20leaf%20spot%3B%20both%20of%20them%20are%20spread%20by%20splashing%20water%20on%20leaves.%20%20We%26%2339%3Bve%20included%20some%20web%20links%20about%20them%20for%20your%20reference%2C%20but%20the%20only%20way%20to%20ID%20plant%20disease%20for%20certain%20is%20to%20have%20a%20pathologist%20test%20the%20tissue.)[Google+](https://plus.google.com/share?url=https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/)[Pinterest](http://pinterest.com/pin/create/button/?url=https%3A%2F%2Fwww.gardenanswers.com%2Fplant-diseases%2Fbacterial-leaf-spot-or-tomato-leaf-spot-2%2F&description=This%20looks%20like%20its%20probably%20a%20leaf%20spot%20disease%2C%20either%20Bacterial%20or%20fungal%20Septoria%20leaf%20spot%3B%20both%20of%20them%20are%20spread%20by%20splashing%20water%20on%20leaves.%20%20We%26%2339%3Bve%20included%20some%20web%20links%20about%20them%20for%20your%20reference%2C%20but%20the%20only%20way%20to%20ID%20plant%20disease%20for%20certain%20is%20to%20have%20a%20pathologist%20test%20the%20tissue.&media=https%3A%2F%2Fwww.gardenanswers.com%2Fwp-content%2Fuploads%2F2016%2F03%2F5454635393351680.jpeg)[Vk](http://vkontakte.ru/share.php?url=https%3A%2F%2Fwww.gardenanswers.com%2Fplant-diseases%2Fbacterial-leaf-spot-or-tomato-leaf-spot-2%2F&title=Bacterial%20Leaf%20Spot%20Or%20Tomato%20Leaf%20Spot&description=This%20looks%20like%20its%20probably%20a%20leaf%20spot%20disease%2C%20either%20Bacterial%20or%20fungal%20Septoria%20leaf%20spot%3B%20both%20of%20them%20are%20spread%20by%20splashing%20water%20on%20leaves.%20%20We%26%2339%3Bve%20included%20some%20web%20links%20about%20them%20for%20your%20reference%2C%20but%20the%20only%20way%20to%20ID%20plant%20disease%20for%20certain%20is%20to%20have%20a%20pathologist%20test%20the%20tissue.)Email
+###  About the Author: [Garden Answers](https://www.gardenanswers.com/author/x3ms8390st1/ "Posts by Garden Answers")
+![](https://secure.gravatar.com/avatar/da20a075f52eba17454fdb2442e0d8fd899b5c17fdabb15f9c0ee9a112e8fe44?s=72&d=mm&r=g)
+###  Related Posts 
+  * ![Tomato Early Blight](https://www.gardenanswers.com/wp-content/uploads/2016/03/6639154792235008-500x383.jpeg)
+[Tomato Early Blight](https://www.gardenanswers.com/plant-diseases/tomato-early-blight/) [ Gallery ](https://www.gardenanswers.com/wp-content/uploads/2016/03/6639154792235008.jpeg) [](https://www.gardenanswers.com/plant-diseases/tomato-early-blight/)
+####  [Tomato Early Blight](https://www.gardenanswers.com/plant-diseases/tomato-early-blight/)
+April 10th, 2016 | [0 Comments](https://www.gardenanswers.com/plant-diseases/tomato-early-blight/#respond)
+  * ![Powdery Mildew On Roses](https://www.gardenanswers.com/wp-content/uploads/2016/03/6022444867387392-500x383.jpeg)
+[Powdery Mildew On Roses](https://www.gardenanswers.com/plant-diseases/powdery-mildew-on-roses-2/) [ Gallery ](https://www.gardenanswers.com/wp-content/uploads/2016/03/6022444867387392.jpeg) [](https://www.gardenanswers.com/plant-diseases/powdery-mildew-on-roses-2/)
+####  [Powdery Mildew On Roses](https://www.gardenanswers.com/plant-diseases/powdery-mildew-on-roses-2/)
+April 10th, 2016 | [1 Comment](https://www.gardenanswers.com/plant-diseases/powdery-mildew-on-roses-2/#comments)
+  * ![Verticillium Wilt](https://www.gardenanswers.com/wp-content/uploads/2016/03/5168341865988096-500x383.jpeg)
+[Verticillium Wilt](https://www.gardenanswers.com/plant-diseases/verticillium-wilt/) [ Gallery ](https://www.gardenanswers.com/wp-content/uploads/2016/03/5168341865988096.jpeg) [](https://www.gardenanswers.com/plant-diseases/verticillium-wilt/)
+####  [Verticillium Wilt](https://www.gardenanswers.com/plant-diseases/verticillium-wilt/)
+April 9th, 2016 | [0 Comments](https://www.gardenanswers.com/plant-diseases/verticillium-wilt/#respond)
+  * ![Powdery Mildew](https://www.gardenanswers.com/wp-content/uploads/2016/03/4780889275891712-500x383.jpeg)
+[Powdery Mildew](https://www.gardenanswers.com/plant-diseases/powdery-mildew-6/) [ Gallery ](https://www.gardenanswers.com/wp-content/uploads/2016/03/4780889275891712.jpeg) [](https://www.gardenanswers.com/plant-diseases/powdery-mildew-6/)
+####  [Powdery Mildew](https://www.gardenanswers.com/plant-diseases/powdery-mildew-6/)
+April 8th, 2016 | [0 Comments](https://www.gardenanswers.com/plant-diseases/powdery-mildew-6/#respond)
+  * ![Raspberry Problem](https://www.gardenanswers.com/wp-content/uploads/2016/03/4635544059379712-500x383.jpeg)
+[Raspberry Problem](https://www.gardenanswers.com/plant-diseases/raspberry-problem/) [ Gallery ](https://www.gardenanswers.com/wp-content/uploads/2016/03/4635544059379712.jpeg) [](https://www.gardenanswers.com/plant-diseases/raspberry-problem/)
+####  [Raspberry Problem](https://www.gardenanswers.com/plant-diseases/raspberry-problem/)
+April 5th, 2016 | [0 Comments](https://www.gardenanswers.com/plant-diseases/raspberry-problem/#respond)
+
+
+### Leave A Comment [Cancel reply](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/#respond)
+Comment
+Δ
+Download Garden Answers Plant Identifier App Today!
+![Garden Answers App](https://www.gardenanswers.com/wp-content/uploads/2017/09/Garden-Answers-App.jpeg)  
+  
+[![IOS App](https://www.gardenanswers.com/wp-content/uploads/2015/07/download-app-store.png)](https://itunes.apple.com/app/apple-store/id605855033?pt=51839&ct=Gardenanswers.com&mt=8)  
+[![Android App](https://www.gardenanswers.com/wp-content/uploads/2015/07/google_play_logo.png)](https://play.google.com/store/apps/details?id=com.teamsoa.gardenanswers&hl=en)
+#### Recent Posts
+  * [Crested Euphorbia Lactea](https://www.gardenanswers.com/succulents/crested-euphorbia-lactea/)
+  * [Lucky Bamboo](https://www.gardenanswers.com/house-plants/lucky-bamboo-2/)
+  * [Iron Cross Begonia](https://www.gardenanswers.com/house-plants/iron-cross-begonia/)
+  * [Chameleon Plant](https://www.gardenanswers.com/perennials/chameleon-plant-2/)
+  * [Pitcher Plant](https://www.gardenanswers.com/perennials/pitcher-plant-2/)
+
+
+#### Recent Comments
+  * [FH UNISSULA](https://unissula.ac.id/) on [Citrus Leaf Miner](https://www.gardenanswers.com/fruit-plants-trees/citrus-leaf-miner-2/#comment-81019)
+  * [FH UNISSULA](https://unissula.ac.id/) on [Crown Of Thorns](https://www.gardenanswers.com/succulents/crown-of-thorns-2/#comment-81018)
+  * [FH UNISSULA](https://unissula.ac.id/) on [Spider Mites](https://www.gardenanswers.com/fruit-plants-trees/spider-mites-18/#comment-81017)
+  * [FH UNISSULA](https://unissula.ac.id/) on [Salt Burn](https://www.gardenanswers.com/fruit-plants-trees/salt-burn/#comment-81016)
+  * [FH UNISSULA](https://unissula.ac.id/) on [Clematis](https://www.gardenanswers.com/vine-plants/clematis-2/#comment-81015)
+
+
+#### Categories
+  * [Annuals](https://www.gardenanswers.com/annuals/)
+  * [Beneficials](https://www.gardenanswers.com/beneficials/)
+  * [Bulb Plants](https://www.gardenanswers.com/bulb-plants/)
+  * [Fruit Plants & Trees](https://www.gardenanswers.com/fruit-plants-trees/)
+  * [Grasses](https://www.gardenanswers.com/grasses/)
+  * [Ground Cover Plants](https://www.gardenanswers.com/ground-cover-plants/)
+  * [Herbs](https://www.gardenanswers.com/herbs/)
+  * [House Plants](https://www.gardenanswers.com/house-plants/)
+  * [Mosses](https://www.gardenanswers.com/mosses/)
+  * [Perennials](https://www.gardenanswers.com/perennials/)
+  * [Plant Diseases](https://www.gardenanswers.com/plant-diseases/)
+  * [Plant Pests](https://www.gardenanswers.com/plant-pests/)
+  * [Shrubs](https://www.gardenanswers.com/shrubs/)
+  * [Succulents](https://www.gardenanswers.com/succulents/)
+  * [Trees](https://www.gardenanswers.com/trees/)
+  * [Tropical Plants](https://www.gardenanswers.com/tropical-plants/)
+  * [Vegetable Plants](https://www.gardenanswers.com/vegetable-plants/)
+  * [Vine Plants](https://www.gardenanswers.com/vine-plants/)
+  * [Weeds](https://www.gardenanswers.com/weeds/)
+
+
+  * [Popular](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/#tab-popular)
+  * [Recent](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/#tab-recent)
+  * [Comments](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/#tab-comments)
+
+
+  * [![Winter Damage On Holly](https://www.gardenanswers.com/wp-content/uploads/2016/02/5568811788926976-66x66.jpeg)](https://www.gardenanswers.com/shrubs/winter-damage-on-holly/)
+[Winter Damage On Holly](https://www.gardenanswers.com/shrubs/winter-damage-on-holly/)
+February 27th, 2016 
+  * [![Pothos Problems](https://www.gardenanswers.com/wp-content/uploads/2015/11/5674332533555200-66x66.jpeg)](https://www.gardenanswers.com/house-plants/pothos-plant-problems/)
+[Pothos Plant Problems](https://www.gardenanswers.com/house-plants/pothos-plant-problems/)
+November 14th, 2015 
+  * [![Curling Leaves On Hydrangea](https://www.gardenanswers.com/wp-content/uploads/2016/02/5017150796333056-66x66.jpeg)](https://www.gardenanswers.com/plant-pests/curling-leaves-on-hydrangea/)
+[Curling Leaves On Hydrangea](https://www.gardenanswers.com/plant-pests/curling-leaves-on-hydrangea/)
+February 13th, 2016 
+
+
+  * [![Crested Euphorbia Lactea](https://www.gardenanswers.com/wp-content/uploads/2016/03/6248522978426880-66x66.jpeg)](https://www.gardenanswers.com/succulents/crested-euphorbia-lactea/)
+[Crested Euphorbia Lactea](https://www.gardenanswers.com/succulents/crested-euphorbia-lactea/)
+April 11th, 2016 
+  * [![Lucky Bamboo](https://www.gardenanswers.com/wp-content/uploads/2016/03/4570799230943232-66x66.jpeg)](https://www.gardenanswers.com/house-plants/lucky-bamboo-2/)
+[Lucky Bamboo](https://www.gardenanswers.com/house-plants/lucky-bamboo-2/)
+April 11th, 2016 
+  * [![Iron Cross Begonia](https://www.gardenanswers.com/wp-content/uploads/2016/03/5951863052566528-66x66.jpeg)](https://www.gardenanswers.com/house-plants/iron-cross-begonia/)
+[Iron Cross Begonia](https://www.gardenanswers.com/house-plants/iron-cross-begonia/)
+April 11th, 2016 
+
+
+  * No comments have been published yet.
+
+
+![](https://www.gardenanswers.com/wp-content/uploads/2020/02/logo_GAns-155-footer-1.png)
+Garden Answers is a division of Garden Answers LLC., a Greendale, Indiana based company that offers cutting-edge plant identification technology for mobile devices and has built a community of gardening experts who offer advice and guidance to our users.
+#### Recent Posts
+  * [Crested Euphorbia Lactea](https://www.gardenanswers.com/succulents/crested-euphorbia-lactea/)
+  * [Lucky Bamboo](https://www.gardenanswers.com/house-plants/lucky-bamboo-2/)
+  * [Iron Cross Begonia](https://www.gardenanswers.com/house-plants/iron-cross-begonia/)
+  * [Chameleon Plant](https://www.gardenanswers.com/perennials/chameleon-plant-2/)
+  * [Pitcher Plant](https://www.gardenanswers.com/perennials/pitcher-plant-2/)
+
+
+#### Categories
+  * [Annuals](https://www.gardenanswers.com/annuals/)
+  * [Beneficials](https://www.gardenanswers.com/beneficials/)
+  * [Bulb Plants](https://www.gardenanswers.com/bulb-plants/)
+  * [Fruit Plants & Trees](https://www.gardenanswers.com/fruit-plants-trees/)
+  * [Grasses](https://www.gardenanswers.com/grasses/)
+  * [Ground Cover Plants](https://www.gardenanswers.com/ground-cover-plants/)
+  * [Herbs](https://www.gardenanswers.com/herbs/)
+  * [House Plants](https://www.gardenanswers.com/house-plants/)
+  * [Mosses](https://www.gardenanswers.com/mosses/)
+  * [Perennials](https://www.gardenanswers.com/perennials/)
+  * [Plant Diseases](https://www.gardenanswers.com/plant-diseases/)
+  * [Plant Pests](https://www.gardenanswers.com/plant-pests/)
+  * [Shrubs](https://www.gardenanswers.com/shrubs/)
+  * [Succulents](https://www.gardenanswers.com/succulents/)
+  * [Trees](https://www.gardenanswers.com/trees/)
+  * [Tropical Plants](https://www.gardenanswers.com/tropical-plants/)
+  * [Vegetable Plants](https://www.gardenanswers.com/vegetable-plants/)
+  * [Vine Plants](https://www.gardenanswers.com/vine-plants/)
+  * [Weeds](https://www.gardenanswers.com/weeds/)
+
+
+Copyright © 2022 Garden Answers | All Rights Reserved | [Privacy Policy](https://www.gardenanswers.com/privacy-policy/) | [Terms of Service](https://www.gardenanswers.com/terms-of-service/)
+[Facebook](https://www.facebook.com/gardenanswerspage)[Instagram](https://www.instagram.com/mygardenanswers)[Pinterest](https://www.pinterest.com/mygardenanswers/)[Twitter](https://twitter.com/garden_answers)[YouTube](https://www.youtube.com/channel/UCdi5KpGPHpv2ryqqnWWG6UA)Email
+[Go to Top](https://www.gardenanswers.com/plant-diseases/bacterial-leaf-spot-or-tomato-leaf-spot-2/)
+
+
+================================================================================
+
+## Source 4: https://www.gardeningchannel.com/tag/spots-on-tomatoes/
+Match Score: 0.7906976744186046
+
+  * [Home](https://www.gardeningchannel.com)
+  * [General Gardening](https://www.gardeningchannel.com/category/general-gardening/)
+    * [Flowers](https://www.gardeningchannel.com/category/flowers/)
+    * [Fruits & Vegetables](https://www.gardeningchannel.com/category/fruits-vegetables/)
+    * [Garden Diseases](https://www.gardeningchannel.com/category/general-gardening/garden-diseases/)
+    * [Garden Pests](https://www.gardeningchannel.com/category/general-gardening/garden-pests/)
+    * [Gardening 101](https://www.gardeningchannel.com/category/general-gardening/gardening-101/)
+    * [Specialty Gardening](https://www.gardeningchannel.com/category/specialty-gardening/)
+    * [Soil & Composting](https://www.gardeningchannel.com/category/general-gardening/soil-and-composting/)
+    * [Product Reviews](https://www.gardeningchannel.com/category/product-reviews/)
+    * [Landscaping](https://www.gardeningchannel.com/category/landscaping/)
+    * [Trees & Shrubs](https://www.gardeningchannel.com/category/landscaping/trees-shrubs/)
+  * [Growing Vegetables](https://www.gardeningchannel.com/category/fruits-vegetables/growing-vegetables/)
+    * [Tomatoes](https://www.gardeningchannel.com/category/fruits-vegetables/vetables-name-n/tomatoes-vegetables-name/)
+    * [Fruits By Name](https://www.gardeningchannel.com/category/fruits-vegetables/fruits-name/)
+    * [Vegetables By Name A-M](https://www.gardeningchannel.com/category/fruits-vegetables/vegetables-name-a/)
+    * [Vegetables by Name N-Z](https://www.gardeningchannel.com/category/fruits-vegetables/vetables-name-n/)
+  * [Nutrition](https://www.gardeningchannel.com/category/fruits-vegetables/nutrition/)
+
+
+[Gardening Channel](https://www.gardeningchannel.com/)
+Advice and Tips on How to Garden
+## [Tomato Diseases: How To Fight Bacterial Canker](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-canker/)
+[![](https://i0.wp.com/www.gardeningchannel.com/wp-content/uploads/2020/01/Bacterial-Canker.jpg?resize=340%2C200&ssl=1)](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-canker/)
+by Matt Gibson About Bacterial Canker Bacterial canker is a bacterial disease that can affect tomato plants in both the home garden and in greenhouse environments. Once bacterial canker has infected a tomato plant, it can spread throughout the garden or greenhouse, … [[Read more...]](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-canker/)
+Filed Under: [Tomatoes](https://www.gardeningchannel.com/category/fruits-vegetables/vetables-name-n/tomatoes-vegetables-name/) Tagged With: [bacterial plant disease](https://www.gardeningchannel.com/tag/bacterial-plant-disease/), [growing tomatoes](https://www.gardeningchannel.com/tag/growing-tomatoes/), [preventing tomato diseases](https://www.gardeningchannel.com/tag/preventing-tomato-diseases/), [spots on tomatoes](https://www.gardeningchannel.com/tag/spots-on-tomatoes/), [tomato diseases](https://www.gardeningchannel.com/tag/tomato-diseases/), [tomato spots](https://www.gardeningchannel.com/tag/tomato-spots/)
+## [Tomato Diseases: How To Fight Bacterial Speck](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-speck/)
+[![](https://i0.wp.com/www.gardeningchannel.com/wp-content/uploads/2020/01/How-To-Fight-Bacterial-Speck.jpg?resize=340%2C200&ssl=1)](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-speck/)
+by Matt Gibson About Bacterial Speck Bacterial speck of tomato plant is not a very common tomato disease, but it does occasionally occur in modern home gardens in the right conditions. Bacterial speck is similar to bacterial spot and bacterial canker, but is easy to … [[Read more...]](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-speck/)
+Filed Under: [Tomatoes](https://www.gardeningchannel.com/category/fruits-vegetables/vetables-name-n/tomatoes-vegetables-name/) Tagged With: [bacterial diseases tomatoes](https://www.gardeningchannel.com/tag/bacterial-diseases-tomatoes/), [growing tomatoes](https://www.gardeningchannel.com/tag/growing-tomatoes/), [spots on tomatoes](https://www.gardeningchannel.com/tag/spots-on-tomatoes/), [tomato disease](https://www.gardeningchannel.com/tag/tomato-disease/), [tomato plant disease](https://www.gardeningchannel.com/tag/tomato-plant-disease/), [tomato plant spots](https://www.gardeningchannel.com/tag/tomato-plant-spots/)
+## [Tomato Diseases: How To Fight Bacterial Spot](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-spot/)
+[![](https://i0.wp.com/www.gardeningchannel.com/wp-content/uploads/2020/01/bacterial-leaf-spot-on-tomatoes.jpg?resize=340%2C200&ssl=1)](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-spot/)
+by Matt Gibson About Bacterial Spot Bacterial spot is among the most devastating tomato diseases due to its ability to spread quickly and its resistance to control methods. Caused by four species of Xanthomonas, bacterial spot occurs all over the world wherever tomatoes … [[Read more...]](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-bacterial-spot/)
+Filed Under: [Tomatoes](https://www.gardeningchannel.com/category/fruits-vegetables/vetables-name-n/tomatoes-vegetables-name/) Tagged With: [bacterial tomato disease](https://www.gardeningchannel.com/tag/bacterial-tomato-disease/), [bacterial tomato spot](https://www.gardeningchannel.com/tag/bacterial-tomato-spot/), [growing tomatoes](https://www.gardeningchannel.com/tag/growing-tomatoes/), [spots on tomatoes](https://www.gardeningchannel.com/tag/spots-on-tomatoes/), [tomato disease](https://www.gardeningchannel.com/tag/tomato-disease/), [tomato diseases](https://www.gardeningchannel.com/tag/tomato-diseases/), [tomato spots](https://www.gardeningchannel.com/tag/tomato-spots/)
+## [Tomato Diseases: How To Fight Septoria Leaf Spot](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-septoria-leaf-spot/)
+[![](https://i0.wp.com/www.gardeningchannel.com/wp-content/uploads/2020/01/Septoria-Leaf-Spot-1.jpg?resize=340%2C200&ssl=1)](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-septoria-leaf-spot/)
+by Matt Gibson About Septoria Leaf Spot Septoria leaf spot, also known as septoria blight is a common disease of the tomato plant, which also affects other members of the plant family Solanaceae, namely potatoes and eggplant. The disease is caused by the fungus Septoria … [[Read more...]](https://www.gardeningchannel.com/tomato-diseases-how-to-fight-septoria-leaf-spot/)
+Filed Under: [Tomatoes](https://www.gardeningchannel.com/category/fruits-vegetables/vetables-name-n/tomatoes-vegetables-name/) Tagged With: [growing tomatoes](https://www.gardeningchannel.com/tag/growing-tomatoes/), [leaf spot tomatoes](https://www.gardeningchannel.com/tag/leaf-spot-tomatoes/), [spots on tomatoes](https://www.gardeningchannel.com/tag/spots-on-tomatoes/), [tomato disease](https://www.gardeningchannel.com/tag/tomato-disease/), [tomato gardening](https://www.gardeningchannel.com/tag/tomato-gardening/), [tomato leaf problems](https://www.gardeningchannel.com/tag/tomato-leaf-problems/)
+#### [Join 1.5 million Facebook Followers!](https://www.facebook.com/pages/Vegetable-Gardening/86648011851)
+> [Join 1.5 million Facebook Followers!](https://www.facebook.com/pages/Vegetable-Gardening/86648011851)
+[Privacy Policy](https://www.gardeningchannel.com/privacy-policy/)
+#### Affiliate Disclosure
+_Our gardening obsessed editors and writers choose every product we review. We may earn an affiliate commission if you buy from one of our product links, at no extra cost to you._
+Gardening Channel. Copyright © 2025. All Rights Reserved.
+
+
+================================================================================
+
+## Source 5: https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/
+Match Score: 1.0
+
+[Skip to content](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#content "Skip to content")
+[ ![Gardening Lovy](https://gardeninglovy.com/wp-content/uploads/2021/02/cropped-gardening_Lovy-min.png) ](https://gardeninglovy.com/)
+[ ![Gardening Lovy](https://gardeninglovy.com/wp-content/uploads/2021/02/gardening_Lovy-min.png) ](https://gardeninglovy.com/ "Gardening Lovy")
+[ ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/)
+Menu
+  * [Home](https://gardeninglovy.com/)
+  * [Start Gardening](https://gardeninglovy.com/what-is-gardening/)
+  * [Garden Tips](https://gardeninglovy.com/gardening-tips/)
+    * [Garden Plants](https://gardeninglovy.com/gardening-tips/garden-plants/)
+    * [Garden Veggies](https://gardeninglovy.com/gardening-tips/garden-veggies/)
+    * [Garden Herbs](https://gardeninglovy.com/gardening-tips/garden-herbs/)
+    * [Garden Bugs](https://gardeninglovy.com/gardening-tips/garden-bugs/)
+    * [Garden Trees](https://gardeninglovy.com/gardening-tips/garden-trees/)
+    * [Garden Animals](https://gardeninglovy.com/gardening-tips/garden-animals/)
+    * [Flower Plants](https://gardeninglovy.com/gardening-tips/flower-plants/)
+    * [Fruits Plants](https://gardeninglovy.com/gardening-tips/fruits-plants/)
+    * [Balcony Garden](https://gardeninglovy.com/gardening-tips/balcony-garden/)
+    * [Garden Design](https://gardeninglovy.com/gardening-tips/garden-design/)
+  * [Modern Gardening](https://gardeninglovy.com/modern-gardening/)
+    * [Aeroponics](https://gardeninglovy.com/modern-gardening/aeroponics/)
+    * [Aquaponics](https://gardeninglovy.com/modern-gardening/aquaponics/)
+    * [Bubbleponics](https://gardeninglovy.com/modern-gardening/bubbleponics/)
+    * [Hydroponic](https://gardeninglovy.com/modern-gardening/hydroponic/)
+  * [Blogs](https://gardeninglovy.com/gardening-tips/)
+  * [Free Gift](https://gardeninglovy.com/free-gift/)
+  * [Garden Planner Tool](https://gardeninglovy.com/garden-planner-tool/)
+  * [Tools and Equipment](https://gardeninglovy.com/tools-and-equipment/)
+  * [](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/)
+
+
+# How to Treat Leaf Spot Diseases: Reasons + 11 Quick Fixes
+May 17, 2025May 17, 2025 by [Bhawana](https://gardeninglovy.com/author/bhawana/ "View all posts by Bhawana")
+Facebook  Twitter LinkedIn Pinterest
+Are you a garden enthusiast looking for ways to treat leaf spots? Read here to learn how to treat leaf spot disease for garden plants, houseplants, and your lawn.
+If you are an avid gardener, you must have come across brown or yellowish spots on your plants. Are these signs of **[Overwatering](https://gardeninglovy.com/how-to-save-overwatered-plant/)** or **[Underwatering](https://gardeninglovy.com/signs-of-underwatering-plants/)**?
+Of course, seeing these leaf spots appear on your healthy plants can be frustrating. Hence, in order to ensure it doesn’t spread to other plants, you must treat them quickly.
+The most common question from beginner gardeners is **how to treat leaf spot disease**. Since these spots are contagious, they can sometimes give new gardeners a pretty hard time.
+**Leaf spots appear when plants are infected by fungi. The fungus eats away at the leaves and causes holes to appear on the leaves. It can be treated in various different ways, such as removing the affected leaves, covering the soil, or using fungicides. Since the leaf spot disease is contagious, it is essential to treat it quickly before it spreads to other surrounding plants.**
+Continue reading to learn more about leaf spot disease and how you can treat them for different plants.
+  * What is Leaf Spot Disease?
+  * How to Treat Leaf Spot Disease on Tomatoes?
+  * How to Treat Leaf Spot Disease on Houseplants?
+  * How to Treat Leaf Spot Disease on the lawn?
+
+
+**Contents** [show](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/)
+[ 1 What is Leaf Spot Disease? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#What_is_Leaf_Spot_Disease)
+[ 2 How to Treat Leaf Spot Disease on Tomatoes? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#How_to_Treat_Leaf_Spot_Disease_on_Tomatoes)
+[ 3 How to Treat Leaf Spot Disease on Houseplants? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#How_to_Treat_Leaf_Spot_Disease_on_Houseplants)
+[ 4 How to Treat Leaf Spot Disease in Lawn? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#How_to_Treat_Leaf_Spot_Disease_in_Lawn)
+[ 5 Will Leaf Spot Go Away? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#Will_Leaf_Spot_Go_Away)
+[ 6 How Do You Treat Brown Spots on Leaf? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#How_Do_You_Treat_Brown_Spots_on_Leaf)
+[ 7 FAQs How to Treat Leaf Spot Disease? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#FAQs_How_to_Treat_Leaf_Spot_Disease)
+[ 7.1 Q: Should I cut off leaves with brown spots? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#Q_Should_I_cut_off_leaves_with_brown_spots)
+[ 7.2 Q: How Do You Treat Leaf Spots Naturally? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#Q_How_Do_You_Treat_Leaf_Spots_Naturally)
+[ 7.3 Q: What Kills Leaf Spot Fungus? ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#Q_What_Kills_Leaf_Spot_Fungus)
+[ 8 Conclusion ](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/#Conclusion)
+## **What is Leaf Spot Disease?**
+![How to Treat Leaf Spot Diseases](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/)How to Treat Leaf Spot Diseases
+Leaf spot disease occurs when fungi attack the plants, and brown spots appear on the leaves.
+This progresses to small holes in the leaf, and a reddish brown halo surrounds them. Leaf spots can appear on house plants and outdoor plants alike.
+If you do not control leaf spot disease, it is likely to spread to nearby plants and severely affect their health.
+Airborne fungal spores are attracted to warm and wet surfaces on the leaves. Once the spores find a place to settle on the leaves, the fungus grows by reproducing, resulting in brown spots on the leaf.
+The spot begins to spread out until it touches another spot on the leaves. The fungus grows until it consumes the whole leaf and turns it brown, and the leaf eventually falls off its stem
+[ See also Get Rid of Springtails: 21 Organic Hacks for Bug-Free Living ](https://gardeninglovy.com/get-rid-of-springtails/)
+The fungal spores are not gone when the leaf falls. In fact, they wait to find and occupy another warm and wet surface.
+## **How to Treat Leaf Spot Disease on Tomatoes?**
+Leaf spots can appear on any type of plant. It often develops on garden tomatoes during the winter and initially spreads to the lower leaves.
+Hence, if your garden tomato plant is affected by fungal spores, you will notice the lower leaves that are closer to the ground turn brown first.
+The spots will be brown or black. Following are some tips to treat leaf spot disease on garden tomatoes:
+![How to Treat Leaf Spot Disease on Tomatoes?](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/) Leaf Spot Disease On Tomatoes
+  1. You can pinch off the leaf spots from the infected leaves and bury them in the soil.
+  2. If you spot leaf spots on the lower parts of the plants, it is adequate to remove 1/3 of the leaves. However, it is essential to be careful and not remove more than this.
+  3. It is essential to try and keep the leaves dry to prevent the tomatoes from getting leaf spot disease.
+  4. In order to prevent the disease from spreading, some gardeners like to remove lower leaves from other plants as well to ensure they don’t catch fungal spores in the soil.
+  5. This also helps enhance the air circulation for the plant, and the leaves dry faster.
+  6. Tomatoes are highly sensitive to numerous herbicides, which is why it is better to try alternative treatments.
+  7. You can also try covering the soil with plastic mulch, straw, or dried leaves. This will help prevent the disease from spreading to the tomatoes.
+
+
+It is crucial for you to know that each spot has hundreds of fungal spores residing on it, and since they are contagious, they can spread to other plants in the surrounding area.
+Hence, it is necessary for you to deal with the disease quickly and efficiently.
+## **How to Treat Leaf Spot Disease on Houseplants?**
+Despite being inside, houseplants can also catch the leaf spot disease.
+Your[ houseplants can attract bacteria](https://extension.umd.edu/resource/bacterial-leaf-spots-indoor-plants) and fungi if the potting mix has prevalent conditions for them to thrive.
+You see, when the plant’s foliage remains wet for a long time and is surrounded by a cool environment, the fungi find itself an environment where it can grow.
+Similar to garden plants, houseplants also display the same symptoms with brown, yellow, black, or reddish spots on the leaves.
+**_Here is how you can treat leaf spot disease in houseplants:_**
+  1. The moment you see a leaf spot appear, remove the affected leaves.
+
+
+  1. You must also remove the fallen debris on the soil because this is where bacteria thrive.
+
+
+  1. In case the infection is severe and starting to spread to other plants, you can use a fungicide for the particular plant.
+
+
+[ See also [Solved] How To Remove Spanish Moss From Tree: 15 Ways ](https://gardeninglovy.com/remove-spanish-moss-from-tree/)
+**_Here are a few actions you can take in the future to prevent leaf spot disease:_**
+  1. Try to water the plants during the daytime so they are dry by nightfall.
+
+
+  1. Try keeping the plant in a dry environment.
+
+
+  1. If a plant has been infected, do not reuse its potting mix.
+
+
+## **How to Treat Leaf Spot Disease in****L****awn?**
+The grass on your lawn is no more safe from leaf spot disease than garden plants or houseplants. Bluegrass and Bermudagrass are the most affected.
+Black or brown spots appear on the grass blades if it gets affected by leaf spot disease. They spread and widen and destroy the grass blades above roots.
+This is known as the “melting out” phase.
+Bluegrass and Bermudagrass are affected during different weather. Bluegrass gets affected in hot and humid weather, while Bermudagrass is likely to get leaf spot disease in cool and damp weather.
+![How to Treat Leaf Spot Disease in Lawn?](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/)How to Treat Leaf Spot Disease in Lawn?
+At times, these symptoms are confused with insect damage or drought.
+The problem is that both require opposite solutions. Leaf spot requires less to no use of water, while damage from drought needs to be dealt with by watering the lawn.
+Furthermore, you must note that leaf grass does not follow any pattern and will appear in the grass in random places. Following are a few ways to treat leaf spot disease in lawns:
+  1. You can use nitrogen on the affected area in your lawn to eliminate the disease.
+  2. Reduce the amount of water you use to water the grass.
+  3. It would help if you also aerated the soil to improve the drainage of water.
+  4. You can also apply fungicide to the affected area, but only when the spots first appear and the disease is in its initial phases.
+  5. To prevent leaf spots in Bermuda grass, you can apply fungicide at the beginning and at the end of spring.
+
+
+## **Will Leaf Spot Go Away?**
+Leaf spots can not go away on their own. In fact, it will keep spreading to other plants in its surroundings if left untreated.
+Hence, it is essential to treat leaf spots by removing the affected leaves, covering the soil, or applying fungicide.
+In addition to this, if you are treating leaf spots on the lawn, you must know that fungicide treatment will not work after the melting-out phase has begun.
+[ See also Tired of Wasps? Try These 11 Organic Tricks for a Wasp-Free Yard ](https://gardeninglovy.com/how-to-get-rid-of-wasps-from-your-yard/)
+## **How Do You Treat Brown Spots on Leaf?**
+  * Brown spots appear on the leaf because of fungal spores in the air, which are attracted to warm and wet surfaces on the leaf.
+  * You can treat them by removing the leaves from the plants.
+  * Whether you want to treat garden plants, house plants, or a lawn, the most important thing is to ensure that the leaves or grass blades remain dry.
+  * Furthermore, you can use fungicide on houseplants and glass blades to completely eliminate the disease.
+
+
+## **FAQs How to Treat Leaf Spot Disease?**
+Following are some questions that people often have regarding the leaf spot disease.
+### Q: **Should I cut off leaves with brown spots?**
+Yes, You Have To Remove Affected Leaves.
+This Helps Enhance Air Circulation And Allows The Foliage To Get More Nutrients Which Makes The Plant More Green And Healthy.
+### Q: **How Do You Treat Leaf Spots Naturally?**
+In order to treat leaf spots naturally, you must cut off the affected leaves from the plant.
+It would be best if you also attempted to keep the leaves dry. Try not to water the leaves.
+If possible, keep the plant away from other plants to prevent spreading.
+### Q: **What Kills Leaf Spot Fungus?**
+Applying fungicide can help kill leaf spot fungi. There are different fungicides available in the market.
+You should try products that contain chemicals such as azoxystrobin, chlorothalonil, iprodione, mancozeb, penthiopyrad, and fludioxonil.
+## **Conclusion**
+People who love gardening should definitely learn **how to treat leaf spot disease** because it is a common occurrence and, if left untreated, infect other plants you own.
+It is essential to be vigilant and initiate treatment the moment you see spots appear on leaves. You must take action to control leaf spot disease. Otherwise, it can affect your entire lawn or garden plants.
+In case your house plant gets infected, you can quickly isolate it and keep it away from other plants to ensure it doesn’t spread. However, this does not mean that all other plants will be safe.
+Quick action is required to ensure that all plants remain healthy.
+![Bhawana](https://gardeninglovy.com/how-to-treat-leaf-spot-diseases/)
+[Bhawana](https://gardeninglovy.com/author/bhawana/)
+I am an enthusiast who loves plants very much and I do a lot of research online as well as outside in gardens and nurseries. I also strive to be as accurate as possible in my research and my articles. I have been involved in gardening for a long time and truly enjoy it. Know more about me **[About](https://gardeninglovy.com/about-us/)**. You can also join me **[Here](https://www.facebook.com/profile.php?id=100064073163488)**.
+[How To Grow Aquaponics Basil: Benefits + Different Methods](https://gardeninglovy.com/how-to-grow-aquaponics-basil/)
+[How Long Can Peace Lily Live In Water Aquarium: 11 Ways](https://gardeninglovy.com/how-long-can-peace-lily-live-in-water/)
+  * [(#1 Homemade Poison) Killing Rats With Salt In Few Steps](https://gardeninglovy.com/killing-rats-with-salt/)
+  * [(13 Ways): How To Fill A Raised Garden Bed Cheap](https://gardeninglovy.com/how-to-fill-a-raised-garden-bed-cheap/)
+  * [(15 Culprits) Why Is My Bougainvillea Not Growing + Fixes](https://gardeninglovy.com/why-is-my-bougainvillea-not-growing/)
+  * [(15 Quick Fixes) For A Small Orange Fruits On The Tree](https://gardeninglovy.com/a-small-orange-fruits/)
+  * [(7 Fixes) Magnesium Deficiency in Soil, Causes & Effects](https://gardeninglovy.com/magnesium-deficiency-in-soil/)
+  * [(7 Surprising Ways): How to Grow Lucky Bamboo Like a Pro!](https://gardeninglovy.com/how-to-grow-lucky-bamboo/)
+  * [(9 PRO Tips): how to harvest thyme so it keeps growing](https://gardeninglovy.com/how-to-harvest-thyme/)
+  * [(9 Steps) How To Grow Hydroponic Grass In Just 7 Days](https://gardeninglovy.com/how-to-grow-hydroponic-grass/)
+  * [(Top 13 Reasons) Why My Magnolia Tree Not Thriving](https://gardeninglovy.com/why-my-magnolia-tree-not-thriving/)
+  * [[15 Exclusive Ideas]: How To Get Rid Of Creeping Charlie From The Garden Quickly?](https://gardeninglovy.com/how-to-get-rid-of-creeping-charlie/)
+
+
+## For Your Information
+Gardeninglovy.com is a participant in the Amazon Services LLC Associates Program, an affiliate advertising program designed to provide a means for sites to earn advertising fees by advertising and linking to Amazon.com
+  * [About Us](https://gardeninglovy.com/about-us/)
+  * [Contact Us](https://gardeninglovy.com/contact-us/)
+  * [Privacy Policy](https://gardeninglovy.com/privacy-policy/)
+  * [Terms and Conditions](https://gardeninglovy.com/terms-and-conditions/)
+  * [Site map](https://gardeninglovy.com/site-map/)
+  * [Tools and Equipment](https://gardeninglovy.com/tools-and-equipment/)
+
+
+Copyright © 2025 GardeningLovy.Com
+  * [Home](https://gardeninglovy.com/)
+  * [Start Gardening](https://gardeninglovy.com/what-is-gardening/)
+  * [Garden Tips](https://gardeninglovy.com/gardening-tips/)
+    * [Garden Plants](https://gardeninglovy.com/gardening-tips/garden-plants/)
+    * [Garden Veggies](https://gardeninglovy.com/gardening-tips/garden-veggies/)
+    * [Garden Herbs](https://gardeninglovy.com/gardening-tips/garden-herbs/)
+    * [Garden Bugs](https://gardeninglovy.com/gardening-tips/garden-bugs/)
+    * [Garden Trees](https://gardeninglovy.com/gardening-tips/garden-trees/)
+    * [Garden Animals](https://gardeninglovy.com/gardening-tips/garden-animals/)
+    * [Flower Plants](https://gardeninglovy.com/gardening-tips/flower-plants/)
+    * [Fruits Plants](https://gardeninglovy.com/gardening-tips/fruits-plants/)
+    * [Balcony Garden](https://gardeninglovy.com/gardening-tips/balcony-garden/)
+    * [Garden Design](https://gardeninglovy.com/gardening-tips/garden-design/)
+  * [Modern Gardening](https://gardeninglovy.com/modern-gardening/)
+    * [Aeroponics](https://gardeninglovy.com/modern-gardening/aeroponics/)
+    * [Aquaponics](https://gardeninglovy.com/modern-gardening/aquaponics/)
+    * [Bubbleponics](https://gardeninglovy.com/modern-gardening/bubbleponics/)
+    * [Hydroponic](https://gardeninglovy.com/modern-gardening/hydroponic/)
+  * [Blogs](https://gardeninglovy.com/gardening-tips/)
+  * [Free Gift](https://gardeninglovy.com/free-gift/)
+  * [Garden Planner Tool](https://gardeninglovy.com/garden-planner-tool/)
+  * [Tools and Equipment](https://gardeninglovy.com/tools-and-equipment/)
+
+
+Close
+previousnextslideshow
+
+
+================================================================================
+

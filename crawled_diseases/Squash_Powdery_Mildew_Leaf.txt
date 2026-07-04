@@ -1,0 +1,1230 @@
+# Squash Powdery Mildew Leaf
+
+Crawled: 2025-12-05 15:15:25
+Sources: 5
+
+================================================================================
+
+## Source 1: https://pnwhandbooks.org/plantdisease/host-disease/squash-cucurbita-spp-powdery-mildew
+Match Score: 0.7391304347826086
+
+[Skip to main content](https://pnwhandbooks.org/plantdisease/host-disease/squash-cucurbita-spp-powdery-mildew#main-content)
+[ ![Home](https://pnwhandbooks.org/profiles/ext_pnwhandbooks/themes/pnwhandbooks_bs/logo.png) ](https://pnwhandbooks.org/ "Home") Toggle navigation
+  * [Insect ](https://pnwhandbooks.org/insect "Insect Management Handbook")
+    * [Search Insect Handbook](https://pnwhandbooks.org/insect/search)
+    * [Quick find: Insect crop pests](https://pnwhandbooks.org/insect/crop-pests)
+    * [Emerging Insect Pests in the Pacific Northwest ](https://pnwhandbooks.org/insect/emerging-insect-pests)
+      * [Ongoing Eradication Programs ](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs)
+        * [Spotted lanternfly](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs/spotted-lanternfly)
+        * [Brown Marmorated Stink Bug: An Emerging Threat to Pacific Northwest Agriculture](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs/brown-marmorated-stink-bug-emerging-threat)
+        * [Japanese beetle](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs/japanese-beetle)
+        * [Northern giant hornet (2019)](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs/northern-giant-hornet-2019)
+        * [Spongy moth](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs/spongy-moth)
+        * [Spotted-wing Drosophila: An Emerging Berry and Stone Fruit Pest](https://pnwhandbooks.org/insect/emerging-insect-pests/ongoing-eradication-programs/spotted-wing-drosophila-emerging-berry)
+      * [Emerging Insect Pests](https://pnwhandbooks.org/insect/emerging-insect-pests/emerging-insect)
+    * [Agronomic Crops ](https://pnwhandbooks.org/insect/agronomic)
+      * [Farm-Stored Grain Pests](https://pnwhandbooks.org/insect/agronomic/farm-stored-grain)
+      * [Field and Silage Corn Pests](https://pnwhandbooks.org/insect/agronomic/field-silage-corn)
+      * [Hemp Pests](https://pnwhandbooks.org/insect/agronomic/hemp)
+      * [Hop Pests](https://pnwhandbooks.org/insect/agronomic/hop)
+      * [Mint Pests](https://pnwhandbooks.org/insect/agronomic/mint)
+      * [Small Grain Pests](https://pnwhandbooks.org/insect/agronomic/small-grain)
+      * [Sugar Beet Pests](https://pnwhandbooks.org/insect/agronomic/sugar-beet)
+      * [Sunflower Pests](https://pnwhandbooks.org/insect/agronomic/sunflower)
+    * [Bee Protection ](https://pnwhandbooks.org/insect/bee-protection)
+      * [How to Reduce Bee Poisoning from Pesticides](https://pnwhandbooks.org/insect/bee-protection/reduce-bee-poisoning)
+      * [Alfalfa Leafcutting Bee Pests](https://pnwhandbooks.org/insect/bee-protection/alfalfa-leafcutting-bee)
+      * [Alkali Bee Pests](https://pnwhandbooks.org/insect/bee-protection/alkali-bee)
+      * [Blue Orchard Bee (Osmia lignaria) Pests](https://pnwhandbooks.org/insect/bee-protection/blue-orchard-bee)
+      * [Honey Bee Pests](https://pnwhandbooks.org/insect/bee-protection/honey-bee)
+    * [Legume, Grass, and Field Seed Crops ](https://pnwhandbooks.org/insect/legume-grass-field-seed)
+      * [Pests of Alfalfa Grown for Seed](https://pnwhandbooks.org/insect/legume-grass-field-seed/alfalfa)
+      * [Canola Pests](https://pnwhandbooks.org/insect/legume-grass-field-seed/canola)
+      * [Pests of Clover Grown for Seed](https://pnwhandbooks.org/insect/legume-grass-field-seed/clover-grown-seed)
+      * [Dry Edible and Seed Pea Pests](https://pnwhandbooks.org/insect/legume-grass-field-seed/pea)
+      * [Grass Seed Pests](https://pnwhandbooks.org/insect/legume-grass-field-seed/grass-seed)
+      * [Meadowfoam Pests](https://pnwhandbooks.org/insect/legume-grass-field-seed/meadowfoam)
+      * [Pests of Sugar Beet Grown for Seed](https://pnwhandbooks.org/insect/legume-grass-field-seed/sugar-beet)
+      * [Pests of Vetch Grown for Seed](https://pnwhandbooks.org/insect/legume-grass-field-seed/vetch)
+    * [Hay and Pasture Crops ](https://pnwhandbooks.org/insect/hay-pasture)
+      * [Alfalfa Hay Pests](https://pnwhandbooks.org/insect/hay-pasture/alfalfa)
+      * [Clover Hay Pests](https://pnwhandbooks.org/insect/hay-pasture/clover)
+      * [Pasture and Grass Hay Pests](https://pnwhandbooks.org/insect/hay-pasture/pasture-grass-hay)
+      * [Rangeland Pests](https://pnwhandbooks.org/insect/hay-pasture/rangeland)
+      * [Vetch Hay Pests](https://pnwhandbooks.org/insect/hay-pasture/vetch)
+    * [Horticultural, Landscape, and Ornamental Crops ](https://pnwhandbooks.org/insect/hort)
+      * [Christmas Tree Plantation Pests](https://pnwhandbooks.org/insect/hort/christmas-tree)
+      * [Nursery Pests ](https://pnwhandbooks.org/insect/hort/nursery)
+        * [Biological Control of Nursery Pests](https://pnwhandbooks.org/insect/hort/nursery/biological-control-nursery)
+        * [Chemical Control of Nursery Pests](https://pnwhandbooks.org/insect/hort/nursery/chemical-control-nursery)
+        * [Common Pests of Nursery Crops](https://pnwhandbooks.org/insect/hort/nursery/common)
+        * [Hosts and Pests of Nursery Crops](https://pnwhandbooks.org/insect/hort/nursery/hosts-nursery)
+      * [Greenhouse Ornamental Pests](https://pnwhandbooks.org/insect/hort/greenhouse)
+      * [Landscape ](https://pnwhandbooks.org/insect/hort/landscape)
+        * [Chemical Control of Landscape Pests](https://pnwhandbooks.org/insect/hort/landscape/chemical-control-landscape)
+        * [Common Landscape Pests](https://pnwhandbooks.org/insect/hort/landscape/common)
+        * [Hosts and Pests of Landscape Plants](https://pnwhandbooks.org/insect/hort/landscape/hosts-pests-landscape-plants)
+      * [Turfgrass Pests](https://pnwhandbooks.org/insect/hort/turfgrass)
+    * [Livestock ](https://pnwhandbooks.org/insect/livestock)
+      * [Beef Cattle Pests](https://pnwhandbooks.org/insect/livestock/beef)
+      * [Dairy Cattle Pests](https://pnwhandbooks.org/insect/livestock/dairy)
+      * [Fly Control](https://pnwhandbooks.org/insect/livestock/fly-control)
+      * [Horse Pests](https://pnwhandbooks.org/insect/livestock/horse)
+      * [Poultry Pests](https://pnwhandbooks.org/insect/livestock/poultry)
+      * [Sheep and Goat Pests](https://pnwhandbooks.org/insect/livestock/sheep-goat)
+      * [Swine Pests](https://pnwhandbooks.org/insect/livestock/swine)
+    * [Nut Crops ](https://pnwhandbooks.org/insect/nut)
+      * [Chestnut Pests](https://pnwhandbooks.org/insect/nut/chestnut)
+      * [Hazelnut Pests](https://pnwhandbooks.org/insect/nut/hazelnut)
+      * [Walnut Pests](https://pnwhandbooks.org/insect/nut/walnut)
+    * [Small Fruit Crops ](https://pnwhandbooks.org/insect/small-fruit)
+      * [Blueberry Pests](https://pnwhandbooks.org/insect/small-fruit/blueberry)
+      * [Blackberry and Raspberry Pests](https://pnwhandbooks.org/insect/small-fruit/blackberry-raspberry)
+      * [Cranberry Pests](https://pnwhandbooks.org/insect/small-fruit/cranberry)
+      * [Currant and Gooseberry Pests](https://pnwhandbooks.org/insect/small-fruit/currant-gooseberry)
+      * [Grape Pests](https://pnwhandbooks.org/insect/small-fruit/grape)
+      * [Strawberry Pests](https://pnwhandbooks.org/insect/small-fruit/strawberry)
+    * [Tree Fruit Crops ](https://pnwhandbooks.org/insect/tree-fruit)
+      * [Field Characteristics of Fruit-Tree-Attacking Spider Mites in the Pacific Northwest](https://pnwhandbooks.org/insect/tree-fruit/field-characteristics-fruit-tree-attacking-spider-mites-pacific-northwest)
+      * [Applying Pesticide on Fruit Tree Pests](https://pnwhandbooks.org/insect/tree-fruit/applying-pesticide-fruit-tree)
+      * [Apple Pests](https://pnwhandbooks.org/insect/tree-fruit/apple)
+      * [Apricot Pests](https://pnwhandbooks.org/insect/tree-fruit/apricot)
+      * [Cherry (Sweet and Sour) Pests](https://pnwhandbooks.org/insect/tree-fruit/cherry)
+      * [Peach and Nectarine Pests](https://pnwhandbooks.org/insect/tree-fruit/peach-nectarine)
+      * [Pear Pests](https://pnwhandbooks.org/insect/tree-fruit/pear)
+      * [Plum and Prune Pests](https://pnwhandbooks.org/insect/tree-fruit/plum-prune)
+      * [Bud Development Chart](https://pnwhandbooks.org/insect/tree-fruit/bud-development-chart)
+    * [Vegetable Crops ](https://pnwhandbooks.org/insect/vegetable)
+      * [Vegetable Crops ](https://pnwhandbooks.org/insect/vegetable/vegetable-pests)
+        * [Common Pests of Vegetable Crops](https://pnwhandbooks.org/insect/vegetable/vegetable-pests/common-vegetable)
+        * [Hosts and Pests of Vegetable Crops](https://pnwhandbooks.org/insect/vegetable/vegetable-pests/hosts-pests)
+      * [Irish Potato Pests](https://pnwhandbooks.org/insect/vegetable/irish-potato)
+      * [Mushroom Pests](https://pnwhandbooks.org/insect/vegetable/mushroom)
+    * [Vegetable Seed Crops ](https://pnwhandbooks.org/insect/vegetable-seed)
+      * [Pests of Cabbage and Mustard Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/cabbage-mustard)
+      * [Pests of Carrot Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/carrot)
+      * [Pests of Corn Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/corn)
+      * [Pests of Lettuce Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/lettuce)
+      * [Pests of Onion Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/onion)
+      * [Pests of Radish Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/radish)
+      * [Pests of Rutabaga and Turnip Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/rutabaga-and-turnip)
+      * [Pests of Spinach Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/spinach)
+      * [Pests of Table Beet Grown for Seed](https://pnwhandbooks.org/insect/vegetable-seed/table-beet)
+    * [Structural and Health Pests ](https://pnwhandbooks.org/insect/structural-health)
+      * [Nuisance and Household Pests](https://pnwhandbooks.org/insect/structural-health/nuisance-household)
+      * [Public Health Pests](https://pnwhandbooks.org/insect/structural-health/public-health)
+      * [Wood-Infesting Insect Pests ](https://pnwhandbooks.org/insect/structural-health/wood-infesting-insect)
+        * [Wood-Infesting Beetles](https://pnwhandbooks.org/insect/structural-health/wood-infesting-insect/wood-infesting-beetles)
+    * [Integrated Pest Management ](https://pnwhandbooks.org/insect/integrated-pest-management)
+      * [Concepts of IPM](https://pnwhandbooks.org/insect/ipm/concepts-ipm)
+      * [Biological Control](https://pnwhandbooks.org/insect/ipm/biological-control)
+      * [Entomopathogenic Nematodes](https://pnwhandbooks.org/insect/ipm/entomopathogenic-nematodes)
+      * [Biology and control of the garden symphylan](https://pnwhandbooks.org/insect/ipm/garden-symphylan)
+      * [Slug Control](https://pnwhandbooks.org/insect/ipm/slug)
+      * [Insecticide Resistance Management](https://pnwhandbooks.org/insect/integrated-pest-management/insecticide-resistance-management)
+    * [Pesticide Application ](https://pnwhandbooks.org/insect/pesticide-application)
+      * [Calibrating Pesticide Sprayers](https://pnwhandbooks.org/insect/pesticide-application/calibrating-pesticide-sprayers)
+      * [Conversion Factors](https://pnwhandbooks.org/insect/pesticide-application/conversion-factors)
+      * [Dilution and Application Tables](https://pnwhandbooks.org/insect/pesticide-application/dilution-application-tables)
+      * [Formulations and Concentrations](https://pnwhandbooks.org/insect/pesticide-application/formulations-concentrations)
+      * [Guidelines-Chemigation](https://pnwhandbooks.org/insect/pesticide-application/guidelines-chemigation)
+    * [Characteristics of Insecticides](https://pnwhandbooks.org/insect/characteristics-insecticides)
+  * [Plant Disease ](https://pnwhandbooks.org/plantdisease "Plant Disease Management Handbook")
+    * [Search Plant Disease Handbook](https://pnwhandbooks.org/plantdisease/search)
+    * [Quick Find: Hosts and diseases](https://pnwhandbooks.org/plantdisease/host-disease)
+    * [Cultivar Susceptibility Tables ](https://pnwhandbooks.org/plantdisease/cultivar-tables)
+      * [Apple Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/apple-cultivar-susceptibility)
+      * [Bean, Dry Cultivar Resistance to Bean Common Mosaic](https://pnwhandbooks.org/plantdisease/cultivar-tables/bean-dry-cultivar-resistance-bean-common-mosaic)
+      * [Blackberry Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/blackberry-cultivar-susceptibility)
+      * [Blueberry Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/blueberry-cultivar-susceptibility)
+      * [Cherry Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/cherry-cultivar-susceptibility)
+      * [Crabapple Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/crabapple-cultivar-susceptibility)
+      * [Grape (Vitis spp.) Relative Disease Susceptibility and Sensitivity to Sulfur](https://pnwhandbooks.org/plantdisease/cultivar-tables/grape-vitis-spp-relative-disease-susceptibility-sensitivity-sulfur)
+      * [Hazelnut Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/hazelnut-cultivar-susceptibility)
+      * [Juniper Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/juniper-cultivar-susceptibility)
+      * [Pear Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/pear-cultivar-susceptibility)
+      * [Pear, Asian Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/pear-asian-cultivar-susceptibility)
+      * [Raspberry Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/raspberry-cultivar-susceptibility)
+      * [Rose Cultivar Resistance](https://pnwhandbooks.org/plantdisease/cultivar-tables/rose-cultivar-resistance)
+      * [Strawberry Cultivar Susceptibility](https://pnwhandbooks.org/plantdisease/cultivar-tables/strawberry-cultivar-susceptibility)
+      * [Tomato (Solanum lycopersicum)-Tomato Varietal Resistance to Fusarium Wilt and/or Crown and Root Rot](https://pnwhandbooks.org/plantdisease/cultivar-tables/tomato-solanum-lycopersicum-tomato-varietal-resistance-fusarium-wilt)
+      * [Tomato (Solanum lycopersicum)-Varietal Resistance](https://pnwhandbooks.org/plantdisease/cultivar-tables/tomato-solanum-lycopersicum-varietal-resistance)
+    * [Diagnosis and Testing ](https://pnwhandbooks.org/plantdisease/diagnosis-testing)
+      * [Disease Diagnosis and Management](https://pnwhandbooks.org/plantdisease/diagnosis-testing/disease-diagnosis-management)
+      * [Testing Services](https://pnwhandbooks.org/plantdisease/diagnosis-testing/testing-services)
+    * [Pathogen Articles ](https://pnwhandbooks.org/plantdisease/pathogen-articles)
+      * [Pathogens Common to Many Plants ](https://pnwhandbooks.org/plantdisease/pathogen-articles/common)
+        * [Oregon’s Most Unwanted: Invasive Species ](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/oregons-most-unwanted-invasive-species)
+          * [Oregon Quarantines](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/oregons-most-unwanted-invasive-species/oregon-quarantines)
+        * [Nematodes](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/nematodes)
+        * [Oomycetes ](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/oomycetes)
+          * [Diagnosis and Management of Phytophthora Diseases](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/oomycetes/diagnosis-management-phytophthora-diseases)
+          * [APHIS List of Regulated Hosts and Plants Proven or Associated with Phytophthora ramorum](https://pnwhandbooks.org/plantdisease/pathogen-articles/pathogens-common-many-plants/oomycetes/aphis-list-regulated-hosts)
+        * [Fungi ](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi)
+          * [Powdery Mildew Diseases](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/powdery-mildew-diseases)
+          * [Damping-off in Tree Nurseries](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/damping-tree-nurseries)
+          * [Damping-off in Vegetable Seedlings](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/damping-vegetable-seedlings)
+          * [Mycotoxins](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/mycotoxins)
+          * [Plants Resistant or Susceptible to Armillaria Root Rot](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/plants-resistant-susceptible-armillaria-root-rot)
+          * [Verticillium Wilt in the Pacific Northwest](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/verticillium-wilt-pacific-northwest)
+          * [Plants Resistant or Susceptible to Verticillium Wilt](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/plants-resistant-susceptible-verticillium-wilt)
+          * [Plants Susceptible to Sclerotinia sclerotiorum](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fungi/plants-susceptible-sclerotinia-sclerotiorum)
+        * [Bacteria and Other Prokaryotes ](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/bacteria-other-prokaryotes)
+          * [Diseases Caused by Pseudomonas syringae](https://pnwhandbooks.org/plantdisease/pathogen-articles/pathogens-common-many-plants/bacteria-other-prokaryotes/diseases)
+          * [Crown Gall Disease of Nursery Crops](https://pnwhandbooks.org/plantdisease/pathogen-articles/pathogens-common-many-plants/bacteria-other-prokaryotes/crown-gall)
+          * [Potential Impact of Cyanobacteria on Crop Plants](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/bacteria-other-prokaryotes/potential-impact-cyanobacteria-crop)
+          * [Management of the Cyanobacterium Nostoc in Horticultural Nurseries](https://pnwhandbooks.org/plantdisease/pathogen-articles/pathogens-common-many-plants/bacteria-other-prokaryotes/management)
+          * [Fire Blight of Apple and Pear](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/bacteria-other-prokaryotes/fire-blight-apple-pear)
+        * [Plant Viruses](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/plant-viruses)
+        * [Parasitic Plants of Oregon](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/parasitic-plants-oregon)
+        * [Tree Decline](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/tree-decline)
+        * [Fasciation](https://pnwhandbooks.org/plantdisease/pathogen-articles/common/fasciation)
+      * [Nonpathogenic Phenomena ](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena)
+        * [Mycorrhiza](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/mycorrhiza)
+        * [Algae, Lichens, and Mosses on Plants](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/algae-lichens-mosses-plants)
+        * [Living in the Land of Mosses](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/living-land-mosses)
+        * [Thatch in Home Lawns](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/thatch-home-lawns)
+        * [Care and Maintenance of Wood Shingle and Shake Roofs](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/care-maintenance-wood-shingle-shake-roofs)
+        * [Winter Injury of Landscape Plants in the Pacific Northwest](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/winter-injury-landscape-plants-pacific)
+        * [Recognizing Sapsucker Damage on your Trees](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/recognizing-sapsucker-damage-your-trees)
+        * [Plant Nutrition Diagnosis](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/plant-nutrition-diagnosis)
+        * [Key to Nutrient Deficiencies in Vegetable Crops](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/key-nutrient-deficiencies-vegetable-crops)
+        * [Key to Nutrient Deficiencies of Deciduous Fruit and Nuts](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/key-nutrient-deficiencies-deciduous-fruit)
+        * [Fluorine Toxicity in Plants](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/fluorine-toxicity-plants)
+        * [Air Pollution (Ozone)](https://pnwhandbooks.org/plantdisease/pathogen-articles/nonpathogenic-phenomena/air-pollution-ozone)
+    * [Pesticide Articles](https://pnwhandbooks.org/plantdisease/pesticide-articles)
+    * [Resources ](https://pnwhandbooks.org/plantdisease/resources)
+      * [Glossary](https://pnwhandbooks.org/plantdisease/resources/glossary)
+      * [Reference Tables](https://pnwhandbooks.org/plantdisease/resources/reference-tables)
+  * [Weed ](https://pnwhandbooks.org/weed "Weed Management Handbook")
+    * [Search Weed Handbook](https://pnwhandbooks.org/weed/search)
+    * [Quick Find: Problem Weeds](https://pnwhandbooks.org/weed/problem-weeds)
+    * [Weeders of the West blog](http://smallgrains.wsu.edu/weeders-of-the-west/)
+    * [Biological Control ](https://pnwhandbooks.org/weed/biological-control)
+      * [Current Status of Biological Weed Control Agents in Idaho, Oregon, and Washington](https://pnwhandbooks.org/weed/biological-control/current-status-biological-weed-control-agents-idaho-oregon-washington)
+      * [Biological Control Agents and Their Roles](https://pnwhandbooks.org/weed/biological-control/biological-control-agents-their-roles)
+    * [Agrichemicals & Their Properties ](https://pnwhandbooks.org/node/55)
+      * [Restricted-use Herbicides in Idaho, Oregon, and Washington](https://pnwhandbooks.org/weed/agrichemicals/restricted-use-herbicides-idaho-oregon-washington)
+      * [Testing for and Deactivating Herbicide Residues](https://pnwhandbooks.org/weed/agrichemicals/testing-and-deactivating-herbicide-residues)
+      * [Managing Herbicide-resistant Weeds](https://pnwhandbooks.org/weed/agrichemicals/managing-herbicide-resistant-weeds)
+      * [Cleaning Spraytanks](https://pnwhandbooks.org/weed/agrichemicals/cleaning-spraytanks)
+    * [Agronomic Weed Control ](https://pnwhandbooks.org/weed/agronomic)
+      * [Cereal Grain Crops ](https://pnwhandbooks.org/weed/agronomic/cereal-grain)
+        * [Barley](https://pnwhandbooks.org/weed/agronomic/cereal-grain/barley)
+        * [Oats](https://pnwhandbooks.org/weed/agronomic/cereal-grain/oats)
+        * [Winter Wheat-East of the Cascades](https://pnwhandbooks.org/weed/agronomic/cereal-grain/winter-wheat-nonirrigated-east-cascades)
+        * [Winter Wheat-West of the Cascades](https://pnwhandbooks.org/weed/agronomic/cereal-grain/winter-wheat-west-cascades)
+        * [Spring Wheat](https://pnwhandbooks.org/weed/agronomic/cereal-grain/spring-wheat)
+        * [Chemical Fallow East of the Cascades](https://pnwhandbooks.org/weed/agronomic/cereal-grain/chemical-fallow-east-cascades)
+        * [Conservation Reserve Program](https://pnwhandbooks.org/weed/agronomic/cereal-grain/conservation-reserve-program)
+      * [Grass Seed Crops ](https://pnwhandbooks.org/weed/agronomic/grass-seed)
+        * [Herbicide Effectiveness on Weeds in Grass Seed Crops](https://pnwhandbooks.org/weed/agronomic/grass-seed/herbicide-effectiveness-weeds-grass-seed)
+      * [Forage and Seed Crops ](https://pnwhandbooks.org/weed/agronomic/forage-seed)
+        * [Grass Hay](https://pnwhandbooks.org/weed/agronomic/forage-seed/grass-hay)
+        * [Forage Alfalfa](https://pnwhandbooks.org/weed/agronomic/forage-seed/forage-alfalfa)
+        * [Alfalfa Seed](https://pnwhandbooks.org/weed/agronomic/forage-seed/alfalfa-seed)
+        * [Birdsfoot Trefoil](https://pnwhandbooks.org/weed/agronomic/forage-seed/birdsfoot-trefoil)
+        * [Clover Seed](https://pnwhandbooks.org/weed/agronomic/forage-seed/clover-seed)
+      * [Legumes (large-seeded) ](https://pnwhandbooks.org/weed/agronomic/legumes)
+        * [Dry Bean East of the Cascades - Phaseolus spp. (field bean, kidney, lima, navy, and pinto)](https://pnwhandbooks.org/weed/agronomic/legumes/dry-beans-east-cascades)
+        * [Pea (Dry)](https://pnwhandbooks.org/weed/agronomic/legumes/peas-dry)
+        * [Lentils](https://pnwhandbooks.org/weed/agronomic/legumes/lentils)
+        * [Garbanzo Beans (Chickpeas)](https://pnwhandbooks.org/weed/agronomic/legumes/garbanzo-beans)
+      * [Oils and Fiber ](https://pnwhandbooks.org/weed/agronomic/oils-fiber)
+        * [Camelina (Gold of Pleasure)](https://pnwhandbooks.org/weed/agronomic/oils-fiber/camelina)
+        * [Canola (including Rape Seed)](https://pnwhandbooks.org/weed/agronomic/oils-fiber/canola)
+        * [Flax](https://pnwhandbooks.org/weed/agronomic/oils-fiber/flax)
+        * [Mint](https://pnwhandbooks.org/weed/agronomic/oils-fiber/mint)
+      * [Corn](https://pnwhandbooks.org/weed/agronomic/corn)
+      * [Hop](https://pnwhandbooks.org/weed/agronomic/hop)
+      * [Potato](https://pnwhandbooks.org/weed/agronomic/potato)
+      * [Sugar Beet](https://pnwhandbooks.org/weed/agronomic/sugar-beet)
+    * [Aquatic Weed Contol ](https://pnwhandbooks.org/weed/aquatic)
+      * [Control of Some Common Aquatic Weeds with Herbicides](https://pnwhandbooks.org/weed/aquatic/control-some-common-aquatic-weeds-herbicides)
+      * [Treated Water Use Restrictions (Number of Days)](https://pnwhandbooks.org/weed/aquatic/treated-water-use-restrictions-number-days)
+      * [Treatment of Aquatic Weeds](https://pnwhandbooks.org/weed/aquatic/treatment-aquatic-weeds)
+    * [Forestry & Hybrid Cottonwoods ](https://pnwhandbooks.org/weed/forestry-hybrid-cottonwoods)
+      * [Forestry ](https://pnwhandbooks.org/weed/forestry-hybrid-cottonwoods/forestry)
+        * [Effectiveness of Major Forestry-registered Herbicides during Seasons of Optimum Usage, Oregon Basis](https://pnwhandbooks.org/weed/forestry-hybrid-cottonwoods/forestry/effectiveness-major-forestry-registered-herbicides-during)
+        * [Herbicide Recommendations for Control of Listed Species](https://pnwhandbooks.org/weed/forestry-hybrid-cottonwoods/forestry/herbicide-recommendations-control-listed-species)
+        * [Recommendations for Broadcast Spraying for Control of Listed Species](https://pnwhandbooks.org/weed/forestry-hybrid-cottonwoods/forestry/recommendations-broadcast-spraying-control-listed-species)
+      * [Hybrid Cottonwood (Hybrid Poplar) Grown for Pulp](https://pnwhandbooks.org/weed/forestry-hybrid-cottonwoods/hybrid-cottonwood-hybrid-poplar-grown-pulp)
+    * [Horticultural Weed Management ](https://pnwhandbooks.org/weed/horticultural)
+      * [Orchards and Vineyards ](https://pnwhandbooks.org/weed/horticultural/orchards-vineyards)
+        * [Tree Fruits and Nuts](https://pnwhandbooks.org/weed/horticultural/orchards-vineyards/tree-fruits-nuts)
+        * [Vegetation Management in Orchards, Vineyards, and Berries](https://pnwhandbooks.org/weed/horticultural/orchards-vineyards/vegetation-management-orchard-vineyard-berry)
+        * [Vineyard and Grape](https://pnwhandbooks.org/weed/horticultural/orchards-vineyards/vineyard-grape)
+      * [Small Fruit ](https://pnwhandbooks.org/weed/horticultural/small-fruit)
+        * [Blackberry and Raspberry](https://pnwhandbooks.org/weed/horticultural/small-fruit/blackberry-raspberry)
+        * [Blueberry, Gooseberry, Currant, and Elderberry](https://pnwhandbooks.org/weed/horticultural/small-fruits/blueberries)
+        * [Cranberry](https://pnwhandbooks.org/weed/horticultural/small-fruit/cranberry)
+        * [Kiwifruit](https://pnwhandbooks.org/weed/horticultural/small-fruit/kiwifruit)
+        * [Strawberry](https://pnwhandbooks.org/weed/horticultural/small-fruit/strawberry)
+      * [Vegetable Crops ](https://pnwhandbooks.org/weed/horticultural/vegetable)
+        * [Introduction](https://pnwhandbooks.org/weed/horticultural/vegetable/introduction)
+        * [Important Preharvest Intervals (PHIs) for Vegetables](https://pnwhandbooks.org/weed/horticultural/vegetable/important-preharvest-intervals-phis-vegetables)
+        * [Site Preparation, Stale Seedbeds, and Directed Nonselective Applications](https://pnwhandbooks.org/weed/horticultural/vegetable/site-preparation-stale-seedbeds-directed-nonselective-applications)
+        * [Crop Rotation Intervals (months) for Common Soil-active Herbicides](https://pnwhandbooks.org/weed/horticultural/vegetable/crop-rotation-intervals)
+        * [Artichoke (Globe)](https://pnwhandbooks.org/weed/horticultural/vegetable/artichokes)
+        * [Asparagus](https://pnwhandbooks.org/weed/horticultural/vegetable/asparagus)
+        * [Bean (Snap, Green, or Succulent)](https://pnwhandbooks.org/weed/horticultural/vegetable/bean-snap-green-succulent)
+        * [Beet (Red or Table)](https://pnwhandbooks.org/weed/horticultural/vegetable/beet-red-table)
+        * [Brassicaceous Crops](https://pnwhandbooks.org/weed/horticultural/vegetable/brassica)
+        * [Carrot, Celery, Parsnip, and Celeriac](https://pnwhandbooks.org/weed/horticultural/vegetable/carrot-celery-parsnip-celeriac)
+        * [Cucurbit and Vine Crops](https://pnwhandbooks.org/weed/horticultural/vegetable/cucurbit-vine)
+        * [Edamame](https://pnwhandbooks.org/weed/horticultural/vegetable/edamame)
+        * [Garlic](https://pnwhandbooks.org/weed/horticultural/vegetable/garlic)
+        * [Leaf Crops](https://pnwhandbooks.org/weed/horticultural/vegetable/leaf)
+        * [Onion](https://pnwhandbooks.org/weed/horticultural/vegetable/onion)
+        * [Pea (Green or English)](https://pnwhandbooks.org/weed/horticultural/vegetable/pea-green-english)
+        * [Rhubarb](https://pnwhandbooks.org/weed/horticultural/vegetable/rhubarb)
+        * [Tomato, Pepper, and Eggplant](https://pnwhandbooks.org/weed/horticultural/vegetable/tomato-pepper-eggplant)
+      * [Vegetable Seed Crops](https://pnwhandbooks.org/weed/horticultural/vegetable-seed)
+      * [Christmas Trees ](https://pnwhandbooks.org/weed/horticultural/christmas-trees)
+        * [Herbicide Effectiveness in Christmas Trees](https://pnwhandbooks.org/weed/horticultural/christmas-trees/herbicide-effectiveness-christmas-trees)
+      * [Nursery, Greenhouse, and Bulb Crops ](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb)
+        * [Site Preparation](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb/site-preparation)
+        * [Weed Control in Container-grown Nursery Stock](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb/container-grown-nursery-stock)
+        * [Weed Control in Field-grown Nursery Stock](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb/field-grown-nursery-stock)
+        * [Greenhouse Floors](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb/greenhouse-shadehouse-lathhouse-floors)
+        * [Conifer Seedbeds](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb/conifer-seedbeds)
+        * [Ornamental Bulb, Rhizome, Corm, and Tuber Crops](https://pnwhandbooks.org/weed/horticultural/nursery-greenhouse-bulb/ornamental-bulb-rhizome-corm-tuber)
+      * [Professional Landscape Maintenance ](https://pnwhandbooks.org/weed/horticultural/landscape-maintenance)
+        * [Established Tree, Shrub, Rose, and Ground Cover Landscapes](https://pnwhandbooks.org/weed/horticultural/landscape-maintenance/established-tree-shrub-rose-ground-cover-landscapes)
+        * [Bulb, Flower Beds, and Native Wildflowers](https://pnwhandbooks.org/weed/horticultural/landscape-maintenance/bulb-flower-beds-native-wildflowers)
+        * [General Maintenance around Ornamental Plantings](https://pnwhandbooks.org/weed/horticultural/landscape-maintenance/general-maintenance-around-ornamental-plantings)
+      * [Turfgrass](https://pnwhandbooks.org/weed/horticultural/turfgrass)
+      * [Home Garden and Landscape Management ](https://pnwhandbooks.org/weed/horticultural/home-garden-landscape-management)
+        * [Weed Treatments and Available Products for Home Gardens and Landscapes](https://pnwhandbooks.org/weed/horticultural/home-garden-landscape-management/weed-treatments-available-products-home-gardens)
+    * [Pasture and Rangeland ](https://pnwhandbooks.org/weed/pasture-rangeland)
+      * [Small Pastures](https://pnwhandbooks.org/weed/pasture-rangeland/small-pastures)
+      * [Weed Control in Pasture and Rangeland](https://pnwhandbooks.org/weed/pasture-rangeland/weed-control-pasture-rangeland)
+    * [Non-cropland and Right-of-way ](https://pnwhandbooks.org/weed/non-cropland-right-way)
+      * [Vegetation Control](https://pnwhandbooks.org/weed/non-cropland-right-way/vegetation-control)
+      * [Managing Unwanted Vegetation in Riparian Restoration Sites](https://pnwhandbooks.org/weed/non-cropland-right-way/managing-unwanted-vegetation-riparian-restoration-sites)
+    * [Resources ](https://pnwhandbooks.org/weed/resources)
+      * [Glossary](https://pnwhandbooks.org/weed/resources/glossary)
+      * [Useful Tables and Calculations](https://pnwhandbooks.org/weed/resources/useful-tables-calculations)
+      * [Websites of Interest](https://pnwhandbooks.org/weed/resources/websites-interest)
+  * [Pesticide Safety ](https://pnwhandbooks.org/pesticide-safety)
+    * [In Case of Emergency](https://pnwhandbooks.org/pesticide-safety/case-emergency)
+    * [Pesticide Safety Checklist](https://pnwhandbooks.org/pesticide-safety/pesticide-safety-checklist)
+    * [What to Do in Case of Pesticide Poisoning](https://pnwhandbooks.org/pesticide-safety/what-do-case-pesticide-poisoning)
+    * [Personal Protective Equipment Definitions](https://pnwhandbooks.org/pesticide-safety/personal-protective-equipment-definitions)
+    * [Pesticide Spills and Cleanup](https://pnwhandbooks.org/pesticide-safety/pesticide-spills-cleanup)
+    * [Cleaning, Recycling, and Disposing of Agricultural Pesticide Containers](https://pnwhandbooks.org/pesticide-safety/cleaning-recycling-disposing-agricultural-pesticide-containers)
+    * [Disposing of Unusable Pesticides and Agricultural, Household and Residential Pesticide Products](https://pnwhandbooks.org/pesticide-safety/disposing-unusable-pesticides-agricultural-household-residential-pesticide-products)
+    * [Pesticides and Water Quality](https://pnwhandbooks.org/pesticide-safety/pesticides-water-quality)
+    * [Pesticides, Endangered Species, and Mandatory No-spray Buffer Zones](https://pnwhandbooks.org/pesticide-safety/pesticides-endangered-species-mandatory-no-spray-buffer-zones)
+    * [Pollinator Protection](https://pnwhandbooks.org/pesticide-safety/pollinator-protection)
+    * [Special Pesticide Registration Options](https://pnwhandbooks.org/pesticide-safety/special-pesticide-registration-options)
+    * [Additional Pesticide Information](https://pnwhandbooks.org/pesticide-safety/additional-pesticide-information)
+    * [Regulatory Authorities](https://pnwhandbooks.org/pesticide-safety/regulatory-authorities)
+    * [Worker Protection Standard for Agricultural Pesticides](https://pnwhandbooks.org/pesticide-safety/worker-protection-standard-agricultural-pesticides)
+    * [Minimum Personal Protective Equipment and Work Clothing for Handling Activities](https://pnwhandbooks.org/pesticide-safety/minimum-personal-protective-equipment-work-clothing-handling-activities)
+  * [OSU Extension Catalog](https://extension.oregonstate.edu/catalog)
+
+
+## Search form
+Search
+  1. [Plant Disease](https://pnwhandbooks.org/plantdisease)
+  2. [Host and Disease Descriptions](https://pnwhandbooks.org/plantdisease/host-disease)
+
+
+# Squash (_Cucurbita_ spp.)-Powdery Mildew
+  * [![Facebook logo](https://pnwhandbooks.org/profiles/ext_pnwhandbooks/images/facebook.png)](https://www.facebook.com/sharer.php?u=https%3A//pnwhandbooks.org/node/3543&t=Squash%20%28Cucurbita%20spp.%29-Powdery%20Mildew "Share on Facebook")
+  * [](https://pnwhandbooks.org/node/3543/print "Show a printer-friendly version of this page")
+
+
+Latest revision: 
+March 2025
+[![A pumpkin leaf with a small powdery mildew colony present; this is an early stage of the disease. Photo by Cynthia M. Ocamb, 2012.](https://pnwhandbooks.org/sites/pnwhandbooks/files/styles/page_thumbnail/public/plant/images/squash-cucurbita-spp-powdery-mildew/pumpkininitialpmlesioncmo2012.jpg?itok=FMKQ6rPF)](https://pnwhandbooks.org/sites/pnwhandbooks/files/plant/images/squash-cucurbita-spp-powdery-mildew/pumpkininitialpmlesioncmo2012.jpg "A pumpkin leaf with a small powdery mildew colony present; this is an early stage of the disease.  Photo by Cynthia M. Ocamb, 2012.")
+A pumpkin leaf with a small powdery mildew colony present; this is an early stage of the disease.
+Photo by Cynthia M. Ocamb, 2012.
+[![Powdery white-colored colonies on a squash leaf due to powdery mildew. Photo by Cynthia M. Ocamb, 2011.](https://pnwhandbooks.org/sites/pnwhandbooks/files/styles/page_thumbnail/public/plant/images/squash-cucurbita-spp-powdery-mildew/squashpmcmo2011.jpg?itok=aqNm5jaw)](https://pnwhandbooks.org/sites/pnwhandbooks/files/plant/images/squash-cucurbita-spp-powdery-mildew/squashpmcmo2011.jpg "Powdery white-colored colonies on a squash leaf due to powdery mildew.  Photo by Cynthia M. Ocamb, 2011.")
+Powdery white-colored colonies on a squash leaf due to powdery mildew.
+Photo by Cynthia M. Ocamb, 2011.
+[![Image related to Squash \(Cucurbita spp.\)-Powdery Mildew](https://pnwhandbooks.org/sites/pnwhandbooks/files/styles/page_thumbnail/public/plant/images/squash-cucurbita-spp-powdery-mildew/pm.jpg?itok=mZt9HTzU)](https://pnwhandbooks.org/sites/pnwhandbooks/files/plant/images/squash-cucurbita-spp-powdery-mildew/pm.jpg "Note the whitish, powdery appearance of the leaves, typical of powdery mildew disease.  Photo by Cynthia M. Ocamb, 1998.")
+Note the whitish, powdery appearance of the leaves, typical of powdery mildew disease.
+Photo by Cynthia M. Ocamb, 1998.
+Cause The fungi, Golovinomyces cucurbitacearum (formerly G. cichoracearum and Erysiphe cichoracearum), Podosphaera xanthii (formerly P. fuliginea and Sphaerotheca fuliginea), and Leveillula tauricaOidiopsis taurica) can all infect the cucurbits, including squash but G. cucurbitacearum has a lower optimum temperature while P. xanthii appears to more aggressive on cucurbits and causes disease during the warmer summer months. Infection can occur between 50°F and 90°F with 68°F to 81°F being optimum; temperatures above 100°F are reported to halt disease.
+Rarely is the sexual stage (chasmothecium) observed in the Pacific Northwest. However, these fungi readily produce conidia, which can be dispersed from infected plants in greenhouses or in the field. Conidia can be moved by wind across long distances. Warm temperatures and dew formation in summer favor disease development; high relative humidity favors infection while drier conditions promote colony growth as well as production and dispersal of conidia. In 3 to 7 days after infection, colonies are visible. Dense plantings and low light conditions promote disease.
+Symptoms First, tiny white superficial spots appear on leaves and stem. Spots become powdery white and expand to cover all portions of the plant. Sometimes the mycelium becomes covered with small black structures (chasmothecia) about the size of a pinhead. Usually the disease is in scattered spots in the field but can sometimes be widespread. Severely infected leaves may turn brown, exposing the fruit to sunscald and possibly affecting rind color or storability of winter squash.
+Cultural control
+  * Plant resistant varieties if available (See Varieties Tolerant to Powdery Mildew). Though not immune, these varieties will develop disease more slowly.
+  * A 2-year rotation out of cucurbits is helpful in case chasmothecia were produced on a previous cucurbit crop.
+  * Avoid establishment of plants where shaded by tall plants or structures.
+  * Avoid planting too dense of stands. Squash (Cucurbita spp.) - Varieties Tolerant to Powdery Mildew  
+---  
+Crop | Cultivar  
+Pumpkin | Aladdin  
+| Gladiator  
+| Majic Lantern  
+| Merlin  
+| Pure Gold  
+Winter Squash, Acorn | Royal Ace  
+| Table Star  
+| Taybelle  
+Yellow Summer Squash | Patriot II  
+| Sunglo  
+| Sunray  
+Zucchini | Payroll  
+| Sebring  
+From: Babadoost-Cucurbit Diseases at <https://web.extension.illinois.edu/mms/downloads/68768.pdf>  
+
+
+Chemical control Good leaf coverage is essential for management by fungicide applications; ensure thxat the underside of leaves and the lower canopy are protected.
+  * Bicarbonates are registered to control powdery mildew. Thorough coverage is essential.
+    * Bi-Carb at 4 tsp/2 gal water on 7- to 10-day intervals. May be applied up to the day before harvest. H O.
+    * Carb-O-Nator at 2.5 to 5 lb/100 gal of water on 5- to 14-day intervals, depending on disease pressure. Preharvest interval is zero (0) days for all listed crops. 4-hr reentry. O
+    * Kaligreen at 2.5 to 3 lb/A on 7- to 10-day intervals. Might be used to supplement a normal program when powdery mildew is first observed. May be applied up to the day before harvest. 4-hr reentry. O
+    * MilStop SP at 2 to 5 lb/A on 7- to 14-day intervals. 1-hr reentry. O
+    * Vacres at 2.5 to 5 lb/A on 7- to 14-day intervals. Preharvest interval is zero (0) days. 4-hr reentry.
+  * Chlorothalonil formulations (Group M5) are labeled.
+    * Bonide Fung-onil is available for home gardens. H
+    * Echo 720 at 2 to 3 pints/A on 7-day intervals. Preharvest interval is 0 days. 12-hr reentry.
+  * Copper products (Group M1) are not recommended as stand-alone materials.
+    * Badge SC at 0.5 to 2.5 pints/A on 5- to 7-day intervals. Preharvest interval is 0 days. 24-hr reentry for greenhouse use; 48-hr reentry for all other applications.
+    * Bonide Liquid Copper is available for home gardens. H
+    * Champ WG at 1.5 to 2 lb/A on 5- to 7-day intervals. 48-hr reentry. O
+    * Cueva at 0.5 to 2 gal/100 gal water on 7- to 10-day intervals. May be applied on the day of harvest. 4-hr reentry. O
+    * Liqui-Cop at 2 to 3 teaspoons/gal water. H
+    * Nu-Cop 50 DF at 1.5 to 2 lb/A on 5- to 10-day intervals. 48-hr reentry. O
+    * Previsto at 0.75 to 2 quarts/A on 5- to 7-day intervals. 48-hr reentry. O
+  * Demethylation-inhibiting (DMI) fungicides (Group 3) are registered for use. Alternate or tank-mix with a non-Group 3 fungicide for resistance management.
+    * Mettle 125 ME at 8 fl oz/A on 7- to 10-day intervals. Application can be made the day of harvest. 12-hr reentry.
+    * Rhyme at 5 to 7 fl oz/A on 7- to 14-day intervals. Preharvest interval is 0 days. 12-hr reentry.
+    * Tebuzol 3.6F at 4 to 6 fl oz/A on 7- to 14-day intervals. Do not apply within 7 days of harvest. 12-hr reentry.
+    * Topguard at 10 to 14 fl oz/A on 7-day intervals. Preharvest interval is 0 days. 12-hr reentry.
+  * Fontelis (Group 7) at 12 to 16 fl oz/A on 7- to 14-day intervals. Do not make more than two (2) sequential applications before alternating to a labeled fungicide with a different mode of action (non-Group 7). Preharvest interval is 1 day. 12-hr reentry.
+  * Oils are labeled to control powdery mildew. Cannot be used with or close to sulfur applications. Do not spray if temperature is below 50°F or above 90°F or when plants are wet or under heat or moisture stress. See label for details. Do not use when foliage is wet as good coverage is essential. Poor control as a stand-alone product.
+    * JMS Stylet Oil at 3 to 6 quarts/100 gal water. 4-hr reentry. O
+    * Neem oil 70% at 0.5% to 1% or Neem Oil RTU on 7- to 14-day intervals. H O
+    * Trilogy at 0.5% to 1%. Not labeled for use in Oregon. 4-hr reentry. O
+  * OSO 5% SC (Group 19) at 3.75 to 13 fl oz/A on 7- to 14-day intervals. Can be applied the day of harvest. 4-hr reentry. O
+  * Quintec (Group 13) at 4 to 6 fl oz/A on 10- to 14-day intervals. Do not make more than two (2) consecutive applications before alternating to a fungicide with a different mode of action. Do not apply within 3 days of harvest. 12-hr reentry.
+  * Regalia (Group P5) at 1 to 4 quarts/A plus another fungicide on 7- to 10-day intervals. Does not benefit from the addition of an adjuvant. Preharvest interval is 0 days. 4-hr reentry. O
+  * Strobilurin fungicides (Group 11) are labeled for use. Do not make more than one (1) application of a Group 11 fungicide before alternating to a labeled fungicide with a different mode of action.
+    * Cabrio EG at 12 to 16 oz/A. Preharvest interval is 0 days. 12-hr reentry.
+    * Evito 480 SC at 3.0 to 5.7 fl oz/A. Preharvest interval is 1 day. 12-hr reentry.
+    * Flint Extra at 2 to 3.8 fl oz/A. Preharvest interval is 7 days.12-hr reentry.
+    * Quadris Flowable at 11.0 to 15.4 fl oz/A. Preharvest interval is 1 day. 4-hr reentry.
+  * Torino (Group U6) at 3.4 fl oz/A on no shorter than 7-day intervals. Preharvest interval is 0 days; can be applied the day of harvest. 4-hr reentry.
+
+
+Note: Premixes of fungicides are available and offer ease for fungicide resistance management. Do not make more than one (1) application of a Group 11 fungicide before alternating to a labeled fungicide with a different mode of action; for other fungicide groups apply no more than two (2) sequential applications alternating with another fungicide with a different mode of action.
+  * Affiance (Group 3 + 11) at 12 fl oz/A on 7- to 10-day intervals. Preharvest interval is 1 day. 12-hr reentry.
+  * Aprovia Top (Group 7 + 3) at 10.5 to 13.5 fl oz/A on 7- to 14-day intervals. May be applied the day of harvest. 12-hr reentry.
+  * Dexter Xcel (Group M3 + 11 + 3) at 64 fl oz/A on 7- to 10-day intervals. Preharvest interval is 7 days. 24-hr reentry.
+  * Inspire Super (Group 3 + 9) is registered for powdery mildew of cucumber but is not recommended due the fact that the Group 9 chemistry that is only suppressive to powdery mildew at best. 12-hr reentry.
+  * ManKocide (Group M1 + M3) at 2 to 3 lb/A on 7- to 10- day intervals. Under moderate to severe disease pressure use the higher rate on 5- to 7-day intervals. Do not apply within 5 days of harvest. 48-hr reentry.
+  * Merivon Xemium (Group 7 + 11) at 4 to 5.5 fl oz/A on 7- to 14-day intervals. Preharvest interval is 0 days. 12-hr reentry.
+  * Miravis Prime (Group 7 + 12) at 9.2 to 11.4 fl oz/A on 7- to 14- day intervals. Preharvest interval is 1 day. 12-hr reentry.
+  * Orondis Opti (Group M5 + 49) at 1.75 to 2.5 pints/A on 7- to 14-day intervals. May be applied the day of harvest. 12-hr reentry.
+  * Pristine (Group 7 + 11) at 12.5 to 18.5 oz/A. Preharvest interval is 0 days. 12-hr reentry.
+  * Quadris Opti (Group 11 + M5) at 3.2 pints/A or Quadris Top (Group 11 + 3) at 12 to 14 fl oz/A. Preharvest interval is 1 day. 12-hr reentry.
+  * Switch 62.5WG (Group 12 + 9) at 11 to 14 oz/A on 7-day intervals. Do not apply within 1 day of harvest. 12-hr reentry.
+
+
+Biological control
+  * Actinovate AG at 3 to 12 oz/A as a foliar spray on 7- to 14-day intervals. 4-hr reentry. O
+  * Actinovate Lawn & Garden at 0.5 to 1 teaspoon/gal water. H O
+  * Double Nickel LC at 1 to 6 quarts/A on 3- to 10-day intervals. Can be applied the day of harvest. 4-hr reentry. O
+  * Ecoswing at 1.5 to 2 pints/A. Preharvest interval is 0 days. 4-hr reentry. O
+    * LifeGard WG at 1 to 4.5 oz/A on 7- to 14-day intervals for activating plant resistance. Refer to label for appropriate rate per application volume. Preharvest interval is 0 days. 4-hr reentry. O
+  * Romeo at 0.45 lb/A on 7- to 10-day intervals starting prior to infection. Preharvest interval is 0 days. 4-hr reentry. O
+  * Serenade Opti (Group BM02) at 14 to 20 oz/A on 7- to 10-day intervals. Applications can be made up to and the day of harvest. 4-hr reentry. O
+
+
+## Social media
+  * [PNW Plant Disease Management ](https://www.facebook.com/PNW-Plant-Disease-Management-124973520901136/)
+
+
+[![Ask an Expert logo](https://pnwhandbooks.org/sites/all/modules/custom/ask_expert/theme/ask-expert.png)](https://pnwhandbooks.org/ask-an-expert "Got a question? Ask Extension") 
+
+A Pacific Northwest Extension Publication
+    [Oregon State University](https://oregonstate.edu/)     [Washington State University](https://wsu.edu/)     [University of Idaho](https://www.uidaho.edu/) 
+
+In case of emergency
+    Call your poison control center: 1-800-222-1222      If the patient has collapsed or is not breathing: call 9-1-1     [Pesticide Safety Information](https://pnwhandbooks.org/pesticide-safety) 
+
+Pacific Northwest Handbooks
+    [PNW Insect Management Handbook](https://pnwhandbooks.org/insect)     [PNW Plant Disease Management Handbook](https://pnwhandbooks.org/plantdisease)     [PNW Weed Management Handbook](https://pnwhandbooks.org/weed)
+[Copyright](https://oregonstate.edu/digital-millennium-copyright-act) © [Oregon State University](https://oregonstate.edu) | [Disclaimer](https://pnwhandbooks.org/disclaimer) | [Privacy Information and Disclaimer](https://oregonstate.edu/official-web-disclaimer) | [Report a website issue](https://beav.es/extension-support)
+  * [Login](https://pnwhandbooks.org/user/login)
+
+
+
+
+================================================================================
+
+## Source 2: https://ourcountrylife.com/powdery-mildew-the-dirty-truth-about-your-garden-squash-and-how-to-fix-it/
+Match Score: 0.7111111111111111
+
+  * [ Skip to primary navigation](https://ourcountrylife.com/powdery-mildew-the-dirty-truth-about-your-garden-squash-and-how-to-fix-it/#genesis-nav-primary)
+  * [ Skip to main content](https://ourcountrylife.com/powdery-mildew-the-dirty-truth-about-your-garden-squash-and-how-to-fix-it/#genesis-content)
+  * [ Skip to primary sidebar](https://ourcountrylife.com/powdery-mildew-the-dirty-truth-about-your-garden-squash-and-how-to-fix-it/#genesis-sidebar-primary)
+
+
+[Our Country Life](https://ourcountrylife.com/)
+Celebrate a simpler life, Old, Fashioned Life with home cooking and all things country
+  * [Holidays](https://ourcountrylife.com/category/holidays/)
+  * [Recipes](https://ourcountrylife.com/?page_id=8461&preview=true)
+  * [Canning](https://ourcountrylife.com/tag/canning-and-preserving/)
+  * [Gardening](https://ourcountrylife.com/category/gardening-and-garlic/)
+  * [Animals](https://ourcountrylife.com/category/farm-animals/)
+  * [Country Life](https://ourcountrylife.com/category/country-life-and-projects/)
+
+
+# Powdery Mildew: The Dirty Truth About Your Garden Squash and How to Fix It
+This page may contain affiliate links. [ _Learn More._](https://ourcountrylife.com/privacy-policy-and-disclosures/)
+June 13, 2025 by [Yvonne](https://ourcountrylife.com/author/yvonnegallia/) [Leave a Comment](https://ourcountrylife.com/powdery-mildew-the-dirty-truth-about-your-garden-squash-and-how-to-fix-it/#respond)
+I love how easy it is to grow squash, pumpkins, and cucumbers. They sprout fast, and their vines spread quickly like they own the place. But here’s the not-so-charming truth: **powdery mildew** seems to show up overnight if you are not watching for it. 
+![pumpkin leaf covered with powdery mildew which is a fungal disease ](https://ourcountrylife.com/wp-content/uploads/2025/06/powdery-mildew-on-garden-squash.jpg) Pin it
+**_This post was originally published in August 2023 and has been updated with fresh tips, natural remedies, and up-to-date advice for managing powdery mildew in your garden._**
+If you’ve gardened for more than, oh, five minutes, you’ve probably seen it—**that ghostly white coating on your squash leaves**. It’s not pretty, and left unchecked, it can take a thriving plant and turn it into a sad, spotted mess. The good news? You can stop it. Even better news? You can do it naturally.
+Let’s walk through the how, why, and what-you-can-do of this fungus.
+## What is Powdery Mildew and Why Does it Target Squash?
+Powdery mildew is a common fungal disease caused by airborne spores from fungi like _Erysiphe cichoracearum_. It spreads quickly, especially during warm days and cool nights. Combine that with high humidity and poor airflow, and your squash becomes a haven for mildew.
+### Symptoms Include:
+  * White or gray powder on leaves and stems
+  * Yellowing or browning leaves
+  * Leaf distortion or curling
+  * Reduced fruit production
+  * Premature leaf drop
+
+
+If left untreated, powdery mildew can weaken your plants to the point of death. At the very least, it slows them down and makes your garden look unhealthy.
+## Why Squash Is So Susceptible
+Squash, pumpkins, and cucumbers belong to the cucurbit family—a group that powdery mildew finds especially appealing. These plants have large leaves and tend to grow close together, creating humid microclimates. Combine that with their rapid growth, and you’ve got the perfect storm for fungal infection.
+But don’t give up on growing them. Understanding prevention and treatment can keep your garden healthy all season long.
+## How to Prevent Powdery Mildew on Squash
+Prevention is your best line of defense. Here’s how to stop mildew before it takes over.
+### Water at the Base
+Overhead watering might seem like a quick and easy way to hydrate your plants, but it’s one of the fastest ways to invite powdery mildew into your garden. When you soak the leaves—especially during warm, humid weather—you’re creating the exact conditions this fungus loves..
+Instead, focus on **watering at the soil line** , directly at the base of the plant. This keeps the leaves dry while delivering water right where the roots need it most. Water **early in the morning** , so any accidental splashes on the leaves have time to dry out in the sun. **Avoid evening watering** whenever possible—it leaves leaves (yes, that’s a thing) damp overnight, which is prime mildew-growing time.
+If you use drip irrigation or a soaker hose, even better. These methods give consisten water to the roots without ever wetting the leaves. This helps reduce both powdery mildew and other fungal diseases.
+**Pro tip:** Consistent watering also helps reduce plant stress, and stressed plants are more vulnerable to pests and diseases, including powdery mildew. 
+### Space Plants Wisely
+When it comes to fighting powdery mildew, **airflow is** very important. Overcrowded squash plants may look lush and productive, but they create a moist, shaded microclimate where powdery mildew thrives. Fungal spores love to settle in humid areas where air circulation is poor and leaves stay damp for longer.
+That’s why it’s important to **follow the recommended spacing for each variety of squash**. Summer squash like zucchini often needs at least 2–3 feet between plants, while larger winter squash and pumpkins may need 4–5 feet or more. If you’re growing vertically with a trellis, you can plant a bit closer—but make sure vines and leaves still have room to breathe.
+And yes, I know—it’s _sooooo_ tempting to tuck in just one more seedling. I’m absolutely guilty of this. In fact, I’ve tucked in “just one more” so many times, I could probably trademark it as a planting strategy. But try to resist the urge. That extra plant squeezed into the row can mess with airflow, trap moisture, and before you know it, you’re working twice as hard trying to wrangle mildew. As I say this, consider it less of a warning to you and more of a firm little pep talk to myself… ![😁](https://s.w.org/images/core/emoji/16.0.1/svg/1f601.svg)
+**Pro tip:** As your plants grow, keep an eye on them and **thin or prune** any overlapping leaves or vines that are blocking airflow or sunlight. Good circulation not only reduces disease risk but also encourages healthier, stronger growth and better fruit development.
+The image below is a pumpkin patch that would benefit from pruning.
+![a crowded pumpkin patch with powdery mildew that would benefit from pruning](https://ourcountrylife.com/wp-content/uploads/2025/06/crowded-pumpkin-patch-with-the-start-of-powdery-mildew.jpg) Pin it
+### Prune and Remove Damaged Leaves
+If you’re serious about keeping powdery mildew at bay, then it’s time to grab your garden shears. **Pruning isn’t just for roses and fruit trees** ; your squash plants also benefit from a little pruning.
+Removing **crowded, damaged, or yellowing leaves** does a few important things. First, allows for **better airflow** between leaves. Improved air movement helps moisture evaporate quickly, making it harder for mildew spores to take hold. Second, pruning **reduces humidity,** another factor in fugal growth.
+But here’s the bonus to pruning: this lets in more **direct sunlight**. Powdery mildew hates the sun. It prefers shady, damp spots where it can grow. 
+Focus on removing leaves that are:
+  * **Touching or overlapping each other**
+  * **Touching the ground**
+  * **Showing early signs of mildew or damage**
+
+
+Always use clean, sharp tools and sanitize them between plants if you’re dealing with active mildew—this helps prevent the accidental spread of the fungus.
+**Pro tip:** Don’t go overboard with pruning. Maintaining a sufficient number of healthy leaves helps with photosynthesis and protects the developing squash from sunscald. Balance is the goal.
+### Mulch to Reduce Splash
+Mulching isn’t just about weed control or moisture retention—it’s also helpful in preventing powdery mildew and other fungal diseases. When you water your garden or get a good summer rain, the water droplets can hit the soil and **splash up onto the leaves**. If your soil contains fungal spores (and let’s be honest, it probably does), that splash is how infections like powdery mildew begin.
+Laying down a generous layer of mulch creates a **protective barrier** that absorbs those water impacts and keeps spore-laden soil from reaching your plant’s vulnerable lower leaves. 
+![pumpkin squash leaves covered with fungal disease ](https://ourcountrylife.com/wp-content/uploads/2025/06/pumpin-leaves-covereed-with-powdery-mildew.jpeg) Pin it
+#### Best Mulch Options for Squash:
+  * **Straw or hay** (make sure it’s seed-free)
+  * **Shredded leaves**
+  * **Grass clippings** (dried and applied thinly)
+  * **Compost** (aged and well-balanced)
+  * **Wood chips** (best used around the perimeter, not directly against stems)
+
+
+Apply mulch about **2–3 inches deep** , leaving a little space around the plant stems to prevent rot. Not only does this help prevent disease, but it also keeps your soil cooler, retains moisture, and suppresses weeds.
+**Pro tip:** If you’ve battled powdery mildew in the past, avoid reusing mulch from infected areas—it can harbor spores. Instead, start fresh each season or compost old mulch in a hot pile to kill off mildew spores.
+### Apply Preventative Sprays
+Don’t wait until you see mildew—start spraying natural preventatives early! When it comes to powdery mildew, waiting until you _see_ it means that it is already too late. **Prevention is the first line of defense!**
+The trick is to start using **natural preventative sprays** _before_ powdery mildew appears—ideally as soon as your plants are well-established and the weather starts warming up. This proactive approach helps create an environment that makes it more difficult for mildew spores to grow.
+#### Top 3 Preventative Sprays:
+  * **Baking Soda Solution:** Raises the pH on leaf surfaces, making it difficult for mildew spores to thrive.
+  * **Milk Spray:** The lactic acid and proteins in milk create a surface that discourages mildew. 
+  * **Neem Oil:** A natural antifungal that also doubles as an insect repellent. It disrupts the life cycle of mildew before it can get established. 
+
+
+These sprays are great choices for young plants. They are inexpensive, easy to make, and gentle on pollinators and beneficial insects—unlike many commercial fungicides. Be sure to spray the top and bottom of the **leaves** thoroughly, and reapply after rain or heavy watering.
+**Pro tip:** Rotate between sprays every couple of weeks to keep the mildew guessing. Fungi can adapt over time.
+## When to start spraying for powdery mildew
+**Start spraying preventatively when your pumpkin seedlings have 2–3 sets of true leaves** (not the rounded seed leaves, but the larger, lobed ones that follow). At this stage:
+  * The plant is mature enough to handle sprays without stress
+  * The leaf surface is large enough to attract fungal spores
+  * You’re early enough to stop mildew _before_ it starts
+  * Spray in the **early morning** or **late evening** to avoid leaf burn
+
+
+## Natural Remedies for Powdery Mildew on Squash
+![home products that can be used to prevent and fight fungal disease ](https://ourcountrylife.com/wp-content/uploads/2025/06/home-ingredients-to-help-fight-powdery-mildew.jpg) Pin it
+If powdery mildew does appear, act fast. These **natural, homemade treatments** are garden-safe and surprisingly effective. Most should be reapplied every 7–10 days, especially after rain.
+### 1. Baking Soda Spray
+Creates an alkaline leaf surface that disrupts fungal growth.  
+**Mix:**
+  * 2 teaspoons baking soda
+  * 1 gallon of water
+  * ½ teaspoon liquid soap or horticultural oil (helps the spray stick)  
+Apply weekly at the first sign of infection.
+
+
+### 2. Milk Spray
+It sounds odd, but milk’s proteins and natural acids combat mildew.  
+**Mix:**
+  * 1 part milk to 2–4 parts water  
+Spray in the morning, once a week. Whole milk is best, but any kind will do.
+
+
+### 3. Neem Oil
+A favorite in organic gardening. Neem is both antifungal and insect-repellent.  
+**Mix according to label instructions** , and always spray in early morning or late evening to avoid sunburning your leaves.
+### 4. Hydrogen Peroxide
+Kills fungal spores and oxygenates the leaf surface.  
+**Mix:**
+  * 1 part 3% hydrogen peroxide
+  * 4 parts water  
+Spray every 3–5 days until symptoms subside.
+
+
+### 5. Apple Cider Vinegar Spray
+Its acidity halts spore germination.  
+**Mix:**
+  * 1 part ACV
+  * 4 parts water  
+Apply carefully—too strong, and it can damage leaves.
+
+
+### 6. Garlic Spray
+Natural sulfur compounds in garlic have antifungal effects.  
+**Instructions:** Blend 2–3 garlic cloves with 1 quart of water, strain, and spray.
+### 7. Onion Spray
+Similar to garlic, onions contain sulfur. Blend, strain, and spray weekly.
+### 8. Potassium Bicarbonate Spray
+Stronger than baking soda and safe for plants.  
+**Mix:** 1 tablespoon potassium bicarbonate per 1 gallon of water.
+### 9. Tea Tree Oil Spray
+Powerful and fragrant.  
+**Mix:**
+  * 1 teaspoon tea tree oil
+  * 1 cup warm water
+  * 1 teaspoon dish soap  
+Apply weekly as needed.
+
+
+![close up of powdery mildew on a pumpkin leaf](https://ourcountrylife.com/wp-content/uploads/2025/06/fungal-disease-known-as-powdery-mildew-on-pumpkin-leaf.jpg) Pin it
+## Commercial Treatments for Severe Powdery Mildew
+If your squash plants are in really bad shape, it might be time to bring out the big guns. Here are the top commercial options that get the job done. Do it as a last resort and with caution.
+###  ![🛠](https://s.w.org/images/core/emoji/16.0.1/svg/1f6e0.svg) Copper-Based Fungicides
+Kills spores on contact. Still organic-compliant, but use with pollinator safety in mind. ![⚠️](https://s.w.org/images/core/emoji/16.0.1/svg/26a0.svg)It’s effective but toxic to bees and can be harmful if mishandled. If you choose to use it, apply it carefully and only when other methods have failed.
+###  ![🛠](https://s.w.org/images/core/emoji/16.0.1/svg/1f6e0.svg) Milstop Foliar Spray
+Contains potassium bicarbonate and sulfur to stop fungal growth and raise leaf pH.
+###  ![🛠](https://s.w.org/images/core/emoji/16.0.1/svg/1f6e0.svg) Actinovate Fungicide
+Biological control using beneficial microbes that crowd out powdery mildew spores.
+###  ![🛠](https://s.w.org/images/core/emoji/16.0.1/svg/1f6e0.svg) Phyton 27
+A systemic fungicide with copper sulfate pentahydrate. Creates a protective shield on foliage.
+###  ![🛠](https://s.w.org/images/core/emoji/16.0.1/svg/1f6e0.svg) Plant Guardian Systemic Fungicide
+Moves through plant tissue, offering internal protection against fungal diseases.
+Pro tip: Always follow label directions, and test new sprays on a small area first.
+## FAQ: Powdery Mildew on Squash
+### What causes powdery mildew on squash?
+Airborne fungal spores settle on leaves and grow in warm, humid conditions—especially when airflow is poor and leaves stay wet.
+### Is it safe to eat squash from a plant with powdery mildew?
+Yes. The fruit is perfectly safe to eat as long as it looks healthy. Just wash it well before using.
+### Can powdery mildew spread to other garden plants?
+Yes. While most strains are plant-specific, some can jump to cucumbers, melons, and even ornamental plants like roses or zinnias.
+### Will powdery mildew kill my squash?
+Not right away, but it weakens the plant, slows growth, and reduces yields. Severe cases can cause early die-off.
+### What’s the most effective natural spray?
+Baking soda, potassium bicarbonate, and milk sprays are the top contenders. They’re all affordable, easy to make, and safe for organic gardens.
+### How can I stop powdery mildew from returning next season?
+  * Rotate crops
+  * Clean up garden debris in fall
+  * Avoid overhead watering
+  * Prune and space plants for airflow
+  * Start preventative sprays early
+
+
+![pumpkin patch that would benefit from pruning to help with powdery mildew](https://ourcountrylife.com/wp-content/uploads/2025/06/garden-with-pumkin-patch-in-need-of-thinning-to-control-powedery-mildew.jpg) Pin it
+Powdery mildew may be frustrating, but it’s not a death sentence for your garden. Whether you go with milk and baking soda or reach for neem oil and copper fungicide, there are plenty of ways to manage—and even prevent—this pesky garden invader.
+By staying observant and acting early, you can keep your squash patch vibrant, productive, and fungus-free. That’s what we call **simple living![❤️](https://s.w.org/images/core/emoji/16.0.1/svg/2764.svg) country style**—working with nature, not against it..
+**![📌](https://s.w.org/images/core/emoji/16.0.1/svg/1f4cc.svg)Pin this post** for your garden troubleshooting board and share your favorite remedy in the comments. Got a quirky solution your grandma swears by? I want to hear it.
+## More Posts You Might Enjoy
+  * [Curled Tomato Plant Leaves? Tips on How to Correct](https://ourcountrylife.com/curled-tomato-plant-leaves-tips-on-how-to-correct/)  
+
+  * [10 Gardening Secrets Every Gardener Should Know](https://ourcountrylife.com/ten-gardening-secrets-to-success/)  
+
+  * [Common Garden Pests and How to Get Rid of Them Naturally](https://ourcountrylife.com/common-garden-pests-natural-solutions/)  
+
+
+
+## Pin and Save for Later!
+![](https://ourcountrylife.com/wp-content/uploads/2023/08/POF7141.jpg) Pin it
+![Yvonne with text that reads thank you for reading my post and let me know your thoughts. I appreciate your support by following and liking my posts on social media. Please rate my recipes if try them.](https://ourcountrylife.com/wp-content/uploads/2025/04/Like-my-post-2.0.jpg) Pin it
+## Get our FREE Holiday Baking  
+Pantry Checklist
+Send me the checklist
+We respect your privacy. Unsubscribe at anytime.
+[Built with Kit](https://kit.com/features/forms?utm_campaign=poweredby&utm_content=form&utm_medium=referral&utm_source=dynamic)
+Filed Under: [All Blog Posts](https://ourcountrylife.com/category/all-blog-posts/), [Gardening](https://ourcountrylife.com/category/gardening-and-garlic/)
+[Previous Post: « How to Decrystallize Raw Honey (Without Destroying the Nutrients)](https://ourcountrylife.com/how-to-decrystallize-raw-honey/)
+[Next Post: How Much Water Does A Garden Really Need? A Simple Guide »](https://ourcountrylife.com/how-much-to-water-a-garden/)
+## Reader Interactions
+### Leave a Reply [Cancel reply](https://ourcountrylife.com/powdery-mildew-the-dirty-truth-about-your-garden-squash-and-how-to-fix-it/#respond)
+Your email address will not be published. Required fields are marked *
+Recipe Rating Recipe Rating   
+  
+  
+  
+  
+
+Comment *
+Name *
+Email *
+Website
+Save my name, email, and website in this browser for the next time I comment.
+Δ
+## Primary Sidebar
+### Search
+Search this websiteGo
+### Follow Us!
+  * [Facebook](http://https//www.facebook.com/our.country.life.idaho)
+  * [Instagram](https://instagram.com/ourcountrylife_idaho/)
+  * [Pinterest](https://www.pinterest.com/OurCountryLifeIdaho/)
+
+
+![Yvonne from our country life](https://ourcountrylife.com/wp-content/uploads/2024/06/Finals-118-150x150.jpg)
+### Hi, I am Yvonne, the blogger of Our Country Life.
+I am dedicated to sharing my passions:
+  * **Home cooking**
+  * **Gardening**
+  * **Raising animals**
+  * **Country Living**
+
+
+Together, let’s embrace the charm of old-fashioned living. You’ll be amazed at how fulfilling it can be!
+[Learn more about Our Country Life here!](https://ourcountrylife.com/about-let-me-introduce-myself/)
+  * [About Me](https://ourcountrylife.com/about-let-me-introduce-myself/)
+  * [Contact Us](https://ourcountrylife.com/contact-me/)
+  * [Privacy Policy and Disclosures](https://ourcountrylife.com/privacy-policy-and-disclosures/)
+  * [Home – Our Country Life](https://ourcountrylife.com/)
+  * [Subscriber Printable Library](https://ourcountrylife.com/printable-library/)
+  * [Recipe Index](https://ourcountrylife.com/recipe-index/)
+
+
+Copyright © 2025 · [Niche Theme](https://niche.bloggingwithvictoria.com/)
+[](javascript:; "Close")[](javascript:; "Next")[](javascript:; "Previous")
+
+
+================================================================================
+
+## Source 3: https://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm
+Match Score: 0.7142857142857143
+
+[ ![Gardening Know How](https://cdn.mos.cms.futurecdn.net/flexiimages/czd1rwuhjv1702388358.svg) Gardening Know How ](https://www.gardeningknowhow.com)
+× Search
+  * [ ](https://www.gardeningknowhow.com)
+  * [ Flowers & Foliage ](https://www.gardeningknowhow.com/ornamental) Flowers & Foliage 
+    *       * Flowers & Foliage Flowers & Foliage 
+        * [View all Flowers & Foliage](https://www.gardeningknowhow.com/ornamental)
+        * [Flowers](https://www.gardeningknowhow.com/ornamental/flowers)
+        * [Foliage](https://www.gardeningknowhow.com/ornamental/foliage)
+        * [Trees](https://www.gardeningknowhow.com/ornamental/trees)
+        * [Shrubs](https://www.gardeningknowhow.com/ornamental/shrubs)
+        * [Bulbs](https://www.gardeningknowhow.com/ornamental/bulbs)
+        * [Cacti & Succulents](https://www.gardeningknowhow.com/ornamental/cacti-succulents)
+        * [Groundcover](https://www.gardeningknowhow.com/ornamental/groundcover)
+        * [Fungus](https://www.gardeningknowhow.com/ornamental/fungus-lichen)
+        * [Vines](https://www.gardeningknowhow.com/ornamental/vines)
+        * [Water plants](https://www.gardeningknowhow.com/ornamental/water-plants)
+  * [ Fruit & Vegetables ](https://www.gardeningknowhow.com/edible) Fruit & Vegetables 
+    *       * Fruit & Vegetables Fruit & Vegetables 
+        * [View all Fruit & Vegetables](https://www.gardeningknowhow.com/edible)
+        * [Vegetables](https://www.gardeningknowhow.com/edible/vegetables)
+        * [Fruits](https://www.gardeningknowhow.com/edible/fruits)
+        * [Grains](https://www.gardeningknowhow.com/edible/grains)
+        * [Herbs](https://www.gardeningknowhow.com/edible/herbs)
+        * [Nut trees](https://www.gardeningknowhow.com/edible/nut-trees)
+  * [ Houseplants ](https://www.gardeningknowhow.com/houseplants)
+  * [ Problems ](https://www.gardeningknowhow.com/plant-problems) Problems 
+    *       * Problems Problems 
+        * [View all Problems](https://www.gardeningknowhow.com/plant-problems)
+        * [Disease](https://www.gardeningknowhow.com/plant-problems/disease)
+        * [Pests](https://www.gardeningknowhow.com/plant-problems/pests)
+        * [Weeds](https://www.gardeningknowhow.com/plant-problems/weeds)
+        * [Environmental](https://www.gardeningknowhow.com/plant-problems/environmental)
+  * [ Regional Gardening ](https://www.gardeningknowhow.com/garden-how-to/garden-by-region) Regional Gardening 
+    *       * Regional Gardening Regional Gardening 
+        * [View all Regional Gardening](https://www.gardeningknowhow.com/garden-how-to/garden-by-region)
+        * [Garden by Region](https://www.gardeningknowhow.com/garden-how-to/garden-by-region)
+        * [Garden by Zone](https://www.gardeningknowhow.com/garden-how-to/gardening-by-zone)
+        * [Planting Zones](https://www.gardeningknowhow.com/garden-how-to/planting-zones)
+  * More 
+    * [ Sustainable Gardening ](https://www.gardeningknowhow.com/garden-how-to/beneficial) Sustainable Gardening 
+      *         * Sustainable Gardening Sustainable Gardening 
+          * [View all Sustainable Gardening](https://www.gardeningknowhow.com/garden-how-to/beneficial)
+          * [Organic Gardens](https://www.gardeningknowhow.com/special/organic)
+          * [Water-Wise Gardening](https://www.gardeningknowhow.com/special/xeriscape)
+    * [ How To ](https://www.gardeningknowhow.com/garden-how-to) How To 
+      *         * How To How To 
+          * [View all How To](https://www.gardeningknowhow.com/garden-how-to)
+          * [Specialty Gardens](https://www.gardeningknowhow.com/special)
+          * [Gardening Tips](https://www.gardeningknowhow.com/garden-how-to/info)
+          * [Garden Design](https://www.gardeningknowhow.com/garden-how-to/design)
+          * [Projects](https://www.gardeningknowhow.com/garden-how-to/projects)
+          * [Lawn Care](https://www.gardeningknowhow.com/lawn-care)
+          * [Composting](https://www.gardeningknowhow.com/composting)
+          * [Mulch](https://www.gardeningknowhow.com/garden-how-to/mulch)
+          * [Propagation](https://www.gardeningknowhow.com/garden-how-to/propagation)
+          * [Soil & Fertilizers](https://www.gardeningknowhow.com/garden-how-to/soil-fertilizers)
+          * [Tools](https://www.gardeningknowhow.com/garden-how-to/tools)
+    * [ Shopping ](https://www.gardeningknowhow.com/tag/shopping)
+    * [Gardening Videos](https://www.gardeningknowhow.com/tag/gardening-videos)
+    * [Learning Channel](http://learn.gardeningknowhow.com)
+    * [eBook and Short Courses](https://learn.gardeningknowhow.com/collections/ebooks)
+    * [Ideas & Inspiration](https://www.gardeningknowhow.com/ideas-inspiration)
+    * [About Us](https://www.gardeningknowhow.com/about-us)
+    * [Advertise](https://www.gardeningknowhow.com/advertising-on-gkh)
+    * [Subscribe](https://www.gardeningknowhow.com/newsletter)
+    * [Garden For Good](https://www.gardeningknowhow.com/tag/community-garden)
+    * [Ask an Expert](https://questions.gardeningknowhow.com/)
+    * [Just for Fun](https://www.gardeningknowhow.com/specialty)
+
+
+* [ Sign up to our newsletter Newsletter ](https://www.gardeningknowhow.com/newsletter)
+[ ](https://www.facebook.com/gardeningknowhow) [ ](https://www.pinterest.co.uk/gardenknowhow/) [ ](https://www.youtube.com/channel/UCopsQS1uQhnxUbhVaAvqRmA?sub_confirmation=1) [ ](https://www.instagram.com/gardeningknowhow/)
+Don't miss these
+[ ![fiddle leaf fig with yellow leaf ](https://cdn.mos.cms.futurecdn.net/md5mqHoHk5ZnHdkgnqw8Nf.jpg) Houseplants 6 Reasons Why Your Houseplant Leaves Are Turning Yellow – And How to Fix Them ](https://www.gardeningknowhow.com/houseplants/why-your-houseplant-leaves-are-turning-yellow "6 Reasons Why Your Houseplant Leaves Are Turning Yellow – And How to Fix Them")
+[ ![Pink flowers of Christmas cactus Schlumbergera x buckleyi](https://cdn.mos.cms.futurecdn.net/PYDDAiLMK6KRG2uoRt8G9m.jpg) Christmas Cactus Christmas Cactus Care: How to Grow and Make Schlumbergera Bloom Indoors ](https://www.gardeningknowhow.com/ornamental/cacti-succulents/christmas-cactus/advice-for-christmas-cactus-care.htm "Christmas Cactus Care: How to Grow and Make Schlumbergera Bloom Indoors")
+[ ![cyclamen drooping on windowsill](https://cdn.mos.cms.futurecdn.net/oJEtoqi846se6c8G6mboTL.jpg) Houseplants Why Your Cyclamen Is Suddenly Drooping – and the Simple Fixes That Bring It Back, Fast ](https://www.gardeningknowhow.com/houseplants/cyclamen/drooping-cyclamen-plants.htm "Why Your Cyclamen Is Suddenly Drooping – and the Simple Fixes That Bring It Back, Fast")
+[ ![Propagation of cutting in water](https://cdn.mos.cms.futurecdn.net/byjGqRvFtYg8a4DcyVjRPC.jpg) Plant Propagation Avoid These Propagation Pitfalls: 6 Reasons Your Cuttings Are Conking Out ](https://www.gardeningknowhow.com/garden-how-to/propagation/plant-cutting-propagation-mistakes "Avoid These Propagation Pitfalls: 6 Reasons Your Cuttings Are Conking Out")
+[ ![A woman holding a potted monstera plant stares into the camera](https://cdn.mos.cms.futurecdn.net/NB4RxJEKjJo7BSxtMuKww4.jpg) Herbs I Was Losing the Battle With Houseplant Pests – Until I Started Growing These Herbs Beside Them ](https://www.gardeningknowhow.com/edible/herbs/pest-repellant-herbs-indoors "I Was Losing the Battle With Houseplant Pests – Until I Started Growing These Herbs Beside Them")
+[ ![Beautiful hydrangea flowers in garden, showing shades of blue, purple, and pink](https://cdn.mos.cms.futurecdn.net/hCw4EtVQRqPoQqwcPryZK8.jpg) Hydrangeas Hydrangea Care Made Easy: Your Complete Guide for Stunning Blooms All Season Long ](https://www.gardeningknowhow.com/ornamental/shrubs/hydrangea/growing-hydrangeas-hydrangea-care-guide.htm "Hydrangea Care Made Easy: Your Complete Guide for Stunning Blooms All Season Long")
+[ ![A woman sprays a houseplant with a spray bottle](https://cdn.mos.cms.futurecdn.net/VSnSU3Dfkm6NoFRXtEJedT.jpg) Houseplants Winter Is the Most Important Time to Clean Houseplant Leaves – My Homemade Spray Makes Them Shine and Also Repels Pests ](https://www.gardeningknowhow.com/houseplants/-homemade-houseplant-shine-spray "Winter Is the Most Important Time to Clean Houseplant Leaves – My Homemade Spray Makes Them Shine and Also Repels Pests")
+[ ![A richly planted flower garden in high summer containing delphiniums, buddleia and roses.](https://cdn.mos.cms.futurecdn.net/E8Hu7ZAtBip4A3WDigjE7Y.jpg) Shrubs This Popular Shrub is Hugely Invasive if You Get it Wrong – Here’s What to Know Before You Buy One at the Garden Center ](https://www.gardeningknowhow.com/ornamental/shrubs/butterfly-bush-invasive "This Popular Shrub is Hugely Invasive if You Get it Wrong – Here’s What to Know Before You Buy One at the Garden Center")
+[ ![Houseplants in a room with a piano](https://cdn.mos.cms.futurecdn.net/WB6zAPkRDpE8ShyddakAMR.jpg) Houseplants As an Indoor Gardening Expert, I Do These 7 Things Every Fall to Save My Houseplants From Seasonal Stress ](https://www.gardeningknowhow.com/houseplants/save-houseplants-from-fall-seasonal-stress "As an Indoor Gardening Expert, I Do These 7 Things Every Fall to Save My Houseplants From Seasonal Stress")
+[ ![Brown hydrangeas in fall](https://cdn.mos.cms.futurecdn.net/nSPziCsBm96vsS2n3CLurS.jpg) Hydrangeas These 2 Mistakes You Make in Fall Can Ruin Your Hydrangea Blooms Next Summer – Here's How to Avoid Them ](https://www.gardeningknowhow.com/ornamental/hydrangea/these-mistakes-you-make-in-fall-can-ruin-your-hydrangea-blooms-next-summer "These 2 Mistakes You Make in Fall Can Ruin Your Hydrangea Blooms Next Summer – Here's How to Avoid Them")
+[ ![houseplant showing signs of wilting and yellowing](https://cdn.mos.cms.futurecdn.net/ciuzkvBHFgfdCHv6CggLtc.jpg) Problems Is Your Plant Dying or Just Taking a Nap? 5 Signs Plants Are Dormant – and When to Act ](https://www.gardeningknowhow.com/plant-problems/is-your-plant-dying-or-just-going-dormant "Is Your Plant Dying or Just Taking a Nap? 5 Signs Plants Are Dormant – and When to Act")
+[ ![A pot of ivy sits on a bathroom sink](https://cdn.mos.cms.futurecdn.net/yVMnE3ypacGsjthxcRFfsC.jpg) Houseplants I Added This Houseplant to My Bathroom, and it’s Solved My Humidity and Mold Problems ](https://www.gardeningknowhow.com/houseplants/houseplant-to-combat-mold-and-humidity "I Added This Houseplant to My Bathroom, and it’s Solved My Humidity and Mold Problems")
+[ ![Freshly harvested garlic bulbs](https://cdn.mos.cms.futurecdn.net/Hpu7HArzGyK3Upg8JQZioG.jpg) Garlic How to Grow Garlic at Home: The Easy Way to Bigger, Tastier Bulbs ](https://www.gardeningknowhow.com/edible/herbs/garlic/growing-garlic.htm "How to Grow Garlic at Home: The Easy Way to Bigger, Tastier Bulbs")
+[ ![Overwintering peppers indoors](https://cdn.mos.cms.futurecdn.net/tWNJjNr9usDV8Fo8BVT32c.jpg) Peppers Complete Guide: How to Overwinter Pepper Plants for Bigger Yields Next Year  ](https://www.gardeningknowhow.com/edible/vegetables/pepper/overwintering-peppers.htm "Complete Guide: How to Overwinter Pepper Plants for Bigger Yields Next Year ")
+[ ![Gardener harvests gladiolus flowers](https://cdn.mos.cms.futurecdn.net/KohuisoLFPtcMqA6RTHKXM.jpg) Bulbs Ultimate Guide: How to Preserve and Store Gladiolus Bulbs for Spectacular Flowers Next Summer ](https://www.gardeningknowhow.com/ornamental/bulbs/gladiola/storing-gladiola-corms.htm "Ultimate Guide: How to Preserve and Store Gladiolus Bulbs for Spectacular Flowers Next Summer")
+Trending
+  * [Best Black Friday Gardening Deals!](https://www.gardeningknowhow.com/garden-how-to/lifestyle/black-friday-sales-deals)
+  * [These Plants Are Toxic to Your Dog](https://www.gardeningknowhow.com/ornamental/flowers/plants-toxic-for-dogs)
+  * [Never Waste Potting Soil](https://www.gardeningknowhow.com/garden-how-to/soil-fertilizers/how-to-reuse-potting-soil-make-it-like-new)
+  * [5 Surprising Poinsettia Secrets ▶️](https://youtu.be/uZYZYdrH6mo)
+
+
+  1. [Home](https://www.gardeningknowhow.com)
+  2. [Edible Gardens](https://www.gardeningknowhow.com/edible)
+  3. [Vegetables](https://www.gardeningknowhow.com/edible/vegetables)
+  4. [Squash](https://www.gardeningknowhow.com/edible/vegetables/squash)
+
+
+# Powdery Mildew Control On Squash: Treating Powdery Mildew In Squash Plants
+  * [ ](https://www.facebook.com/sharer/sharer.php?u=https://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm)
+  * [ ](whatsapp://send?text=Powdery%20Mildew%20Control%20On%20Squash:%20Treating%20Powdery%20Mildew%20In%20Squash%20Plantshttps://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm?fwa)
+  * [ ](https://pinterest.com/pin/create/link/?url=https://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm&media=https://cdn.mos.cms.futurecdn.net/hgP39AtEzvPBjt6o9zMK7W.jpg)
+  * [ Sign up to our newsletter Newsletter ](https://www.gardeningknowhow.com/newsletter)
+
+
+When you purchase through links on our site, we may earn an affiliate commission. [Here’s how it works](https://futureplc.com/terms-conditions/). 
+![Powdery Mildew On Squash Plant Leaves](https://cdn.mos.cms.futurecdn.net/hgP39AtEzvPBjt6o9zMK7W.jpg)
+squash pm
+(Image credit: vadimgouida)
+![Amy Grant's avatar](https://cdn.mos.cms.futurecdn.net/EutXFFxo99dtsXAfvYaDmG-200-80.jpeg)
+By [Amy Grant](https://www.gardeningknowhow.com/author/amy-grant)
+last updated June 14, 2021
+in [Features](https://www.gardeningknowhow.com/features)
+We often have the perfect storm of summer weather conditions to contribute to a severe infection of powdery mildew on squash, specifically our [butternut](https://www.gardeningknowhow.com/edible/vegetables/squash/growing-butternut-squash.htm) and [spaghetti squash](https://www.gardeningknowhow.com/edible/vegetables/squash/growing-spaghetti-squash.htm). The squash leaves with mildew die back, exposing the fruit to sunscald at its formative stage. It's not uncommon for squash leaves to have powdery mildew, but since it affects yield, how can you go about treating powdery mildew in squash? Read on to learn more.
+[](https://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm)
+## Squash with Powdery Mildew
+[Powdery mildew](https://www.gardeningknowhow.com/plant-problems/disease/get-the-cure-for-powdery-mildew.htm) spreads rapidly and can travel a long distance. In addition to [squash plants](https://www.gardeningknowhow.com/edible/vegetables/squash/tips-for-growing-squash.htm), it may afflict any number of veggies, including:
+  * [Artichokes](https://www.gardeningknowhow.com/edible/vegetables/artichoke/growing-artichokes.htm)
+  * [Cucumbers](https://www.gardeningknowhow.com/edible/vegetables/cucumber/tips-for-growing-cucumbers.htm)
+  * [Eggplant](https://www.gardeningknowhow.com/edible/vegetables/eggplant/growing-eggplant.htm)
+  * [Lettuce](https://www.gardeningknowhow.com/edible/vegetables/lettuce/growing-lettuce.htm)
+  * [Melons](https://www.gardeningknowhow.com/edible/fruits/melons/growing-melons.htm)
+  * [Parsnips](https://www.gardeningknowhow.com/edible/vegetables/parsnips/how-to-grow-parsnips.htm)
+  * [Peas](https://www.gardeningknowhow.com/edible/vegetables/peas/how-grow-peas.htm)
+  * [Radishes](https://www.gardeningknowhow.com/edible/vegetables/radish/tips-how-plant-radish.htm)
+  * [Tomatoes](https://www.gardeningknowhow.com/edible/vegetables/tomato/tips-for-growing-tomatoes.htm)
+  * [Turnips](https://www.gardeningknowhow.com/edible/vegetables/turnip/turnips-growing.htm)
+
+[](https://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm)
+However, there is a different species of powdery mildew that attacks each different veggie. In the case of [cucurbits](https://www.gardeningknowhow.com/edible/vegetables/vgen/cucurbit-plant-information.htm), there are three different fungal species responsible for causing powdery mildew: _Podosphaera xanthii_ , _Golovinomyces cucurbitacearum_ , and _Golovinomyces orontii_. Contrary to what you might think, powdery mildew on squash is not prevalent during wet growing seasons. In fact, moist conditions are not necessary at all to foster this fungus, and it quite likes it hot. Hence, the aforementioned “perfect storm” is an unusually dry, hot summer. So how do you identify powdery mildew in squash? This disease is fairly obvious in appearance. It appears on older leaves first, as reddish-brown spots. At the onset, the disease can only be identified via microscope, but quickly it will become apparent as it rapidly spreads to create white, mildew-covered leaves, petioles, and stems. This powdery mycelium makes the leaves appear to have been dipped in talc. The leaves lose their normal dark green hue, turn pale yellow, then brown, and finally shrivel, leaving the squash exposed to sunburn. Conidia (spores) are rapidly produced in the powdery mycelium and any wind or air movement carries them to adjacent plants and leaves as well as off to plants situated even farther away. In fact, it only takes three to seven days from initial infection to appearance of symptoms. Powdery mildew thrives in dense plantings, shaded to low light exposure and high relative humidity. Infection can occur anywhere between 50-90 F. (10-32 C.), but it favors warmer temps up to 80 F. (26 C.), but not over 100 F. (37 C.). Also, powdery mildew in cucurbits is spread because the disease overwinters and is spread to successive generations of squash.
+You may like 
+  * [ ![houseplant being sprayed to prevent pest infection](https://cdn.mos.cms.futurecdn.net/BQ2v5MoTHrm4wD6UDdEwD6-1280-80.jpg) Houseplant Pests Are Creeping Indoors Right Now, So Act Fast! Here’s How to Stop the November Bug Invasion ](https://www.gardeningknowhow.com/houseplants/november-houseplant-pests-stop-the-winter-bug-invasion)
+  * [ ![Gardener cleans up leaves to prevent overwintering bugs](https://cdn.mos.cms.futurecdn.net/PQFwegDjQcYMkCXU635tLh-1280-80.jpg) How to Stop Overwintering Bugs – and Keep Them From Coming Back Next Year ](https://www.gardeningknowhow.com/plant-problems/insects/how-to-stop-overwintering-bugs)
+  * [ ![mushrooms growing on garden lawn](https://cdn.mos.cms.futurecdn.net/gS6UttfJKrKhg7eoQVSaom-1280-80.jpg) Don’t Panic if You See Mushrooms in the Garden – They Can Help You Unearth Fascinating Soil Health Secrets ](https://www.gardeningknowhow.com/ornamental/fungus-lichen/what-mushrooms-in-garden-beds-and-lawns-say-about-soil-health)
+
+[](https://www.gardeningknowhow.com/edible/vegetables/squash/powdery-mildew-in-squash.htm)
+## Powdery Mildew Control
+Along with the perfect storm of weather conditions, we no doubt aid and abet the disease. As mentioned above, the disease overwinters. [Practicing crop rotation](https://www.gardeningknowhow.com/edible/vegetables/vgen/rotating-vegetables.htm) will go a long way in preventing the spread of powdery mildew. Do not plant cucurbits in the same area for at least two years. We did not always practice crop rotation; I blame my other half. Additional management techniques for treating powdery mildew in squash are to [destroy any diseased plant debris](https://www.gardeningknowhow.com/garden-how-to/info/diseased-plant-disposal.htm), space plantings since a densely planted plot are more likely to be infected, and plant resistant varieties when possible. Also, keep the [garden free of weeds](https://www.gardeningknowhow.com/plant-problems/weeds/weed-control.htm). Powdery mildew control may also need to be combined with a timely application of a fungicide. When using fungicides, it's too late for them to be of any use once symptoms become rampant. Fungicides work by preventing infection of healthy foliage, so find the infection early. There are a number of organic options available as well as traditional fungal sprays.
+  * Sulfur and “Stylet” oil are effective products for powdery mildew control.
+  * Fixed [copper fungicides](https://www.gardeningknowhow.com/garden-how-to/info/what-is-copper-fungicide.htm) have also shown results in managing powdery mildew.
+  * [Neem oil](https://www.gardeningknowhow.com/plant-problems/pests/pesticides/neem-oil-uses.htm) is also an effective combatant for managing powdery mildew.
+
+
+Whatever you choose, remember the key is an early application, before the disease is readily apparent all over the foliage.
+Gardening tips, videos, info and more delivered right to your inbox!
+Sign up for the Gardening Know How newsletter today and receive a free copy of our e-book "How to Grow Delicious Tomatoes".
+Contact me with news and offers from other Future brandsReceive email from us on behalf of our trusted partners or sponsors By submitting your information you agree to the [Terms & Conditions](https://futureplc.com/terms-conditions/) and [Privacy Policy](https://futureplc.com/privacy-policy/) and are aged 16 or over.
+![Amy Grant](https://cdn.mos.cms.futurecdn.net/EutXFFxo99dtsXAfvYaDmG.jpeg)
+[Amy Grant](https://www.gardeningknowhow.com/author/amy-grant)
+Writer
+Amy Grant has been gardening for 30 years and writing for 15. A professional chef and caterer, Amy's area of expertise is culinary gardening.
+Read more
+[ ![houseplant being sprayed to prevent pest infection](https://cdn.mos.cms.futurecdn.net/BQ2v5MoTHrm4wD6UDdEwD6.jpg) Houseplants Houseplant Pests Are Creeping Indoors Right Now, So Act Fast! Here’s How to Stop the November Bug Invasion ](https://www.gardeningknowhow.com/houseplants/november-houseplant-pests-stop-the-winter-bug-invasion "Houseplant Pests Are Creeping Indoors Right Now, So Act Fast! Here’s How to Stop the November Bug Invasion")
+[ ![Gardener cleans up leaves to prevent overwintering bugs](https://cdn.mos.cms.futurecdn.net/PQFwegDjQcYMkCXU635tLh.jpg) Insects How to Stop Overwintering Bugs – and Keep Them From Coming Back Next Year ](https://www.gardeningknowhow.com/plant-problems/insects/how-to-stop-overwintering-bugs "How to Stop Overwintering Bugs – and Keep Them From Coming Back Next Year")
+  
+
+[ ![mushrooms growing on garden lawn](https://cdn.mos.cms.futurecdn.net/gS6UttfJKrKhg7eoQVSaom.jpg) Fungus & Lichen Don’t Panic if You See Mushrooms in the Garden – They Can Help You Unearth Fascinating Soil Health Secrets ](https://www.gardeningknowhow.com/ornamental/fungus-lichen/what-mushrooms-in-garden-beds-and-lawns-say-about-soil-health "Don’t Panic if You See Mushrooms in the Garden – They Can Help You Unearth Fascinating Soil Health Secrets")
+[ ![mushrooms being grown indoors with water mister](https://cdn.mos.cms.futurecdn.net/bPUsZ7xfpCQXiJCsSKvoGE.jpg) Fungus & Lichen Fall is a Great Time to Grow Gourmet Mushrooms – These 7 Easy Varieties Thrive in Damp Weather ](https://www.gardeningknowhow.com/ornamental/fungus-lichen/easiest-mushrooms-to-grow-in-fall "Fall is a Great Time to Grow Gourmet Mushrooms – These 7 Easy Varieties Thrive in Damp Weather")
+  
+
+Latest in Squash
+[ ![carnival squash fruits at harvest ](https://cdn.mos.cms.futurecdn.net/rbDYUyVYMQmnBcvtHwFiyc.jpg) Squash Move Over, Acorn Squash! Grow Carnival Squash Adored By Gardeners & Chefs  ](https://www.gardeningknowhow.com/edible/squash/grow-carnival-squash "Move Over, Acorn Squash! Grow Carnival Squash Adored By Gardeners & Chefs ")
+[ ![A collection of winter squash against a beige background](https://cdn.mos.cms.futurecdn.net/6mLqqFSWn2wQQWED4BY6d3.jpg) Squash 10 Common Types Of Squash Every Gardener Should Know ](https://www.gardeningknowhow.com/edible/squash/10-common-types-of-squash "10 Common Types Of Squash Every Gardener Should Know")
+  
+
+[ ![sweetest squash varieties Turk&#039;s Turban Delicata and Sweet Dumpling at harvest time](https://cdn.mos.cms.futurecdn.net/omH6fjHRZSXJfPAHHozjrk.jpg) Squash Sweetest Squash To Grow: 6 Best-Tasting Squash Varieties For Your Kitchen Garden ](https://www.gardeningknowhow.com/edible/vegetables/squash/sweetest-squash-varieties.htm "Sweetest Squash To Grow: 6 Best-Tasting Squash Varieties For Your Kitchen Garden")
+[ ![A squash that has been chewed up by animals](https://cdn.mos.cms.futurecdn.net/f96XTcM4T8xCxz7VUwgJUn.jpg) Squash What’s Eating My Squash? How To Protect Squash Plants ](https://www.gardeningknowhow.com/edible/vegetables/squash/animals-that-eat-squash.htm "What’s Eating My Squash? How To Protect Squash Plants")
+  
+
+Latest in Feature
+[ ![Homemade Christmas wreath](https://cdn.mos.cms.futurecdn.net/FAZKG9yShyiMbCakmEFvwa.jpg) Gardening How To My Husband Teaches Wreath-Making – His Failproof Method Turns Any Evergreen Scraps Into Holiday Magic ](https://www.gardeningknowhow.com/garden-how-to/failproof-christmas-wreath-diy-guide "My Husband Teaches Wreath-Making – His Failproof Method Turns Any Evergreen Scraps Into Holiday Magic")
+[ ![blooming redbud tree in yard](https://cdn.mos.cms.futurecdn.net/bHMVv8cWZPa7KuVvMFY9xi.jpg) Trees I've Been Writing About Trees for 20 Years, These Are the 5 Native Species I Recommend Everyone Plant in Their Own Yard ](https://www.gardeningknowhow.com/ornamental/trees/the-native-tree-species-i-recommend-to-everyone "I've Been Writing About Trees for 20 Years, These Are the 5 Native Species I Recommend Everyone Plant in Their Own Yard")
+  
+
+[ ![cup of sugar near miniature Christmas tree](https://cdn.mos.cms.futurecdn.net/2zdqamDdNLALzijPqWp4iY.jpg) Trees Does Sugar Water Really Keep Your Christmas Tree Fresh? Plus, the Simple Trick that Works Wonders and is Absolutely Free ](https://www.gardeningknowhow.com/ornamental/trees/should-you-use-sugar-water-for-christmas-tree-care "Does Sugar Water Really Keep Your Christmas Tree Fresh? Plus, the Simple Trick that Works Wonders and is Absolutely Free")
+[ ![Christmas trees and holiday decorations surround the Cross Hall during an advance tour of the 2025 White House Christmas decorations on December 01, 2025 in Washington, DC. The theme for this year&#039;s White House Christmas decorations is &quot;Home Is Where The Heart Is.&quot; \(Photo by Anna Moneymaker/Getty Images\)](https://cdn.mos.cms.futurecdn.net/nq2muzfQFo8R7wann5gMsj.jpg) Garden Trends This Sneaky Garland Hack Will Help You Recreate Melania Trump’s 2025 Christmas Decor (For Less) ](https://www.gardeningknowhow.com/ideas-inspiration/garden-trends/melania-trump-2025-christmas-decor "This Sneaky Garland Hack Will Help You Recreate Melania Trump’s 2025 Christmas Decor \(For Less\)")
+  
+
+Useful links
+stay in touch
+  * [About us](https://www.gardeningknowhow.com/about-us)
+  * [Contact us](https://www.gardeningknowhow.com/contact-us)
+  * [Job Opportunities](https://www.gardeningknowhow.com/job-opportunities)
+
+
+related
+  * [Advertise](https://www.gardeningknowhow.com/advertising-on-gkh)
+  * [Press](https://www.gardeningknowhow.com/press)
+  * [Shop](https://shop.gardeningknowhow.com/)
+
+
+Subscribe
+  * [Newsletter](https://www.gardeningknowhow.com/gardening-know-how-newsletter)
+
+
+[ Gardening Know How ](https://www.gardeningknowhow.com)
+  * [About Us](https://www.gardeningknowhow.com/about-us)
+  * [Contact Future's experts](https://futureplc.com/contact/)
+  * [Terms and Conditions](https://www.futureplc.com/terms-conditions/)
+  * [Privacy Policy](https://www.futureplc.com/privacy-policy/)
+  * [Cookie Policy](https://www.futureplc.com/cookies-policy/)
+  * [Do not sell or share my personal information](https://www.gardeningknowhow.com/privacy-portal)
+
+[ ![](https://cdn.mos.cms.futurecdn.net/flexiimages/mednnv697g1760357120.png) Add as a preferred source on Google ](https://google.com/preferences/source?q=https://www.gardeningknowhow.com)
+Gardening Know How is part of Future US Inc, an international media group and leading digital publisher. [Visit our corporate site](https://futureplc.com/). 
+© Future US, Inc. Full 7th Floor, 130 West 42nd Street, New York, NY 10036. 
+
+
+================================================================================
+
+## Source 4: https://gardenchick.com/is-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it/
+Match Score: 0.7111111111111111
+
+![Garden Chick photos](https://gardenchick.com/images/photo-collage-header.jpg)
+  * [Home](https://gardenchick.com/)
+  * [* Online Course *](https://gardenchick.thrivecart.com/the-no-fuss-garden/)
+  * [GC SHOP »](https://gardenchick.com/is-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it/)
+    * [T-Shirt Shop](https://gardenchick.com/tshirt-shop/)
+    * [Digital Downloads »](https://gardenchick.com/is-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it/)
+      * [Garden Allies eBook and Pest Control Journal](https://gardenchick.com/garden-allies-ebook/)
+      * [How to Harvest and Store Garden Vegetables](https://gardenchick.com/harvest-and-store-garden-vegetables-ebook/)
+      * [Herb Garden Guide (digital download)](https://gardenchick.com/herb-garden-guide/)
+  * [♥ GROW! with GC ♥](https://growingwithgardenchick.com)
+  * [GC Blog](https://gardenchick.com/)
+  * [Contact](https://gardenchick.com/contact/)
+
+
+# Is That Powdery Mildew on Your Squash Leaves? Here’s How to Tell (and What to Do About It)
+June 10, 2025 By [Karen Creel](https://gardenchick.com/author/gardenchick/)
+[![Share Button](https://static.hupso.com/share/buttons/share-medium.png)](https://www.hupso.com/share/)
+[![Twitter](https://static.hupso.com/share/img/services/24/twitter.png)](https://www.hupso.com/share/add.php?service=twitter&title=Is%2520That%2520Powdery%2520Mildew%2520on%2520Your%2520Squash%2520Leaves%253F%2520Here%2527s%2520How%2520to%2520Tell%2520%2528and%2520What%2520to%2520Do%2520About%2520It%2529&url=https%3A%2F%2Fgardenchick.com%2Fis-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it%2F)[![Facebook](https://static.hupso.com/share/img/services/24/facebook.png)](https://www.hupso.com/share/add.php?service=facebook&title=Is%2520That%2520Powdery%2520Mildew%2520on%2520Your%2520Squash%2520Leaves%253F%2520Here%2527s%2520How%2520to%2520Tell%2520%2528and%2520What%2520to%2520Do%2520About%2520It%2529&url=https%3A%2F%2Fgardenchick.com%2Fis-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it%2F)[![Pinterest](https://static.hupso.com/share/img/services/24/pinterest.png)](javascript:void\(0\))[![Linkedin](https://static.hupso.com/share/img/services/24/linkedin.png)](https://www.hupso.com/share/add.php?service=linkedin&title=Is%2520That%2520Powdery%2520Mildew%2520on%2520Your%2520Squash%2520Leaves%253F%2520Here%2527s%2520How%2520to%2520Tell%2520%2528and%2520What%2520to%2520Do%2520About%2520It%2529&url=https%3A%2F%2Fgardenchick.com%2Fis-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it%2F)[![StumbleUpon](https://static.hupso.com/share/img/services/24/stumbleupon.png)](https://www.hupso.com/share/add.php?service=stumbleupon&title=Is%2520That%2520Powdery%2520Mildew%2520on%2520Your%2520Squash%2520Leaves%253F%2520Here%2527s%2520How%2520to%2520Tell%2520%2528and%2520What%2520to%2520Do%2520About%2520It%2529&url=https%3A%2F%2Fgardenchick.com%2Fis-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it%2F)![Email](https://static.hupso.com/share/img/services/24/email.png)
+If you’ve ever walked out to your garden, looked at your squash or cucumber plants, and noticed white or silvery-looking spots on the leaves, you might immediately think “uh-oh, powdery mildew,” and reach for the spray bottle. But hold up—**not all white patches are cause for concern.**
+![](https://gardenchick.com/wp-content/uploads/2025/06/powdery-mildew.jpg)
+### First: Is It Really Powdery Mildew?
+**Many types of squash and cucumber leaves naturally have pale green veins, silvery patches, or light-colored speckling.** These markings are just part of the plant’s genetics and totally normal.
+So how do you tell the difference?
+![](https://gardenchick.com/wp-content/uploads/2025/06/Normal-Squash-Leave.jpg)
+####  ![✅](https://s.w.org/images/core/emoji/16.0.1/svg/2705.svg) Normal Leaf Markings:
+  * Even, symmetrical patterns that follow veins or cover most of the leaf surface
+  * Appear early in the plant’s growth and don’t spread rapidly
+  * Don’t rub off if you touch them
+  * No other symptoms (like yellowing, curling, or dying leaves)
+
+
+####  ![⚠️](https://s.w.org/images/core/emoji/16.0.1/svg/26a0.svg) Powdery Mildew:
+  * Starts as small white or gray powdery spots
+  * Usually appears on older/lower leaves first
+  * Spreads quickly over a few days
+  * Can be wiped or smudged with your fingers
+  * May cause leaves to yellow, curl, or drop off
+
+
+### What Causes Powdery Mildew?
+Powdery mildew is a fungal disease that thrives in classic summer conditions—**hot, dry days and humid nights.** You don’t need rain or wet leaves for it to show up.
+It’s most common when:
+  * Plants are too close together (poor airflow)
+  * There’s too much shade
+  * Humidity is high
+  * You’ve had powdery mildew in the garden before
+
+
+Cucumbers, squash, pumpkins, and melons are especially susceptible.
+### Natural Treatments That Work
+If you’ve confirmed it _is_ powdery mildew, don’t panic. It usually won’t kill the plant, but it can weaken it and reduce your harvest. The key is to act early and treat consistently.
+Here are four natural sprays that can help:
+####  ![🌿](https://s.w.org/images/core/emoji/16.0.1/svg/1f33f.svg) **Milk Spray**
+  * 1 part milk
+  * 2 parts water  
+Spray directly on affected leaves every 3–5 days. The milk reacts with sunlight to help kill the fungus.
+
+
+####  ![🧼](https://s.w.org/images/core/emoji/16.0.1/svg/1f9fc.svg) **Baking Soda Spray**
+  * 1 tablespoon baking soda
+  * 1/2 teaspoon mild liquid soap (like castile)
+  * 1 gallon water  
+Spray once or twice a week. This raises the leaf surface pH, making it less friendly for mildew.
+
+
+####  ![🌱](https://s.w.org/images/core/emoji/16.0.1/svg/1f331.svg) **Neem Oil Spray**
+  * 2 tablespoons neem oil
+  * 1 teaspoon mild soap
+  * 1 gallon water  
+Spray weekly in the early morning or evening. Neem works as both a fungicide and insect repellent.
+
+
+####  ![🍎](https://s.w.org/images/core/emoji/16.0.1/svg/1f34e.svg) **Apple Cider Vinegar Spray**
+  * 2 to 3 tablespoons apple cider vinegar
+  * 1 gallon water  
+Spray every few days to slow mildew growth. Vinegar lowers pH and discourages the spores.
+
+
+### How to Prevent Powdery Mildew
+  * ![✅](https://s.w.org/images/core/emoji/16.0.1/svg/2705.svg) Space your plants properly so air can move through them
+  * ![✅](https://s.w.org/images/core/emoji/16.0.1/svg/2705.svg) Water at the base, not overhead
+  * ![✅](https://s.w.org/images/core/emoji/16.0.1/svg/2705.svg) Prune older leaves to reduce overcrowding
+  * ![✅](https://s.w.org/images/core/emoji/16.0.1/svg/2705.svg) Grow resistant varieties if possible
+  * ![✅](https://s.w.org/images/core/emoji/16.0.1/svg/2705.svg) Rotate your crops from year to year
+
+
+Powdery mildew is one of those summer garden issues that most gardeners will deal with at some point—but it doesn’t have to ruin your garden. When you catch it early and use simple natural sprays, you can manage it and keep your plants healthy through the season.
+Happy Gardening
+Karen
+Filed Under: [Garden Tips](https://gardenchick.com/category/garden-tips-2/) Tagged With: [common vegetable disease](https://gardenchick.com/tag/common-vegetable-disease/), [cucumber diseases](https://gardenchick.com/tag/cucumber-diseases/), [organic gardening](https://gardenchick.com/tag/organic-gardening/), [powdery mildew](https://gardenchick.com/tag/powdery-mildew/), [preventing garden disease](https://gardenchick.com/tag/preventing-garden-disease/), [squash diseases](https://gardenchick.com/tag/squash-diseases/)
+[« Why Your Tomato Plants Struggle in Summer Heat (And How to Fix It)](https://gardenchick.com/why-your-tomato-plants-struggle-in-summer-heat-and-how-to-fix-it/)
+[Roly Poly Bugs in the Vegetable Garden »](https://gardenchick.com/roly-poly-bugs-in-the-vegetable-garden/)
+  
+[![facebook](https://gardenchick.com/images/facebook-new.png)](https://www.facebook.com/TheGardenchick) [![Instagram](https://gardenchick.com/images/instagram-new.png)](https://www.instagram.com/TheGardenchick/) [![Pinterest](https://gardenchick.com/images/pinterest-new.png)](http://www.pinterest.com/KarenCreel/) [![contact me](https://gardenchick.com/images/contact-new.png)](https://gardenchick.com/contact)
+![](https://gardenchick.com/images/newsletter-header.jpg)  
+  
+We promise not to send weeds (or spam). Plus, receive my FREE ebook on attracting beneficial insects to your garden!
+#### Follow my Blog!
+Enter your email address to follow my blog and receive notifications of new posts by email.
+Email Address 
+Subscribe 
+Join 138 other subscribers 
+#### Recent Posts
+  * [Winter Vegetable Recipe Using Your Cool-Season Garden Harvest](https://gardenchick.com/winter-vegetable-recipe-using-your-cool-season-garden-harvest/) December 2, 2025
+  * [Why Your First Frost Date Matters More than Your Garden Zone](https://gardenchick.com/why-your-first-frost-date-matters-more-than-your-garden-zone/) November 30, 2025
+  * [How to Create a Fun Family Christmas Movie Night (Free Printable Tickets + Bucket List)](https://gardenchick.com/how-to-create-a-fun-family-christmas-movie-night-free-printable-tickets-bucket-list/) November 24, 2025
+  * [How to Use an In-Ground Worm Composting Bin in Your Raised Beds (Easy Red Wiggler Guide)](https://gardenchick.com/how-to-use-an-in-ground-worm-composting-bin-in-your-raised-beds-easy-red-wiggler-guide/) November 24, 2025
+  * [How to Make Leaf Mold for Healthy Soil: The Easiest Fall Garden Project](https://gardenchick.com/how-to-make-leaf-mold-for-healthy-soil-the-easiest-fall-garden-project/) November 18, 2025
+  * [What To Do With Your Annual Flowers in Pots Now That the Season Is Over](https://gardenchick.com/what-to-do-with-your-annual-flowers-in-pots-now-that-the-season-is-over/) November 18, 2025
+  * [How to Use Garden Downtime to Plan Your Best Vegetable Garden Yet](https://gardenchick.com/how-to-use-garden-downtime-to-plan-your-best-vegetable-garden-yet/) November 10, 2025
+  * [How to Make Fragrant Herb Posies from Your Garden](https://gardenchick.com/how-to-make-fragrant-herb-posies-from-your-garden/) November 9, 2025
+  * [Goodbye Tiller, Hello Raised Beds!](https://gardenchick.com/goodbye-tiller-hello-raised-beds/) November 3, 2025
+  * [Cold, Rainy, and Short on Sun? You Can Still Grow a Garden](https://gardenchick.com/cold-rainy-and-short-on-sun-you-can-still-grow-a-garden/) November 2, 2025
+
+
+#### Archives
+Archives Select Month December 2025 (1) November 2025 (9) October 2025 (7) September 2025 (4) August 2025 (8) July 2025 (11) June 2025 (12) May 2025 (8) April 2025 (12) March 2025 (11) February 2025 (10) January 2025 (11) December 2024 (13) November 2024 (8) October 2024 (8) September 2024 (9) August 2024 (5) July 2024 (4) June 2024 (2) May 2024 (1) April 2024 (2) March 2024 (4) February 2024 (1) January 2024 (4) December 2023 (3) October 2023 (2) September 2023 (2) August 2023 (2) June 2023 (3) May 2023 (6) April 2023 (5) March 2023 (4) February 2023 (3) January 2023 (2) December 2022 (2) November 2022 (4) October 2022 (2) September 2022 (7) August 2022 (4) July 2022 (2) June 2022 (3) May 2022 (1) April 2022 (1) March 2022 (2) January 2022 (1) November 2021 (1) October 2021 (2) August 2021 (1) May 2021 (1) April 2021 (1) February 2021 (1) January 2021 (2) December 2020 (1) August 2020 (1) March 2020 (2) February 2020 (1) January 2020 (1) December 2019 (4) November 2019 (1) October 2019 (1) August 2019 (1) July 2019 (3) April 2019 (1) March 2019 (1) February 2019 (2) January 2017 (1) December 2016 (1) November 2016 (3) October 2016 (3) September 2016 (7) August 2016 (7) July 2016 (3) April 2016 (4) March 2016 (4) February 2016 (3) January 2016 (8) December 2015 (7) November 2015 (7) October 2015 (6) September 2015 (4) August 2015 (9) July 2015 (7) June 2015 (7) May 2015 (6) April 2015 (7) March 2015 (5) February 2015 (3) January 2015 (3) December 2014 (1) November 2014 (3) October 2014 (6) September 2014 (3) August 2014 (3) July 2014 (1) July 2013 (3) June 2013 (3) April 2013 (1) March 2013 (3) February 2013 (1) January 2013 (3) December 2012 (2) August 2012 (1) July 2012 (2) May 2012 (9) March 2012 (1) February 2012 (7) January 2012 (7) December 2011 (2) October 2011 (5) August 2011 (3) December 2010 (2) November 2010 (1) October 2010 (1) August 2010 (1) July 2010 (8) June 2010 (6) May 2010 (5) April 2010 (2) March 2010 (2) February 2010 (4) January 2010 (2) December 2009 (4) September 2009 (2) August 2009 (1) July 2009 (4) June 2009 (10) May 2009 (5) April 2009 (11) March 2009 (16) February 2009 (12) January 2009 (6) December 2008 (3) November 2008 (7) October 2008 (5) September 2008 (2) May 2008 (2) April 2008 (1) January 2008 (2) December 2007 (1) November 2007 (1) October 2007 (6) September 2007 (2) August 2007 (2) July 2007 (4) June 2007 (2) April 2007 (1)
+#### Categories
+Categories Select Category 20 mule team borax (1) Amber resin (1) ample harvest (2) asbestos (1) azaleas (1) baby chicks (3) beehives (2) beekeeping (1) bees (1) beetles on hardy hibiscus (1) Bertha Reppert (1) biennial (1) blog contest (1) blog giveaway (2) blog party (2) blueberries (3) blueberry muffins (1) breast cancer (1) butterfly garden kits (1) butterfly gardening (3) Calendula Lotion Bars (1) capped bee cells (1) catnip (2) catnip yarrow (1) Chickens (2) chive blossoms (1) chives (1) Create an Outdoor Space (3) creative work spaces (1) creative workspaces (1) CSNstores.com (1) cucumber recipes (1) daylillies (1) dining room sets (1) dogwood winter (1) dream pillows (3) dwarf lime tree (1) eat the view (1) essential herbal magazine (1) evening primrose (1) Extend the Garden Season (3) fairy chair (1) fairy garden kits (1) Fall (4) fall fun with kids (1) fall garden chores (2) fall leaves (1) Farm to Food (2) fels naptha soap (1) food bank (1) Forcing Bulbs (1) free catalog (1) free organic gardening and farming magazine (2) free organic gardening magazine (1) free publicity (1) garden art (6) garden decor (9) Garden Gifts (2) garden junk (10) garden shows (1) garden themed decorating (4) Garden Tips (56) garden tips. (24) Garden to Table (3) gardening (15) Gardening by the Moon (1) gardening with kids (6) germination of old seeds (1) giveaway (2) good news network (1) grow kits (1) growing blueberries (1) growing hibiscus (1) handmade bath salts (1) handmade christmas gifts (3) handmade line spray (1) Hardy Hibiscus (1) herb garden picture (1) herb gardens (10) Herb guides (4) herbal blogs (1) Herbal Books (2) herbal bread (1) herbal pet care (2) herbal salve for dogs (2) herbal theme garden (2) herbal weddings (1) herbs for medicine (2) Herbs from the Labyrinth (1) herbs that repel insects (3) Homemade bread (1) homemade ice cream (1) homemade laundry soap (1) honey (1) horehound (1) hunger in America (1) ice cream freezers (1) ice cream party recipes (1) ice cream recipes (1) insect eating plants (1) iris (1) junk (1) kids garden kits (1) lasagna gardening (1) lavender (4) lemon balm (1) lotion bars (1) lotion bars in tin (1) Lunar Gardening (1) make your own amber body powder (1) marjoram (1) marketing your business (1) medicinal herbs (1) mesothelioma (1) Monster spray (1) Mothers Day Gifts (1) Nashville lawn and garden show (1) natural cat care (1) natural cleaning products (1) natural herbal remedies (1) natural home cleaning (1) natural home cleaning recipes (1) natural insect repellent (1) natural pet care (2) Natural skin care (1) nurse bee (1) one world one heart (1) online dining room sets (1) opening a business (1) organic bread recipe (1) organic gardening (6) peppermint foot scrub (1) pest repellent herb garden (2) Phases of the Moon (1) pineapple sage (1) pink buttercups (1) planting a fairy garden (1) planting a pizza garden (1) planting bulbs (1) planting hardy hibiscus (1) planting sweet potatoes (2) planting wildflower garden (3) Printables (3) Printables (2) Printables (3) pumpkin seed recipe (1) queen bee (1) recipe for pineapple sage (1) recipes (6) recipes using roses (1) refreshing your website (1) rose petal recipes (1) saving seeds (2) seed packets (2) seed starting (1) sharing seeds with friends (1) southern tomato pie (1) spa kits (1) spring garden (1) Spring lawn and garden shows (1) St Johns Wort (1) St. Johns Day (1) starting seeds indoors (1) sweet potato recipes (2) sweet potatoes (2) template for seed packet (1) testing seed viability (1) The Rosemary House (1) thyme (1) tomato pie (1) tomato recipes (1) Uncategorized (420) Vacation Isle Beach Party (1) venous fly trap (1) vermiculite (1) Warner Brothers Interactive Entertainment (1) website development (1) weeding garden (2) where bloggers create blog party (1) where women create (2) white house victory garden (1) Wii (1) wildflowers (1) wildlife gardening (1) Yard art (1) zucchini bread (1) zucchini fritters (1) zucchini pizza (1) zucchini recipes (1)
+[Privacy Policy](https://gardenchick.com/privacy-policy) | [Terms & Conditions](https://gardenchick.com/terms-and-conditions)
+[Privacy Policy](https://gardenchick.com/privacy-policy) | [Terms & Conditions](https://gardenchick.com/terms-and-conditions)   
+Garden Chick, copyright 2003 - current date. All Rights Reserved.  
+Wordpress website created by [Cherie Rene](http://cherierene.com)
+GROW with Gardenchick! I'd love to be your personal Garden Coach. [Click for info](https://www.growingwithgardenchick.com)!
+[Got it! ](https://gardenchick.com/is-that-powdery-mildew-on-your-squash-leaves-heres-how-to-tell-and-what-to-do-about-it/)
+X
+We use cookies to ensure that we give you the best experience on our website. If you continue to use this site we will assume that you are happy with it.Ok
+![](https://pixel.wp.com/g.gif?v=ext&blog=83335990&post=7478&tz=-5&srv=gardenchick.com&j=1%3A15.1&host=gardenchick.com&ref=&fcp=524&rand=0.15635060632173237)
+Join the Garden Chick mailing list.
+We promise not to send weeds (or spam). Plus, receive my FREE ebook on attracting beneficial insects to your garden!
+Email addreBss
+Email ajddress
+Email addrDess
+Emwail address
+Subscribe
+Thank you for subscribing!
+
+
+================================================================================
+
+## Source 5: https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/
+Match Score: 0.875
+
+[Skip to site navigation](https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/#wsu-site-menu) [Skip to site navigation](https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/#wsu-navigation-mobile-control) [Skip to content](https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/#wsu-content)
+  * [Washington State University](https://wsu.edu)
+
+
+[ Hortsense ](https://wsu.edu) [ WSU CAHNRS and WSU Extension Hortsense ](https://hortsense.cahnrs.wsu.edu)
+Menu
+Quicklinks / Search  [Give](https://foundation.wsu.edu/give/)
+Close Quick Links
+Close Search
+hortsense.cahnrs.wsu.edu All wsu.edu
+## Quick Links
+  * [Home and Garden Fact Sheets](https://pep.wsu.edu/h_g_pesticide_info/ "WSU Pesticide Resources and Education Program | Home and Garden Fact Sheets")
+  * [Using IPM in the Landscape](https://pep.wsu.edu/urban_integrated_pest_managment/ "WSU Pesticide Resources and Education Program | Using IPM in the Landscape")
+  * [WSU Extension Publications](https://pubs.extension.wsu.edu/ "Find and download relevant publications")
+  * [CAHNRS Home](https://cahnrs.wsu.edu/ "College of Agriculture, Human, and Natural Resource Sciences")
+  * [Extension Home](https://extension.wsu.edu/ "WSU Extension connects with individuals and communities")
+  * [Master Gardener Program](https://mastergardener.wsu.edu/ "Cultivating plants, people, and communities")
+
+
+Close Menu
+Close Menu
+Search/Quicklinks
+  * [Home](https://hortsense.cahnrs.wsu.edu/)
+  * [Ornamentals](https://hortsense.cahnrs.wsu.edu/ornamentals/)
+  * [Tree Fruits](https://hortsense.cahnrs.wsu.edu/tree-fruits/)
+  * [Small Fruits](https://hortsense.cahnrs.wsu.edu/small-fruits/)
+  * [Vegetables](https://hortsense.cahnrs.wsu.edu/vegetables/)
+  * [Lawn and Turf](https://hortsense.cahnrs.wsu.edu/lawn-and-turf/)
+  * [Vertebrates](https://hortsense.cahnrs.wsu.edu/vertebrates/)
+  * [Weeds](https://hortsense.cahnrs.wsu.edu/weeds/)
+    * [Weed Photo Gallery](https://hortsense.cahnrs.wsu.edu/weeds/weed-photo-search/)
+  * [Common Problems](https://hortsense.cahnrs.wsu.edu/common-problems/)
+  * [Natural Enemies](https://hortsense.cahnrs.wsu.edu/natural-enemies/)
+  * [Pollinators](https://hortsense.cahnrs.wsu.edu/pollinators/)
+  * [Plant List](https://hortsense.cahnrs.wsu.edu/plant-list/)
+  * [Glossary](https://hortsense.cahnrs.wsu.edu/glossary/)
+  * [FAQ](https://hortsense.cahnrs.wsu.edu/faq/ "Frequently Asked Questions")
+
+
+  * [Home](https://hortsense.cahnrs.wsu.edu/)
+  * [Ornamentals](https://hortsense.cahnrs.wsu.edu/ornamentals/)
+  * [Tree Fruits](https://hortsense.cahnrs.wsu.edu/tree-fruits/)
+  * [Small Fruits](https://hortsense.cahnrs.wsu.edu/small-fruits/)
+  * [Vegetables](https://hortsense.cahnrs.wsu.edu/vegetables/)
+  * [Lawn and Turf](https://hortsense.cahnrs.wsu.edu/lawn-and-turf/)
+  * [Vertebrates](https://hortsense.cahnrs.wsu.edu/vertebrates/)
+  * [Weeds](https://hortsense.cahnrs.wsu.edu/weeds/)
+    * [Weed Photo Gallery](https://hortsense.cahnrs.wsu.edu/weeds/weed-photo-search/)
+  * [Common Problems](https://hortsense.cahnrs.wsu.edu/common-problems/)
+  * [Natural Enemies](https://hortsense.cahnrs.wsu.edu/natural-enemies/)
+  * [Pollinators](https://hortsense.cahnrs.wsu.edu/pollinators/)
+  * [Plant List](https://hortsense.cahnrs.wsu.edu/plant-list/)
+  * [Glossary](https://hortsense.cahnrs.wsu.edu/glossary/)
+  * [FAQ](https://hortsense.cahnrs.wsu.edu/faq/ "Frequently Asked Questions")
+
+
+[CAHNRS](https://cahnrs.wsu.edu/ "Go to CAHNRS Home.") > [Hortsense](https://hortsense.cahnrs.wsu.edu "Go to Hortsense.") > [Fact Sheets](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/?post_type=fact_sheet "Go to the Fact Sheets FS Category archives.") > [Vegetables](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/?post_type=fact_sheet "Go to the Vegetables FS Category archives.") > [Cucumber, Pumpkin, Squash](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/cucumber-pumpkin-squash/?post_type=fact_sheet "Go to the Cucumber, Pumpkin, Squash FS Category archives.") > [Cucumber, Pumpkin, Squash Diseases](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/cucumber-pumpkin-squash/cucumber-pumpkin-squash-diseases/?post_type=fact_sheet "Go to the Cucumber, Pumpkin, Squash Diseases FS Category archives.") > Cucumber, Pumpkin, Squash: Powdery mildew
+  * [Share on Twitter](https://twitter.com/intent/tweet?text=Cucumber,%20Pumpkin,%20Squash:%20Powdery%20mildew&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+  * [Share on FaceBook](https://www.facebook.com/sharer/sharer.php?u=https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+  * [Share on Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+  * [ ](https://bsky.app/intent/compose?text=Cucumber,%20Pumpkin,%20Squash:%20Powdery%20mildew%20https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/ "share on bluesky")
+  * share with email
+  * [share with link](https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+
+
+  
+
+# Cucumber, Pumpkin, Squash: Powdery mildew
+**categories:** [Cucumber, Pumpkin, Squash](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/cucumber-pumpkin-squash/) [Cucumber, Pumpkin, Squash Diseases](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/cucumber-pumpkin-squash/cucumber-pumpkin-squash-diseases/) [Vegetables](https://hortsense.cahnrs.wsu.edu/fs-category/fact-sheets/vegetables/)
+**last review date** : 2025-10-19 03:47
+[![Powdery mildew on cucumber leaves.](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/cucumberpowderymildew.jpg)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/cucumberpowderymildew.jpg) Powdery mildew on cucumber leaves  
+Photo by: R.S. Byther
+## Biology
+Powdery mildew is a common [fungal](https://hortsense.cahnrs.wsu.edu/glossary/#fungal) disease of squash.
+Upper and lower leaf surfaces and stems are typically affected. Small, white spots quickly enlarge into patches of characteristic powdery-white fungal growth.
+Older leaves, shaded leaves, and leaf undersides are favored locations for powdery mildew development, although it can quickly spread to involve large portions of the plant. Tiny, speck-like, black fungal structures may be present in the white mats.
+Severely affected leaves may yellow and die prematurely.
+Occasional fruit infections occur on cucumber, although most commercially grown varieties are resistant.
+Disease development is favored by humid weather, cool nights, and cloudy days. Dense plantings are more likely to be affected.
+## Management Options
+Use [Integrated Pest Management (IPM)](https://pep.wsu.edu/urban_integrated_pest_management/) for successful plant problem management.
+### Non-chemical Management
+Select non-chemical management options as your first choice!
+  * Plant resistant varieties when available. Resistant cucumber varieties include ‘Calypso’, ‘Cherokee’, ‘Cross Country’, ‘Dasher II’, ‘Flurry’, ‘Marketmore’, ‘Pioneer’, ‘Quest’, ‘Regal’, ‘Royal’, and ‘Turbo’, among others.
+  * Rotate crops. Do not plant cucumbers and related species in the same locations for at least two years.
+  * Space plantings to provide good air circulation.
+  * Remove plant debris from the garden. Destroy or discard (do not compost) diseased materials.
+
+
+### Chemical Management
+IMPORTANT: Visit [Home and Garden Fact Sheets](https://pep.wsu.edu/h_g_pesticide_info/) for more information on using pesticides.
+  * Usually, the disease does not warrant fungicide applications.
+  * Do not use spray oils if temperature is below 50° F, above 90° F or when plants are under heat or moisture stress.
+  * Do not apply when foliage is wet. Good coverage is essential.
+
+
+#### Approved Pesticides
+Listed below are examples of pesticides that are legal in Washington. Always read and follow all label directions.
+  * **Monterey Horticultural Oil [Organic]**  
+Active ingredient: mineral oil/pet distillate light [_EPA registration number: 48813-1-54705_]
+  * **Safer Brand Garden Defense Multi-Purpose Spray Concentrate [Organic]**  
+Active ingredient: clarified hydrophobic extract of neem oil [_EPA registration number: 70051-2-42697_]
+  * _This list may not include all products registered for this use._
+
+
+## Additional Images
+[![Severe powdery mildew on cucumber.](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/cucumberpowdery-300x300.jpg)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/cucumberpowdery.jpg) Severe powdery mildew on cucumber  
+Photo by: R.S. Byther
+[![Powdery mildew on squash.](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/squashpowdery-300x300.jpg)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/squashpowdery.jpg) Powdery mildew on squash  
+Photo by: R.S. Byther
+  
+
+  
+![cougar head logo](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/41/2024/09/Cougar-head.png)
+WSU Extension programs and employment are available to all without discrimination.  
+Evidence of noncompliance may be reported through your local Extension office. 
+  
+
+  * [Share on Twitter](https://twitter.com/intent/tweet?text=Cucumber,%20Pumpkin,%20Squash:%20Powdery%20mildew&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+  * [Share on FaceBook](https://www.facebook.com/sharer/sharer.php?u=https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+  * [Share on Linkedin](https://www.linkedin.com/shareArticle?mini=true&url=https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+  * [ ](https://bsky.app/intent/compose?text=Cucumber,%20Pumpkin,%20Squash:%20Powdery%20mildew%20https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/ "share on bluesky")
+  * share with email
+  * [share with link](https://hortsense.cahnrs.wsu.edu/fact-sheet/cucumber-pumpkin-squash-powdery-mildew/)
+
+
+  * [Pestsense](https://pestsense.cahnrs.wsu.edu)
+  * [Pesticide Resources and Education](http://pep.wsu.edu/)
+  * [School IPM](http://schoolipm.wsu.edu/)
+  * [Pesticide Information Center OnLine (PICOL)](https://picol.cahnrs.wsu.edu/)
+  * [Contributors](https://hortsense.cahnrs.wsu.edu/contributors/)
+  * [Disclaimer](https://hortsense.cahnrs.wsu.edu/disclaimer/)
+  * [FAQ](https://hortsense.cahnrs.wsu.edu/faq/ "Frequently Asked Questions")
+
+
+Pesticide Resources and Education Program, PO Box 645912, Pullman, WA, 99164-5912, [(509) 335-2830](tel:\(509\)%20335-2830)
+Washington State University
+© Washington State University 2025 
+  * [Access](https://access.wsu.edu/)
+  * [Policies](https://policies.wsu.edu/)
+  * [MyWSU](https://portal.wsu.edu/)
+  * [Follow WSU](https://socialmedia.wsu.edu/)
+
+
+
+
+================================================================================
+
